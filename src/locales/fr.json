@@ -567,6 +567,7 @@
     "playStore": "Play Store",
     "recordingLabel": "Enregistrement d'écran de l'application, {{seconds}} secondes",
     "recordingAria": "Enregistrement d'écran de l'application {{title}}",
+    "recordingSimulated": "Enregistré dans le simulateur iOS, avec fréquence cardiaque et parcours simulés",
     "overview": "Aperçu",
     "keyFeatures": "Fonctionnalités clés",
     "businessImpact": "Impact business",

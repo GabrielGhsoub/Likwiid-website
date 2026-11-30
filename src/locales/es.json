@@ -571,6 +571,7 @@
     "playStore": "Play Store",
     "recordingLabel": "Grabación de pantalla de la app, {{seconds}} segundos",
     "recordingAria": "Grabación de pantalla de la app {{title}}",
+    "recordingSimulated": "Grabado en el simulador de iOS, con pulso y ruta simulados",
     "overview": "Resumen",
     "keyFeatures": "Funcionalidades clave",
     "businessImpact": "Impacto en el negocio",

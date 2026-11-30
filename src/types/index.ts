@@ -102,6 +102,8 @@ export type ProjectQuoteText = Partial<Record<Lang, string>>
  * - `poster`: path under /public to the still shown before the visitor presses play.
  * - `width`, `height`: pixel size of the video file, so the page reserves the space.
  * - `seconds`: length of the recording, shown in the label under it.
+ * - `simulated`: true when the recording was made in a simulator with simulated
+ *   sensor data, so the label says so.
  */
 export interface ProjectVideo {
   src: string
@@ -109,6 +111,7 @@ export interface ProjectVideo {
   width: number
   height: number
   seconds: number
+  simulated?: boolean
 }
 
 export interface ProjectOpenSource {

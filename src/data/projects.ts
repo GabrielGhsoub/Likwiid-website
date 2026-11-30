@@ -274,6 +274,7 @@ const projectCatalog: Project[] = [
       width: 720,
       height: 1566,
       seconds: 41,
+      simulated: true,
     },
     featured: false,
     platform: 'mobile',

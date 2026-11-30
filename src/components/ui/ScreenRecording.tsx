@@ -39,6 +39,7 @@ export function ScreenRecording({ video, title, platform }: ScreenRecordingProps
       </div>
       <figcaption className="text-center text-sm text-text-tertiary">
         {t('caseStudy.recordingLabel', { seconds: video.seconds })}
+        {video.simulated && <span className="block">{t('caseStudy.recordingSimulated')}</span>}
       </figcaption>
     </figure>
   )
