@@ -104,6 +104,8 @@ export type ProjectQuoteText = Partial<Record<Lang, string>>
  * - `seconds`: length of the recording, shown in the label under it.
  * - `simulated`: true when the recording was made in a simulator with simulated
  *   sensor data, so the label says so.
+ * - `demoData`: true when the recording shows invented demo data on a local
+ *   backend instead of the live service, so the label says so.
  */
 export interface ProjectVideo {
   src: string
@@ -112,6 +114,7 @@ export interface ProjectVideo {
   height: number
   seconds: number
   simulated?: boolean
+  demoData?: boolean
 }
 
 export interface ProjectOpenSource {

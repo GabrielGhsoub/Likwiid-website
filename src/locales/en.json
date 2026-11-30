@@ -566,6 +566,7 @@
     "recordingLabel": "Screen recording of the app, {{seconds}} seconds",
     "recordingAria": "Screen recording of the {{title}} app",
     "recordingSimulated": "Recorded in the iOS simulator, with simulated heart rate and route",
+    "recordingDemoData": "Recorded in the iOS simulator, with demo data",
     "overview": "Overview",
     "keyFeatures": "Key features",
     "businessImpact": "Business impact",
