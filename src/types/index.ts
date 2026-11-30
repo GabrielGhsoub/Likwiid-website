@@ -33,6 +33,9 @@ export interface Project {
   images: string[]
   previewImage?: string
   previewAlt?: string
+  // A short screen recording of the real product, shown above the screenshots on the
+  // case study page. Leave it out and the page renders as before.
+  video?: ProjectVideo
   // Shown in the "Selected work" block on Home.
   featured: boolean
   platform: 'mobile' | 'web'
@@ -91,6 +94,22 @@ export interface ProjectQuote {
 }
 
 export type ProjectQuoteText = Partial<Record<Lang, string>>
+
+/**
+ * A screen recording for a case study page.
+ *
+ * - `src`: path under /public to an H.264 MP4 with no audio track.
+ * - `poster`: path under /public to the still shown before the visitor presses play.
+ * - `width`, `height`: pixel size of the video file, so the page reserves the space.
+ * - `seconds`: length of the recording, shown in the label under it.
+ */
+export interface ProjectVideo {
+  src: string
+  poster: string
+  width: number
+  height: number
+  seconds: number
+}
 
 export interface ProjectOpenSource {
   name: string
