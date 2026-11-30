@@ -306,6 +306,13 @@ const projectCatalog: Project[] = [
     ],
     previewImage: '/images/projects/plateclimb/ios-day.webp',
     previewAlt: 'PlateClimb legs day with the sets, reps, weight and rest for each exercise',
+    video: {
+      src: '/images/projects/plateclimb/demo.mp4',
+      poster: '/images/projects/plateclimb/demo-poster.webp',
+      width: 720,
+      height: 1566,
+      seconds: 38,
+    },
     featured: false,
     platform: 'mobile',
     liveUrl: 'https://github.com/likwiid/plateclimb',
