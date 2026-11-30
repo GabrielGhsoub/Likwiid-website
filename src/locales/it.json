@@ -569,6 +569,8 @@
     "backToWork": "Torna ai progetti",
     "appStore": "App Store",
     "playStore": "Play Store",
+    "recordingLabel": "Registrazione dello schermo dell'app, {{seconds}} secondi",
+    "recordingAria": "Registrazione dello schermo dell'app {{title}}",
     "overview": "Panoramica",
     "keyFeatures": "Funzionalità principali",
     "businessImpact": "Impatto sul business",

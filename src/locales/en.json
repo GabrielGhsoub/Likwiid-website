@@ -563,6 +563,8 @@
     "backToWork": "Back to work",
     "appStore": "App Store",
     "playStore": "Play Store",
+    "recordingLabel": "Screen recording of the app, {{seconds}} seconds",
+    "recordingAria": "Screen recording of the {{title}} app",
     "overview": "Overview",
     "keyFeatures": "Key features",
     "businessImpact": "Business impact",

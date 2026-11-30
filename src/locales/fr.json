@@ -565,6 +565,8 @@
     "backToWork": "Retour aux projets",
     "appStore": "App Store",
     "playStore": "Play Store",
+    "recordingLabel": "Enregistrement d'écran de l'application, {{seconds}} secondes",
+    "recordingAria": "Enregistrement d'écran de l'application {{title}}",
     "overview": "Aperçu",
     "keyFeatures": "Fonctionnalités clés",
     "businessImpact": "Impact business",
