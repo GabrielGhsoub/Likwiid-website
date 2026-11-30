@@ -268,6 +268,13 @@ const projectCatalog: Project[] = [
     ],
     previewImage: '/images/projects/basemile/ios-live-run.webp',
     previewAlt: 'BaseMile live run screen with the heart rate in Zone 2 and the coach on',
+    video: {
+      src: '/images/projects/basemile/demo.mp4',
+      poster: '/images/projects/basemile/demo-poster.webp',
+      width: 720,
+      height: 1566,
+      seconds: 41,
+    },
     featured: false,
     platform: 'mobile',
     liveUrl: 'https://github.com/likwiid/basemile',
