@@ -66,6 +66,14 @@ const projectCatalog: Project[] = [
       '/images/projects/padel/league.webp',
       '/images/projects/padel/play.webp',
     ],
+    video: {
+      src: '/images/projects/padel/demo.mp4',
+      poster: '/images/projects/padel/demo-poster.webp',
+      width: 720,
+      height: 1566,
+      seconds: 40,
+      demoData: true,
+    },
     previewImage: '/images/projects/padel/league.webp',
     previewAlt: 'Padel Lebanon app showing a league with standings and players',
     companion: {
