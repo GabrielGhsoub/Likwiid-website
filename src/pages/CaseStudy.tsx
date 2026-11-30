@@ -8,6 +8,7 @@ import { ArrowLeft, ArrowRight, ExternalLink, ChevronDown, Check, Github } from 
 import { PageTransition } from '../components/layout/PageTransition'
 import { Badge } from '../components/ui/Badge'
 import { ScreenshotCarousel } from '../components/ui/ScreenshotCarousel'
+import { ScreenRecording } from '../components/ui/ScreenRecording'
 import { WhatsAppIcon } from '../components/ui/WhatsAppIcon'
 import { ClientQuote } from '../components/sections/ClientQuote'
 import { useLocalizedProjects } from '../i18n/localizedContent'
@@ -195,6 +196,14 @@ export default function CaseStudy() {
                 </a>
               )}
             </div>
+
+            {/* ---------- Screen recording of the real app ---------- */}
+            {/* Above the facts so a phone visitor sees it on the first screen. */}
+            {project.video && (
+              <div className="mt-10">
+                <ScreenRecording video={project.video} title={project.title} platform={project.platform} />
+              </div>
+            )}
 
             {/* ---------- Meta strip ---------- */}
             {facts.length > 0 && (
