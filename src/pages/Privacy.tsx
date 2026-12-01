@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { PageTransition } from '../components/layout/PageTransition'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
-const LAST_UPDATED_ISO = '2026-11-20'
+const LAST_UPDATED_ISO = '2026-12-01'
 
 export default function Privacy() {
   const { t, i18n } = useTranslation()
