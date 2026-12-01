@@ -106,6 +106,10 @@ export type ProjectQuoteText = Partial<Record<Lang, string>>
  *   sensor data, so the label says so.
  * - `demoData`: true when the recording shows invented demo data on a local
  *   backend instead of the live service, so the label says so.
+ * - `simulator`: true when it was recorded in the iOS simulator and neither flag above
+ *   applies, so the label still says so.
+ * - `shortened`: true when waiting time was cut out; a short fade to black marks each
+ *   cut and the label says so.
  */
 export interface ProjectVideo {
   src: string
@@ -115,6 +119,8 @@ export interface ProjectVideo {
   seconds: number
   simulated?: boolean
   demoData?: boolean
+  simulator?: boolean
+  shortened?: boolean
 }
 
 export interface ProjectOpenSource {

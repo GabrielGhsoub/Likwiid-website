@@ -41,6 +41,8 @@ export function ScreenRecording({ video, title, platform }: ScreenRecordingProps
         {t('caseStudy.recordingLabel', { seconds: video.seconds })}
         {video.simulated && <span className="block">{t('caseStudy.recordingSimulated')}</span>}
         {video.demoData && <span className="block">{t('caseStudy.recordingDemoData')}</span>}
+        {video.simulator && <span className="block">{t('caseStudy.recordingSimulator')}</span>}
+        {video.shortened && <span className="block">{t('caseStudy.recordingShortened')}</span>}
       </figcaption>
     </figure>
   )
