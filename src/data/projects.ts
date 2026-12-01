@@ -463,7 +463,7 @@ const projectCatalog: Project[] = [
     approach:
       'We made exactly those three changes on the site the family already had, and kept everything else as it was. The handwritten guest book pages were typed up and published as two new pages with their photos, linked from the menu. The family checked each page before anything went live. Separately, we rebuilt their own text and photos as a phone first preview in French and English, to show what the same site could look like on a phone, still with no booking.',
     results:
-      'The three changes went live on 1 December 2026. The preview is online and kept out of search engines: a finder for the 30 hikes the gîte offers, the prices in dirhams with a stay estimate, a wall of 133 guest book messages from 2010 to 2024, and a map for getting there. Every way to ask ends in an email or a phone call to the family, as the owner wants.',
+      'The three changes went live on 1 December 2026. The preview is online and kept out of search engines: a finder for the 30 hikes the gîte offers, the prices in dirhams with a stay estimate, a wall of 133 guest book messages from 2010 to 2024, and a getting there page with a map and the family's printed card, whose back works as a road map to the gîte. Every way to ask ends in an email or a phone call to the family, as the owner wants.',
     businessResult:
       'Gîte de la Gorge has the three changes it asked for live on its own website, and a phone first preview of its content in French and English.',
     techStack: ['WordPress', 'React', 'Vite', 'React Router', 'Framer Motion', 'Leaflet', 'GitHub Pages'],
@@ -472,6 +472,7 @@ const projectCatalog: Project[] = [
       '/images/projects/gite-de-la-gorge/phone-hikes.webp',
       '/images/projects/gite-de-la-gorge/phone-estimate.webp',
       '/images/projects/gite-de-la-gorge/phone-directions.webp',
+      '/images/projects/gite-de-la-gorge/phone-card.webp',
     ],
     previewAlt: 'The phone first preview of the Gîte de la Gorge website, opening on the gîte at sunset in Chaabt',
     featured: false,
