@@ -175,6 +175,13 @@ CARDS = {
         crop="960x600+0+0",
         url_text="likwiid.com/work/sems-energy-management",
     ),
+    "og-gite": dict(
+        product="Gîte",
+        lines=["Changes made as asked,", "a preview made for phones."],
+        shot=os.path.join(PUB, "images", "projects", "gite-de-la-gorge", "desktop-home.webp"),
+        crop="960x480+0+0",
+        url_text="likwiid.com/work/gite-de-la-gorge",
+    ),
 }
 
 for name, spec in CARDS.items():
