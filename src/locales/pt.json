@@ -573,6 +573,8 @@
     "recordingAria": "Gravação de ecrã da app {{title}}",
     "recordingSimulated": "Gravado no simulador de iOS, com frequência cardíaca e percurso simulados",
     "recordingDemoData": "Gravado no simulador de iOS, com dados de demonstração",
+    "recordingSimulator": "Gravado no simulador de iOS",
+    "recordingShortened": "Encurtado: um breve fundido a negro marca cada corte",
     "overview": "Visão geral",
     "keyFeatures": "Funcionalidades principais",
     "businessImpact": "Impacto no negócio",

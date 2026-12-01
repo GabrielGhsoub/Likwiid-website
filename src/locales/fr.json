@@ -569,6 +569,8 @@
     "recordingAria": "Enregistrement d'écran de l'application {{title}}",
     "recordingSimulated": "Enregistré dans le simulateur iOS, avec fréquence cardiaque et parcours simulés",
     "recordingDemoData": "Enregistré dans le simulateur iOS, avec des données de démonstration",
+    "recordingSimulator": "Enregistré dans le simulateur iOS",
+    "recordingShortened": "Raccourci : un bref fondu au noir marque chaque coupe",
     "overview": "Aperçu",
     "keyFeatures": "Fonctionnalités clés",
     "businessImpact": "Impact business",
