@@ -58,7 +58,7 @@ const caseStudies = {
   },
   'gite-de-la-gorge': {
     description:
-      'For a family hiking gîte in the Moroccan Middle Atlas: the three website changes the owner asked for, and a phone first preview of its own content in French and English.',
+      "For a family hiking gîte in Morocco's Middle Atlas: the three website changes the owner asked for, and a phone first preview of its own content.",
     heading: 'Hiking Gîte Website',
   },
   'gcg-website': {
