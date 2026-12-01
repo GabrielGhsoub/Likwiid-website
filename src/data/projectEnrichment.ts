@@ -245,7 +245,7 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
     architecture: [
       {
         area: 'Current site',
-        detail: "Edits inside the family's own WordPress site and theme: contact form and one number removed, two guest book pages with galleries added to the menu, the quote link pointed at the contacts. Page revisions keep every earlier version.",
+        detail: "Edits inside the family's own WordPress site and theme: contact form and one number removed, two guest book pages with galleries added to the menu, the quote link pointed at the contacts, and the family's printed card added to the contacts. Page revisions keep every earlier version.",
       },
       {
         area: 'Preview',
