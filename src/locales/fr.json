@@ -1500,6 +1500,85 @@
         "Un premier classement par mots-clés rendait la recherche hybride moins bonne que les vecteurs seuls ; il a été remplacé par BM25, et le README le dit",
         "Chaque chiffre de cette page vient des résultats d'évaluation publiés dans le dépôt"
       ]
+    },
+    "gite-de-la-gorge": {
+      "title": "Site d'un gîte de randonnée",
+      "subtitle": "Les changements demandés par un gîte familial du Moyen-Atlas marocain, et un aperçu de son propre contenu pensé pour le téléphone",
+      "oneLiner": "Trois changements sur le site d'un gîte de randonnée, faits comme demandé, et un aperçu du même contenu pensé pour le téléphone.",
+      "description": "Le Gîte de la Gorge est un gîte de randonnée familial, dans une maison amazighe traditionnelle rénovée à Chaabt, dans le Moyen-Atlas près de Boulemane. Il accueille jusqu'à 40 personnes : randonneurs, vététistes, parapentistes et groupes scolaires. La famille le fait vivre entre le Maroc et la France, et son site, c'est elle qui l'a construit.",
+      "previewAlt": "L'aperçu du site du Gîte de la Gorge sur téléphone, qui s'ouvre sur le gîte au coucher du soleil à Chaabt",
+      "seoDescription": "Pour un gîte de randonnée familial du Moyen-Atlas marocain : les trois changements demandés sur son site, et un aperçu de son contenu pensé pour le téléphone, en français et en anglais.",
+      "challenge": "Le propriétaire voulait trois choses sur son site : plus de formulaire de contact, parce qu'il répond par e-mail et par téléphone et que le formulaire le gênait ; un numéro de téléphone en moins ; et le livre d'or 2025 et 2026 en ligne. Il ne voulait pas de réservation en ligne. Les hôtes écrivent ou appellent, et la famille leur répond directement.",
+      "approach": "Nous avons fait exactement ces trois changements sur le site que la famille avait déjà, et laissé tout le reste comme il était. Les pages manuscrites du livre d'or ont été retranscrites et publiées sur deux nouvelles pages avec leurs photos, accessibles depuis le menu. La famille a relu chaque page avant toute mise en ligne. À côté, nous avons refait leurs propres textes et photos en un aperçu pensé pour le téléphone, en français et en anglais, pour montrer à quoi le même site pourrait ressembler sur un téléphone, toujours sans réservation.",
+      "results": "Les trois changements sont en ligne depuis le 1er décembre 2026. L'aperçu est en ligne et tenu à l'écart des moteurs de recherche : un outil pour trouver parmi les 30 randonnées du gîte, les tarifs en dirhams avec une estimation du séjour, un mur de 133 messages du livre d'or de 2010 à 2024, et une carte pour venir. Chaque demande se termine par un e-mail ou un appel à la famille, comme le souhaite le propriétaire.",
+      "businessResult": "Le Gîte de la Gorge a les trois changements demandés en ligne sur son propre site, et un aperçu de son contenu pensé pour le téléphone, en français et en anglais.",
+      "liveLabel": "Voir l'aperçu",
+      "role": "Changements sur le site existant, pages du livre d'or, conception et réalisation de l'aperçu",
+      "platformLabel": "Site web, pensé pour le téléphone",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Changements demandés par le propriétaire, en ligne depuis le 1er décembre 2026"
+        },
+        {
+          "value": "30",
+          "label": "Randonnées dans l'outil de recherche de l'aperçu"
+        },
+        {
+          "value": "133",
+          "label": "Messages du livre d'or de 2010 à 2024 dans l'aperçu"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Contact direct, sans formulaire",
+          "description": "Le formulaire de contact a disparu du site. Les hôtes écrivent ou appellent la famille, comme le propriétaire préfère répondre."
+        },
+        {
+          "title": "Le livre d'or 2025 et 2026",
+          "description": "8 messages manuscrits en français, en anglais et en allemand, dont un avec de l'arabe, retranscrits sur deux nouvelles pages avec 11 photos."
+        },
+        {
+          "title": "Rien de supprimé pour de bon",
+          "description": "Chaque version précédente des pages modifiées est conservée, et la famille a relu chaque page avant sa mise en ligne."
+        },
+        {
+          "title": "Un outil pour 30 randonnées",
+          "description": "Filtrer par durée, niveau et moyen d'y aller. Demander une randonnée rédige un message à copier, envoyer par e-mail ou par téléphone."
+        },
+        {
+          "title": "Une estimation du séjour",
+          "description": "Choisir le nombre de personnes, de nuits et la formule, et le prix en dirhams se calcule au fur et à mesure. Il est dit clairement que le gîte confirme le prix."
+        },
+        {
+          "title": "Français et anglais",
+          "description": "Tout l'aperçu se lit dans les deux langues, des randonnées jusqu'à la page pour venir."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Site actuel",
+          "detail": "Modifications dans le site WordPress de la famille et dans son thème : formulaire de contact et un numéro retirés, deux pages de livre d'or avec galeries ajoutées au menu, le lien de devis renvoyé vers les contacts. Les révisions des pages gardent chaque version précédente."
+        },
+        {
+          "area": "Aperçu",
+          "detail": "Application React d'une seule page construite avec Vite, React Router et Framer Motion, une carte Leaflet pour venir, hébergée sur GitHub Pages et marquée noindex."
+        },
+        {
+          "area": "Contenu",
+          "detail": "Uniquement les textes, tarifs et photos du gîte, convertis en JSON et redimensionnés en WebP sans métadonnées."
+        },
+        {
+          "area": "Contact",
+          "detail": "Ni formulaire ni réservation. Les demandes se rédigent sur le téléphone et partent par e-mail, par un appel ou par le presse-papiers, donc rien n'est stocké nulle part."
+        }
+      ],
+      "highlights": [
+        "Fait les trois changements demandés par le propriétaire et rien de plus",
+        "Gardé le site construit par la famille au lieu de le remplacer",
+        "Réservation en ligne laissée de côté exprès, parce que le propriétaire veut parler directement à ses hôtes",
+        "Pages manuscrites du livre d'or retranscrites en quatre langues"
+      ]
     }
   },
   "servicesData": {
