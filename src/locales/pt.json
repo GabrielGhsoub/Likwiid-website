@@ -577,6 +577,8 @@
     "recordingDemoData": "Gravado no simulador de iOS, com dados de demonstração",
     "recordingSimulator": "Gravado no simulador de iOS",
     "recordingShortened": "Encurtado: um breve fundido a negro marca cada corte",
+    "recordingReplay": "Reproduz a frequência cardíaca e o percurso de uma corrida real, com o mapa desfocado",
+    "recordingHardCuts": "Encurtado: cada salto no cronómetro da corrida é um corte",
     "overview": "Visão geral",
     "keyFeatures": "Funcionalidades principais",
     "businessImpact": "Impacto no negócio",

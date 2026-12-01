@@ -573,6 +573,8 @@
     "recordingDemoData": "Enregistré dans le simulateur iOS, avec des données de démonstration",
     "recordingSimulator": "Enregistré dans le simulateur iOS",
     "recordingShortened": "Raccourci : un bref fondu au noir marque chaque coupe",
+    "recordingReplay": "Rejoue la fréquence cardiaque et le parcours d'une vraie course, avec la carte floutée",
+    "recordingHardCuts": "Raccourci : chaque saut du chrono de course est une coupe",
     "overview": "Aperçu",
     "keyFeatures": "Fonctionnalités clés",
     "businessImpact": "Impact business",

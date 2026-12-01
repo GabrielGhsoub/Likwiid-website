@@ -571,6 +571,8 @@
     "recordingDemoData": "Recorded in the iOS simulator, with demo data",
     "recordingSimulator": "Recorded in the iOS simulator",
     "recordingShortened": "Shortened: a short fade to black marks each cut",
+    "recordingReplay": "Replays a real run's heart rate and route, with the map blurred",
+    "recordingHardCuts": "Shortened: each jump in the run clock is a cut",
     "overview": "Overview",
     "keyFeatures": "Key features",
     "businessImpact": "Business impact",

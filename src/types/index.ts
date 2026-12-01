@@ -110,6 +110,10 @@ export type ProjectQuoteText = Partial<Record<Lang, string>>
  *   applies, so the label still says so.
  * - `shortened`: true when waiting time was cut out; a short fade to black marks each
  *   cut and the label says so.
+ * - `replay`: true when real recorded sensor data is replayed into the simulator,
+ *   with the map blurred, so the label says so.
+ * - `hardCuts`: true when waiting time was cut out with hard cuts instead of fades,
+ *   so the label says the jumps in the clock are the cuts.
  */
 export interface ProjectVideo {
   src: string
@@ -121,6 +125,8 @@ export interface ProjectVideo {
   demoData?: boolean
   simulator?: boolean
   shortened?: boolean
+  replay?: boolean
+  hardCuts?: boolean
 }
 
 export interface ProjectOpenSource {
