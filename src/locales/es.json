@@ -1504,6 +1504,85 @@
         "Una primera clasificación por palabras clave hizo que la búsqueda híbrida fuera peor que la de solo vectores, así que se sustituyó por BM25 y el README lo explica",
         "Cada cifra de esta página sale de los resultados de evaluación publicados en el repositorio"
       ]
+    },
+    "gite-de-la-gorge": {
+      "title": "Web de un albergue de senderismo",
+      "subtitle": "Los cambios que pidió un albergue familiar del Atlas Medio marroquí, y una vista previa de su propio contenido pensada para el móvil",
+      "oneLiner": "Tres cambios en la web de un albergue de senderismo, hechos como se pidieron, y una vista previa del mismo contenido pensada para el móvil.",
+      "description": "Gîte de la Gorge es un albergue familiar de senderismo en una casa amazigh tradicional restaurada en Chaabt, en el Atlas Medio, cerca de Boulemane. Tiene sitio para hasta 40 personas y recibe a senderistas, ciclistas de montaña, parapentistas y grupos escolares. La familia lo lleva entre Marruecos y Francia, y su web la hicieron ellos mismos.",
+      "previewAlt": "La vista previa de la web de Gîte de la Gorge en un móvil, que se abre con el albergue al atardecer en Chaabt",
+      "seoDescription": "Para un albergue familiar del Atlas Medio: los tres cambios que el dueño pidió en su web y una vista previa de su contenido pensada para el móvil.",
+      "challenge": "El dueño quería tres cosas en su web: quitar el formulario de contacto, porque responde por correo y por teléfono y el formulario le estorbaba; quitar un número de teléfono; y añadir el libro de visitas de 2025 y 2026. No quería reservas online. Los huéspedes escriben o llaman, y la familia les responde directamente.",
+      "approach": "Hicimos exactamente esos tres cambios en la web que la familia ya tenía, y dejamos todo lo demás como estaba. Las páginas manuscritas del libro de visitas se transcribieron y se publicaron en dos páginas nuevas con sus fotos, enlazadas desde el menú. La familia revisó cada página antes de que nada se publicara. Aparte, rehicimos sus propios textos y fotos como una vista previa pensada para el móvil, en francés e inglés, para enseñar cómo podría verse la misma web en un móvil, también sin reservas.",
+      "results": "Los tres cambios están publicados desde el 1 de diciembre de 2026. La vista previa está en línea y fuera de los buscadores: un buscador para las 30 rutas que ofrece el albergue, los precios en dírhams con una estimación de la estancia, un muro con 133 mensajes del libro de visitas de 2010 a 2024 y un mapa para llegar. Cada consulta termina en un correo o una llamada a la familia, como quiere el dueño.",
+      "businessResult": "Gîte de la Gorge tiene publicados en su propia web los tres cambios que pidió, y una vista previa de su contenido pensada para el móvil, en francés e inglés.",
+      "liveLabel": "Ver la vista previa",
+      "role": "Cambios en la web existente, páginas del libro de visitas, diseño y desarrollo de la vista previa",
+      "platformLabel": "Web, pensada para el móvil",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Cambios que pidió el dueño, publicados el 1 de diciembre de 2026"
+        },
+        {
+          "value": "30",
+          "label": "Rutas en el buscador de la vista previa"
+        },
+        {
+          "value": "133",
+          "label": "Mensajes del libro de visitas de 2010 a 2024 en la vista previa"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Contacto directo, sin formulario",
+          "description": "El formulario de contacto ya no está en la web. Los huéspedes escriben o llaman a la familia, que es como el dueño prefiere responder."
+        },
+        {
+          "title": "El libro de visitas de 2025 y 2026",
+          "description": "8 mensajes manuscritos en francés, inglés y alemán, uno con árabe, transcritos en dos páginas nuevas con 11 fotos."
+        },
+        {
+          "title": "Nada borrado del todo",
+          "description": "Se conserva cada versión anterior de las páginas editadas, y la familia revisó cada página antes de publicarla."
+        },
+        {
+          "title": "Un buscador para 30 rutas",
+          "description": "Filtrar por duración, nivel y forma de llegar. Pedir una ruta redacta un mensaje para copiar, enviar por correo o por teléfono."
+        },
+        {
+          "title": "Una estimación de la estancia",
+          "description": "Se eligen personas, noches y régimen, y el precio en dírhams se va sumando. Dice claramente que el albergue confirma el precio."
+        },
+        {
+          "title": "Francés e inglés",
+          "description": "Toda la vista previa se lee en los dos idiomas, desde las rutas hasta la página de cómo llegar."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Web actual",
+          "detail": "Cambios dentro de la web WordPress de la familia y de su tema: formulario de contacto y un número retirados, dos páginas del libro de visitas con galerías añadidas al menú, el enlace de presupuesto apuntando a los contactos. Las revisiones de las páginas guardan cada versión anterior."
+        },
+        {
+          "area": "Vista previa",
+          "detail": "Aplicación React de una sola página hecha con Vite, React Router y Framer Motion, un mapa Leaflet para llegar, alojada en GitHub Pages y marcada como noindex."
+        },
+        {
+          "area": "Contenido",
+          "detail": "Solo los textos, precios y fotos del propio albergue, pasados a JSON y redimensionados a WebP sin metadatos."
+        },
+        {
+          "area": "Contacto",
+          "detail": "Sin formulario ni reservas. Las consultas se redactan en el móvil y salen por correo, por una llamada o por el portapapeles, así que no se guarda nada en ningún sitio."
+        }
+      ],
+      "highlights": [
+        "Hechos los tres cambios que pidió el dueño y nada que no pidiera",
+        "Se mantuvo la web que hizo la familia en lugar de sustituirla",
+        "Sin reservas online a propósito, porque el dueño quiere hablar directamente con sus huéspedes",
+        "Páginas manuscritas del libro de visitas transcritas en cuatro idiomas"
+      ]
     }
   },
   "servicesData": {

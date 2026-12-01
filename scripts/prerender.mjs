@@ -56,6 +56,11 @@ const caseStudies = {
       'A booking page for a boat licence school in Valencia: students pick a course day, enter their details and pay a seat deposit by card. Live since October 2026.',
     heading: 'Boat Licence Course Booking',
   },
+  'gite-de-la-gorge': {
+    description:
+      "For a family hiking gîte in Morocco's Middle Atlas: the three website changes the owner asked for, and a phone first preview of its own content.",
+    heading: 'Hiking Gîte Website',
+  },
   'gcg-website': {
     description:
       'Website for a science consulting firm, with a clear path for every audience: companies, research teams, students, families and investors.',
@@ -190,7 +195,7 @@ for (const lang of LANGUAGES) {
 // Case studies with a localized URL in every language (/pt/work/padel-booking/, ...); the rest
 // are English only. Their translated title and description come from projectsData.<slug>.
 // Keep in sync with LOCALIZED_CASE_STUDIES in src/i18n/localeRoutes.ts and public/sitemap.xml.
-const LOCALIZED_CASE_STUDIES = ['parallel', 'padel-booking', 'escuela-nautica-valencia', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'sems-energy-management']
+const LOCALIZED_CASE_STUDIES = ['parallel', 'padel-booking', 'escuela-nautica-valencia', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'sems-energy-management', 'gite-de-la-gorge']
 const caseStudyTitle = (lang, heading) => locales[lang].caseStudy.docTitle.replace('{{title}}', heading)
 
 // Open source case studies: their structured data says where the code lives and under which licence.
@@ -482,6 +487,7 @@ const OG_IMAGES = {
   'work/woop': 'og-woop.png',
   'work/rag-regulation': 'og-rag-regulation.png',
   'work/sems-energy-management': 'og-sems.png',
+  'work/gite-de-la-gorge': 'og-gite.png',
   'work/parallel': 'og-parallel.png',
 }
 const ogImageUrl = (path, meta) =>
