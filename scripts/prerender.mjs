@@ -202,6 +202,14 @@ const SOURCE_CODE = {
   woop: { repo: 'https://github.com/likwiid/woop', license: GPL, languages: ['Kotlin'] },
 }
 
+// Screen recordings on case study pages, for VideoObject structured data.
+// Keep in sync with the video field in src/data/projects.ts.
+const CASE_STUDY_VIDEOS = {
+  'padel-booking': { src: '/images/projects/padel/demo.mp4', poster: '/images/projects/padel/demo-poster.webp', width: 720, height: 1566, seconds: 40, uploadDate: '2026-11-30' },
+  basemile: { src: '/images/projects/basemile/demo.mp4', poster: '/images/projects/basemile/demo-poster.webp', width: 720, height: 1566, seconds: 41, uploadDate: '2026-11-30' },
+  plateclimb: { src: '/images/projects/plateclimb/demo.mp4', poster: '/images/projects/plateclimb/demo-poster.webp', width: 720, height: 1566, seconds: 38, uploadDate: '2026-11-30' },
+}
+
 function caseStudyRoute(lang, slug, { heading, description }) {
   const path = localizedRoute(lang, `work/${slug}`)
   return {
@@ -214,6 +222,7 @@ function caseStudyRoute(lang, slug, { heading, description }) {
       { name: heading, path },
     ],
     creativeWork: { heading, description, sourceCode: SOURCE_CODE[slug] },
+    video: CASE_STUDY_VIDEOS[slug] && { ...CASE_STUDY_VIDEOS[slug], name: locales[lang].caseStudy.recordingAria.replace('{{title}}', heading), description },
   }
 }
 
@@ -414,6 +423,23 @@ function jsonLdGraph(path, meta) {
       creator: { '@id': `${SITE_URL}/#organization` },
       inLanguage: lang,
       ...(code && { codeRepository: code.repo, license: code.license, programmingLanguage: code.languages, sameAs: code.repo }),
+    })
+  }
+  if (meta.video) {
+    const v = meta.video
+    graph.push({
+      '@type': 'VideoObject',
+      '@id': `${canonicalUrl(path)}#video`,
+      name: v.name,
+      description: v.description,
+      thumbnailUrl: `${SITE_URL}${v.poster}`,
+      contentUrl: `${SITE_URL}${v.src}`,
+      uploadDate: v.uploadDate,
+      duration: `PT${v.seconds}S`,
+      width: v.width,
+      height: v.height,
+      inLanguage: lang,
+      publisher: { '@id': `${SITE_URL}/#organization` },
     })
   }
   if (meta.faq?.length) {
