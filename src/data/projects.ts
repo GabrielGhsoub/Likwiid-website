@@ -281,7 +281,7 @@ const projectCatalog: Project[] = [
       poster: '/images/projects/basemile/demo-poster.webp',
       width: 720,
       height: 1566,
-      seconds: 34,
+      seconds: 39,
       simulated: true,
       shortened: true,
     },
