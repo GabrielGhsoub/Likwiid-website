@@ -210,7 +210,7 @@ const SOURCE_CODE = {
 // Screen recordings on case study pages, for VideoObject structured data.
 // Keep in sync with the video field in src/data/projects.ts.
 const CASE_STUDY_VIDEOS = {
-  'padel-booking': { src: '/images/projects/padel/demo.mp4', poster: '/images/projects/padel/demo-poster.webp', width: 720, height: 1566, seconds: 31, uploadDate: '2026-12-01' },
+  'padel-booking': { src: '/images/projects/padel/demo.mp4', poster: '/images/projects/padel/demo-poster.webp', width: 720, height: 1566, seconds: 39, uploadDate: '2026-12-01' },
   basemile: { src: '/images/projects/basemile/demo.mp4', poster: '/images/projects/basemile/demo-poster.webp', width: 720, height: 1566, seconds: 34, uploadDate: '2026-12-01' },
   plateclimb: { src: '/images/projects/plateclimb/demo.mp4', poster: '/images/projects/plateclimb/demo-poster.webp', width: 720, height: 1566, seconds: 39, uploadDate: '2026-12-01' },
 }

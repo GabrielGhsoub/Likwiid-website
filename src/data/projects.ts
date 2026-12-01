@@ -71,7 +71,7 @@ const projectCatalog: Project[] = [
       poster: '/images/projects/padel/demo-poster.webp',
       width: 720,
       height: 1566,
-      seconds: 31,
+      seconds: 39,
       demoData: true,
     },
     previewImage: '/images/projects/padel/league.webp',
