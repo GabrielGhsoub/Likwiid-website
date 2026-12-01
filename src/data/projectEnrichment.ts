@@ -209,6 +209,64 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
       'From static prototype to a Stripe connected page in five days',
     ],
   },
+  'gite-de-la-gorge': {
+    role: 'Changes to the existing site, guest book pages, and design and build of the preview',
+    metrics: [
+      { value: '3', label: 'Changes the owner asked for, live on 1 December 2026' },
+      { value: '30', label: 'Hikes in the preview\'s finder' },
+      { value: '133', label: 'Guest book messages from 2010 to 2024 on the preview' },
+    ],
+    keyFeatures: [
+      {
+        title: 'Direct contact, no form',
+        description: 'The contact form is gone from the site. Guests write or call the family, which is how the owner prefers to answer.',
+      },
+      {
+        title: 'The 2025 and 2026 guest book',
+        description: '8 handwritten messages in French, English and German, one with Arabic, typed up as two new pages with 11 photos.',
+      },
+      {
+        title: 'Nothing removed for good',
+        description: 'Every earlier version of the edited pages is kept, and the family checked each page before it went live.',
+      },
+      {
+        title: 'A finder for 30 hikes',
+        description: 'Filter by length, level and how you get there. Asking for a hike writes a message you can copy, email or send by phone.',
+      },
+      {
+        title: 'A stay estimate',
+        description: 'Pick people, nights and board, and the price in dirhams adds up as you go. It says plainly that the gîte confirms the price.',
+      },
+      {
+        title: 'French and English',
+        description: 'The whole preview reads in both languages, from the hikes to the getting there page.',
+      },
+    ],
+    architecture: [
+      {
+        area: 'Current site',
+        detail: "Edits inside the family's own WordPress site and theme: contact form and one number removed, two guest book pages with galleries added to the menu, the quote link pointed at the contacts. Page revisions keep every earlier version.",
+      },
+      {
+        area: 'Preview',
+        detail: 'React single page app built with Vite, React Router and Framer Motion, a Leaflet map for getting there, hosted on GitHub Pages and marked noindex.',
+      },
+      {
+        area: 'Content',
+        detail: "Only the gîte's own text, prices and photos, turned into JSON and resized to WebP with metadata stripped.",
+      },
+      {
+        area: 'Contact',
+        detail: 'No form and no booking. Requests are composed on the phone and leave by email, a call or the clipboard, so nothing is stored anywhere.',
+      },
+    ],
+    highlights: [
+      'Did the three changes the owner asked for and nothing he did not ask for',
+      "Kept the site the family built, instead of replacing it",
+      'Online booking left out on purpose, because the owner wants to talk to his guests directly',
+      'Handwritten guest book pages transcribed in four languages',
+    ],
+  },
   'gcg-website': {
     role: 'Design, development and launch',
     metrics: [

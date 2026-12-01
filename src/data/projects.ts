@@ -446,6 +446,40 @@ const projectCatalog: Project[] = [
     featured: false,
     platform: 'mobile',
   },
+  {
+    id: 'gite-de-la-gorge',
+    status: 'live',
+    slug: 'gite-de-la-gorge',
+    title: 'Hiking Gîte Website',
+    subtitle: 'The changes a family gîte in the Moroccan Middle Atlas asked for, and a phone first preview of its own content',
+    client: 'Gîte de la Gorge',
+    category: 'Enterprise',
+    year: '2026',
+    oneLiner: 'Three changes to a hiking gîte\'s website, done as asked, and a phone first preview of the same content.',
+    description:
+      'Gîte de la Gorge is a family run hiking gîte in a renovated traditional Amazigh house in Chaabt, in the Middle Atlas near Boulemane. It sleeps up to 40 and hosts hikers, mountain bikers, paragliders and school groups. The family runs it between Morocco and France, and their website is one they built themselves.',
+    challenge:
+      'The owner wanted three things on the website: no contact form, because he answers by email and phone and the form got in the way; one phone number taken off; and the 2025 and 2026 guest book added. He did not want online booking. Guests write or call, and the family answers them directly.',
+    approach:
+      'We made exactly those three changes on the site the family already had, and kept everything else as it was. The handwritten guest book pages were typed up and published as two new pages with their photos, linked from the menu. The family checked each page before anything went live. Separately, we rebuilt their own text and photos as a phone first preview in French and English, to show what the same site could look like on a phone, still with no booking.',
+    results:
+      'The three changes went live on 1 December 2026. The preview is online and kept out of search engines: a finder for the 30 hikes the gîte offers, the prices in dirhams with a stay estimate, a wall of 133 guest book messages from 2010 to 2024, and a map for getting there. Every way to ask ends in an email or a phone call to the family, as the owner wants.',
+    businessResult:
+      'Gîte de la Gorge has the three changes it asked for live on its own website, and a phone first preview of its content in French and English.',
+    techStack: ['WordPress', 'React', 'Vite', 'React Router', 'Framer Motion', 'Leaflet', 'GitHub Pages'],
+    images: [
+      '/images/projects/gite-de-la-gorge/phone-home.webp',
+      '/images/projects/gite-de-la-gorge/phone-hikes.webp',
+      '/images/projects/gite-de-la-gorge/phone-estimate.webp',
+      '/images/projects/gite-de-la-gorge/phone-directions.webp',
+    ],
+    previewAlt: 'The phone first preview of the Gîte de la Gorge website, opening on the gîte at sunset in Chaabt',
+    featured: false,
+    platform: 'mobile',
+    platformLabel: 'Website, phone first',
+    liveUrl: 'https://gabrielghsoub.github.io/gite-de-la-gorge-preview/',
+    liveLabel: 'See the preview',
+  },
 ]
 
 // Display order on /work and for "Next project" navigation.
@@ -453,6 +487,7 @@ const leadProjectIds = [
   'parallel',
   'padel-booking',
   'escuela-nautica-valencia',
+  'gite-de-la-gorge',
   'gcg-website',
   'rag-regulation',
   'voxflow',
