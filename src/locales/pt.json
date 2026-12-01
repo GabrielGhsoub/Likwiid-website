@@ -23,6 +23,7 @@
   },
   "footer": {
     "copyright": "© {{year}} Likwiid. Fundada por Gabriel Ghoussoub.",
+    "legal": "Likwiid é o nome comercial de Gabriel Ghoussoub, programador de software independente sediado no Líbano.",
     "privacy": "Política de privacidade",
     "tagline": "Duas pessoas, em Beirute e em França. Respondemos em 24 horas.",
     "byTrade": "Por tipo de negócio",
@@ -52,8 +53,7 @@
     "howAfter": "Depois do lançamento, escreve à mesma pessoa que a construiu.",
     "faqTitle": "Antes de escrever",
     "appsTitle": "Também construímos aplicações móveis",
-    "appsBody": "Três aplicações que desenhámos e construímos. Estes são ecrãs reais das versões para iPhone.",
-    "appsParallelLine": "Uma app de esqui para as seis estâncias do Líbano, feita para a Parallel Inc. Entregue à Apple para revisão.",
+    "appsBody": "Duas aplicações que desenhámos e construímos. Estes são ecrãs reais das versões para iPhone.",
     "appsBasemileLine": "Um treinador de corrida gratuito para corridas leves, guiadas pela frequência cardíaca. Na App Store.",
     "appsPlateclimbLine": "Um registo de treinos gratuito que funciona sem internet. Na App Store.",
     "appsCase": "Ler mais",
@@ -92,9 +92,9 @@
   "founder": {
     "photoAlt": "Gabriel Ghoussoub, fundador da Likwiid",
     "role": "Fundador. Constrói tudo.",
-    "bio1": "Gabriel é engenheiro e constrói software há mais de cinco anos. Constrói cada página pessoalmente, e é ele ou o Emile quem responde a cada mensagem.",
+    "bio1": "Gabriel é engenheiro e constrói software há mais de cinco anos. Constrói cada página pessoalmente e é ele quem responde a cada mensagem.",
     "bio3": "Vive em Beirute.",
-    "promise": "Todas as mensagens são respondidas pelo Gabriel ou pelo Emile, não por uma equipa comercial.",
+    "promise": "Todas as mensagens são respondidas pelo Gabriel, não por uma equipa comercial.",
     "cta": "Escrever ao Gabriel",
     "cofounderRole": "Cofundador",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador da Likwiid",
@@ -105,7 +105,7 @@
   },
   "contactBlock": {
     "title": "Envie-nos o endereço do seu site. Dizemos-lhe com franqueza se vale a pena.",
-    "body": "Uma linha chega. O Gabriel ou o Emile responde em 24 horas.",
+    "body": "Uma linha chega. O Gabriel responde em 24 horas.",
     "cta": "Escrever ao Gabriel",
     "whatsapp": "Enviar mensagem por WhatsApp",
     "emailPrefix": "Ou envie um e-mail para",
@@ -116,18 +116,18 @@
     "heading": "Pergunte-nos o que quiser",
     "subheading": "Uma linha chega.",
     "introTitle": "Escreve a duas pessoas, não a uma caixa de correio de empresa.",
-    "introBody": "Diga-nos que negócio tem e o que gostaria de mudar. O Gabriel ou o Emile lê a sua mensagem e responde em 24 horas.",
+    "introBody": "Diga-nos que negócio tem e o que gostaria de mudar. O Gabriel lê a sua mensagem e responde em 24 horas.",
     "locationNote": "Escreva-nos em inglês, espanhol, português, italiano ou francês. Respondemos na sua língua.",
-    "founderNote": "Quem lhe responde é o Gabriel ou o Emile. Não há fila de espera nem equipa comercial.",
+    "founderNote": "Quem lhe responde é o Gabriel. Não há fila de espera nem equipa comercial.",
     "founderPhotoAlt": "Gabriel Ghoussoub, fundador da Likwiid",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador da Likwiid",
     "stepsTitle": "Depois de enviar",
-    "step1": "A sua mensagem chega ao Gabriel e ao Emile, e um deles responde em 24 horas.",
+    "step1": "O Gabriel responde à sua mensagem em 24 horas.",
     "step2": "Fazemos-lhe algumas perguntas, por mensagem ou numa chamada curta. Não precisa de preparar nada.",
     "step3": "Recebe um preço fixo por escrito. É livre de dizer que não.",
     "fastestReply": "resposta mais rápida",
     "successTitle": "Mensagem recebida.",
-    "successBody": "O Gabriel ou o Emile vai responder a partir de um endereço likwiid.com em 24 horas.",
+    "successBody": "O Gabriel vai responder a partir de um endereço likwiid.com em 24 horas.",
     "successHurry": "Tem pressa? <whatsapp>Envie-nos uma mensagem por WhatsApp</whatsapp>.",
     "successBrowseWork": "Veja o que construímos enquanto espera",
     "sendAnother": "Enviar outra mensagem",
@@ -141,9 +141,9 @@
     "labelMessage": "Mensagem",
     "placeholderMessage": "Por exemplo: tenho uma casa de hóspedes com 4 quartos e recebo reservas por WhatsApp.",
     "selectPlaceholder": "Selecionar...",
-    "projectTypeMobileApp": "Uma aplicação",
     "projectTypeBookingWebsite": "Uma página de reservas ou um site",
     "projectTypePortfolio": "Um portfólio para fotógrafo",
+    "projectTypeCall": "Gostaria de uma chamada",
     "projectTypeOther": "Outra coisa",
     "errorSubmit": "Ocorreu um erro. Tente novamente.",
     "errorFallback": "Ou escreva diretamente para gabriel@likwiid.com.",
@@ -163,7 +163,7 @@
     "subtitle": "Dois tipos de trabalho para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Cada um é construído pela pessoa com quem fala.",
     "bookingLink": "Veja como funciona a página de reservas",
     "howTitle": "Como trabalhamos",
-    "step1": "Envia uma mensagem e o Gabriel ou o Emile responde em 24 horas.",
+    "step1": "Envia uma mensagem e o Gabriel responde em 24 horas.",
     "step2": "Fazemos uma chamada curta, ou continuamos por escrito, se preferir.",
     "step3": "Recebe um preço fixo por escrito em poucos dias.",
     "founderLine": "Duas pessoas, sem equipa comercial. Fala diretamente com quem constrói a sua página.",
@@ -183,6 +183,7 @@
     "afterBody1": "A pessoa que construiu a sua página continua a cuidar dela. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em 24 horas.",
     "afterBody2": "Se algo que construímos deixar de funcionar, nós corrigimos. Se mais tarde quiser algo novo, recebe o preço por escrito antes de o trabalho começar.",
     "afterBody3": "A página, as reservas e a lista de hóspedes são suas. Se deixar de trabalhar connosco, ficam consigo.",
+    "afterBody4": "Todos os anos, não paga nada à Likwiid para a manter a funcionar. O que paga por ano é o seu domínio e o seu alojamento web, diretamente aos fornecedores.",
     "softwareTitle": "Aplicações e outro software",
     "softwareBody": "Também construímos aplicações móveis e outro software. Esse trabalho tem a sua própria página.",
     "softwareLink": "Outro software que construímos"
@@ -449,7 +450,8 @@
     "contactBody": "Se tiver alguma dúvida sobre esta política de privacidade ou sobre a forma como tratamos os seus dados, contacte-nos através de",
     "emailTitle": "Se recebeu um e-mail nosso",
     "emailBody1": "Por vezes escrevemos a pequenos negócios de turismo sobre o seu site. Retiramos o endereço de e-mail do site público do próprio negócio ou de uma listagem pública de empresas. Não compramos listas.",
-    "emailBody2": "Escrevemos porque pensamos que o nosso trabalho pode ser útil ao negócio. É o nosso interesse legítimo ao abrigo da legislação de proteção de dados. Para deixar de receber mensagens, responda com a palavra stop ou escreva para gabriel@likwiid.com. Removemos então o seu endereço e guardamos apenas uma nota para não voltar a escrever-lhe."
+    "emailBody2": "Escrevemos porque pensamos que o nosso trabalho pode ser útil ao negócio. É o nosso interesse legítimo ao abrigo da legislação de proteção de dados. Para deixar de receber mensagens, responda com a palavra stop ou escreva para gabriel@likwiid.com. Removemos então o seu endereço e guardamos apenas uma nota para não voltar a escrever-lhe.",
+    "emailBody3": "Enviamos uma única mensagem sobre o seu próprio site e, no máximo, um lembrete. Se nos pedir para parar, não voltamos a escrever-lhe. Nunca vendemos nem partilhamos o seu endereço."
   },
   "notFound": {
     "documentTitle": "Página não encontrada | Likwiid",
@@ -776,7 +778,7 @@
       "previewAlt": "Página de reservas da Escuela Náutica de Valencia para o curso de Licencia de Navegación",
       "seoDescription": "Página de reservas para uma escola náutica em Valência: o aluno escolhe o dia do curso, preenche os dados e paga o sinal do lugar com cartão.",
       "challenge": "Cada dia de curso tem cinco lugares no barco. A escola queria que os alunos pudessem escolher o dia e garantir o lugar online, com o seu próprio domínio e a sua própria conta Stripe, no alojamento que já tinha.",
-      "approach": "Criámos uma página de reservas em três passos: escolher o dia, preencher os dados e pagar o sinal com cartão. O Bizum também está ativado na conta de pagamentos da escola. O lugar fica reservado durante 30 minutos enquanto o aluno paga e é libertado se o pagamento não for concluído. O site principal da escola fica como estava.",
+      "approach": "Criámos uma página de reservas em três passos: escolher o dia, preencher os dados e pagar o sinal com cartão. O lugar fica reservado durante 30 minutos enquanto o aluno paga e é libertado se o pagamento não for concluído. O site principal da escola fica como estava.",
       "results": "A página entrou em funcionamento com pagamentos reais a 15 de outubro de 2026, e desde então a escola gere nela os seus dias de curso reais. Está em espanhol, com opção de inglês. Cada pagamento envia ao aluno um recibo e à escola um aviso, os alunos recebem um e-mail de lembrete na véspera, e a escola gere dias e lugares a partir do seu próprio painel.",
       "businessResult": "A Escuela Náutica de Valencia já aceita reservas e sinais de lugar online, no seu próprio domínio e com a sua própria conta Stripe.",
       "liveLabel": "Ver o site",
@@ -806,7 +808,7 @@
         },
         {
           "title": "Sinal com cartão",
-          "description": "O aluno paga o sinal do lugar com cartão, para a conta de pagamentos da própria escola. O Bizum está ativado na mesma conta."
+          "description": "O aluno paga o sinal do lugar com cartão, para a conta de pagamentos da própria escola."
         },
         {
           "title": "Lugar reservado durante o pagamento",
@@ -840,7 +842,7 @@
         },
         {
           "area": "Pagamentos",
-          "detail": "Stripe Checkout (cartão, com Bizum ativado) na conta Stripe da própria escola; os webhooks confirmam as reservas pagas e as reservas por pagar expiram ao fim de 30 minutos."
+          "detail": "Stripe Checkout (cartão) na conta Stripe da própria escola; os webhooks confirmam as reservas pagas e as reservas por pagar expiram ao fim de 30 minutos."
         },
         {
           "area": "Painel da escola",
@@ -1651,7 +1653,7 @@
     }
   },
   "founderLine": {
-    "text": "Sou o Gabriel Ghoussoub. Sou eu que construo, e eu ou o Emile respondemos-lhe em 24 horas.",
+    "text": "Sou o Gabriel Ghoussoub. Sou eu que construo e sou eu que lhe respondo, em 24 horas.",
     "photoAlt": "Gabriel Ghoussoub"
   },
   "sticky": {
@@ -1678,7 +1680,7 @@
     "siteQ": "Preciso de um site novo?",
     "siteA": "Não. A página de reservas fica no site que já tem, e somos nós que a instalamos. Se não tiver site, ou se quiser um novo, também o construímos.",
     "afterQ": "Quem cuida da página depois do lançamento?",
-    "afterA": "A mesma pessoa que a construiu. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em 24 horas. Qualquer alteração que peça mais tarde tem um preço por escrito antes de o trabalho começar.",
+    "afterA": "A mesma pessoa que a construiu. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em 24 horas. Qualquer alteração que peça mais tarde tem um preço por escrito antes de o trabalho começar. Todos os anos, não paga nada à Likwiid para a manter a funcionar. O que paga por ano é o seu domínio e o seu alojamento web, diretamente aos fornecedores.",
     "payQ": "Como e quando pago?",
     "payA": "Paga uma parte quando chegamos a acordo, e o restante só quando a sua página estiver no ar. Se não chegar a ficar no ar, não paga o restante.",
     "platformQ": "Uma plataforma de reservas já funciona bem para mim. Preciso disto?",
