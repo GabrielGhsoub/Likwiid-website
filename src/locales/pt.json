@@ -1514,7 +1514,7 @@
       "seoDescription": "Para um gîte familiar no Médio Atlas: as três alterações que o dono pediu no site e uma pré-visualização do conteúdo pensada para o telemóvel.",
       "challenge": "O dono queria três coisas no site: tirar o formulário de contacto, porque responde por email e por telefone e o formulário atrapalhava; tirar um número de telefone; e pôr online o livro de visitas de 2025 e 2026. Não queria reservas online. Os hóspedes escrevem ou telefonam, e a família responde-lhes diretamente.",
       "approach": "Fizemos exatamente essas três alterações no site que a família já tinha, e deixámos tudo o resto como estava. As páginas manuscritas do livro de visitas foram transcritas e publicadas em duas páginas novas com as suas fotos, com ligação a partir do menu. A família reviu cada página antes de qualquer publicação. À parte, refizemos os seus próprios textos e fotos como uma pré-visualização pensada para o telemóvel, em francês e inglês, para mostrar como o mesmo site poderia ser num telemóvel, também sem reservas.",
-      "results": "As três alterações estão online desde 1 de dezembro de 2026. A pré-visualização está online e fora dos motores de busca: uma pesquisa pelos 30 percursos que o gîte oferece, os preços em dirhams com uma estimativa da estadia, um mural com 133 mensagens do livro de visitas de 2010 a 2024, e um mapa para chegar. Cada pedido termina num email ou num telefonema para a família, como o dono quer.",
+      "results": "As três alterações estão online desde 1 de dezembro de 2026. A pré-visualização está online e fora dos motores de busca: uma pesquisa pelos 30 percursos que o gîte oferece, os preços em dirhams com uma estimativa da estadia, um mural com 133 mensagens do livro de visitas de 2010 a 2024, e uma página para chegar com um mapa e o cartão impresso da família, cujo verso serve de mapa de estrada até ao gîte. Cada pedido termina num email ou num telefonema para a família, como o dono quer.",
       "businessResult": "O Gîte de la Gorge tem online no seu próprio site as três alterações que pediu, e uma pré-visualização do seu conteúdo pensada para o telemóvel, em francês e inglês.",
       "liveLabel": "Ver a pré-visualização",
       "role": "Alterações no site existente, páginas do livro de visitas, design e desenvolvimento da pré-visualização",
@@ -1562,7 +1562,7 @@
       "architecture": [
         {
           "area": "Site atual",
-          "detail": "Alterações dentro do site WordPress da família e do seu tema: formulário de contacto e um número retirados, duas páginas do livro de visitas com galerias adicionadas ao menu, a ligação de orçamento apontada para os contactos. As revisões das páginas guardam cada versão anterior."
+          "detail": "Alterações dentro do site WordPress da família e do seu tema: formulário de contacto e um número retirados, duas páginas do livro de visitas com galerias adicionadas ao menu, a ligação de orçamento apontada para os contactos, e o cartão impresso da família adicionado aos contactos. As revisões das páginas guardam cada versão anterior."
         },
         {
           "area": "Pré-visualização",

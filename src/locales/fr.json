@@ -1510,7 +1510,7 @@
       "seoDescription": "Pour un gîte de randonnée familial du Moyen-Atlas : les trois changements demandés sur son site, et un aperçu de son contenu pensé pour le téléphone.",
       "challenge": "Le propriétaire voulait trois choses sur son site : plus de formulaire de contact, parce qu'il répond par e-mail et par téléphone et que le formulaire le gênait ; un numéro de téléphone en moins ; et le livre d'or 2025 et 2026 en ligne. Il ne voulait pas de réservation en ligne. Les hôtes écrivent ou appellent, et la famille leur répond directement.",
       "approach": "Nous avons fait exactement ces trois changements sur le site que la famille avait déjà, et laissé tout le reste comme il était. Les pages manuscrites du livre d'or ont été retranscrites et publiées sur deux nouvelles pages avec leurs photos, accessibles depuis le menu. La famille a relu chaque page avant toute mise en ligne. À côté, nous avons refait leurs propres textes et photos en un aperçu pensé pour le téléphone, en français et en anglais, pour montrer à quoi le même site pourrait ressembler sur un téléphone, toujours sans réservation.",
-      "results": "Les trois changements sont en ligne depuis le 1er décembre 2026. L'aperçu est en ligne et tenu à l'écart des moteurs de recherche : un outil pour trouver parmi les 30 randonnées du gîte, les tarifs en dirhams avec une estimation du séjour, un mur de 133 messages du livre d'or de 2010 à 2024, et une carte pour venir. Chaque demande se termine par un e-mail ou un appel à la famille, comme le souhaite le propriétaire.",
+      "results": "Les trois changements sont en ligne depuis le 1er décembre 2026. L'aperçu est en ligne et tenu à l'écart des moteurs de recherche : un outil pour trouver parmi les 30 randonnées du gîte, les tarifs en dirhams avec une estimation du séjour, un mur de 133 messages du livre d'or de 2010 à 2024, et une page pour venir avec une carte et la carte de visite de la famille, dont le verso sert de plan de route jusqu'au gîte. Chaque demande se termine par un e-mail ou un appel à la famille, comme le souhaite le propriétaire.",
       "businessResult": "Le Gîte de la Gorge a les trois changements demandés en ligne sur son propre site, et un aperçu de son contenu pensé pour le téléphone, en français et en anglais.",
       "liveLabel": "Voir l'aperçu",
       "role": "Changements sur le site existant, pages du livre d'or, conception et réalisation de l'aperçu",
@@ -1558,7 +1558,7 @@
       "architecture": [
         {
           "area": "Site actuel",
-          "detail": "Modifications dans le site WordPress de la famille et dans son thème : formulaire de contact et un numéro retirés, deux pages de livre d'or avec galeries ajoutées au menu, le lien de devis renvoyé vers les contacts. Les révisions des pages gardent chaque version précédente."
+          "detail": "Modifications dans le site WordPress de la famille et dans son thème : formulaire de contact et un numéro retirés, deux pages de livre d'or avec galeries ajoutées au menu, le lien de devis renvoyé vers les contacts, et la carte de visite de la famille ajoutée aux contacts. Les révisions des pages gardent chaque version précédente."
         },
         {
           "area": "Aperçu",
