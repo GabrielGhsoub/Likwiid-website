@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const pt: DirectMarketContent = {
   market: 'dive-centres',
   lang: 'pt',
-  docTitle: 'Reservas para centros de mergulho sem comissões | Likwiid',
+  docTitle: 'Sistema de reservas para centros de mergulho | Likwiid',
   description:
     'Reserva de mergulhos e cursos no site do seu centro: lugares por saída, cursos de vários dias, aluguer de equipamento e certificações pedidas antes do mergulho.',
   crumb: 'Centros de mergulho',
-  eyebrow: 'Likwiid Direct para centros de mergulho',
+  eyebrow: 'Likwiid Direct: sistema de reservas para centros de mergulho',
   h1: 'Reservas de mergulhos e cursos, com a papelada tratada antes de o barco sair.',
   lead: 'O mergulhador reserva e envia os documentos no site do seu centro. Cada reserva chega diretamente a si.',
   intro: [
     'Uma reserva de mergulho nunca é só uma data. Precisa da certificação do mergulhador, do equipamento que vai alugar e, por vezes, de uma declaração médica, e normalmente recolhe tudo por e-mail, uma pergunta de cada vez, ou ao balcão na manhã do mergulho.',
-    'O Likwiid Direct recebe reservas de mergulhos, batismos e cursos no site do seu centro. Mantém um número de lugares por saída e por curso, pede os documentos que cada atividade exige e envia cada reserva diretamente para si, sem passar por uma plataforma que fica com uma parte.',
+    'O Likwiid Direct, um sistema de reservas online, recebe reservas de mergulhos, batismos e cursos no site do seu centro. Mantém um número de lugares por saída e por curso, pede os documentos que cada atividade exige e envia cada reserva diretamente para si, sem passar por uma plataforma que fica com uma parte.',
   ],
   demo: 'escuela-likwiid',
   ctaDemo: 'Experimente a demo mais próxima',

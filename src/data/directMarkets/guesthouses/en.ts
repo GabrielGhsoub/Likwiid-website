@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const en: DirectMarketContent = {
   market: 'guesthouses',
   lang: 'en',
-  docTitle: 'Direct Bookings for Guesthouses and B&Bs | Likwiid',
+  docTitle: 'Guesthouse and B&B Booking System, No Commission | Likwiid',
   description:
-    'A booking page on your guesthouse website: card deposit or request, extras, minimum stay and dates that stay in step with the booking platforms. No commission.',
+    'A booking system on your guesthouse website: card deposit or request, extras, minimum stay and dates in step with the booking platforms. No commission.',
   crumb: 'Guesthouses and B&Bs',
-  eyebrow: 'Likwiid Direct for guesthouses and B&Bs',
+  eyebrow: 'Likwiid Direct: a booking engine for guesthouses and B&Bs',
   h1: 'Direct bookings on your guesthouse website, with no commission.',
   lead: 'Guests pick their dates and pay a deposit on your own website. The money goes to your own account.',
   intro: [
     'If you run a guesthouse, you know how it goes. A guest finds you on a booking platform, the commission comes out of your margin, and next year the same guest books through the same platform again. Your own website, if you have one, stops at a contact form and a phone number.',
-    'Likwiid Direct turns that website into a place where guests can book. The guest picks the dates, the room or the whole house and any extras, then pays a deposit or sends you a request. It carries your name, the money goes to your own payment account, and there is no commission.',
+    'Likwiid Direct is a booking system that turns that website into a place where guests can book. The guest picks the dates, the room or the whole house and any extras, then pays a deposit or sends you a request. It carries your name, the money goes to your own payment account, and there is no commission.',
   ],
   demo: 'quinta-likwiid',
   ctaDemo: 'See a live example',

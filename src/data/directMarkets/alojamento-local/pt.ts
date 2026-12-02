@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const pt: DirectMarketContent = {
   market: 'alojamento-local',
   lang: 'pt',
-  docTitle: 'Reservas diretas para alojamento local sem comissões | Likwiid',
+  docTitle: 'Motor de reservas para alojamento local | Likwiid',
   description:
     'Motor de reservas sem comissões no site do seu alojamento local: sinal por cartão ou pedido, extras, estadia mínima e datas sincronizadas com as plataformas.',
   crumb: 'Alojamento local',
-  eyebrow: 'Likwiid Direct para alojamento local',
+  eyebrow: 'Likwiid Direct: motor de reservas para alojamento local',
   h1: 'Reservas diretas no site do seu alojamento local, sem comissões.',
   lead: 'O hóspede escolhe as datas e paga um sinal no seu próprio site. O dinheiro vai para a sua conta.',
   intro: [
     'Quem gere um alojamento local conhece o ciclo: o hóspede descobre a casa numa plataforma, a comissão sai da sua margem, e no ano seguinte o mesmo hóspede volta a reservar pelo mesmo intermediário. O site da casa, quando existe, fica-se por um formulário de contacto e um número de telemóvel.',
-    'O Likwiid Direct transforma esse site num sítio onde se reserva de facto. O hóspede escolhe as datas, o quarto ou a casa inteira e os extras, e paga um sinal ou envia-lhe um pedido. Tudo com o seu nome, na sua conta de pagamentos e sem comissão por reserva.',
+    'O Likwiid Direct é um motor de reservas que transforma esse site num sítio onde se reserva de facto. O hóspede escolhe as datas, o quarto ou a casa inteira e os extras, e paga um sinal ou envia-lhe um pedido. Tudo com o seu nome, na sua conta de pagamentos e sem comissão por reserva.',
   ],
   demo: 'quinta-likwiid',
   ctaDemo: 'Experimente a demo ao vivo',
