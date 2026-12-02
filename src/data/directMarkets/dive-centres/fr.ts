@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const fr: DirectMarketContent = {
   market: 'dive-centres',
   lang: 'fr',
-  docTitle: 'Réservation pour centres de plongée sans commission | Likwiid',
+  docTitle: 'Moteur de réservation pour centres de plongée | Likwiid',
   description:
-    'Plongées et formations réservées sur votre site : places par sortie, formations sur plusieurs jours, location de matériel et cartes de niveau demandées.',
+    'Plongées et formations réservées en ligne sur votre site : places par sortie, formations de plusieurs jours, location de matériel et cartes de niveau demandées.',
   crumb: 'Centres de plongée',
-  eyebrow: 'Likwiid Direct pour les centres de plongée',
+  eyebrow: 'Likwiid Direct : réservation en ligne pour centres de plongée',
   h1: 'Plongées et formations réservées, avec les papiers en ordre avant le départ du bateau.',
   lead: 'Le plongeur réserve et envoie ses documents sur le site de votre centre. Chaque réservation vous arrive directement.',
   intro: [
     'Une réservation de plongée, ce n\'est jamais seulement une date. Il vous faut le niveau du plongeur, le matériel qu\'il veut louer et parfois un certificat médical, et vous les récupérez souvent par e-mail, une question après l\'autre, ou au comptoir le matin de la sortie.',
-    'Likwiid Direct prend les réservations de plongées, de baptêmes et de formations sur le site de votre centre. Il tient un nombre de places par sortie et par formation, demande les documents qu\'exige chaque activité et vous envoie chaque réservation directement, sans passer par une plateforme qui prélève sa part.',
+    'Likwiid Direct, moteur de réservation en ligne, prend les réservations de plongées, de baptêmes et de formations sur le site de votre centre. Il tient un nombre de places par sortie et par formation, demande les documents qu\'exige chaque activité et vous envoie chaque réservation directement, sans passer par une plateforme qui prélève sa part.',
   ],
   demo: 'escuela-likwiid',
   ctaDemo: 'Essayer la démo la plus proche',
@@ -70,7 +70,7 @@ const fr: DirectMarketContent = {
       kind: 'proof',
       id: 'proof',
       title: 'Déjà en service pour une école nautique',
-      body: 'La page de réservation que nous avons créée pour Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
+      body: 'La page de réservation que nous avons créée pour l\'Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
       linkLabel: 'Lire comment fonctionne la page de réservation de l\'école',
       to: '/work/escuela-nautica-valencia',
     },
@@ -95,10 +95,10 @@ const fr: DirectMarketContent = {
     },
     {
       q: 'Combien ça coûte, et prenez-vous une commission ?',
-      a: 'Aucune commission sur aucune plongée ni aucune formation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
+      a: 'Aucune commission sur aucune plongée ni aucune formation. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois. Ou bien nous hébergeons la page à votre place pour 15 € par mois, sans frais de mise en place.',
     },
   ],
-  closingTitle: 'Racontez-nous comment votre centre réserve aujourd\'hui',
+  closingTitle: 'Racontez-nous comment votre centre prend ses réservations aujourd\'hui',
   closingBody:
     'Envoyez-nous vos sorties, vos formations et ce que vous demandez aux plongeurs avant leur venue. Nous répondons sous 24 heures avec la façon dont Likwiid Direct s\'intégrerait, et ce qu\'il ne ferait pas.',
   directCrumb: 'Likwiid Direct',

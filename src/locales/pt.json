@@ -9,7 +9,9 @@
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
     "menuLabel": "Menu de navegação",
-    "guides": "Guias"
+    "guides": "Guias",
+    "direct": "Páginas de reservas",
+    "prices": "Preços"
   },
   "theme": {
     "light": "Modo claro",
@@ -25,17 +27,21 @@
     "copyright": "© {{year}} Likwiid. Fundada por Gabriel Ghoussoub.",
     "legal": "Likwiid é o nome comercial de Gabriel Ghoussoub, programador de software independente sediado no Líbano.",
     "privacy": "Política de privacidade",
-    "tagline": "Duas pessoas, em Beirute e em França. Respondemos em 24 horas.",
+    "tagline": "O Gabriel responde a todas as mensagens em 24 horas. O Emile junta-se quando há um projeto em cima da mesa.",
     "byTrade": "Por tipo de negócio",
     "calculators": "Calculadoras",
     "otaCalculator": "Calculadora de comissões das plataformas",
     "portfolioCalculator": "Calculadora de custos de portfólio",
     "otherSoftware": "Outro software que construímos",
     "direct": "Likwiid Direct",
-    "work": "O que construímos"
+    "work": "O que construímos",
+    "forOwners": "Para proprietários",
+    "forPhotographers": "Para fotógrafos",
+    "forApps": "Aplicações e software",
+    "navLabel": "Ligações do site"
   },
   "home": {
-    "documentTitle": "Reservas para pequenos hotéis, passeios e escolas | Likwiid",
+    "documentTitle": "Motor de reservas para hotéis, passeios e escolas | Likwiid",
     "proofEyebrow": "Um cliente real",
     "proofTitle": "Feito para uma escola náutica em Valência",
     "proofBody": "Na Escuela Náutica de Valencia, os alunos escolhem um dia de curso e pagam online o sinal do lugar, no domínio da própria escola e na sua própria conta de pagamentos. A página recebe reservas reais desde 15 de outubro de 2026, e a escola gere a partir dela os seus dias de curso.",
@@ -48,8 +54,8 @@
     "change3": "O dinheiro vai para a sua conta, e a lista de hóspedes continua a ser sua.",
     "howTitle": "Três passos, duas a quatro semanas",
     "how1": "Envia-nos o endereço do seu site.",
-    "how2": "Mostramos-lhe um rascunho a funcionar, com os seus próprios quartos ou atividades.",
-    "how3": "Se gostar, pomos a página no ar e mostramos-lhe como a gerir.",
+    "how2": "Construímos um pequeno rascunho gratuito com os seus próprios quartos ou atividades, para que o possa ver antes de qualquer preço.",
+    "how3": "Se gostar, recebe um preço fixo para a construção completa. Depois pomos a página no ar e mostramos-lhe como a gerir.",
     "howAfter": "Depois do lançamento, escreve à mesma pessoa que a construiu.",
     "faqTitle": "Antes de escrever",
     "appsTitle": "Também construímos aplicações móveis",
@@ -61,8 +67,8 @@
   },
   "hero": {
     "title": "Uma página de reservas no seu <em>próprio</em> site. Os hóspedes reservam e pagam-lhe diretamente.",
-    "description": "Para pequenos hotéis, casas de hóspedes, casas de turismo rural, operadores turísticos, escolas e estúdios. Sem comissões.",
-    "ctaPrimary": "Veja um exemplo em funcionamento",
+    "description": "Sistema de reservas para pequenos hotéis, casas de hóspedes, casas de turismo rural, operadores turísticos, escolas e estúdios de ioga ou dança. Sem comissões.",
+    "ctaPrimary": "Ver um exemplo real",
     "ctaWhatsapp": "Escreva-nos por WhatsApp"
   },
   "whatWeBuild": {
@@ -92,22 +98,22 @@
   "founder": {
     "photoAlt": "Gabriel Ghoussoub, fundador da Likwiid",
     "role": "Fundador. Constrói tudo.",
-    "bio1": "Gabriel é engenheiro e constrói software há mais de cinco anos. Constrói cada página pessoalmente e é ele quem responde a cada mensagem.",
+    "bio1": "O Gabriel é engenheiro e constrói software há mais de cinco anos. Constrói cada página pessoalmente e é ele quem responde a cada mensagem.",
     "bio3": "Vive em Beirute.",
     "promise": "Todas as mensagens são respondidas pelo Gabriel, não por uma equipa comercial.",
     "cta": "Escrever ao Gabriel",
     "cofounderRole": "Cofundador",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador da Likwiid",
-    "cofounderLine1": "O Emile é cofundador da Likwiid e trata da relação com os clientes: as primeiras conversas, as propostas e o acompanhamento de cada projeto, do arranque ao lançamento.",
+    "cofounderLine1": "O Emile é cofundador da Likwiid. Junta-se quando há um projeto em cima da mesa e mantém-no no rumo certo, do arranque ao lançamento.",
     "cofounderLine2": "Vive em França e trabalha com clientes na Europa e no Mediterrâneo, em inglês e em francês.",
     "title": "Duas pessoas, sem equipa comercial",
     "languages": "Escreva-nos em inglês, espanhol, português, italiano ou francês. Respondemos na sua língua."
   },
   "contactBlock": {
     "title": "Envie-nos o endereço do seu site. Dizemos-lhe com franqueza se vale a pena.",
-    "body": "Uma linha chega. O Gabriel responde em 24 horas.",
+    "body": "Uma linha chega. O Gabriel responde em menos de 24 horas.",
     "cta": "Escrever ao Gabriel",
-    "whatsapp": "Enviar mensagem por WhatsApp",
+    "whatsapp": "Escreva-nos por WhatsApp",
     "emailPrefix": "Ou envie um e-mail para",
     "whatsappNote": "O WhatsApp funciona a partir de qualquer país, sem custos."
   },
@@ -115,20 +121,20 @@
     "documentTitle": "Perguntas sobre a sua página de reservas ou site | Likwiid",
     "heading": "Pergunte-nos o que quiser",
     "subheading": "Uma linha chega.",
-    "introTitle": "Escreve a duas pessoas, não a uma caixa de correio de empresa.",
-    "introBody": "Diga-nos que negócio tem e o que gostaria de mudar. O Gabriel lê a sua mensagem e responde em 24 horas.",
+    "introTitle": "Escreve ao Gabriel, não a uma caixa de correio de empresa.",
+    "introBody": "Diga-nos que negócio tem e o que gostaria de mudar. O Gabriel lê a sua mensagem e responde em menos de 24 horas.",
     "locationNote": "Escreva-nos em inglês, espanhol, português, italiano ou francês. Respondemos na sua língua.",
     "founderNote": "Quem lhe responde é o Gabriel. Não há fila de espera nem equipa comercial.",
     "founderPhotoAlt": "Gabriel Ghoussoub, fundador da Likwiid",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador da Likwiid",
     "stepsTitle": "Depois de enviar",
-    "step1": "O Gabriel responde à sua mensagem em 24 horas.",
+    "step1": "O Gabriel responde à sua mensagem em menos de 24 horas.",
     "step2": "Fazemos-lhe algumas perguntas, por mensagem ou numa chamada curta. Não precisa de preparar nada.",
-    "step3": "Recebe um preço fixo por escrito. É livre de dizer que não.",
+    "step3": "Vê um pequeno rascunho gratuito com o seu próprio conteúdo e, depois, recebe um preço fixo para a construção completa. É livre de dizer que não.",
     "fastestReply": "resposta mais rápida",
     "successTitle": "Mensagem recebida.",
-    "successBody": "O Gabriel vai responder a partir de um endereço likwiid.com em 24 horas.",
-    "successHurry": "Tem pressa? <whatsapp>Envie-nos uma mensagem por WhatsApp</whatsapp>.",
+    "successBody": "O Gabriel vai responder a partir de um endereço likwiid.com em menos de 24 horas.",
+    "successHurry": "Tem pressa? <whatsapp>Escreva-nos por WhatsApp</whatsapp>.",
     "successBrowseWork": "Veja o que construímos enquanto espera",
     "sendAnother": "Enviar outra mensagem",
     "labelName": "Nome",
@@ -147,7 +153,7 @@
     "projectTypeOther": "Outra coisa",
     "errorSubmit": "Ocorreu um erro. Tente novamente.",
     "errorFallback": "Ou escreva diretamente para gabriel@likwiid.com.",
-    "privacyNote": "Os seus dados vão para o Gabriel e para o Emile e para mais ninguém.",
+    "privacyNote": "Os seus dados ficam com a Likwiid e não seguem para mais lado nenhum.",
     "submitSending": "A enviar...",
     "submitSend": "Enviar mensagem",
     "errorNameRequired": "O nome é obrigatório",
@@ -158,15 +164,15 @@
     "whatsappNote": "O WhatsApp funciona a partir de qualquer país."
   },
   "services": {
-    "documentTitle": "Páginas de reservas e sites para pequenos negócios | Likwiid",
-    "title": "O que fazemos",
-    "subtitle": "Dois tipos de trabalho para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Cada um é construído pela pessoa com quem fala.",
+    "documentTitle": "Sistemas de reservas e sites para pequenos negócios | Likwiid",
+    "title": "Sistemas de reservas e sites para pequenos hotéis, passeios e escolas",
+    "subtitle": "Dois tipos de trabalho. Cada um é construído pela pessoa com quem fala.",
     "bookingLink": "Veja como funciona a página de reservas",
     "howTitle": "Como trabalhamos",
-    "step1": "Envia uma mensagem e o Gabriel responde em 24 horas.",
+    "step1": "Envia uma mensagem e o Gabriel responde em menos de 24 horas.",
     "step2": "Fazemos uma chamada curta, ou continuamos por escrito, se preferir.",
-    "step3": "Recebe um preço fixo por escrito em poucos dias.",
-    "founderLine": "Duas pessoas, sem equipa comercial. Fala diretamente com quem constrói a sua página.",
+    "step3": "Mostramos-lhe um pequeno rascunho gratuito com o seu próprio conteúdo e, depois, um preço fixo para a construção completa.",
+    "founderLine": "Sem equipa comercial. Fala diretamente com o Gabriel, que constrói a sua página.",
     "kind1Title": "Uma página de reservas no site que já tem",
     "kind1Body": "O seu site fica como está. Acrescentamos uma página onde os hóspedes escolhem as datas, veem o preço e reservam ou enviam um pedido. Somos nós que a instalamos.",
     "kind1Item1": "Os hóspedes reservam e pagam um sinal com cartão, ou enviam um pedido que confirma pessoalmente",
@@ -180,10 +186,10 @@
     "kindTime": "A maioria dos trabalhos demora de 2 a 4 semanas.",
     "exampleLink": "Veja a que está em funcionamento numa escola náutica",
     "afterTitle": "Depois do lançamento",
-    "afterBody1": "A pessoa que construiu a sua página continua a cuidar dela. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em 24 horas.",
+    "afterBody1": "A pessoa que construiu a sua página continua a cuidar dela. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em menos de 24 horas.",
     "afterBody2": "Se algo que construímos deixar de funcionar, nós corrigimos. Se mais tarde quiser algo novo, recebe o preço por escrito antes de o trabalho começar.",
     "afterBody3": "A página, as reservas e a lista de hóspedes são suas. Se deixar de trabalhar connosco, ficam consigo.",
-    "afterBody4": "Todos os anos, não paga nada à Likwiid para a manter a funcionar. O que paga por ano é o seu domínio e o seu alojamento web, diretamente aos fornecedores.",
+    "afterBody4": "Se a página estiver no seu próprio alojamento web, não paga nada à Likwiid por ano, apenas o seu domínio e o seu alojamento web, diretamente aos fornecedores. No plano com alojamento incluído, paga 15 € por mês e mais nada.",
     "softwareTitle": "Aplicações e outro software",
     "softwareBody": "Também construímos aplicações móveis e outro software. Esse trabalho tem a sua própria página.",
     "softwareLink": "Outro software que construímos"
@@ -198,8 +204,8 @@
     "close": "Fechar"
   },
   "hospitality": {
-    "heading": "Pequenos hotéis, casas de hóspedes e operadores turísticos",
-    "body": "Criamos sites simples e rápidos onde os seus hóspedes reservam e pagam diretamente, sem comissões para plataformas de reservas. Disponibilidade real, sinais e lembretes automáticos, nas línguas que os seus hóspedes falam. O site, as reservas e a lista de hóspedes são seus.",
+    "heading": "Sistema de reservas para pequenos hotéis, casas de hóspedes e operadores turísticos",
+    "body": "Criamos sites simples e rápidos onde os seus hóspedes reservam e lhe pagam diretamente, sem comissões para plataformas de reservas. Disponibilidade real, sinais e lembretes automáticos, nas línguas que os seus hóspedes falam. O site, as reservas e a lista de hóspedes são seus.",
     "cta": "Fale-nos do seu alojamento",
     "directLink": "Veja o Likwiid Direct, o nosso motor de reservas, a funcionar ao vivo",
     "csTitle": "Caso de estudo em breve",
@@ -235,7 +241,7 @@
     "framePrice": "Cerca de 400 €, uma única vez, ou cerca de 900 €, uma única vez, com galerias para clientes, loja de impressões e reservas."
   },
   "portfolio": {
-    "documentTitle": "O que construímos: página de reservas real e demos | Likwiid",
+    "documentTitle": "O que construímos: sistema de reservas real e demos | Likwiid",
     "title": "O que construímos",
     "subtitle": "Comece pela página de reservas que construímos para uma escola náutica em Valência. Depois experimente duas demos.",
     "hospitalityBody": "Sites de reservas onde os hóspedes reservam e lhe pagam diretamente, sem comissões. O site, as reservas e a lista de hóspedes são seus.",
@@ -249,7 +255,7 @@
     "studioHeading": "Produtos do estúdio",
     "studioProductLabel": "Produto do estúdio",
     "studioIntro": "Produtos que desenhamos, desenvolvemos e lançamos com o nome Likwiid. Os mesmos padrões, o nosso próprio roadmap.",
-    "statusLive": "Em produção",
+    "statusLive": "Em funcionamento",
     "statusShipped": "Entregue",
     "statusInDevelopment": "Em desenvolvimento",
     "filterAll": "Todos",
@@ -261,11 +267,11 @@
     "otherLink": "Ver o outro software"
   },
   "direct": {
-    "docTitle": "Likwiid Direct: reservas diretas para alojamento local",
-    "eyebrow": "Produto Likwiid",
+    "docTitle": "Motor de reservas sem comissões no seu site | Likwiid",
+    "eyebrow": "Motor de reservas sem comissões",
     "heroTitle": "Reservas que chegam diretamente até si.",
     "heroSubtitle": "O Likwiid Direct é um motor de reservas diretas para alojamento local e experiências. Sem comissões, sem intermediários, sem amarras. Fica com o seu domínio, a sua conta de pagamentos e a sua lista de hóspedes.",
-    "audience": "Feito para pequenos hotéis, casas de hóspedes, operadores turísticos, salões e clínicas.",
+    "audience": "Feito para pequenos hotéis, casas de hóspedes, operadores turísticos, salões de beleza e clínicas.",
     "ctaDemo": "Experimente a demo ao vivo",
     "ctaTalk": "Pergunte sobre o seu alojamento",
     "demoTitle": "Experimente por si próprio",
@@ -276,7 +282,7 @@
     "feature2Desc": "A maioria dos pequenos alojamentos já pede 20 ou 30 por cento por transferência bancária. O Likwiid Direct cobra o mesmo sinal por cartão, no momento exato em que o hóspede se decide, e o restante fica para pagar à chegada.",
     "feature3Title": "Vive dentro do site que já tem",
     "feature3Desc": "Fica no site que já tem, seja em WordPress, em Wix ou feito à mão, e somos nós que o instalamos. Sem refazer nada, sem migrações. O seu site continua a ser seu e as reservas chegam diretamente até si.",
-    "feature4Title": "A língua do seu hóspede, bem feita",
+    "feature4Title": "A língua do seu hóspede, bem tratada",
     "feature4Desc": "Cada passo, cada etiqueta e cada preço na língua que o hóspede escolhe. Nada meio traduzido e nenhuma etiqueta interna à vista.",
     "feature5Title": "Lugares disponíveis, e lista de espera quando esgota",
     "feature5Desc": "Aulas, visitas e sessões têm uma lotação por horário. Os clientes veem quantos lugares restam e, quando um horário esgota, podem inscrever-se na lista de espera em vez de desistir.",
@@ -308,10 +314,15 @@
       {
         "title": "Experiências e atividades, como padel ou mergulho",
         "desc": "Horários com lotação própria, lugares disponíveis à vista e lista de espera quando um horário esgota."
+      },
+      {
+        "title": "Escolas e cursos",
+        "desc": "Cursos e aulas em dias fixos, com um número de lugares em cada um e um sinal para garantir o lugar."
       }
     ],
     "marketLinksTitle": "Para o seu tipo de negócio",
     "marketLinks": {
+      "schools": "Escolas e cursos",
       "alojamento-local": "Alojamento local",
       "padel-clubs": "Clubes de padel",
       "dive-centres": "Centros de mergulho"
@@ -325,7 +336,7 @@
     "demoCard2Property": "Atelier Likwiid",
     "syncTitle": "Sem reservas duplicadas",
     "syncBody": "O Likwiid Direct recebe as datas ocupadas dos calendários que já utiliza. Funciona com as plataformas que permitem partilhar o seu calendário, e essas datas fecham aqui automaticamente. Uma reserva direta também fecha as mesmas datas no calendário das plataformas onde anuncia. Na demo ao vivo, o calendário sincronizado contém dados de exemplo. A sincronização não é instantânea: os calendários atualizam-se a intervalos regulares, e o calendário mostra quando sincronizou pela última vez, para que saiba sempre quão recentes são as datas ocupadas.",
-    "requestTitle": "Nada se confirma sem si",
+    "requestTitle": "Nada se confirma sem a sua aprovação",
     "requestBody": "O Likwiid Direct funciona em modo de pedido para os proprietários que confirmam cada reserva pessoalmente. O visitante escolhe as datas, o número de pessoas e os extras, vê um total estimado e envia-lho. Nada fica reservado e nada é cobrado. O pedido chega com tudo o que de outra forma teria de perguntar, e confirma, sugere outra data ou recusa, tal como faz hoje.",
     "requestNote": "Quando quiser que as reservas se confirmem sozinhas, passe para reserva imediata com sinal por cartão a partir do painel do proprietário. A mesma página, o mesmo calendário.",
     "ownerTitle": "O que recebe",
@@ -358,7 +369,7 @@
     "siteItem3": "Botão de conversa por WhatsApp integrado",
     "siteItem4": "Alojamento web e configuração do domínio",
     "siteItem5": "Formação para que a sua equipa o possa gerir",
-    "siteItem6": "Uma pessoa real que responde em 24 horas",
+    "siteItem6": "Uma pessoa real que responde em menos de 24 horas",
     "proofBody": "A nossa primeira página de reservas em funcionamento é a que construímos para a Escuela Náutica de Valencia, uma escola náutica. Os alunos escolhem um dia de curso e pagam o sinal do lugar no domínio da própria escola.",
     "proofLink": "Ver o caso de estudo da escola náutica",
     "faqTitle": "Perguntas que os proprietários fazem"
@@ -407,7 +418,7 @@
   "guides": {
     "docTitle": "Guias para alojamentos e fotógrafos | Likwiid",
     "crumb": "Guias",
-    "title": "Guias",
+    "title": "Guias para alojamentos, atividades e fotógrafos",
     "intro": "Respostas claras às perguntas que pequenos hotéis, alojamentos locais, empresas de atividades e fotógrafos fazem antes de receber reservas ou clientes diretamente. Escritas por quem constrói o Likwiid Direct e o Likwiid Frame.",
     "eyebrow": "Guia",
     "byline": "Por {{name}}",
@@ -418,7 +429,7 @@
     "readGuide": "Ler o guia",
     "allGuides": "Todos os guias",
     "ctaTitle": "Quer uma segunda opinião sobre a sua configuração?",
-    "ctaBody": "Conte-nos como recebe reservas ou clientes hoje. Respondemos em 24 horas e dizemos-lhe com franqueza se o que já tem funciona.",
+    "ctaBody": "Conte-nos como recebe reservas ou clientes hoje. Respondemos em menos de 24 horas e dizemos-lhe com franqueza se o que já tem funciona.",
     "ctaButton": "Faça uma pergunta",
     "readMoreTitle": "Guias que vale a pena ler primeiro"
   },
@@ -590,9 +601,9 @@
     "underTheHood": "Por dentro",
     "notableEngineering": "Engenharia em destaque",
     "similarProject": "Quer algo parecido?",
-    "similarProjectBody": "Diga-nos que negócio tem. Uma linha chega, e respondemos em 24 horas.",
+    "similarProjectBody": "Diga-nos que negócio tem. Uma linha chega, e respondemos em menos de 24 horas.",
     "startProject": "Escrever ao Gabriel",
-    "whatsapp": "Envie-nos uma mensagem por WhatsApp",
+    "whatsapp": "Escreva-nos por WhatsApp",
     "nextProject": "Próximo projeto",
     "openSourceLabel": "Código aberto",
     "openSourceBody": "O {{name}} é livre e de código aberto, sob a licença GPL-3.0 ou posterior.",
@@ -728,7 +739,7 @@
         },
         {
           "title": "Ferramentas web para organizadores",
-          "description": "Gira jogadores e equipa por função, e abra ou feche o check-in semanal."
+          "description": "Faça a gestão de jogadores e equipa por função, e abra ou feche o check-in semanal."
         },
         {
           "title": "Três línguas",
@@ -776,7 +787,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Reservas para uma escola náutica",
-      "headline": "Página de reservas para uma escola náutica em Valência",
+      "headline": "Sistema de reservas para uma escola náutica em Valência",
       "subtitle": "Reservas online e sinal de lugar para uma escola náutica em Valência",
       "oneLiner": "Uma página de reservas onde o aluno escolhe o dia do curso e paga online o sinal do seu lugar.",
       "description": "A Escuela Náutica de Valencia dá o curso de Licencia de Navegación, com aulas práticas no seu próprio barco e cinco lugares por dia. Agora o aluno escolhe um dia, preenche os seus dados e paga um sinal para reservar o lugar, numa página dentro do domínio da escola.",
@@ -795,11 +806,11 @@
         },
         {
           "value": "30 min",
-          "label": "De lugar reservado durante o pagamento"
+          "label": "Lugar reservado durante o pagamento"
         },
         {
           "value": "15 out 2026",
-          "label": "Em funcionamento com pagamentos reais desde"
+          "label": "Entrada em funcionamento, com pagamentos reais"
         }
       ],
       "keyFeatures": [
@@ -1520,9 +1531,9 @@
       "description": "O Gîte de la Gorge é um gîte familiar para caminhantes, numa casa amazigh tradicional renovada em Chaabt, no Médio Atlas perto de Boulemane. Recebe até 40 pessoas: caminhantes, ciclistas de montanha, praticantes de parapente e grupos escolares. A família gere-o entre Marrocos e França, e o site foi construído por eles próprios.",
       "previewAlt": "A pré-visualização do site do Gîte de la Gorge num telemóvel, que abre com o gîte ao pôr do sol em Chaabt",
       "seoDescription": "Para um gîte familiar no Médio Atlas: as três alterações que o dono pediu no site e uma pré-visualização do conteúdo pensada para o telemóvel.",
-      "challenge": "O dono queria três coisas no site: tirar o formulário de contacto, porque responde por email e por telefone e o formulário atrapalhava; tirar um número de telefone; e pôr online o livro de visitas de 2025 e 2026. Não queria reservas online. Os hóspedes escrevem ou telefonam, e a família responde-lhes diretamente.",
+      "challenge": "O dono queria três coisas no site: tirar o formulário de contacto, porque responde por e-mail e por telefone e o formulário atrapalhava; tirar um número de telefone; e pôr online o livro de visitas de 2025 e 2026. Não queria reservas online. Os hóspedes escrevem ou telefonam, e a família responde-lhes diretamente.",
       "approach": "Fizemos exatamente essas três alterações no site que a família já tinha, e deixámos tudo o resto como estava. As páginas manuscritas do livro de visitas foram transcritas e publicadas em duas páginas novas com as suas fotos, com ligação a partir do menu. A família reviu cada página antes de qualquer publicação. À parte, refizemos os seus próprios textos e fotos como uma pré-visualização pensada para o telemóvel, em francês e inglês, para mostrar como o mesmo site poderia ser num telemóvel, também sem reservas.",
-      "results": "As três alterações estão online desde 1 de dezembro de 2026. A pré-visualização está online e fora dos motores de busca: uma pesquisa pelos 30 percursos que o gîte oferece, os preços em dirhams com uma estimativa da estadia, um mural com 133 mensagens do livro de visitas de 2010 a 2024, e uma página para chegar com um mapa e o cartão impresso da família, cujo verso serve de mapa de estrada até ao gîte. Cada pedido termina num email ou num telefonema para a família, como o dono quer.",
+      "results": "As três alterações estão online desde 1 de dezembro de 2026. A pré-visualização está online e fora dos motores de busca: uma pesquisa pelos 30 percursos que o gîte oferece, os preços em dirhams com uma estimativa da estadia, um mural com 133 mensagens do livro de visitas de 2010 a 2024, e uma página para chegar com um mapa e o cartão impresso da família, cujo verso serve de mapa de estrada até ao gîte. Cada pedido termina num e-mail ou num telefonema para a família, como o dono quer.",
       "businessResult": "O Gîte de la Gorge tem online no seu próprio site as três alterações que pediu, e uma pré-visualização do seu conteúdo pensada para o telemóvel, em francês e inglês.",
       "liveLabel": "Ver a pré-visualização",
       "role": "Alterações no site existente, páginas do livro de visitas, design e desenvolvimento da pré-visualização",
@@ -1556,7 +1567,7 @@
         },
         {
           "title": "Uma pesquisa para 30 percursos",
-          "description": "Filtrar por duração, nível e forma de lá chegar. Pedir um percurso escreve uma mensagem para copiar, enviar por email ou por telefone."
+          "description": "Filtrar por duração, nível e forma de lá chegar. Pedir um percurso escreve uma mensagem para copiar, enviar por e-mail ou por telefone."
         },
         {
           "title": "Uma estimativa da estadia",
@@ -1582,7 +1593,7 @@
         },
         {
           "area": "Contacto",
-          "detail": "Sem formulário nem reservas. Os pedidos escrevem-se no telemóvel e saem por email, por uma chamada ou pela área de transferência, por isso nada fica guardado em lado nenhum."
+          "detail": "Sem formulário nem reservas. Os pedidos escrevem-se no telemóvel e saem por e-mail, por uma chamada ou pela área de transferência, por isso nada fica guardado em lado nenhum."
         }
       ],
       "highlights": [
@@ -1608,7 +1619,7 @@
     "booking": {
       "title": "Sites de reservas para alojamento e marcações",
       "shortDescription": "Sites onde hóspedes e clientes reservam e lhe pagam diretamente.",
-      "longDescription": "Para pequenos hotéis, casas de hóspedes, operadores turísticos, salões e clínicas que querem reservas sem pagar comissões a uma plataforma. Os hóspedes veem a disponibilidade real, pagam um sinal e recebem lembretes, e o site, as reservas e a lista de hóspedes ficam consigo.",
+      "longDescription": "Para pequenos hotéis, casas de hóspedes, operadores turísticos, salões de beleza e clínicas que querem reservas sem pagar comissões a uma plataforma. Os hóspedes veem a disponibilidade real, pagam um sinal e recebem lembretes, e o site, as reservas e a lista de hóspedes ficam consigo.",
       "deliverables": [
         "Pensado primeiro para o telemóvel",
         "Reservas online com sinal pago por cartão",
@@ -1700,7 +1711,7 @@
   },
   "seo": {
     "home": {
-      "description": "Página de reservas no seu site para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Pagam-lhe diretamente. De 300 a 1700 €, uma única vez."
+      "description": "Sistema de reservas no seu site para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Pagam-lhe diretamente. De 300 a 1700 €, uma única vez."
     },
     "services": {
       "description": "Uma página de reservas no seu site por 300 a 600 €, ou um site completo com reservas por 900 a 1700 €. Paga uma única vez, sem comissões."
@@ -1718,7 +1729,7 @@
       "description": "Calculadora gratuita para fotógrafos: compare a subscrição de um criador de sites com um portfólio pago uma vez e descubra o ponto de equilíbrio."
     },
     "contact": {
-      "description": "Faça uma pergunta sobre uma página de reservas ou um site. WhatsApp +961 76 160 979 ou gabriel@likwiid.com. Respondemos em 24 horas, na sua língua."
+      "description": "Faça uma pergunta sobre uma página de reservas ou um site. WhatsApp +961 76 160 979 ou gabriel@likwiid.com. Respondemos em menos de 24 horas, na sua língua."
     },
     "direct": {
       "description": "Motor de reservas sem comissões no seu próprio site, para alojamento local, pequenos hotéis e experiências. Sinal, opções e lista de espera. Veja a demo.",
@@ -1740,7 +1751,7 @@
     }
   },
   "founderLine": {
-    "text": "Sou o Gabriel Ghoussoub. Sou eu que construo e sou eu que lhe respondo, em 24 horas.",
+    "text": "Sou o Gabriel Ghoussoub. Sou eu que construo e sou eu que lhe respondo, em menos de 24 horas.",
     "photoAlt": "Gabriel Ghoussoub"
   },
   "ownerWork": {
@@ -1763,7 +1774,9 @@
     "band2Price": "De 900 a 1700 €, uma única vez",
     "band3Name": "Um portfólio para fotógrafos (Likwiid Frame)",
     "band3Price": "cerca de 400 €, ou cerca de 900 € com escolha de fotografias pelos clientes, loja de impressões e reservas",
-    "noFee": "Sem comissão sobre as reservas e sem mensalidade paga à Likwiid.",
+    "noFee": "Sem comissão sobre as reservas.",
+    "drivers": "O que faz variar o preço: quantos quartos, casas ou sessões há para configurar, quantas línguas, sinais por cartão e regras como preços por época ou estadias mínimas, e o trabalho necessário para encaixar a página no site que já tem.",
+    "hosted": "Prefere não tratar do alojamento web? Alojamos nós a página por 15 € por mês, sem custo de instalação, e pode cancelar quando quiser. Nesse caso, a página leva uma pequena menção à Likwiid.",
     "running": "Paga os custos habituais de qualquer site diretamente aos fornecedores: o seu domínio, o seu alojamento web e as taxas de cartão da sua própria conta de pagamentos.",
     "written": "Recebe o preço exato por escrito antes de qualquer trabalho começar.",
     "terms": "Paga uma parte quando chegamos a acordo, e o restante só quando a sua página estiver no ar. Se não chegar a ficar no ar, não paga o restante.",
@@ -1772,19 +1785,25 @@
   },
   "faq": {
     "costQ": "Quanto custa?",
-    "costA": "Uma página de reservas acrescentada ao site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo, com reservas incluídas, custa de 900 a 1700 €, uma única vez. Não há comissão nem mensalidade paga à Likwiid. Recebe o preço exato por escrito antes de qualquer trabalho começar.",
+    "costA": "Uma página de reservas acrescentada ao site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo, com reservas incluídas, custa de 900 a 1700 €, uma única vez. O preço depende de quantos quartos ou sessões, de quantas línguas, das regras de pagamento e do site que já tem. Não há comissão. Ou então alojamos nós a página por 15 € por mês, sem custo de instalação. Recebe o preço exato por escrito antes de qualquer trabalho começar.",
     "siteQ": "Preciso de um site novo?",
     "siteA": "Não. A página de reservas fica no site que já tem, e somos nós que a instalamos. Se não tiver site, ou se quiser um novo, também o construímos.",
+    "whereQ": "Onde funciona a página de reservas?",
+    "whereA": "No seu próprio alojamento web, num endereço do seu próprio domínio, como reservas.oseudominio.pt. As reservas ficam guardadas aí e chegam à sua caixa de correio. Se preferir não tratar do alojamento web, alojamos nós a página por 15 € por mês.",
+    "timeQ": "Quanto do meu tempo isto ocupa?",
+    "timeA": "Muito pouco. Responde a algumas perguntas por mensagem ou numa chamada curta, vê o rascunho, abre uma conta de pagamentos em seu nome (cerca de 15 minutos, no caso da escola em Valência) e acrescenta duas linhas às definições do seu domínio, ou dá-nos acesso e tratamos nós disso.",
     "afterQ": "Quem cuida da página depois do lançamento?",
-    "afterA": "A mesma pessoa que a construiu. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em 24 horas. Qualquer alteração que peça mais tarde tem um preço por escrito antes de o trabalho começar. Todos os anos, não paga nada à Likwiid para a manter a funcionar. O que paga por ano é o seu domínio e o seu alojamento web, diretamente aos fornecedores.",
+    "afterA": "A mesma pessoa que a construiu. Escreve ao Gabriel por WhatsApp ou e-mail e recebe resposta em menos de 24 horas. Qualquer alteração que peça mais tarde tem um preço por escrito antes de o trabalho começar. Se a página estiver no seu próprio alojamento web, não paga nada à Likwiid para a manter a funcionar, apenas o seu domínio e o seu alojamento web, diretamente aos fornecedores.",
     "payQ": "Como e quando pago?",
     "payA": "Paga uma parte quando chegamos a acordo, e o restante só quando a sua página estiver no ar. Se não chegar a ficar no ar, não paga o restante.",
     "platformQ": "Uma plataforma de reservas já funciona bem para mim. Preciso disto?",
     "platformA": "Se uma plataforma já o serve bem e a comissão não o incomoda, isto não é para si. Uma página de reservas no seu próprio site é para os hóspedes que já o procuram diretamente.",
     "moneyQ": "Como chega o dinheiro à minha conta?",
     "moneyA": "Os pagamentos com cartão entram numa conta de pagamentos aberta em seu nome, por exemplo no Stripe. O dinheiro vai do hóspede para si. Nunca fica nas mãos da Likwiid.",
+    "noCardQ": "E se não conseguir abrir uma conta para receber pagamentos com cartão no meu país?",
+    "noCardA": "Nesse caso, os hóspedes enviam um pedido de reserva em vez de pagarem online. Confirma-o por si e recebe o sinal da forma como já faz hoje.",
     "stopQ": "O que acontece se deixar de trabalhar convosco?",
-    "stopA": "A página, as reservas e a lista de hóspedes são suas e ficam consigo. O seu domínio e a sua conta de pagamentos estão em seu nome desde o primeiro dia.",
+    "stopA": "A página, as reservas e a lista de hóspedes são suas e ficam consigo. O seu domínio e a sua conta de pagamentos estão em seu nome desde o primeiro dia. Se a página estiver no seu próprio alojamento web, continua a receber reservas sem nós.",
     "termsQ": "Os hóspedes veem as minhas condições de cancelamento antes de reservar?",
     "termsA": "Sim. As suas condições de cancelamento e de pagamento aparecem no último passo, e ninguém consegue reservar nem enviar um pedido sem assinalar que as leu.",
     "languageQ": "Funciona na língua dos meus hóspedes?",

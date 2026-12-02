@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const en: DirectMarketContent = {
   market: 'padel-clubs',
   lang: 'en',
-  docTitle: 'Padel Court Booking for Clubs, No Commission | Likwiid',
+  docTitle: 'Padel Court Booking System for Clubs, No Commission | Likwiid',
   description:
     'Court booking on your own club website: courts and start times, a waitlist for prime time, notice and cancellation rules. No commission per booking.',
   crumb: 'Padel clubs',
-  eyebrow: 'Likwiid Direct for padel clubs',
+  eyebrow: 'Likwiid Direct: a court booking system for padel clubs',
   h1: 'Court booking for padel clubs, on your own website.',
   lead: 'Players pick a time and a court and book in a few taps. Every booking comes straight to you.',
   intro: [
     'Plenty of clubs still take bookings through WhatsApp messages and a shared spreadsheet, or through a marketplace app that keeps the player relationship and charges for every booking.',
-    'Likwiid Direct puts court booking on the website you already have. Players pick a time and a court, see what it costs and book in a few taps. You set the courts, the times and the rules, and every booking comes straight to you.',
+    'Likwiid Direct puts a court booking system on the website you already have. Players pick a time and a court, see what it costs and book in a few taps. You set the courts, the times and the rules, and every booking comes straight to you.',
   ],
   demo: 'atelier-likwiid',
   ctaDemo: 'Try the closest demo',
@@ -84,7 +84,7 @@ const en: DirectMarketContent = {
     },
     {
       q: 'What does it cost, and do you take a commission?',
-      a: 'There is no commission on any booking and no monthly fee to Likwiid. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once.',
+      a: 'There is no commission on any booking. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once. Or we host the page for you for EUR 15 a month, with no setup fee.',
     },
   ],
   closingTitle: 'Tell us how your club books today',

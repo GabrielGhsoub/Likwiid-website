@@ -82,12 +82,16 @@ const REQUIRED_PAGES = {
       ])
     )
   ),
-  // Likwiid Direct pages per market (one language each) and per kind of business (all five).
+  // Likwiid Direct pages per market (one language each) and per kind of business (all five,
+  // or the languages written for it).
   'pt/direct/alojamento-local': 'pt',
   'es/direct/casa-rural': 'es',
   'it/direct/agriturismo-bb': 'it',
   'fr/direct/chambres-d-hotes': 'fr',
   'direct/guesthouses': 'en',
+  'direct/schools': 'en',
+  'es/direct/schools': 'es',
+  'pt/direct/schools': 'pt',
   ...Object.fromEntries(
     ['padel-clubs', 'dive-centres'].flatMap((page) => [
       [`direct/${page}`, 'en'],

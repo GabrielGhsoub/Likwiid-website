@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const fr: DirectMarketContent = {
   market: 'padel-clubs',
   lang: 'fr',
-  docTitle: 'Réservation de terrains de padel sans commission | Likwiid',
+  docTitle: 'Réservation en ligne des terrains de padel | Likwiid',
   description:
     'Réservation des terrains sur le site de votre club : créneaux par terrain, liste d\'attente aux heures pleines, règles de délai et d\'annulation. Sans commission.',
   crumb: 'Clubs de padel',
-  eyebrow: 'Likwiid Direct pour les clubs de padel',
+  eyebrow: 'Likwiid Direct : réservation en ligne pour clubs de padel',
   h1: 'La réservation des terrains de padel, sur le site de votre club.',
   lead: 'Le joueur choisit un créneau et un terrain et réserve en quelques gestes. Chaque réservation arrive directement chez vous.',
   intro: [
     'Beaucoup de clubs prennent encore les réservations par WhatsApp et dans un tableur partagé, ou passent par une application tierce qui garde la relation avec le joueur et prélève une part de chaque réservation.',
-    'Likwiid Direct installe la réservation des terrains sur le site que vous avez déjà. Le joueur choisit un créneau et un terrain, voit le prix et réserve en quelques gestes. Vous fixez les terrains, les horaires et les règles, et chaque réservation arrive directement chez vous.',
+    'Likwiid Direct installe la réservation en ligne des terrains sur le site que vous avez déjà. Le joueur choisit un créneau et un terrain, voit le prix et réserve en quelques gestes. Vous fixez les terrains, les horaires et les règles, et chaque réservation arrive directement chez vous.',
   ],
   demo: 'atelier-likwiid',
   ctaDemo: 'Essayer la démo la plus proche',
@@ -49,7 +49,7 @@ const fr: DirectMarketContent = {
       items: [
         { title: 'Terrains et créneaux', desc: 'Chaque terrain a ses créneaux et son prix. Un créneau ne s\'affiche complet que lorsque tous les terrains sont réservés.' },
         { title: 'Une liste d\'attente aux heures pleines', desc: 'Quand tout est pris, le joueur s\'inscrit sur la liste d\'attente au lieu de vous écrire. Rien n\'est débité, et vous proposez la place depuis votre espace quand elle se libère.' },
-        { title: 'Des annulations encadrées', desc: 'Vous fixez le délai de prévenance. Annulé assez tôt, l\'acompte devient un avoir pour une autre réservation ; annulé trop tard, il reste au club.' },
+        { title: 'Des annulations encadrées', desc: 'Vous fixez le délai d\'annulation. Annulé assez tôt, l\'acompte devient un avoir pour une autre réservation ; annulé trop tard, il reste au club.' },
         { title: 'Délais et fermetures', desc: 'Le délai minimum avant une réservation et les dates fermées pour les congés, les travaux ou un week-end de tournoi.' },
         { title: 'Vos conditions, acceptées d\'abord', desc: 'Vos conditions d\'annulation et de paiement figurent à la dernière étape, et personne ne réserve sans cocher qu\'il les a lues.' },
         { title: 'Un espace pour l\'accueil', desc: 'Des réservations à rechercher et exporter, des demandes à accepter ou refuser et un calendrier où vous bloquez des dates en un clic.' },
@@ -84,10 +84,10 @@ const fr: DirectMarketContent = {
     },
     {
       q: 'Combien ça coûte, et prenez-vous une commission ?',
-      a: 'Aucune commission sur aucune réservation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
+      a: 'Aucune commission sur aucune réservation. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois. Ou bien nous hébergeons la page à votre place pour 15 € par mois, sans frais de mise en place.',
     },
   ],
-  closingTitle: 'Racontez-nous comment votre club réserve aujourd\'hui',
+  closingTitle: 'Racontez-nous comment votre club prend ses réservations aujourd\'hui',
   closingBody:
     'Envoyez-nous vos terrains, vos horaires et la façon dont les joueurs réservent aujourd\'hui. Nous répondons sous 24 heures avec la façon dont Likwiid Direct s\'intégrerait, et ce qu\'il ne ferait pas.',
   directCrumb: 'Likwiid Direct',

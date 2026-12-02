@@ -7,12 +7,12 @@ const en: DirectMarketContent = {
   description:
     'Dive and course bookings on your own website: places per trip, courses over several days, equipment hire and certification cards collected before the dive.',
   crumb: 'Dive centres',
-  eyebrow: 'Likwiid Direct for dive centres',
+  eyebrow: 'Likwiid Direct: a booking system for dive centres and dive shops',
   h1: 'Dive and course bookings, with the paperwork in before the boat leaves.',
   lead: 'Divers book and send their documents on your own website. Every booking comes straight to you.',
   intro: [
     'A dive booking is never just a date. You need the diver\'s certification, what equipment they need and sometimes a medical statement, and you usually collect it by email, one question at a time, or at the counter on the morning of the dive.',
-    'Likwiid Direct takes bookings for dives, try dives and courses on your own website. It keeps a number of places per trip and per course, asks for the documents each activity needs, and sends every booking straight to you instead of through a platform that takes a cut.',
+    'Likwiid Direct is a booking system for dives, try dives and courses on your own website. It keeps a number of places per trip and per course, asks for the documents each activity needs, and sends every booking straight to you instead of through a platform that takes a cut.',
   ],
   demo: 'escuela-likwiid',
   ctaDemo: 'Try the closest demo',
@@ -95,7 +95,7 @@ const en: DirectMarketContent = {
     },
     {
       q: 'What does it cost, and do you take a commission?',
-      a: 'There is no commission on any dive or course and no monthly fee to Likwiid. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once.',
+      a: 'There is no commission on any dive or course. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once. Or we host the page for you for EUR 15 a month, with no setup fee.',
     },
   ],
   closingTitle: 'Tell us how your centre books today',

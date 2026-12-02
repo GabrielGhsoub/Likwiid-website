@@ -12,7 +12,8 @@ import { DIRECT_MARKET_SLUGS, directMarketLanguages, directMarketPath, withTrail
 
 const FOOTER_LINK =
   'inline-flex min-h-11 items-center text-text-tertiary text-sm hover:text-text-primary transition-colors no-underline'
-const FOOTER_HEADING = 'm-0 text-xs font-medium uppercase tracking-wider text-text-tertiary font-[family-name:var(--font-mono)]'
+const FOOTER_HEADING = 'm-0 mb-1 text-xs font-medium uppercase tracking-wider text-text-secondary font-[family-name:var(--font-mono)]'
+const FOOTER_SUBHEADING = 'm-0 text-xs font-medium uppercase tracking-wider text-text-tertiary font-[family-name:var(--font-mono)]'
 
 const subscribeNever = () => () => {}
 const currentYear = () => new Date().getFullYear()
@@ -30,33 +31,47 @@ export function Footer() {
   return (
     <footer className="mt-0 border-t border-border">
       <div className="mx-auto max-w-[1200px] px-6 pt-8 pb-24 md:pb-8 flex flex-col gap-2">
-        {/* Where to go next: the product, the pages per trade, the guides and the calculators. */}
-        <nav aria-label={t('footer.work')} className="mb-4 grid gap-6 border-b border-border pb-6 sm:grid-cols-3">
-          <ul className="m-0 flex list-none flex-col p-0">
-            <li><Link to={localize('/direct')} className={FOOTER_LINK}>{t('footer.direct')}</Link></li>
-            <li><Link to={localize('/work')} className={FOOTER_LINK}>{t('footer.work')}</Link></li>
-            <li><Link to={localize('/guides')} className={FOOTER_LINK}>{t('guides.crumb')}</Link></li>
-            <li><Link to={localize('/software')} className={FOOTER_LINK}>{t('footer.otherSoftware')}</Link></li>
-          </ul>
-          {markets.length > 0 && (
-            <div>
-              <p className={FOOTER_HEADING}>{t('footer.byTrade')}</p>
+        {/* Three doors, one per audience: business owners, photographers, app and software
+            buyers. The owner door is the widest, with the pages per trade beside it. */}
+        <nav aria-label={t('footer.navLabel')} className="mb-4 grid gap-6 border-b border-border pb-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="sm:col-span-2">
+            <p className={FOOTER_HEADING}>{t('footer.forOwners')}</p>
+            <div className="grid gap-x-6 sm:grid-cols-2">
               <ul className="m-0 flex list-none flex-col p-0">
-                {markets.map((market) => (
-                  <li key={market}>
-                    <Link to={withTrailingSlash(directMarketPath(market, lang))} className={FOOTER_LINK}>
-                      {t(`direct.marketLinks.${market}`)}
-                    </Link>
-                  </li>
-                ))}
+                <li><Link to={localize('/direct')} className={FOOTER_LINK}>{t('footer.direct')}</Link></li>
+                <li><Link to={localize('/services')} className={FOOTER_LINK}>{t('nav.services')}</Link></li>
+                <li><Link to={localize('/guides')} className={FOOTER_LINK}>{t('guides.crumb')}</Link></li>
+                <li><Link to={localize('/tools/ota-commission-calculator')} className={FOOTER_LINK}>{t('footer.otaCalculator')}</Link></li>
               </ul>
+              {markets.length > 0 && (
+                <div className="mt-2 sm:mt-0">
+                  <p className={FOOTER_SUBHEADING}>{t('footer.byTrade')}</p>
+                  <ul className="m-0 flex list-none flex-col p-0">
+                    {markets.map((market) => (
+                      <li key={market}>
+                        <Link to={withTrailingSlash(directMarketPath(market, lang))} className={FOOTER_LINK}>
+                          {t(`direct.marketLinks.${market}`)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
-          )}
+          </div>
           <div>
-            <p className={FOOTER_HEADING}>{t('footer.calculators')}</p>
+            <p className={FOOTER_HEADING}>{t('footer.forPhotographers')}</p>
             <ul className="m-0 flex list-none flex-col p-0">
-              <li><Link to={localize('/tools/ota-commission-calculator')} className={FOOTER_LINK}>{t('footer.otaCalculator')}</Link></li>
+              <li><Link to={localize('/frame')} className={FOOTER_LINK}>Likwiid Frame</Link></li>
               <li><Link to={localize('/tools/portfolio-cost-calculator')} className={FOOTER_LINK}>{t('footer.portfolioCalculator')}</Link></li>
+            </ul>
+          </div>
+          <div>
+            <p className={FOOTER_HEADING}>{t('footer.forApps')}</p>
+            <ul className="m-0 flex list-none flex-col p-0">
+              <li><Link to={localize('/software')} className={FOOTER_LINK}>{t('footer.otherSoftware')}</Link></li>
+              <li><Link to={localize('/work')} className={FOOTER_LINK}>{t('footer.work')}</Link></li>
+              <li><Link to={localize('/open-source')} className={FOOTER_LINK}>{t('openSource.crumb')}</Link></li>
             </ul>
           </div>
         </nav>

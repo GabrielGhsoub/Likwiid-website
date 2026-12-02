@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const pt: DirectMarketContent = {
   market: 'padel-clubs',
   lang: 'pt',
-  docTitle: 'Reservas de campos de padel sem comissões | Likwiid',
+  docTitle: 'Sistema de reservas para clubes de padel | Likwiid',
   description:
     'Reservas de campos no site do seu clube: horários por campo, lista de espera para as horas de ponta, regras de antecedência e de cancelamento. Sem comissões.',
   crumb: 'Clubes de padel',
-  eyebrow: 'Likwiid Direct para clubes de padel',
+  eyebrow: 'Likwiid Direct: sistema de reservas para clubes de padel',
   h1: 'Reservas de campos de padel no site do seu clube.',
   lead: 'O jogador escolhe a hora e o campo e reserva em poucos toques. Cada reserva chega diretamente a si.',
   intro: [
     'Muitos clubes ainda recebem reservas por WhatsApp e numa folha de cálculo partilhada, ou através de uma aplicação intermediária que fica com a relação com o jogador e cobra por cada reserva.',
-    'O Likwiid Direct leva a reserva de campos para o site que já tem. O jogador escolhe a hora e o campo, vê quanto custa e reserva em poucos toques. O clube define os campos, os horários e as regras, e cada reserva chega diretamente a si.',
+    'O Likwiid Direct leva um sistema de reservas de campos para o site que já tem. O jogador escolhe a hora e o campo, vê quanto custa e reserva em poucos toques. O clube define os campos, os horários e as regras, e cada reserva chega diretamente a si.',
   ],
   demo: 'atelier-likwiid',
   ctaDemo: 'Experimente a demo mais próxima',
@@ -84,12 +84,12 @@ const pt: DirectMarketContent = {
     },
     {
       q: 'Quanto custa, e cobram comissão?',
-      a: 'Não há comissão sobre nenhuma reserva nem mensalidade paga à Likwiid. Uma página de reservas no site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo com reservas custa de 900 a 1700 €, uma única vez.',
+      a: 'Não há comissão sobre nenhuma reserva. Uma página de reservas no site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo com reservas custa de 900 a 1700 €, uma única vez. Ou então alojamos nós a página por 15 € por mês, sem custo de instalação.',
     },
   ],
-  closingTitle: 'Conte-nos como o seu clube reserva hoje',
+  closingTitle: 'Conte-nos como o seu clube gere hoje as reservas',
   closingBody:
-    'Envie-nos os campos, o horário de funcionamento e a forma como os jogadores reservam agora. Respondemos em 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
+    'Envie-nos os campos, o horário de funcionamento e a forma como os jogadores reservam agora. Respondemos em menos de 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
   directCrumb: 'Likwiid Direct',
   backToDirect: 'Tudo o que o Likwiid Direct faz',
   breadcrumbLabel: 'Navegação estrutural',

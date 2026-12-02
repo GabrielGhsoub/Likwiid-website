@@ -9,7 +9,9 @@
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "menuLabel": "Menú de navegación",
-    "guides": "Guías"
+    "guides": "Guías",
+    "direct": "Páginas de reservas",
+    "prices": "Precios"
   },
   "theme": {
     "light": "Modo claro",
@@ -25,32 +27,36 @@
     "copyright": "© {{year}} Likwiid. Fundado por Gabriel Ghoussoub.",
     "legal": "Likwiid es el nombre comercial de Gabriel Ghoussoub, desarrollador de software independiente con sede en el Líbano.",
     "privacy": "Política de privacidad",
-    "tagline": "Dos personas, en Beirut y en Francia. Respondemos en menos de 24 horas.",
+    "tagline": "Gabriel responde a cada mensaje en menos de 24 horas. Emile se incorpora cuando hay un proyecto sobre la mesa.",
     "byTrade": "Por tipo de negocio",
     "calculators": "Calculadoras",
     "otaCalculator": "Calculadora de comisiones de plataformas",
     "portfolioCalculator": "Calculadora de costes de portfolio",
     "otherSoftware": "Otro software que hemos hecho",
     "direct": "Likwiid Direct",
-    "work": "Lo que hemos hecho"
+    "work": "Lo que hemos hecho",
+    "forOwners": "Para propietarios",
+    "forPhotographers": "Para fotógrafos",
+    "forApps": "Apps y software",
+    "navLabel": "Enlaces del sitio"
   },
   "home": {
-    "documentTitle": "Reservas para alojamientos, actividades y escuelas | Likwiid",
+    "documentTitle": "Motor de reservas para alojamientos y escuelas | Likwiid",
     "proofEyebrow": "Un cliente real",
     "proofTitle": "Hecho para una escuela náutica de Valencia",
     "proofBody": "En la Escuela Náutica de Valencia, los alumnos eligen un día de curso y pagan online la señal de su plaza, en el dominio de la escuela y en su propia cuenta de pagos. La página recibe reservas reales desde el 15 de octubre de 2026, y la escuela organiza desde ella sus días de curso.",
     "proofLive": "Abrir la página real",
     "proofCase": "Leer cómo se hizo",
     "proofImageAlt": "La página de reservas de la Escuela Náutica de Valencia en un móvil",
-    "changesTitle": "Qué cambia para ti",
-    "change1": "Tus huéspedes ven tu disponibilidad y tus precios reales.",
-    "change2": "Confirmas tú cada solicitud, o dejas que el huésped pague una señal con tarjeta.",
-    "change3": "El dinero va a tu cuenta, y la lista de huéspedes sigue siendo tuya.",
+    "changesTitle": "Qué cambia para usted",
+    "change1": "Sus huéspedes ven su disponibilidad y sus precios reales.",
+    "change2": "Usted confirma cada solicitud, o deja que el huésped pague una señal con tarjeta.",
+    "change3": "El dinero va a su cuenta, y la lista de huéspedes sigue siendo suya.",
     "howTitle": "Tres pasos, de dos a cuatro semanas",
-    "how1": "Nos envías la dirección de tu web.",
-    "how2": "Te enseñamos un borrador que ya funciona, con tus propias habitaciones o actividades.",
-    "how3": "Si te gusta, lo ponemos en marcha y te enseñamos a manejarlo.",
-    "howAfter": "Después del lanzamiento, escribes a la misma persona que lo hizo.",
+    "how1": "Nos envía la dirección de su web.",
+    "how2": "Le preparamos un pequeño borrador gratuito con sus propias habitaciones o actividades, para que lo vea antes de hablar de precio.",
+    "how3": "Si le gusta, recibe un presupuesto cerrado para el proyecto completo. Después lo ponemos en marcha y le enseñamos a manejarlo.",
+    "howAfter": "Después del lanzamiento, usted escribe a la misma persona que lo hizo.",
     "faqTitle": "Antes de escribirnos",
     "appsTitle": "También hacemos apps móviles",
     "appsBody": "Dos apps que diseñamos y desarrollamos. Son pantallas reales de las versiones para iPhone.",
@@ -60,19 +66,19 @@
     "appsAll": "Ver el otro software que hemos hecho"
   },
   "hero": {
-    "title": "Una página de reservas en tu <em>propia</em> web. Tus huéspedes reservan y te pagan directamente.",
-    "description": "Para pequeños hoteles, casas de huéspedes, casas rurales, operadores turísticos, escuelas y estudios. Sin comisiones.",
+    "title": "Una página de reservas en su <em>propia</em> web. Sus huéspedes reservan y le pagan directamente.",
+    "description": "Para pequeños hoteles, hostales, casas rurales, operadores turísticos, escuelas y estudios de yoga o baile. Sin comisiones.",
     "ctaPrimary": "Ver un ejemplo en vivo",
     "ctaWhatsapp": "Escribir por WhatsApp"
   },
   "whatWeBuild": {
     "title": "Lo que construimos",
     "appsTitle": "Apps web y móviles",
-    "appsBody": "Apps que tus clientes y tu equipo usan de verdad, diseñadas, desarrolladas y lanzadas de principio a fin.",
+    "appsBody": "Apps que sus clientes y su equipo usan de verdad, diseñadas, desarrolladas y lanzadas de principio a fin.",
     "bookingTitle": "Webs de reservas",
-    "bookingBody": "Una web rápida donde tus huéspedes y clientes reservan y te pagan directamente, sin comisión de plataforma.",
+    "bookingBody": "Una web rápida donde sus huéspedes y clientes reservan y le pagan directamente, sin comisión de plataforma.",
     "aiTitle": "Integración de IA y rescate de código",
-    "aiBody": "Funciones de IA que ahorran tiempo real a tu equipo, o una solución clara para un código que ya no avanza.",
+    "aiBody": "Funciones de IA que ahorran tiempo real a su equipo, o una solución clara para un código que ya no avanza.",
     "linkServices": "Ver servicios",
     "linkDirect": "Ver cómo funciona"
   },
@@ -83,11 +89,11 @@
   },
   "productsStrip": {
     "title": "Productos",
-    "subtitle": "Dos motores propios, cada uno con una demo en vivo que puedes recorrer.",
-    "directBody": "Un motor de reserva directa para pequeños alojamientos y experiencias. Tus huéspedes reservan y pagan una señal en tu propia web, sin comisiones.",
-    "frameBody": "Un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas. La web terminada es tuya, en archivos.",
+    "subtitle": "Dos motores propios, cada uno con una demo en vivo que puede recorrer.",
+    "directBody": "Un motor de reserva directa para pequeños alojamientos y experiencias. Sus huéspedes reservan y pagan una señal en su propia web, sin comisiones.",
+    "frameBody": "Un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas. La web terminada es suya, en archivos.",
     "seeProduct": "Ver {{name}}",
-    "tryDemo": "Prueba la demo en vivo"
+    "tryDemo": "Pruebe la demo en vivo"
   },
   "founder": {
     "photoAlt": "Gabriel Ghoussoub, fundador de Likwiid",
@@ -95,95 +101,95 @@
     "bio1": "Gabriel es ingeniero y lleva más de cinco años haciendo software. Hace cada página él mismo y responde él mismo cada mensaje.",
     "bio3": "Vive en Beirut.",
     "promise": "Cada mensaje lo responde Gabriel, no un equipo de ventas.",
-    "cta": "Escribe a Gabriel",
+    "cta": "Escriba a Gabriel",
     "cofounderRole": "Cofundador",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador de Likwiid",
-    "cofounderLine1": "Emile es cofundador de Likwiid y lleva la relación con los clientes: las primeras conversaciones, las propuestas y el seguimiento de cada proyecto desde el arranque hasta el lanzamiento.",
+    "cofounderLine1": "Emile es cofundador de Likwiid. Se incorpora cuando hay un proyecto sobre la mesa y se ocupa de que avance según lo previsto desde el arranque hasta el lanzamiento.",
     "cofounderLine2": "Vive en Francia y trabaja con clientes de Europa y el Mediterráneo, en inglés y en francés.",
     "title": "Dos personas, sin equipo de ventas",
-    "languages": "Escríbenos en inglés, español, portugués, italiano o francés. Te respondemos en tu idioma."
+    "languages": "Escríbanos en inglés, español, portugués, italiano o francés. Le respondemos en su idioma."
   },
   "contactBlock": {
-    "title": "Envíanos la dirección de tu web. Te diremos con sinceridad si merece la pena.",
-    "body": "Con una línea basta. Gabriel te responderá en menos de 24 horas.",
-    "cta": "Escribe a Gabriel",
+    "title": "Envíenos la dirección de su web. Le diremos con sinceridad si merece la pena.",
+    "body": "Con una línea basta. Gabriel le responderá en menos de 24 horas.",
+    "cta": "Escriba a Gabriel",
     "whatsapp": "Escribir por WhatsApp",
-    "emailPrefix": "O escribe a",
+    "emailPrefix": "O escriba a",
     "whatsappNote": "WhatsApp funciona desde cualquier país y sin coste."
   },
   "contact": {
-    "documentTitle": "Pregunta por tu página de reservas o tu web | Likwiid",
-    "heading": "Pregúntanos lo que quieras",
+    "documentTitle": "Pregunte por su página de reservas o su web | Likwiid",
+    "heading": "Pregúntenos lo que quiera",
     "subheading": "Con una línea basta.",
-    "introTitle": "Escribes a dos personas, no al buzón de una empresa.",
-    "introBody": "Cuéntanos qué negocio llevas y qué te gustaría cambiar. Gabriel lee tu mensaje y responde en menos de 24 horas.",
-    "locationNote": "Escribe en inglés, español, portugués, italiano o francés. Te respondemos en tu idioma.",
-    "founderNote": "Te responde Gabriel en persona. No hay cola de espera ni equipo de ventas.",
+    "introTitle": "Usted escribe a Gabriel, no al buzón de una empresa.",
+    "introBody": "Cuéntenos qué negocio lleva y qué le gustaría cambiar. Gabriel lee su mensaje y responde en menos de 24 horas.",
+    "locationNote": "Escriba en inglés, español, portugués, italiano o francés. Le respondemos en su idioma.",
+    "founderNote": "Le responde Gabriel en persona. No hay cola de espera ni equipo de ventas.",
     "founderPhotoAlt": "Gabriel Ghoussoub, fundador de Likwiid",
     "cofounderPhotoAlt": "Emile Bechaalany, cofundador de Likwiid",
     "stepsTitle": "Después de enviar",
-    "step1": "Gabriel responde a tu mensaje en menos de 24 horas.",
-    "step2": "Te hacemos unas pocas preguntas, por mensaje o en una llamada corta. No necesitas preparar nada.",
-    "step3": "Recibes un precio fijo por escrito. Eres libre de decir que no.",
+    "step1": "Gabriel responde a su mensaje en menos de 24 horas.",
+    "step2": "Le hacemos unas pocas preguntas, por mensaje o en una llamada corta. No necesita preparar nada.",
+    "step3": "Usted ve un pequeño borrador gratuito con su propio contenido y después recibe un presupuesto cerrado para el proyecto completo. Es libre de decir que no.",
     "fastestReply": "respuesta más rápida",
     "successTitle": "Mensaje recibido.",
-    "successBody": "Gabriel te responderá desde una dirección likwiid.com en menos de 24 horas.",
-    "successHurry": "¿Tienes prisa? <whatsapp>Escríbenos por WhatsApp</whatsapp>.",
-    "successBrowseWork": "Mira lo que hemos hecho mientras esperas",
+    "successBody": "Gabriel le responderá desde una dirección likwiid.com en menos de 24 horas.",
+    "successHurry": "¿Tiene prisa? <whatsapp>Escríbanos por WhatsApp</whatsapp>.",
+    "successBrowseWork": "Vea lo que hemos hecho mientras espera",
     "sendAnother": "Enviar otro mensaje",
     "labelName": "Nombre",
-    "placeholderName": "Tu nombre",
+    "placeholderName": "Su nombre",
     "labelEmail": "Correo electrónico",
     "placeholderEmail": "nombre@ejemplo.com",
-    "labelCompany": "Tu web",
-    "placeholderCompany": "La dirección de tu web, si tienes una",
+    "labelCompany": "Su web",
+    "placeholderCompany": "La dirección de su web, si tiene una",
     "labelProjectType": "¿De qué se trata?",
     "labelMessage": "Mensaje",
-    "placeholderMessage": "Por ejemplo: tengo una casa de huéspedes de 4 habitaciones y recibo las reservas por WhatsApp.",
+    "placeholderMessage": "Por ejemplo: tengo una casa rural de 4 habitaciones y recibo las reservas por WhatsApp.",
     "selectPlaceholder": "Seleccionar...",
     "projectTypeBookingWebsite": "Una página de reservas o una web",
     "projectTypePortfolio": "Un portfolio para un fotógrafo",
-    "projectTypeCall": "Quiero que me llames",
+    "projectTypeCall": "Quiero que me llamen",
     "projectTypeOther": "Otra cosa",
-    "errorSubmit": "Algo ha salido mal. Inténtalo de nuevo.",
-    "errorFallback": "O escribe directamente a gabriel@likwiid.com.",
-    "privacyNote": "Tus datos les llegan a Gabriel y Emile y a nadie más.",
+    "errorSubmit": "Algo ha salido mal. Inténtelo de nuevo.",
+    "errorFallback": "O escriba directamente a gabriel@likwiid.com.",
+    "privacyNote": "Sus datos se quedan en Likwiid y no van a ningún otro sitio.",
     "submitSending": "Enviando...",
     "submitSend": "Enviar mensaje",
     "errorNameRequired": "El nombre es obligatorio",
     "errorEmailRequired": "El correo electrónico es obligatorio",
     "errorEmailInvalid": "Dirección de correo electrónico no válida",
     "errorMessageRequired": "El mensaje es obligatorio",
-    "callNote": "¿Prefieres una llamada? Dinos cuándo y te llamamos.",
+    "callNote": "¿Prefiere una llamada? Díganos cuándo y le llamamos.",
     "whatsappNote": "WhatsApp funciona desde cualquier país."
   },
   "services": {
-    "documentTitle": "Páginas de reservas y webs para pequeños negocios | Likwiid",
+    "documentTitle": "Motor de reservas y webs para pequeños negocios | Likwiid",
     "title": "Qué hacemos",
-    "subtitle": "Dos tipos de trabajo para pequeños hoteles, casas de huéspedes, operadores turísticos y escuelas. Cada uno lo hace la persona con la que hablas.",
+    "subtitle": "Dos tipos de trabajo para pequeños hoteles, hostales, casas rurales, operadores turísticos y escuelas. Cada uno lo hace la persona con la que usted habla.",
     "bookingLink": "Ver cómo funciona la página de reservas",
     "howTitle": "Cómo trabajamos",
-    "step1": "Nos envías un mensaje y Gabriel responde en menos de 24 horas.",
-    "step2": "Hacemos una llamada corta, o seguimos por escrito si lo prefieres.",
-    "step3": "Recibes un precio fijo por escrito en pocos días.",
-    "founderLine": "Dos personas, sin equipo de ventas. Hablas directamente con quienes hacen tu página.",
-    "kind1Title": "Una página de reservas en la web que ya tienes",
-    "kind1Body": "Tu web se queda como está. Añadimos una página donde tus huéspedes eligen las fechas, ven el precio y reservan o envían una solicitud. Te la instalamos nosotros.",
-    "kind1Item1": "Tus huéspedes reservan y pagan una señal con tarjeta, o envían una solicitud que confirmas tú",
-    "kind1Item2": "El dinero va a una cuenta de pagos a tu nombre",
-    "kind1Item3": "Tu calendario en las plataformas de reservas cierra las mismas fechas",
+    "step1": "Usted nos envía un mensaje y Gabriel responde en menos de 24 horas.",
+    "step2": "Hacemos una llamada corta, o seguimos por escrito si lo prefiere.",
+    "step3": "Le enseñamos un pequeño borrador gratuito con su propio contenido y después un presupuesto cerrado para el proyecto completo.",
+    "founderLine": "Sin equipo de ventas. Usted habla directamente con Gabriel, que es quien hace su página.",
+    "kind1Title": "Una página de reservas en la web que ya tiene",
+    "kind1Body": "Su web se queda como está. Añadimos una página donde sus huéspedes eligen las fechas, ven el precio y reservan o envían una solicitud. Se la instalamos nosotros.",
+    "kind1Item1": "Sus huéspedes reservan y pagan una señal con tarjeta, o envían una solicitud que usted confirma",
+    "kind1Item2": "El dinero va a una cuenta de pagos a su nombre",
+    "kind1Item3": "Su calendario en las plataformas de reservas cierra las mismas fechas",
     "kind2Title": "Una web nueva completa con reservas incluidas",
-    "kind2Body": "Para un negocio que no tiene web, o que tiene una que ya no funciona bien en el móvil. La escribimos en los idiomas que hablan tus huéspedes y le incorporamos las reservas.",
-    "kind2Item1": "Tus fotos, tus precios y tus condiciones, fáciles de leer en el móvil",
+    "kind2Body": "Para un negocio que no tiene web, o que tiene una que ya no funciona bien en el móvil. La escribimos en los idiomas que hablan sus huéspedes y le incorporamos las reservas.",
+    "kind2Item1": "Sus fotos, sus precios y sus condiciones, fáciles de leer en el móvil",
     "kind2Item2": "Reservas con señal por tarjeta, o por solicitud",
-    "kind2Item3": "Tu dominio y tu web siguen a tu nombre",
+    "kind2Item3": "Su dominio y su web siguen a su nombre",
     "kindTime": "La mayoría de los trabajos tardan de 2 a 4 semanas.",
     "exampleLink": "Ver la que ya funciona para una escuela náutica",
     "afterTitle": "Después del lanzamiento",
-    "afterBody1": "La persona que hizo tu página sigue ocupándose de ella. Escribes a Gabriel por WhatsApp o por correo y recibes respuesta en menos de 24 horas.",
-    "afterBody2": "Si algo que hicimos deja de funcionar, lo arreglamos. Si más adelante quieres algo nuevo, recibes el precio por escrito antes de que empiece el trabajo.",
-    "afterBody3": "La página, las reservas y la lista de huéspedes son tuyas. Si dejas de trabajar con nosotros, se quedan contigo.",
-    "afterBody4": "Cada año no pagas nada a Likwiid por mantenerla en marcha. Lo que pagas cada año es tu dominio y el hosting de tu web, directamente a los proveedores.",
+    "afterBody1": "La persona que hizo su página sigue ocupándose de ella. Usted escribe a Gabriel por WhatsApp o por correo y recibe respuesta en menos de 24 horas.",
+    "afterBody2": "Si algo que hicimos deja de funcionar, lo arreglamos. Si más adelante quiere algo nuevo, recibe el precio por escrito antes de que empiece el trabajo.",
+    "afterBody3": "La página, las reservas y la lista de huéspedes son suyas. Si deja de trabajar con nosotros, se quedan con usted.",
+    "afterBody4": "Si la página funciona en su propio hosting, cada año no paga nada a Likwiid, solo su dominio y su hosting, directamente a los proveedores. Con el plan alojado paga 15 € al mes y nada más.",
     "softwareTitle": "Apps y otro software",
     "softwareBody": "También hacemos apps móviles y otro software. Ese trabajo tiene su propia página.",
     "softwareLink": "Otro software que hemos hecho"
@@ -198,9 +204,9 @@
     "close": "Cerrar"
   },
   "hospitality": {
-    "heading": "Pequeños hoteles, casas de huéspedes y operadores turísticos",
-    "body": "Creamos webs sencillas y rápidas donde tus huéspedes reservan y te pagan directamente, sin comisiones para las plataformas de reservas. Disponibilidad real, pago de señal y recordatorios automáticos, en los idiomas que hablan tus huéspedes. La web, las reservas y tu lista de huéspedes son tuyas.",
-    "cta": "Háblanos de tu alojamiento",
+    "heading": "Pequeños hoteles, hostales, casas rurales y operadores turísticos",
+    "body": "Creamos webs sencillas y rápidas donde sus huéspedes reservan y le pagan directamente, sin comisiones para las plataformas de reservas. Disponibilidad real, pago de señal y recordatorios automáticos, en los idiomas que hablan sus huéspedes. La web, las reservas y su lista de huéspedes son suyas.",
+    "cta": "Háblenos de su alojamiento",
     "directLink": "Ver Likwiid Direct, nuestro motor de reservas, en funcionamiento",
     "csTitle": "Caso de estudio, próximamente",
     "csBody": "Un proyecto reciente para un pequeño negocio de hostelería. Los detalles aparecerán aquí cuando el cliente apruebe compartirlos.",
@@ -213,32 +219,32 @@
   "products": {
     "docTitle": "Motor de reservas directas y portfolios | Likwiid",
     "title": "Productos",
-    "intro": "Dos productos que hicimos nosotros mismos y preparamos para cada cliente. Puedes probar los dos en una demo en vivo.",
+    "intro": "Dos productos que hicimos nosotros mismos y preparamos para cada cliente. Puede probar los dos en una demo en vivo.",
     "demoNote": "Las marcas de las demos son ficticias y cualquier paso de pago es simulado.",
     "directDesc": "Una página de reservas para pequeños alojamientos y actividades, sin comisiones.",
-    "directBody": "Likwiid Direct recibe reservas en tu propia web: tu dominio, tu cuenta de pagos, tu lista de huéspedes. Sin comisiones y sin intermediarios. Lo preparamos para tu alojamiento.",
-    "directPoint1": "Vive dentro de la web que ya tienes",
+    "directBody": "Likwiid Direct recibe reservas en su propia web: su dominio, su cuenta de pagos, su lista de huéspedes. Sin comisiones y sin intermediarios. Lo preparamos para su alojamiento.",
+    "directPoint1": "Vive dentro de la web que ya tiene",
     "directPoint2": "Señales con tarjeta, opciones que cambian el precio y el idioma del huésped bien resuelto",
-    "directPoint3": "Tu calendario en las plataformas de reservas cierra las mismas fechas",
+    "directPoint3": "Su calendario en las plataformas de reservas cierra las mismas fechas",
     "directPageLink": "Ver Likwiid Direct",
     "directDemoLink": "Abrir la demo en vivo",
     "directImageAlt": "Vista previa de la demo de reservas de Likwiid Direct",
     "frameDesc": "Una web de portfolio para fotógrafos que quieren una web propia.",
-    "frameBody": "Nos envías tus fotos y te entregamos un portfolio terminado que es tuyo. Puede incluir galerías privadas donde tus clientes eligen sus fotos, una tienda de copias y reservas. Conservas tu propio dominio.",
+    "frameBody": "Nos envía sus fotos y le entregamos un portfolio terminado que es suyo. Puede incluir galerías privadas donde sus clientes eligen las fotos, una tienda de copias y reservas. Conserva su propio dominio.",
     "framePoint1": "Galerías privadas para clientes, tienda de copias y panel de propietario",
-    "framePoint2": "Tus fotos se ven nítidas y cargan rápido",
-    "framePoint3": "Pagas una vez, sin suscripción, y la web terminada es tuya",
+    "framePoint2": "Sus fotos se ven nítidas y cargan rápido",
+    "framePoint3": "Paga una vez, sin suscripción, y la web terminada es suya",
     "framePageLink": "Ver Likwiid Frame",
     "frameDemoLink": "Abrir la demo en vivo",
     "frameImageAlt": "Vista previa de un portfolio de demo de Likwiid Frame",
-    "directPrice": "De 300 a 600 €, una sola vez, en la web que ya tienes. De 900 a 1.700 €, una sola vez, por una web nueva completa con reservas.",
+    "directPrice": "De 300 a 600 €, una sola vez, en la web que ya tiene. De 900 a 1.700 €, una sola vez, por una web nueva completa con reservas.",
     "framePrice": "Unos 400 €, una sola vez, o unos 900 €, una sola vez, con galerías para clientes, tienda de copias y reservas."
   },
   "portfolio": {
     "documentTitle": "Lo que hemos hecho: página de reservas real y demos | Likwiid",
     "title": "Lo que hemos hecho",
-    "subtitle": "Empieza por la página de reservas que hicimos para una escuela náutica de Valencia. Después prueba tú mismo dos demos.",
-    "hospitalityBody": "Webs de reservas donde tus huéspedes reservan y te pagan directamente, sin comisiones. La web, las reservas y tu lista de huéspedes son tuyas.",
+    "subtitle": "Empiece por la página de reservas que hicimos para una escuela náutica de Valencia. Después pruebe dos demos por su cuenta.",
+    "hospitalityBody": "Webs de reservas donde sus huéspedes reservan y le pagan directamente, sin comisiones. La web, las reservas y su lista de huéspedes son suyas.",
     "previewAlt": "Vista previa del proyecto {{title}}",
     "viewCaseStudyAria": "Ver el caso de estudio de {{title}}",
     "appStore": "App Store",
@@ -249,86 +255,91 @@
     "studioHeading": "Productos del estudio",
     "studioProductLabel": "Producto del estudio",
     "studioIntro": "Productos que diseñamos, desarrollamos y lanzamos con el nombre Likwiid. Los mismos estándares, nuestra propia hoja de ruta.",
-    "statusLive": "En producción",
+    "statusLive": "En funcionamiento",
     "statusShipped": "Disponible",
     "statusInDevelopment": "En desarrollo",
     "filterAll": "Todos",
     "filterLabel": "Filtrar proyectos",
-    "demosTitle": "Dos demos que puedes probar",
+    "demosTitle": "Dos demos que puede probar",
     "demoLabel": "Demo",
     "otherTitle": "Otro software que hemos hecho",
     "otherBody": "Apps móviles para clientes y para nosotros, y el trabajo de ingeniería que hay detrás.",
     "otherLink": "Ver el otro software"
   },
   "direct": {
-    "docTitle": "Likwiid Direct: reservas directas para casas rurales",
+    "docTitle": "Likwiid Direct: motor de reservas para casas rurales",
     "eyebrow": "Producto Likwiid",
-    "heroTitle": "Reservas que llegan directamente a ti.",
-    "heroSubtitle": "Likwiid Direct es un motor de reserva directa para casas rurales y experiencias. Sin comisiones, sin intermediarios, sin ataduras. Tú conservas tu dominio, tu cuenta de pagos y tu lista de huéspedes.",
-    "audience": "Pensado para pequeños hoteles, casas de huéspedes, operadores turísticos, salones de belleza y clínicas.",
-    "ctaDemo": "Prueba la demo en vivo",
-    "ctaTalk": "Pregunta por tu alojamiento",
-    "demoTitle": "Pruébalo tú mismo",
-    "demoNote": "Quinta Likwiid y Atelier Likwiid son ficticios. Existen para que puedas recorrer el motor exacto que construiríamos para ti. El pago es simulado y no se cobra nada.",
+    "heroTitle": "Reservas que llegan directamente a usted.",
+    "heroSubtitle": "Likwiid Direct es un motor de reserva directa para casas rurales y experiencias. Sin comisiones, sin intermediarios, sin ataduras. Usted conserva su dominio, su cuenta de pagos y su lista de huéspedes.",
+    "audience": "Pensado para pequeños hoteles, hostales, operadores turísticos, salones de belleza y clínicas.",
+    "ctaDemo": "Pruebe la demo en vivo",
+    "ctaTalk": "Pregunte por su alojamiento",
+    "demoTitle": "Pruébelo por su cuenta",
+    "demoNote": "Quinta Likwiid y Atelier Likwiid son ficticios. Existen para que pueda recorrer el motor exacto que construiríamos para usted. El pago es simulado y no se cobra nada.",
     "feature1Title": "Opciones que cambian el precio",
-    "feature1Desc": "Una cata para dos, un traslado al aeropuerto, una noche extra. Tus huéspedes marcan lo que quieren y ven cómo el total y la señal se actualizan delante de ellos.",
+    "feature1Desc": "Una cata para dos, un traslado al aeropuerto, una noche extra. Sus huéspedes marcan lo que quieren y ven cómo el total y la señal se actualizan delante de ellos.",
     "feature2Title": "Una señal, no el importe total",
     "feature2Desc": "La mayoría de los alojamientos pequeños ya piden un 20 o un 30 por ciento por transferencia bancaria. Likwiid Direct cobra esa misma señal con tarjeta, en el momento exacto en que el huésped se decide, y el resto queda pendiente para pagar a la llegada.",
-    "feature3Title": "Vive dentro de la web que ya tienes",
-    "feature3Desc": "Va en la web que ya tienes, sea de WordPress, de Wix o hecha a mano, y te lo instalamos nosotros. Sin rehacer nada y sin trasladar tu web. Tu web sigue siendo tuya y las reservas llegan directamente a ti.",
-    "feature4Title": "El idioma de tu huésped, bien hecho",
+    "feature3Title": "Vive dentro de la web que ya tiene",
+    "feature3Desc": "Va en la web que ya tiene, sea de WordPress, de Wix o hecha a mano, y se lo instalamos nosotros. Sin rehacer nada y sin trasladar su web. Su web sigue siendo suya y las reservas llegan directamente a usted.",
+    "feature4Title": "El idioma de su huésped, bien cuidado",
     "feature4Desc": "Cada paso, cada etiqueta y cada precio en el idioma que elige el huésped. Nada a medio traducir y ninguna etiqueta interna a la vista.",
     "feature5Title": "Plazas libres, y lista de espera cuando se llena",
     "feature5Desc": "Clases, visitas y sesiones tienen un aforo por horario. Los clientes ven cuántas plazas quedan, y cuando un horario se llena pueden apuntarse a la lista de espera en vez de marcharse.",
-    "feature6Title": "Tus reglas, aplicadas antes de que nadie pregunte",
-    "feature6Desc": "Estancia mínima y máxima, la antelación que necesitas, días libres entre reservas, precios por temporada y periodos cerrados. El calendario solo ofrece lo que aceptarías.",
-    "feature7Title": "Tus condiciones, aceptadas antes de enviar nada",
-    "feature7Desc": "Tus condiciones de cancelación y de pago aparecen en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
-    "feature8Title": "Un panel de propietario con tu marca",
-    "feature8Desc": "Solicitudes para aprobar o rechazar, una lista de reservas con búsqueda y exportación, un calendario que bloqueas con un clic, tus huéspedes y sus créditos, y tus textos y precios. Lo editas todo tú.",
+    "feature6Title": "Sus reglas, aplicadas antes de que nadie pregunte",
+    "feature6Desc": "Estancia mínima y máxima, la antelación que necesita, días libres entre reservas, precios por temporada y periodos cerrados. El calendario solo ofrece lo que usted aceptaría.",
+    "feature7Title": "Sus condiciones, aceptadas antes de enviar nada",
+    "feature7Desc": "Sus condiciones de cancelación y de pago aparecen en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
+    "feature8Title": "Un panel de propietario con su marca",
+    "feature8Desc": "Solicitudes para aprobar o rechazar, una lista de reservas con búsqueda y exportación, un calendario que usted bloquea con un clic, sus huéspedes y los créditos de cada uno, y sus textos y precios. Lo edita todo usted.",
     "segmentsTitle": "Para quién es",
     "segmentsIntro": "Para negocios independientes que prefieren recibir sus reservas directamente en lugar de pagar una comisión a una plataforma por cada una.",
     "segments": [
       {
         "title": "Casas rurales",
-        "desc": "Los huéspedes eligen sus fechas, añaden extras como el desayuno o una cata y pagan una señal o te envían una solicitud."
+        "desc": "Los huéspedes eligen sus fechas, añaden extras como el desayuno o una cata y pagan una señal o le envían una solicitud."
       },
       {
         "title": "Hostales",
-        "desc": "Todas las habitaciones en un solo calendario, con estancias mínimas, precios por temporada y tus condiciones de cancelación."
+        "desc": "Todas las habitaciones en un solo calendario, con estancias mínimas, precios por temporada y sus condiciones de cancelación."
       },
       {
         "title": "Apartamentos turísticos",
-        "desc": "La antelación que necesitas, días libres entre reservas y las fechas ocupadas importadas de las otras plataformas donde te anuncias."
+        "desc": "La antelación que necesita, días libres entre reservas y las fechas ocupadas importadas de las otras plataformas donde se anuncia."
       },
       {
         "title": "Pequeños hoteles",
-        "desc": "Un panel de propietario con tu marca para aprobar solicitudes, buscar y exportar reservas y bloquear fechas con un clic."
+        "desc": "Un panel de propietario con su marca para aprobar solicitudes, buscar y exportar reservas y bloquear fechas con un clic."
       },
       {
         "title": "Experiencias, como pádel o buceo",
         "desc": "Horarios con plazas limitadas, las plazas libres a la vista y lista de espera cuando un horario se llena."
+      },
+      {
+        "title": "Escuelas y clases",
+        "desc": "Cursos y clases en días fijos, un número de plazas en cada uno y una señal para reservar plaza."
       }
     ],
-    "marketLinksTitle": "Para tu tipo de negocio",
+    "marketLinksTitle": "Para su tipo de negocio",
     "marketLinks": {
+      "schools": "Escuelas y cursos",
       "casa-rural": "Casas rurales",
       "padel-clubs": "Clubes de pádel",
       "dive-centres": "Centros de buceo"
     },
-    "scarcity": "Nuestra primera página de reservas en funcionamiento es la que hicimos para la Escuela Náutica de Valencia. Likwiid Direct es la misma idea preparada para alojamientos, y todavía no tiene ningún alojamiento como cliente de pago. Por eso el primero paga la parte baja del precio, a cambio de dejarnos mostrar el resultado. Si una plataforma ya te funciona bien y la comisión no te molesta, este producto no es para ti.",
+    "scarcity": "Nuestra primera página de reservas en funcionamiento es la que hicimos para la Escuela Náutica de Valencia. Likwiid Direct es la misma idea preparada para alojamientos, y todavía no tiene ningún alojamiento como cliente de pago. Por eso el primero paga la parte baja del precio, a cambio de dejarnos mostrar el resultado. Si una plataforma ya le funciona bien y la comisión no le molesta, este producto no es para usted.",
     "demoLaunch": "Abrir la demo completa",
     "demoPreviewAlt": "Vista previa del flujo de reservas de Likwiid Direct",
-    "demoCard1Title": "Una estancia en casa de huéspedes",
+    "demoCard1Title": "Una estancia en una casa rural",
     "demoCard1Property": "Quinta Likwiid",
     "demoCard2Title": "Clases y talleres",
     "demoCard2Property": "Atelier Likwiid",
     "syncTitle": "Sin dobles reservas",
-    "syncBody": "Likwiid Direct recoge las fechas ocupadas de los calendarios que ya usas. Sirve cualquier plataforma que deje compartir su calendario, y esas fechas se cierran aquí automáticamente. También comparte un calendario por cada unidad, así que una reserva directa cierra la fecha en todos los demás sitios donde anuncias. En la demo en vivo, el calendario sincronizado contiene datos de ejemplo. La sincronización no es instantánea: los calendarios se actualizan cada cierto tiempo, y el calendario muestra cuándo se sincronizó por última vez, así que siempre sabes lo actualizadas que están las fechas ocupadas.",
-    "requestTitle": "Nada se confirma sin ti",
-    "requestBody": "Likwiid Direct funciona en modo solicitud para los propietarios que confirman cada reserva ellos mismos. El visitante elige fechas, número de personas y extras, ve un total estimado y te lo envía. No se reserva nada y no se cobra nada. La solicitud llega con todo lo que de otro modo tendrías que preguntar, y tú confirmas, propones otra fecha o la rechazas, igual que hoy.",
-    "requestNote": "Cuando quieras que las reservas se confirmen solas, pasa a reserva instantánea con señal por tarjeta desde tu panel de propietario. La misma página, el mismo calendario.",
-    "ownerTitle": "Lo que recibes",
+    "syncBody": "Likwiid Direct recoge las fechas ocupadas de los calendarios que ya usa. Sirve cualquier plataforma que deje compartir su calendario, y esas fechas se cierran aquí automáticamente. También comparte un calendario por cada unidad, así que una reserva directa cierra la fecha en todos los demás sitios donde se anuncia. En la demo en vivo, el calendario sincronizado contiene datos de ejemplo. La sincronización no es instantánea: los calendarios se actualizan cada cierto tiempo, y el calendario muestra cuándo se sincronizó por última vez, así que siempre sabe lo actualizadas que están las fechas ocupadas.",
+    "requestTitle": "Nada se confirma sin usted",
+    "requestBody": "Likwiid Direct funciona en modo solicitud para los propietarios que confirman cada reserva ellos mismos. El visitante elige fechas, número de personas y extras, ve un total estimado y se lo envía. No se reserva nada y no se cobra nada. La solicitud llega con todo lo que de otro modo tendría que preguntar, y usted confirma, propone otra fecha o la rechaza, igual que hoy.",
+    "requestNote": "Cuando quiera que las reservas se confirmen solas, pase a reserva instantánea con señal por tarjeta desde su panel de propietario. La misma página, el mismo calendario.",
+    "ownerTitle": "Lo que recibe",
     "ownerBadge": "Ilustración",
     "ownerNotifTitle": "La notificación de reserva",
     "ownerCalTitle": "El editor de disponibilidad",
@@ -351,13 +362,13 @@
     "ownerMockLegendBooked": "Reservado",
     "ownerMockLegendBlocked": "Bloqueado",
     "ownerCaption": "Una ilustración de la vista del propietario.",
-    "siteTitle": "¿Necesitas la web completa?",
+    "siteTitle": "¿Necesita la web completa?",
     "siteBody": "También diseñamos y desarrollamos la web completa alrededor, pensada para leerse bien en el móvil, en 2 a 4 semanas.",
     "siteItem1": "Diseño y desarrollo que se lee bien en el móvil",
-    "siteItem2": "Flujo de reserva o de pedido en línea",
+    "siteItem2": "Reservas o pedidos online",
     "siteItem3": "Enlace directo a WhatsApp integrado",
     "siteItem4": "Alojamiento y configuración del dominio",
-    "siteItem5": "Formación para que tu equipo pueda gestionarlo",
+    "siteItem5": "Formación para que su equipo pueda gestionarlo",
     "siteItem6": "Una persona real que responde en menos de 24 horas",
     "proofBody": "Nuestra primera página de reservas en funcionamiento es la que hicimos para la Escuela Náutica de Valencia. Los alumnos eligen un día de curso y pagan la señal de su plaza en el dominio de la propia escuela.",
     "proofLink": "Ver el caso de la escuela náutica",
@@ -366,11 +377,11 @@
   "frame": {
     "docTitle": "Likwiid Frame: web de portfolio para fotógrafos sin cuotas",
     "eyebrow": "Producto Likwiid",
-    "heroTitle": "Un portfolio que es tuyo hasta el último archivo.",
-    "heroSubtitle": "Likwiid Frame es un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas integradas. Pagas una vez, conservas tu propio dominio y la web es tuya en archivos, sin suscripción.",
-    "ctaDemo": "Prueba las demos en vivo",
-    "ctaTalk": "Haz una pregunta",
-    "demoTitle": "Pruébalo tú mismo",
+    "heroTitle": "Un portfolio que es suyo hasta el último archivo.",
+    "heroSubtitle": "Likwiid Frame es un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas integradas. Paga una vez, conserva su propio dominio y la web es suya en archivos, sin suscripción.",
+    "ctaDemo": "Pruebe las demos en vivo",
+    "ctaTalk": "Haga una pregunta",
+    "demoTitle": "Pruébelo por su cuenta",
     "demoNote": "Ana Likwiid Photography y Studio Likwiid son ficticios: un solo motor, dos marcas que parecen estudios distintos. La selección de fotos y el pago son simulados y no se cobra nada.",
     "demoLaunch": "Abrir la demo completa",
     "demoCard1Title": "Una fotógrafa de bodas",
@@ -379,30 +390,30 @@
     "demoCard2Title": "Un estudio de fotografía artística y comercial",
     "demoCard2Brand": "Studio Likwiid",
     "demoCard2PreviewAlt": "Vista previa de Studio Likwiid, un portfolio artístico y comercial creado con Likwiid Frame",
-    "adminTitle": "Y la parte que solo tú ves",
-    "adminBody": "Cada web Frame incluye un panel de propietario con tu marca: reordena galerías, publica fotos, edita textos y precios, sigue la selección de fotos de tus clientes y revisa los pedidos de copias.",
+    "adminTitle": "Y la parte que solo usted ve",
+    "adminBody": "Cada web Frame incluye un panel de propietario con su marca: reordene galerías, publique fotos, edite textos y precios, siga la selección de fotos de sus clientes y revise los pedidos de copias.",
     "adminLink": "Abrir la demo del panel de propietario",
     "painTitle": "¿Por qué no simplemente una plataforma?",
-    "painBody": "Las plataformas de portfolio te alquilan tu propio trabajo. La suscripción sube cada año, e irte significa empezar de cero, porque tus galerías, las selecciones de tus clientes y tu posicionamiento en buscadores se quedan en sus servidores. Frame se entrega como archivos que son tuyos, en tu propio dominio, sin nada que renovar.",
-    "pipelineNote": "Cada foto se sirve al tamaño adecuado en formatos modernos, con tus datos de copyright conservados, para que las páginas carguen rápido y la búsqueda de imágenes te atribuya la autoría.",
+    "painBody": "Las plataformas de portfolio le alquilan su propio trabajo. La suscripción sube cada año, e irse significa empezar de cero, porque sus galerías, las selecciones de sus clientes y su posicionamiento en buscadores se quedan en los servidores de la plataforma. Frame se entrega como archivos que son suyos, en su propio dominio, sin nada que renovar.",
+    "pipelineNote": "Cada foto se sirve al tamaño adecuado en formatos modernos, con sus datos de copyright conservados, para que las páginas carguen rápido y la búsqueda de imágenes le atribuya la autoría.",
     "feature3Title": "Selección de fotos para clientes incluida",
     "feature3Desc": "Cada cliente tiene una galería privada para elegir sus favoritas, dejar notas en las fotos y enviar una selección que respeta el número incluido en su paquete.",
     "feature4Title": "Una tienda de copias lista para conectar",
-    "feature4Desc": "Pon imágenes a la venta con tamaños y precios, y tus clientes encargan copias a través de un carrito conectado a tu propia cuenta de pagos.",
+    "feature4Desc": "Ponga imágenes a la venta con tamaños y precios, y sus clientes encargan copias a través de un carrito conectado a su propia cuenta de pagos.",
     "feature5Title": "Reservas, con nuestro otro producto",
     "feature5Desc": "En la página de contacto de Ana, el calendario de reservas es Likwiid Direct, nuestro motor de reservas, integrado en vivo. Los dos productos funcionan juntos y ninguno depende del otro.",
     "synergyLink": "Ver Likwiid Direct",
     "feature6Title": "Idiomas y SEO, bien hechos",
-    "feature6Desc": "Webs multilingües, portugués europeo incluido, con títulos de página y datos estructurados configurados para que los buscadores entiendan tu nombre, tu ciudad y tus imágenes.",
+    "feature6Desc": "Webs multilingües, portugués europeo incluido, con títulos de página y datos estructurados configurados para que los buscadores entiendan su nombre, su ciudad y sus imágenes.",
     "priceTitle": "Lo que cuesta",
-    "priceIntro": "Pagas una vez, sin suscripción, sin comisión y sin cuota por reserva. La cifra exacta depende de cuántas galerías e idiomas necesites. El alojamiento es tuyo y suele ser gratuito o casi.",
+    "priceIntro": "Paga una vez, sin suscripción, sin comisión y sin cuota por reserva. La cifra exacta depende de cuántas galerías e idiomas necesite. El alojamiento es suyo y suele ser gratuito o casi.",
     "tier1Name": "Portfolio",
     "tier1Price": "unos 400 €",
-    "tier1Desc": "El portfolio público: galerías, sobre mí, servicios y contacto, en tu propio dominio, entregado como archivos que son tuyos.",
+    "tier1Desc": "El portfolio público: galerías, sobre mí, servicios y contacto, en su propio dominio, entregado como archivos que son suyos.",
     "tier2Name": "Versión completa",
     "tier2Price": "unos 900 €",
     "tier2Desc": "Todo lo de Portfolio, más la selección de fotos para clientes, la tienda de copias y la reserva integrada.",
-    "scarcity": "Este motor todavía no gestiona el portfolio de ningún fotógrafo, así que el primer portfolio real obtiene la parte baja de esa franja a cambio de dejarnos mostrar el resultado. Si una suscripción a una plataforma ya te funciona bien, es una forma perfectamente válida de llevar un estudio, y este producto no es para ti."
+    "scarcity": "Este motor todavía no gestiona el portfolio de ningún fotógrafo, así que el primer portfolio real obtiene la parte baja de esa franja a cambio de dejarnos mostrar el resultado. Si una suscripción a una plataforma ya le funciona bien, es una forma perfectamente válida de llevar un estudio, y este producto no es para usted."
   },
   "guides": {
     "docTitle": "Guías para alojamientos y fotógrafos | Likwiid",
@@ -417,9 +428,9 @@
     "sourcesTitle": "Fuentes",
     "readGuide": "Leer la guía",
     "allGuides": "Todas las guías",
-    "ctaTitle": "¿Quieres una segunda opinión sobre tu caso?",
-    "ctaBody": "Cuéntanos cómo recibes hoy las reservas o los clientes. Respondemos en 24 horas y te lo diremos con franqueza si lo que ya tienes funciona.",
-    "ctaButton": "Haz una pregunta",
+    "ctaTitle": "¿Quiere una segunda opinión sobre su caso?",
+    "ctaBody": "Cuéntenos cómo recibe hoy las reservas o los clientes. Respondemos en 24 horas y le diremos con franqueza si lo que ya tiene funciona.",
+    "ctaButton": "Haga una pregunta",
     "readMoreTitle": "Guías que conviene leer primero"
   },
   "privacy": {
@@ -427,33 +438,33 @@
     "title": "Política de privacidad",
     "lastUpdated": "Última actualización: {{date}}",
     "collectTitle": "Información que recopilamos",
-    "collectBody": "Cuando utilizas nuestro formulario de contacto, recopilamos la información que proporcionas: tu nombre, dirección de correo electrónico, dirección de tu web (si la indicas) y el contenido del mensaje. No recopilamos ninguna información de forma automática más allá de lo estrictamente necesario para el funcionamiento del sitio web.",
-    "useTitle": "Cómo usamos tu información",
-    "useBody": "Usamos la información que envías a través de nuestro formulario de contacto únicamente para responder a tu consulta y conversar sobre posibles proyectos. No te enviaremos comunicaciones de marketing a menos que hayas dado tu consentimiento expreso para recibirlas.",
+    "collectBody": "Cuando utiliza nuestro formulario de contacto, recopilamos la información que nos proporciona: su nombre, dirección de correo electrónico, dirección de su web (si la indica) y el contenido del mensaje. No recopilamos ninguna información de forma automática más allá de lo estrictamente necesario para el funcionamiento del sitio web.",
+    "useTitle": "Cómo usamos su información",
+    "useBody": "Usamos la información que nos envía a través de nuestro formulario de contacto únicamente para responder a su consulta y conversar sobre posibles proyectos. No le enviaremos comunicaciones de marketing a menos que haya dado su consentimiento expreso para recibirlas.",
     "sharingTitle": "Cesión de datos",
-    "sharingBody": "No vendemos, intercambiamos ni compartimos tu información personal con terceros. Tus datos permanecen con nosotros y se utilizan exclusivamente para el fin con el que fueron proporcionados.",
+    "sharingBody": "No vendemos, intercambiamos ni compartimos su información personal con terceros. Sus datos permanecen con nosotros y se utilizan exclusivamente para el fin con el que fueron proporcionados.",
     "cookiesTitle": "Cookies y almacenamiento local",
-    "cookiesBody": "Solo usamos almacenamiento esencial del navegador. Guardamos tu preferencia de tema, claro u oscuro, y tu elección de idioma en localStorage y, durante una sola visita, las etiquetas de campaña del enlace que seguiste en sessionStorage. No utilizamos cookies de seguimiento ni cookies de terceros.",
+    "cookiesBody": "Solo usamos almacenamiento esencial del navegador. Guardamos su preferencia de tema, claro u oscuro, y su elección de idioma en localStorage y, durante una sola visita, las etiquetas de campaña del enlace que siguió en sessionStorage. No utilizamos cookies de seguimiento ni cookies de terceros.",
     "analyticsTitle": "Analítica",
-    "analyticsBody": "Usamos una herramienta de analítica respetuosa con la privacidad, Umami, alojada en nuestro propio servidor, que no utiliza cookies ni rastrea datos personales. Contamos páginas vistas y clics en botones como el de contacto o el de lanzar una demo, y respetamos el ajuste Do Not Track de tu navegador. Si llegas a través de un enlace con etiquetas de campaña, las guardamos junto con la página de llegada en el sessionStorage de tu navegador durante tu visita y las enviamos con el formulario de contacto para saber cómo nos encontraste. Nada de esto te identifica, y tu navegación no se rastrea entre sitios web.",
+    "analyticsBody": "Usamos una herramienta de analítica respetuosa con la privacidad, Umami, alojada en nuestro propio servidor, que no utiliza cookies ni rastrea datos personales. Contamos páginas vistas y clics en botones como el de contacto o el de lanzar una demo, y respetamos el ajuste Do Not Track de su navegador. Si llega a través de un enlace con etiquetas de campaña, las guardamos junto con la página de llegada en el sessionStorage de su navegador durante su visita y las enviamos con el formulario de contacto para saber cómo nos encontró. Nada de esto le identifica, y su navegación no se rastrea entre sitios web.",
     "appsTitle": "Nuestras apps: BaseMile, PlateClimb y WOOP",
-    "appsBody": "Nuestras apps gratuitas y de código abierto BaseMile, PlateClimb y WOOP no tienen cuenta, ni servidor, ni analítica, ni anuncios. Todo lo que registras, como entrenamientos, series, carreras, frecuencia cardiaca, rutas, WOOPs, revisiones y ajustes, se guarda solo en tu teléfono. Nunca lo recibimos, y al borrar la app se borra. La copia de seguridad en la nube de Android está desactivada en las tres apps, y ninguna usa Apple Salud.",
-    "appsBasemile": "BaseMile usa tu ubicación durante una carrera para medir la distancia, el ritmo y tu ruta, el Bluetooth para leer tu banda de frecuencia cardiaca y los sensores de movimiento para medir la cadencia. Para mostrar el tiempo y la altitud envía la ubicación aproximada de tu carrera a Open-Meteo, algo que puedes desactivar en Ajustes. Los mapas se cargan desde OpenFreeMap, que ve qué zona del mapa se muestra. Si exportas una carrera como archivo GPX, va solo a donde tú decidas compartirla.",
-    "appsPlateclimb": "PlateClimb carga las fotos de los ejercicios desde GitHub, y los enlaces a los vídeos de técnica abren YouTube cuando los tocas. Como cualquier web, estos servicios ven tu dirección IP al hacer la petición. Nada más sale de tu teléfono.",
-    "appsWoop": "WOOP, para Android, no tiene permiso de acceso a internet, así que no puede enviar nada a ninguna parte. Usa notificaciones y alarmas exactas solo para los recordatorios y revisiones que tú programas. Si usas la entrada por voz, el servicio de reconocimiento de voz de tu propio teléfono convierte lo que dices en texto según sus propias condiciones, y WOOP solo recibe el texto.",
-    "appsSource": "El código fuente de las tres apps es público, así que puedes comprobarlo todo tú mismo:",
+    "appsBody": "Nuestras apps gratuitas y de código abierto BaseMile, PlateClimb y WOOP no tienen cuenta, ni servidor, ni analítica, ni anuncios. Todo lo que registra, como entrenamientos, series, carreras, frecuencia cardiaca, rutas, WOOPs, revisiones y ajustes, se guarda solo en su teléfono. Nunca lo recibimos, y al borrar la app se borra. La copia de seguridad en la nube de Android está desactivada en las tres apps, y ninguna usa Apple Salud.",
+    "appsBasemile": "BaseMile usa su ubicación durante una carrera para medir la distancia, el ritmo y su ruta, el Bluetooth para leer su banda de frecuencia cardiaca y los sensores de movimiento para medir la cadencia. Para mostrar el tiempo y la altitud envía la ubicación aproximada de su carrera a Open-Meteo, algo que puede desactivar en Ajustes. Los mapas se cargan desde OpenFreeMap, que ve qué zona del mapa se muestra. Si exporta una carrera como archivo GPX, va solo a donde usted decida compartirla.",
+    "appsPlateclimb": "PlateClimb carga las fotos de los ejercicios desde GitHub, y los enlaces a los vídeos de técnica abren YouTube cuando los toca. Como cualquier web, estos servicios ven su dirección IP al hacer la petición. Nada más sale de su teléfono.",
+    "appsWoop": "WOOP, para Android, no tiene permiso de acceso a internet, así que no puede enviar nada a ninguna parte. Usa notificaciones y alarmas exactas solo para los recordatorios y revisiones que usted programa. Si usa la entrada por voz, el servicio de reconocimiento de voz de su propio teléfono convierte lo que dice en texto según las condiciones de ese servicio, y WOOP solo recibe el texto.",
+    "appsSource": "El código fuente de las tres apps es público, así que puede comprobarlo todo por su cuenta:",
     "retentionTitle": "Conservación de datos",
     "retentionBody": "Los envíos del formulario de contacto se conservan con fines comerciales legítimos, como mantener un registro de las comunicaciones con clientes y de las conversaciones sobre proyectos. Conservamos estos datos solo durante el tiempo necesario para dichos fines.",
-    "rightsTitle": "Tus derechos",
-    "rightsBody": "Tienes derecho a solicitar el acceso, la rectificación o la supresión de cualquier dato personal que tengamos sobre ti. Para ejercer cualquiera de estos derechos, escríbenos a",
+    "rightsTitle": "Sus derechos",
+    "rightsBody": "Tiene derecho a solicitar el acceso, la rectificación o la supresión de cualquier dato personal que tengamos sobre usted. Para ejercer cualquiera de estos derechos, escríbanos a",
     "updatesTitle": "Actualizaciones de esta política",
-    "updatesBody": "Podemos actualizar esta política de privacidad de vez en cuando. Cualquier cambio se reflejará en esta página con una fecha de revisión actualizada. Te animamos a revisar esta política periódicamente.",
+    "updatesBody": "Podemos actualizar esta política de privacidad de vez en cuando. Cualquier cambio se reflejará en esta página con una fecha de revisión actualizada. Le animamos a revisar esta política periódicamente.",
     "contactTitle": "Contacto",
-    "contactBody": "Si tienes alguna pregunta sobre esta política de privacidad o sobre cómo gestionamos tus datos, escríbenos a",
-    "emailTitle": "Si has recibido un correo nuestro",
+    "contactBody": "Si tiene alguna pregunta sobre esta política de privacidad o sobre cómo gestionamos sus datos, escríbanos a",
+    "emailTitle": "Si ha recibido un correo nuestro",
     "emailBody1": "A veces escribimos a pequeños negocios turísticos sobre su web. Tomamos la dirección de correo de la propia web pública del negocio o de un directorio público de empresas. No compramos listas.",
-    "emailBody2": "Escribimos porque creemos que nuestro trabajo puede ser útil para el negocio. Este es nuestro interés legítimo según la normativa de protección de datos. Para que dejemos de escribirte, responde con la palabra stop o escribe a gabriel@likwiid.com. Entonces borramos tu dirección y guardamos solo una nota para no volver a escribirte.",
-    "emailBody3": "Enviamos un solo mensaje sobre tu propia web y, como mucho, un recordatorio. Si nos pides que paremos, no volvemos a escribirte. Nunca vendemos ni compartimos tu dirección."
+    "emailBody2": "Escribimos porque creemos que nuestro trabajo puede ser útil para el negocio. Este es nuestro interés legítimo según la normativa de protección de datos. Para que dejemos de escribirle, responda con la palabra stop o escriba a gabriel@likwiid.com. Entonces borramos su dirección y guardamos solo una nota para no volver a escribirle.",
+    "emailBody3": "Enviamos un solo mensaje sobre su propia web y, como mucho, un recordatorio. Si nos pide que paremos, no volvemos a escribirle. Nunca vendemos ni compartimos su dirección."
   },
   "notFound": {
     "documentTitle": "Página no encontrada | Likwiid",
@@ -463,8 +474,8 @@
   "tools": {
     "common": {
       "eyebrow": "Herramienta gratuita",
-      "formTitle": "Tus números",
-      "resultsTitle": "Tus resultados",
+      "formTitle": "Sus números",
+      "resultsTitle": "Sus resultados",
       "optional": "opcional",
       "currencyLegend": "Moneda en los resultados",
       "currencyNone": "Sin símbolo",
@@ -472,56 +483,56 @@
       "currencyGbp": "Libra (£)",
       "currencyUsd": "Dólar ($)",
       "percent": "{{value}} %",
-      "errorNumber": "Escribe un número, por ejemplo 12 o 12,5.",
-      "errorPercent": "Escribe un porcentaje entre 0 y 100.",
-      "emptyResult": "Rellena los campos para ver tus resultados. Se actualizan mientras escribes.",
-      "fixErrors": "Revisa el campo marcado para ver tus resultados.",
-      "privacyNote": "El cálculo se hace en tu navegador. Los números que escribes no se envían ni se guardan.",
+      "errorNumber": "Escriba un número, por ejemplo 12 o 12,5.",
+      "errorPercent": "Escriba un porcentaje entre 0 y 100.",
+      "emptyResult": "Rellene los campos para ver sus resultados. Se actualizan mientras escribe.",
+      "fixErrors": "Revise el campo marcado para ver sus resultados.",
+      "privacyNote": "El cálculo se hace en su navegador. Los números que escribe no se envían ni se guardan.",
       "howTitle": "Cómo se calcula",
-      "ctaContact": "Haz una pregunta"
+      "ctaContact": "Haga una pregunta"
     },
     "ota": {
       "name": "Calculadora de comisiones de OTA",
       "docTitle": "Calculadora de comisiones de OTA para alojamientos | Likwiid",
-      "heroTitle": "¿Cuánto te cuestan de verdad las plataformas de reservas?",
-      "heroSubtitle": "Introduce tus propios números para ver la comisión que pagas cada año a las agencias de viajes online (OTA) y lo que conservarías al pasar parte de esos huéspedes a reserva directa.",
+      "heroTitle": "¿Cuánto le cuestan de verdad las plataformas de reservas?",
+      "heroSubtitle": "Introduzca sus propios números para ver la comisión que paga cada año a las agencias de viajes online (OTA) y lo que conservaría al pasar parte de esos huéspedes a reserva directa.",
       "bookingsLabel": "Reservas al año",
-      "bookingsHint": "Todos los canales juntos. Si piensas en noches, pon aquí las noches al año y abajo el precio medio por noche.",
+      "bookingsHint": "Todos los canales juntos. Si piensa en noches, ponga aquí las noches al año y abajo el precio medio por noche.",
       "valueLabel": "Importe medio por reserva",
       "valueHint": "Lo que paga un huésped por una reserva, antes de cualquier comisión.",
       "shareLabel": "Parte de las reservas que llega por OTA",
-      "shareHint": "Plataformas de reservas que te cobran una comisión por cada reserva.",
+      "shareHint": "Plataformas de reservas que le cobran una comisión por cada reserva.",
       "commissionLabel": "Comisión de la OTA",
-      "commissionHint": "La de tu contrato. Si usas varias plataformas, pon una media.",
+      "commissionHint": "La de su contrato. Si usa varias plataformas, ponga una media.",
       "visibilityLabel": "Extra por programas de visibilidad",
-      "visibilityHint": "Puntos porcentuales que algunas plataformas añaden por mejor posición. Déjalo vacío si no usas ninguno.",
+      "visibilityHint": "Puntos porcentuales que algunas plataformas añaden por mejor posición. Déjelo vacío si no usa ninguno.",
       "processingLabel": "Procesamiento de pagos en reservas directas",
-      "processingHint": "La comisión de tarjeta que pagarías en una reserva directa, para no inflar el ahorro.",
+      "processingHint": "La comisión de tarjeta que pagaría en una reserva directa, para no inflar el ahorro.",
       "shiftLabel": "Parte de las reservas de OTA que pasa a directa",
       "commissionResult": "Comisión pagada a las OTA cada año",
       "commissionNote": "{{rate}} de {{revenue}} reservados por OTA.",
-      "keepResult": "Conservas cada año al pasar {{shift}} a directa",
-      "keepNote": "La comisión que dejarías de pagar en esas reservas.",
-      "keepNoteFees": "{{saved}} de comisión que dejas de pagar, menos {{fees}} de procesamiento de pagos.",
-      "rangeTitle": "Conservas cada año con otras partes",
+      "keepResult": "Conserva cada año al pasar {{shift}} a directa",
+      "keepNote": "La comisión que dejaría de pagar en esas reservas.",
+      "keepNoteFees": "{{saved}} de comisión que deja de pagar, menos {{fees}} de procesamiento de pagos.",
+      "rangeTitle": "Conserva cada año con otras partes",
       "rangeItem": "{{shift}} a directa",
       "howBody1": "Comisión al año = reservas al año × importe medio por reserva × parte que llega por OTA × (comisión + extra de visibilidad).",
-      "howBody2": "Conservas al año = los ingresos de OTA que pasas a directa × (comisión + extra de visibilidad, menos el procesamiento de pagos).",
-      "howBody3": "El resultado no incluye lo que cuesta conseguir esas reservas directas, como tu web, un motor de reservas o el marketing. Compáralo con el resultado.",
-      "ratesNote": "A octubre de 2026, la comisión de las OTA suele estar entre el 15 % y el 18 %, y es más alta con programas de visibilidad. La que cuenta es la de tu propio contrato.",
+      "howBody2": "Conserva al año = los ingresos de OTA que pasa a directa × (comisión + extra de visibilidad, menos el procesamiento de pagos).",
+      "howBody3": "El resultado no incluye lo que cuesta conseguir esas reservas directas, como su web, un motor de reservas o el marketing. Compárelo con el resultado.",
+      "ratesNote": "A octubre de 2026, la comisión de las OTA suele estar entre el 15 % y el 18 %, y es más alta con programas de visibilidad. La que cuenta es la de su propio contrato.",
       "ctaTitle": "Más reservas directas",
-      "ctaBody": "Likwiid Direct es un motor de reservas sin comisiones dentro de tu propia web, para casas rurales, pequeños hoteles y experiencias, con señal, opciones y lista de espera.",
+      "ctaBody": "Likwiid Direct es un motor de reservas sin comisiones dentro de su propia web, para casas rurales, pequeños hoteles y experiencias, con señal, opciones y lista de espera.",
       "ctaDirect": "Ver Likwiid Direct",
-      "crossLink": "Calcula lo que te cuesta la comisión de las OTA con la calculadora gratuita"
+      "crossLink": "Calcule lo que le cuesta la comisión de las OTA con la calculadora gratuita"
     },
     "portfolio": {
       "name": "Calculadora de coste de portfolio",
       "docTitle": "Calculadora de coste de portfolio para fotógrafos | Likwiid",
       "heroTitle": "¿Suscripción o web pagada una vez?",
-      "heroSubtitle": "Compara cuánto suma con los años la suscripción a un creador de webs frente a un portfolio hecho una vez y tuyo en archivos. Introduce lo que pagas o lo que te han presupuestado.",
+      "heroSubtitle": "Compare cuánto suma con los años la suscripción a un creador de webs frente a un portfolio hecho una vez y suyo en archivos. Introduzca lo que paga o lo que le han presupuestado.",
       "builderTitle": "Creador de webs",
       "feeLabel": "Cuota de la suscripción",
-      "feeHint": "El plan que pagas o elegirías, con los extras que uses.",
+      "feeHint": "El plan que paga o elegiría, con los extras que use.",
       "periodLegend": "Facturación",
       "periodMonth": "Al mes",
       "periodYear": "Al año",
@@ -529,7 +540,7 @@
       "buildLabel": "Presupuesto de la web",
       "buildHint": "El precio único por diseñar y construir la web.",
       "hostingLabel": "Alojamiento y dominio al año",
-      "hostingHint": "Lo que esperas pagar cada año para mantener la web en línea. Déjalo vacío si no es nada.",
+      "hostingHint": "Lo que espera pagar cada año para mantener la web en línea. Déjelo vacío si no es nada.",
       "yearsLabel": "Años a comparar",
       "yearsValue_one": "{{count}} año",
       "yearsValue_many": "{{count}} años",
@@ -541,7 +552,7 @@
       "breakEvenNote_one": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} mes.",
       "breakEvenNote_many": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} meses.",
       "breakEvenNote_other": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} meses.",
-      "breakEvenLater": "Eso queda más allá de los {{years}} que comparas.",
+      "breakEvenLater": "Eso queda más allá de los {{years}} que compara.",
       "breakEvenNow": "Con estos números, la web pagada una vez es la opción más barata desde el principio.",
       "noBreakEven": "No se alcanza",
       "noBreakEvenNote": "Con estos números la suscripción sigue siendo más barata, porque el coste anual de alojamiento y dominio es igual o mayor que la suscripción.",
@@ -551,11 +562,11 @@
       "colBuild": "Pago único",
       "howBody1": "Total de la suscripción = cuota anual × años. Una cuota mensual cuenta 12 veces al año.",
       "howBody2": "Total del pago único = presupuesto de la web + alojamiento y dominio al año × años.",
-      "howBody3": "El punto de equilibrio es el primer mes en que el total de la suscripción supera al del pago único. Todas las cifras se mantienen fijas en el tiempo; si esperas que la cuota suba, pon una media.",
-      "ctaTitle": "Un portfolio que pagas una vez",
-      "ctaBody": "Likwiid Frame es un portfolio para fotógrafos que es tuyo en archivos, con selección de fotos para clientes, tienda de copias y reservas. Sin cuotas.",
+      "howBody3": "El punto de equilibrio es el primer mes en que el total de la suscripción supera al del pago único. Todas las cifras se mantienen fijas en el tiempo; si espera que la cuota suba, ponga una media.",
+      "ctaTitle": "Un portfolio que paga una vez",
+      "ctaBody": "Likwiid Frame es un portfolio para fotógrafos que es suyo en archivos, con selección de fotos para clientes, tienda de copias y reservas. Sin cuotas.",
       "ctaFrame": "Ver Likwiid Frame",
-      "crossLink": "Compara una suscripción con una web pagada una vez en la calculadora gratuita"
+      "crossLink": "Compare una suscripción con una web pagada una vez en la calculadora gratuita"
     }
   },
   "caseStudy": {
@@ -589,10 +600,10 @@
     "techStack": "Stack tecnológico",
     "underTheHood": "Bajo el capó",
     "notableEngineering": "Ingeniería destacada",
-    "similarProject": "¿Quieres algo así?",
-    "similarProjectBody": "Cuéntanos qué negocio llevas. Con una línea basta, y respondemos en menos de 24 horas.",
-    "startProject": "Escribe a Gabriel",
-    "whatsapp": "Escríbenos por WhatsApp",
+    "similarProject": "¿Quiere algo así?",
+    "similarProjectBody": "Cuéntenos qué negocio lleva. Con una línea basta, y respondemos en menos de 24 horas.",
+    "startProject": "Escriba a Gabriel",
+    "whatsapp": "Escríbanos por WhatsApp",
     "nextProject": "Siguiente proyecto",
     "openSourceLabel": "Código abierto",
     "openSourceBody": "{{name}} es libre y de código abierto, con licencia GPL-3.0 o posterior.",
@@ -604,13 +615,13 @@
   "projectsData": {
     "parallel": {
       "title": "Parallel Ski App",
-      "subtitle": "Una app de esquí y snowboard para el Líbano, con previsiones de nieve y un mapa en directo de tus amigos",
+      "subtitle": "Una app de esquí y snowboard para el Líbano, con previsiones de nieve y un mapa de amigos en directo",
       "oneLiner": "Una app de esquí y snowboard para las seis estaciones del Líbano, con un mapa de grupo en directo y previsiones de nieve.",
       "description": "Parallel reúne las seis estaciones de esquí del Líbano en una sola app: Mzaar, Cedars, Laqlouq, Faqra, Zaarour y Qanat Bakish. Los esquiadores tienen una previsión para cada montaña, mapas 3D de las estaciones, un mapa en directo de sus amigos y contacto directo con instructores y escuelas, en árabe, inglés y francés. Gabriel Ghoussoub dirige la ingeniería para Parallel Inc.",
       "previewAlt": "Mapa de Mzaar en Parallel, con pistas, remontes y tres amigos dibujados como esquiadores",
       "seoDescription": "Parallel es una app de esquí y snowboard para las seis estaciones del Líbano: previsión de nieve, mapas 3D y un mapa de grupo en directo, en iOS y Android.",
-      "challenge": "Un día en la nieve significa saber qué tiempo hace en esa montaña, encontrar a tus amigos en la estación y contactar con un instructor. La app tiene que mostrar posiciones en directo en un mapa 3D con teléfonos normales, seguir funcionando con poca cobertura y dejar batería para el viaje de vuelta.",
-      "approach": "Creamos una sola app para iOS y Android, con su servidor, su panel de administración y su web pública, para que un cambio llegue a todos rápidamente. El mapa dibuja las pistas, los remontes y a cada amigo como un esquiador sobre el relieve. Compartir depende del esquiador: tu grupo te ve solo después de hacer check-in, solo en una estación, y cada check-in termina solo a las 8 horas.",
+      "challenge": "Un día en la nieve significa saber qué tiempo hace en esa montaña, encontrar a los amigos en la estación y contactar con un instructor. La app tiene que mostrar posiciones en directo en un mapa 3D con teléfonos normales, seguir funcionando con poca cobertura y dejar batería para el viaje de vuelta.",
+      "approach": "Creamos una sola app para iOS y Android, con su servidor, su panel de administración y su web pública, para que un cambio llegue a todos rápidamente. El mapa dibuja las pistas, los remontes y a cada amigo como un esquiador sobre el relieve. Compartir depende del esquiador: su grupo lo ve solo después de que haga check-in, solo en una estación, y cada check-in termina solo a las 8 horas.",
       "results": "Parallel está en revisión en Apple y se prepara para Google Play antes de la temporada de esquí 2026 a 2027, y su web ya está activa. En un Galaxy S10+, la app ahora se abre en 1,3 segundos en lugar de 2,4, y un teléfono en reposo no pide nada de GPS, cuando antes lo usaba 19 minutos por hora.",
       "role": "Responsable técnico, Gabriel Ghoussoub: arquitectura, app móvil, backend, infraestructura y publicación en las tiendas",
       "liveLabel": "parallel-leb.com",
@@ -630,12 +641,12 @@
       ],
       "keyFeatures": [
         {
-          "title": "Un mapa de tu grupo en directo",
-          "description": "Tus amigos aparecen como esquiadores en un mapa 3D de la estación, con la distancia a la que están y un toque para encontrarlos."
+          "title": "Un mapa del grupo en directo",
+          "description": "Los amigos aparecen como esquiadores en un mapa 3D de la estación, con la distancia a la que están y un toque para encontrarlos."
         },
         {
-          "title": "Compartir bajo tu control",
-          "description": "Tu grupo te ve solo después de hacer check-in, solo en una estación de esquí, y cada check-in termina solo a las 8 horas."
+          "title": "Compartir bajo el control del esquiador",
+          "description": "El grupo ve a cada esquiador solo después de su check-in, solo en una estación de esquí, y cada check-in termina solo a las 8 horas."
         },
         {
           "title": "Una previsión para cada montaña",
@@ -712,10 +723,10 @@
       "keyFeatures": [
         {
           "title": "Reserva de pistas",
-          "description": "Encuentra una pista, consulta el precio y reserva en unos pocos toques."
+          "description": "Los jugadores encuentran una pista, consultan el precio y reservan en unos pocos toques."
         },
         {
-          "title": "Partidos de tu nivel",
+          "title": "Partidos de nivel parecido",
           "description": "Una clasificación de 12 niveles, de D- a A+, empareja a jugadores de nivel parecido."
         },
         {
@@ -728,7 +739,7 @@
         },
         {
           "title": "Herramientas web para organizadores",
-          "description": "Gestiona jugadores y personal por roles, y abre o cierra el check-in semanal."
+          "description": "Los organizadores gestionan jugadores y personal por roles, y abren o cierran el check-in semanal."
         },
         {
           "title": "Tres idiomas",
@@ -795,11 +806,11 @@
         },
         {
           "value": "30 min",
-          "label": "De plaza retenida mientras se paga"
+          "label": "Plaza retenida mientras se paga"
         },
         {
-          "value": "15 oct 2026",
-          "label": "En marcha con pagos reales desde"
+          "value": "15 oct. 2026",
+          "label": "Puesta en marcha, con pagos reales"
         }
       ],
       "keyFeatures": [
@@ -979,15 +990,15 @@
       "keyFeatures": [
         {
           "title": "Una rutina guiada de 10 minutos",
-          "description": "Seis fases te dicen qué hacer, cuándo respirar y a qué nota apuntar. Pausa, salta o reinicia cuando quieras."
+          "description": "Seis fases indican qué hacer, cuándo respirar y a qué nota apuntar. Se puede pausar, saltar o reiniciar en cualquier momento."
         },
         {
-          "title": "Escucha tu progreso",
-          "description": "Reproduce una grabación antigua frente a una reciente, una tras otra o intercaladas."
+          "title": "Escuche su progreso",
+          "description": "Reproduzca una grabación antigua frente a una reciente, una tras otra o intercaladas."
         },
         {
-          "title": "Indicaciones en vivo mientras grabas",
-          "description": "La app te avisa si hablas demasiado bajo o demasiado alto. Las grabaciones nunca salen del móvil."
+          "title": "Indicaciones en vivo mientras graba",
+          "description": "La app le avisa si habla demasiado bajo o demasiado alto. Las grabaciones nunca salen del móvil."
         },
         {
           "title": "Sin cuenta, sin internet",
@@ -995,7 +1006,7 @@
         },
         {
           "title": "Una pequeña biblioteca de aprendizaje",
-          "description": "Diez artículos con diagramas sencillos que se desbloquean a medida que avanzas."
+          "description": "Diez artículos con diagramas sencillos que se desbloquean a medida que avanza."
         },
         {
           "title": "Progreso sin presión",
@@ -1073,14 +1084,14 @@
         },
         {
           "title": "Voice Mode",
-          "description": "Una pantalla manos libres que mantiene una banda de frecuencia cardíaca estricta y avisa cuando te sales de ella."
+          "description": "Una pantalla manos libres que mantiene una banda de frecuencia cardíaca estricta y avisa cuando se sale de ella."
         },
         {
           "title": "Tendencias, rutas y pruebas",
-          "description": "Ritmo MAF, desacoplamiento, carga de entrenamiento y minutos semanales en zona 2, un mapa de calor de tus rutas, y pruebas como la frecuencia cardíaca en reposo y la máxima."
+          "description": "Ritmo MAF, desacoplamiento, carga de entrenamiento y minutos semanales en zona 2, un mapa de calor de sus rutas, y pruebas como la frecuencia cardíaca en reposo y la máxima."
         },
         {
-          "title": "Tus salidas se quedan en el teléfono",
+          "title": "Sus salidas se quedan en el teléfono",
           "description": "Sin cuenta, servidor ni sincronización. La red solo se usa para el tiempo, la altitud y las teselas del mapa, y el tiempo y la altitud se pueden desactivar."
         }
       ],
@@ -1125,7 +1136,7 @@
       "description": "PlateClimb incluye un solo programa, Foundational Fitness, de 12 semanas. Cada semana tiene tres días de fuerza, tres días de cardio y un día de descanso y movilidad, según la estructura que Andrew Huberman describe en Protocols. Es un proyecto independiente, sin relación con Andrew Huberman ni con Huberman Lab y sin su respaldo.",
       "previewAlt": "Día de piernas en PlateClimb con las series, repeticiones, peso y descanso de cada ejercicio",
       "seoDescription": "PlateClimb es una app de entrenamiento libre y de código abierto para el programa Foundational Fitness de 12 semanas. Sin conexión y sin cuenta.",
-      "challenge": "La mayoría de las apps de fitness piden una cuenta, una suscripción y la nube, y luego te dejan montar el programa a ti. Seguir un plan fijo en el gimnasio debería llevar unos pocos toques y ninguna cobertura.",
+      "challenge": "La mayoría de las apps de fitness piden una cuenta, una suscripción y la nube, y luego dejan que el usuario monte el programa. Seguir un plan fijo en el gimnasio debería llevar unos pocos toques y ninguna cobertura.",
       "approach": "Metimos todo el programa en la app como datos locales. El bloque 1, semanas 1 a 6, es más pesado. El bloque 2, semanas 7 a 11, usa más repeticiones. La semana 12 es de descanso. Cada ejercicio indica series, un rango de repeticiones, un objetivo de RPE, el descanso y un peso inicial.",
       "results": "Publicado como código abierto el 18 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. Desde el 2 de noviembre de 2026 también está gratis en el App Store para iPhone.",
       "role": "Diseño, desarrollo y publicación como código abierto",
@@ -1160,14 +1171,14 @@
         },
         {
           "title": "Registro rápido de series",
-          "description": "Tus últimos pesos aparecen ya rellenados, con un temporizador de descanso entre series. Tú decides cuándo subir el peso."
+          "description": "Sus últimos pesos aparecen ya rellenados, con un temporizador de descanso entre series. Usted decide cuándo subir el peso."
         },
         {
           "title": "Alternativas y ayuda con la técnica",
           "description": "Dos alternativas por ejercicio cuando una máquina está ocupada, además de fotos de los ejercicios y enlaces a vídeos gratuitos de técnica."
         },
         {
-          "title": "Tus entrenamientos se quedan en el teléfono",
+          "title": "Sus entrenamientos se quedan en el teléfono",
           "description": "Sin cuenta, servidor ni sincronización. La red solo se usa para cargar las fotos de los ejercicios."
         }
       ],
@@ -1200,12 +1211,12 @@
       "title": "WOOP",
       "subtitle": "Un planificador Android tranquilo para el método WOOP, con planes si-entonces y revisiones breves",
       "oneLiner": "Un planificador Android libre y de código abierto para el método WOOP que nunca se conecta a internet.",
-      "description": "WOOP te guía por los cuatro pasos del contraste mental, Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Convierte cada obstáculo en un plan si-entonces y te hace volver para revisiones breves. Es un proyecto independiente, sin relación con Gabriele Oettingen, WOOP My Life, Andrew Huberman ni Huberman Lab y sin su respaldo.",
+      "description": "WOOP le guía por los cuatro pasos del contraste mental, Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Convierte cada obstáculo en un plan si-entonces y le hace volver para revisiones breves. Es un proyecto independiente, sin relación con Gabriele Oettingen, WOOP My Life, Andrew Huberman ni Huberman Lab y sin su respaldo.",
       "previewAlt": "Pantalla Today de WOOP con el deseo como foco y su plan si-entonces",
       "seoDescription": "WOOP es un planificador Android libre y de código abierto para el método WOOP: planes si-entonces, revisiones y recordatorios. Sin acceso a internet ni cuenta.",
-      "challenge": "WOOP funciona mejor cuando lo escribes y lo relees cuando baja la motivación. El papel se pierde, y la mayoría de las apps de productividad añaden rachas, puntuaciones y cuentas que empeoran un mal día. El plan tiene que estar a la vista sin pedir atención.",
-      "approach": "Dimos a cada paso su propia pantalla, con una pregunta, guardado automático y ejemplos a un toque. Cada obstáculo tiene su propio plan si-entonces, el plan que tienes como foco está en un widget de la pantalla de inicio, y los recordatorios te traen de vuelta para una revisión de un minuto que ajusta el plan cuando no ha funcionado.",
-      "results": "Publicado como código abierto el 25 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. La app no tiene permiso de internet, así que nada de lo que escribes puede salir del móvil.",
+      "challenge": "WOOP funciona mejor cuando se escribe y se relee cuando baja la motivación. El papel se pierde, y la mayoría de las apps de productividad añaden rachas, puntuaciones y cuentas que empeoran un mal día. El plan tiene que estar a la vista sin pedir atención.",
+      "approach": "Dimos a cada paso su propia pantalla, con una pregunta, guardado automático y ejemplos a un toque. Cada obstáculo tiene su propio plan si-entonces, el plan en foco está en un widget de la pantalla de inicio, y los recordatorios hacen volver al usuario para una revisión de un minuto que ajusta el plan cuando no ha funcionado.",
+      "results": "Publicado como código abierto el 25 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. La app no tiene permiso de internet, así que nada de lo que se escribe puede salir del móvil.",
       "role": "Diseño, desarrollo y publicación como código abierto",
       "liveLabel": "Código en GitHub",
       "androidLabel": "APK de Android",
@@ -1234,15 +1245,15 @@
         },
         {
           "title": "Revisiones de un minuto",
-          "description": "Relee el WOOP, indica si apareció el obstáculo y luego ajusta el plan, sigue adelante o deja ir el deseo."
+          "description": "Relea el WOOP, indique si apareció el obstáculo y luego ajuste el plan, siga adelante o deje ir el deseo."
         },
         {
-          "title": "Recordatorios que te traen de vuelta",
-          "description": "Avisos para escribir un WOOP nuevo los días que elijas, y un calendario de revisiones para cada WOOP."
+          "title": "Recordatorios que le traen de vuelta",
+          "description": "Avisos para escribir un WOOP nuevo los días que elija, y un calendario de revisiones para cada WOOP."
         },
         {
           "title": "Un widget en la pantalla de inicio",
-          "description": "El plan si-entonces que tienes como foco, de un vistazo, con un botón de revisión cuando toca una."
+          "description": "El plan si-entonces que tiene como foco, de un vistazo, con un botón de revisión cuando toca una."
         },
         {
           "title": "La ciencia, valorada",
@@ -1281,7 +1292,7 @@
       "subtitle": "Recordatorios de respiración en la barra de menús del Mac para los días largos frente a la pantalla",
       "oneLiner": "Una app para la barra de menús del Mac que recuerda a quien trabaja frente a la pantalla hacer pausas cortas para respirar.",
       "description": "BreatheBreak vive en la barra de menús del Mac y propone ejercicios de respiración cortos durante la jornada. Se mantiene en silencio durante las llamadas, en modo Concentración y fuera del horario laboral.",
-      "challenge": "Las apps de respiración solo ayudan si las usas en mitad de una tarea, pero abrir una rompe la concentración. Los recordatorios tenían que estar presentes todo el día sin estorbar.",
+      "challenge": "Las apps de respiración solo ayudan si se usan en mitad de una tarea, pero abrir una rompe la concentración. Los recordatorios tenían que estar presentes todo el día sin estorbar.",
       "approach": "Creamos tres niveles de recordatorio, desde un pequeño pulso del icono hasta un ejercicio a pantalla completa que aparece solo de vez en cuando. La frecuencia se adapta a la cantidad de sesiones que el usuario completa de verdad.",
       "results": "Una app de Mac terminada con cuenta atrás, posponer, ejercicios de respiración guiados y una prueba sencilla de apnea con una tendencia de 7 días. Todos los datos se quedan en el Mac.",
       "role": "Diseño, desarrollo y lanzamiento",
@@ -1301,8 +1312,8 @@
           "description": "No muestra recordatorios fuera del horario laboral, durante las llamadas ni en modo Concentración."
         },
         {
-          "title": "Se adapta a tus hábitos",
-          "description": "Sugiere más o menos recordatorios según cuántas sesiones completas cada semana."
+          "title": "Se adapta a sus hábitos",
+          "description": "Sugiere más o menos recordatorios según cuántas sesiones completa cada semana."
         },
         {
           "title": "Discreta por defecto",
@@ -1313,7 +1324,7 @@
           "description": "Una prueba diaria de apnea con rachas, medias y un gráfico de 7 días."
         },
         {
-          "title": "Tus datos se quedan en tu Mac",
+          "title": "Sus datos se quedan en su Mac",
           "description": "Cada sesión se guarda localmente, con exportación a una hoja de cálculo en un clic."
         },
         {
@@ -1434,7 +1445,7 @@
     "rag-regulation": {
       "title": "Preguntas sobre normativa UE",
       "subtitle": "Respuestas citadas a partir de los textos oficiales de cinco normas de la UE, en inglés y alemán",
-      "oneLiner": "Haz una pregunta sobre las normas de la UE en seguros, finanzas o datos y recibe una respuesta que cita el artículo y el apartado exactos.",
+      "oneLiner": "Haga una pregunta sobre las normas de la UE en seguros, finanzas o datos y reciba una respuesta que cita el artículo y el apartado exactos.",
       "description": "Un sistema de preguntas y respuestas sobre cinco normas de la UE tomadas de EUR-Lex: la Directiva de Distribución de Seguros, Solvencia II, el RGPD, DORA y la Ley de IA, en inglés y alemán. Cada afirmación de una respuesta enlaza con el artículo y el apartado de donde sale, y el sistema no responde cuando los textos no cubren la pregunta.",
       "previewAlt": "EU Regulation Q&A respondiendo a una pregunta sobre el RGPD con citas al artículo 33",
       "seoDescription": "Preguntas y respuestas de código abierto sobre cinco normas de la UE en inglés y alemán, con citas al artículo y apartado exactos. Java, Spring AI, pgvector.",
@@ -1461,7 +1472,7 @@
       ],
       "keyFeatures": [
         {
-          "title": "Respuestas que puedes comprobar",
+          "title": "Respuestas que puede comprobar",
           "description": "Cada afirmación enlaza con la norma, el artículo y el apartado en los que se basa, con el fragmento original a un clic."
         },
         {
@@ -1470,7 +1481,7 @@
         },
         {
           "title": "Inglés y alemán",
-          "description": "Pregunta en cualquiera de los dos idiomas y recibe las fuentes en ese mismo idioma, o elige tú el idioma de las fuentes."
+          "description": "Pregunte en cualquiera de los dos idiomas y reciba las fuentes en ese mismo idioma, o elija usted el idioma de las fuentes."
         },
         {
           "title": "Dos búsquedas y una segunda revisión",
@@ -1597,7 +1608,7 @@
     "products": {
       "title": "Productos web y móviles",
       "shortDescription": "Apps web, apps móviles y los backends que las sostienen, desarrollados de principio a fin.",
-      "longDescription": "Diseñamos y desarrollamos apps web, apps para iOS y Android, paneles y los sistemas que hay detrás. Trabajas con un solo equipo desde el primer boceto hasta el lanzamiento, y el código es tuyo.",
+      "longDescription": "Diseñamos y desarrollamos apps web, apps para iOS y Android, paneles y los sistemas que hay detrás. Usted trabaja con un solo equipo desde el primer boceto hasta el lanzamiento, y el código es suyo.",
       "deliverables": [
         "Aplicaciones web y paneles",
         "Apps para iOS y Android",
@@ -1607,30 +1618,30 @@
     },
     "booking": {
       "title": "Webs de reservas para alojamientos y negocios con cita previa",
-      "shortDescription": "Webs donde tus huéspedes y clientes reservan y te pagan directamente.",
-      "longDescription": "Para pequeños hoteles, casas de huéspedes, operadores turísticos, salones de belleza y clínicas que quieren reservas sin pagar comisión a una plataforma. Los huéspedes ven la disponibilidad real, pagan una señal y reciben recordatorios, y tú conservas la web, las reservas y la lista de huéspedes.",
+      "shortDescription": "Webs donde sus huéspedes y clientes reservan y le pagan directamente.",
+      "longDescription": "Para pequeños hoteles, hostales, casas rurales, operadores turísticos, salones de belleza y clínicas que quieren reservas sin pagar comisión a una plataforma. Los huéspedes ven la disponibilidad real, pagan una señal y reciben recordatorios, y usted conserva la web, las reservas y la lista de huéspedes.",
       "deliverables": [
         "Diseñada primero para el móvil",
         "Reservas en línea con señal por tarjeta",
         "Recordatorios por email o WhatsApp",
-        "Sincronización de calendario con las plataformas que ya usas"
+        "Sincronización de calendario con las plataformas que ya usa"
       ]
     },
     "ai": {
       "title": "Integración de IA y automatización",
       "shortDescription": "Funciones de IA y automatizaciones que ahorran tiempo real.",
-      "longDescription": "Añadimos IA donde aporta valor: responder preguntas de clientes, leer documentos, redactar respuestas o mover datos entre herramientas. Cada función se entrega con una alternativa de respaldo y unos costes de uso que puedes prever.",
+      "longDescription": "Añadimos IA donde aporta valor: responder preguntas de clientes, leer documentos, redactar respuestas o mover datos entre herramientas. Cada función se entrega con una alternativa de respaldo y unos costes de uso que puede prever.",
       "deliverables": [
-        "Funciones de IA dentro de tu producto",
+        "Funciones de IA dentro de su producto",
         "Procesamiento de documentos y correos",
-        "Automatizaciones entre las herramientas que usas",
-        "Asistentes que responden a partir de tu propio contenido"
+        "Automatizaciones entre las herramientas que usa",
+        "Asistentes que responden a partir de su propio contenido"
       ]
     },
     "architecture": {
       "title": "Arquitectura, nube y rescate de código",
       "shortDescription": "Una revisión sénior, una configuración de nube más limpia o el rescate de un código atascado.",
-      "longDescription": "Algunos proyectos necesitan una revisión clara antes que más código. Auditamos la arquitectura y el código, configuramos el alojamiento en la nube y el despliegue automático, y saneamos bases de código, incluidas las escritas deprisa con herramientas de IA, para que tu equipo vuelva a avanzar.",
+      "longDescription": "Algunos proyectos necesitan una revisión clara antes que más código. Auditamos la arquitectura y el código, configuramos el alojamiento en la nube y el despliegue automático, y saneamos bases de código, incluidas las escritas deprisa con herramientas de IA, para que su equipo vuelva a avanzar.",
       "deliverables": [
         "Auditorías de arquitectura y código",
         "Configuración de nube y despliegue automático",
@@ -1650,12 +1661,12 @@
     "docTitle": "Apps de código abierto: BaseMile, PlateClimb y WOOP | Likwiid",
     "crumb": "Código abierto",
     "eyebrow": "Código abierto",
-    "title": "Apps libres que puedes leer, cambiar y conservar",
+    "title": "Apps libres que puede leer, cambiar y conservar",
     "intro": "Creemos que el software debe ser libre: libre para usarlo, leerlo, cambiarlo y compartirlo. Muchas apps y suites de pago se pueden sustituir por herramientas abiertas que hacen el mismo trabajo sin suscripción. Estas apps nacieron como herramientas para nuestro propio entrenamiento y nuestra planificación. Ahora son de código abierto, con licencia GPL, para quien quiera usarlas.",
     "principle1Title": "Libres para usar y cambiar",
-    "principle1Body": "Licencia GPL. Lee el código, haz un fork y publica tu propia versión, siempre que siga siendo abierta.",
-    "principle2Title": "Tus datos, en tu móvil",
-    "principle2Body": "Tus datos se quedan en el móvil y todas las apps funcionan sin conexión.",
+    "principle1Body": "Licencia GPL. Lea el código, haga un fork y publique su propia versión, siempre que siga siendo abierta.",
+    "principle2Title": "Sus datos, en su móvil",
+    "principle2Body": "Sus datos se quedan en el móvil y todas las apps funcionan sin conexión.",
     "principle3Title": "Sin cuentas ni rastreo",
     "principle3Body": "Sin registro, sin analítica, sin anuncios.",
     "freeLabel": "Libre y de código abierto",
@@ -1665,82 +1676,82 @@
     "screenshotAlt": "Captura {{n}} de {{name}}",
     "appsHeading": "Las apps",
     "basemile": {
-      "pitch": "Un entrenador de carrera en Zona 2 que construye tu base aeróbica, una carrera suave cada vez.",
-      "body": "BaseMile cubre los días de cardio de la semana Foundational Fitness: carreras Long, Medium y Brief guiadas por frecuencia cardíaca, para que los días suaves sean de verdad suaves, y convierte tus carreras en tendencias que muestran cómo crece tu base aeróbica semana a semana.",
-      "feature1": "Carreras Long, Medium y Brief, con objetivos según tu propia frecuencia cardíaca y un techo MAF en los días suaves",
+      "pitch": "Un entrenador de carrera en Zona 2 que construye su base aeróbica, una carrera suave cada vez.",
+      "body": "BaseMile cubre los días de cardio de la semana Foundational Fitness: carreras Long, Medium y Brief guiadas por frecuencia cardíaca, para que los días suaves sean de verdad suaves, y convierte sus carreras en tendencias que muestran cómo crece su base aeróbica semana a semana.",
+      "feature1": "Carreras Long, Medium y Brief, con objetivos según su propia frecuencia cardíaca y un techo MAF en los días suaves",
       "feature2": "Frecuencia cardíaca en directo desde cualquier banda Bluetooth estándar, probada con la Garmin HRM-Dual",
-      "feature3": "Un entrenador por voz que funciona en el móvil y te avisa cuando te sales de la zona",
-      "feature4": "Mapas del recorrido, ritmo, tendencias MAF y carga de entrenamiento después de cada carrera, sin cuenta y con tus datos en el móvil",
+      "feature3": "Un entrenador por voz que funciona en el móvil y le avisa cuando se sale de la zona",
+      "feature4": "Mapas del recorrido, ritmo, tendencias MAF y carga de entrenamiento después de cada carrera, sin cuenta y con sus datos en el móvil",
       "note": "BaseMile es un proyecto independiente. No tiene relación con Andrew Huberman ni con Huberman Lab, ni cuenta con su respaldo."
     },
     "plateclimb": {
       "pitch": "La semana Foundational Fitness de Protocols de Huberman, como una app de entrenamiento gratuita que funciona sin conexión.",
-      "body": "PlateClimb sigue un plan de 12 semanas basado en la estructura semanal que Andrew Huberman describe en Protocols: días de piernas, torso y hombros y brazos entre cardio largo, medio e intenso. Registra tus series y te prepara los pesos para la próxima vez. Tus entrenamientos se quedan en el móvil.",
+      "body": "PlateClimb sigue un plan de 12 semanas basado en la estructura semanal que Andrew Huberman describe en Protocols: días de piernas, torso y hombros y brazos entre cardio largo, medio e intenso. Registra sus series y le prepara los pesos para la próxima vez. Sus entrenamientos se quedan en el móvil.",
       "feature1": "Dos bloques de seis y cinco semanas, primero más peso y luego más repeticiones, y una semana de descanso al final",
       "feature2": "Series, repeticiones, descanso y esfuerzo objetivo para cada ejercicio, con alternativas cuando una máquina está ocupada",
-      "feature3": "Pesos rellenados a partir de tu última sesión, con foto y enlace a vídeo para cada ejercicio",
-      "feature4": "Sin cuenta y sin servidor: tus entrenamientos se quedan en tu móvil",
+      "feature3": "Pesos rellenados a partir de su última sesión, con foto y enlace a vídeo para cada ejercicio",
+      "feature4": "Sin cuenta y sin servidor: sus entrenamientos se quedan en su móvil",
       "note": "PlateClimb es un proyecto independiente. No tiene relación con Andrew Huberman ni con Huberman Lab, ni cuenta con su respaldo."
     },
     "woop": {
       "pitch": "Un planificador tranquilo para WOOP, el método de cuatro pasos que convierte un deseo en un plan si-entonces.",
-      "body": "WOOP te guía por Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de contraste mental de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Cada obstáculo tiene un plan si-entonces, y unas revisiones breves te ayudan a ajustarlo cuando no funciona. La app no tiene permiso de internet, así que tus WOOP nunca salen del móvil.",
+      "body": "WOOP le guía por Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de contraste mental de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Cada obstáculo tiene un plan si-entonces, y unas revisiones breves le ayudan a ajustarlo cuando no funciona. La app no tiene permiso de internet, así que sus WOOP nunca salen del móvil.",
       "feature1": "Una pregunta por pantalla, con guardado automático, entrada por voz y ejemplos a un toque",
-      "feature2": "Un plan si-entonces para cada obstáculo, y el que tienes como foco en un widget de la pantalla de inicio",
+      "feature2": "Un plan si-entonces para cada obstáculo, y el que tiene como foco en un widget de la pantalla de inicio",
       "feature3": "Recordatorios para escribir un WOOP y revisiones de un minuto que ajustan el plan",
       "feature4": "Una pestaña Science que valora la evidencia de cada paso, sin rachas ni puntuaciones",
       "note": "WOOP es un proyecto independiente. No tiene relación con Gabriele Oettingen, WOOP My Life, Andrew Huberman ni Huberman Lab, ni cuenta con su respaldo. Es una herramienta de autoayuda, no un tratamiento."
     },
-    "disclaimer": "Esto no es consejo médico. Consulta a un profesional antes de empezar un nuevo programa de entrenamiento.",
+    "disclaimer": "Esto no es consejo médico. Consulte a un profesional antes de empezar un nuevo programa de entrenamiento.",
     "contributeTitle": "Contribuir",
-    "contributeBody": "Las tres apps están en GitHub. Los informes de errores, las traducciones y los pull requests son bienvenidos, y los forks también. Si usas alguna, cuéntanos qué funciona y qué no.",
+    "contributeBody": "Las tres apps están en GitHub. Los informes de errores, las traducciones y los pull requests son bienvenidos, y los forks también. Si usa alguna, cuéntenos qué funciona y qué no.",
     "repoButton": "{{name}} en GitHub",
-    "contactLink": "Escríbenos",
+    "contactLink": "Escríbanos",
     "caseStudyLink": "Leer el caso de estudio de {{title}}"
   },
   "seo": {
     "home": {
-      "description": "Una página de reservas en tu propia web para alojamientos, operadores turísticos y escuelas. Reservan y te pagan directamente. De 300 a 1.700 €, una sola vez."
+      "description": "Un motor de reservas en su propia web para casas rurales, operadores turísticos y escuelas. Reservan y le pagan directamente. De 300 a 1.700 €, una sola vez."
     },
     "services": {
-      "description": "Una página de reservas añadida a tu web por 300 a 600 €, o una web completa con reservas por 900 a 1.700 €. Se paga una sola vez, sin comisiones."
+      "description": "Una página de reservas añadida a su web por 300 a 600 €, o una web completa con reservas por 900 a 1.700 €. Se paga una sola vez, sin comisiones."
     },
     "work": {
-      "description": "La página de reservas que hicimos para la Escuela Náutica de Valencia, en marcha con pagos reales, y dos demos de Likwiid Direct que puedes recorrer."
+      "description": "La página de reservas que hicimos para la Escuela Náutica de Valencia, en marcha con pagos reales, y dos demos de Likwiid Direct que puede recorrer."
     },
     "products": {
       "description": "Likwiid Direct, un motor de reservas sin comisiones para pequeños alojamientos, y Likwiid Frame, un portfolio propio para fotógrafos. Ambos con demo."
     },
     "otaCalculator": {
-      "description": "Calculadora gratuita de comisiones de OTA para casas rurales y pequeños hoteles: lo que te cuestan las plataformas cada año y lo que conservarías en directo."
+      "description": "Calculadora gratuita de comisiones de OTA para casas rurales y pequeños hoteles: lo que le cuestan las plataformas cada año y lo que conservaría en directo."
     },
     "portfolioCalculator": {
       "description": "Calculadora gratuita para fotógrafos: compara la suscripción a un creador de webs con un portfolio pagado una vez y encuentra el punto de equilibrio."
     },
     "contact": {
-      "description": "Pregunta por una página de reservas o una web. WhatsApp +961 76 160 979 o gabriel@likwiid.com. Respondemos en menos de 24 horas, en tu idioma."
+      "description": "Pregunte por una página de reservas o una web. WhatsApp +961 76 160 979 o gabriel@likwiid.com. Respondemos en menos de 24 horas, en su idioma."
     },
     "direct": {
-      "description": "Motor de reservas sin comisiones en tu propia web, para casas rurales, pequeños hoteles y experiencias. Señal, opciones y lista de espera. Prueba la demo.",
+      "description": "Motor de reservas sin comisiones en su propia web, para casas rurales, pequeños hoteles y experiencias. Señal, opciones y lista de espera. Pruebe la demo.",
       "serviceType": "Motor de reservas directas"
     },
     "frame": {
-      "description": "Una web de portfolio para fotógrafos que es tuya en archivos, con selección de fotos para clientes, tienda de copias y reservas. Pagas una vez, sin cuotas.",
+      "description": "Una web de portfolio para fotógrafos que es suya en archivos, con selección de fotos para clientes, tienda de copias y reservas. Paga una vez, sin cuotas.",
       "serviceType": "Web de portfolio para fotógrafos"
     },
     "guides": {
-      "description": "Guías prácticas para alojamientos pequeños, actividades y fotógrafos: señales, modos de reserva, comisiones y ser dueño de tu web."
+      "description": "Guías prácticas para alojamientos pequeños, actividades y fotógrafos: señales, modos de reserva, comisiones y ser dueño de su web."
     },
     "breadcrumbHome": "Inicio",
     "openSource": {
-      "description": "BaseMile, PlateClimb y WOOP: apps libres para correr en Zona 2, entrenar sin conexión y planificar objetivos con WOOP. Sin cuenta ni rastreo, datos en tu móvil."
+      "description": "BaseMile, PlateClimb y WOOP: apps libres para correr en Zona 2, entrenar sin conexión y planificar objetivos con WOOP. Sin cuenta ni rastreo, datos en su móvil."
     },
     "software": {
       "description": "Apps hechas para clientes y para nosotros: esquí, reservas de pádel, running y entrenamiento. Y servicios de ingeniería web, móvil y de IA."
     }
   },
   "founderLine": {
-    "text": "Soy Gabriel Ghoussoub. Lo hago yo, y te respondo yo mismo en menos de 24 horas.",
+    "text": "Soy Gabriel Ghoussoub. Lo hago yo, y le respondo yo mismo en menos de 24 horas.",
     "photoAlt": "Gabriel Ghoussoub"
   },
   "ownerWork": {
@@ -1757,46 +1768,54 @@
   },
   "price": {
     "title": "Cuánto cuesta",
-    "band1Name": "Una página de reservas añadida a la web que ya tienes",
+    "band1Name": "Una página de reservas añadida a la web que ya tiene",
     "band1Price": "De 300 a 600 €, una sola vez",
     "band2Name": "Una web nueva completa con reservas incluidas",
     "band2Price": "De 900 a 1.700 €, una sola vez",
     "band3Name": "Un portfolio para fotógrafos (Likwiid Frame)",
     "band3Price": "unos 400 €, o unos 900 € con selección de fotos para clientes, tienda de copias y reservas",
-    "noFee": "Sin comisión por las reservas y sin cuota mensual para Likwiid.",
-    "running": "Los costes habituales de cualquier web los pagas directamente a los proveedores: tu dominio, el hosting de tu web y las comisiones de tarjeta de tu propia cuenta de pagos.",
-    "written": "Recibes el precio exacto por escrito antes de empezar nada.",
-    "terms": "Pagas una parte cuando nos ponemos de acuerdo, y el resto solo cuando tu página está en marcha. Si no llega a ponerse en marcha, no pagas el resto.",
+    "noFee": "Sin comisión por las reservas.",
+    "drivers": "Lo que hace variar el precio: cuántas habitaciones, casas o sesiones hay que configurar, cuántos idiomas, las señales con tarjeta y reglas como precios por temporada o estancias mínimas, y cuánto trabajo lleva integrar la página en la web que ya tiene.",
+    "hosted": "¿Prefiere no ocuparse del hosting? Le alojamos la página por 15 € al mes, sin coste de alta, y puede darse de baja cuando quiera. En ese caso la página lleva una pequeña mención a Likwiid.",
+    "running": "Los costes habituales de cualquier web los paga directamente a los proveedores: su dominio, el hosting de su web y las comisiones de tarjeta de su propia cuenta de pagos.",
+    "written": "Usted recibe un presupuesto cerrado por escrito antes de empezar.",
+    "terms": "Usted paga una parte cuando nos ponemos de acuerdo, y el resto solo cuando su página está en marcha. Si no llega a ponerse en marcha, no paga el resto.",
     "firstProperty": "Likwiid Direct todavía no tiene ningún alojamiento como cliente de pago. El primero paga la parte baja del precio, a cambio de dejarnos mostrar el resultado.",
-    "short": "Una página de reservas en la web que ya tienes cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas cuesta de 900 a 1.700 €, una sola vez."
+    "short": "Una página de reservas en la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas cuesta de 900 a 1.700 €, una sola vez."
   },
   "faq": {
     "costQ": "¿Cuánto cuesta?",
-    "costA": "Una página de reservas añadida a la web que ya tienes cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas incluidas cuesta de 900 a 1.700 €, una sola vez. No hay comisión ni cuota mensual para Likwiid. Recibes el precio exacto por escrito antes de empezar nada.",
+    "costA": "Una página de reservas añadida a la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas incluidas cuesta de 900 a 1.700 €, una sola vez. El precio depende de cuántas habitaciones o sesiones haya, de cuántos idiomas, de las reglas de pago y de la web que ya tenga. No hay comisión. O bien le alojamos la página nosotros por 15 € al mes, sin coste de alta. Usted recibe el precio exacto por escrito antes de empezar.",
     "siteQ": "¿Necesito una web nueva?",
-    "siteA": "No. La página de reservas va en la web que ya tienes, y te la instalamos nosotros. Si no tienes web, o quieres una nueva, también la hacemos.",
+    "siteA": "No. La página de reservas va en la web que ya tiene, y se la instalamos nosotros. Si no tiene web, o quiere una nueva, también la hacemos.",
+    "whereQ": "¿Dónde funciona la página de reservas?",
+    "whereA": "En su propio hosting, en una dirección de su propio dominio, como reservas.sudominio.com. Las reservas se guardan allí y le llegan a su bandeja de entrada. Si prefiere no ocuparse del hosting, se la alojamos nosotros por 15 € al mes.",
+    "timeQ": "¿Cuánto tiempo me va a llevar a mí?",
+    "timeA": "Muy poco. Usted responde a unas cuantas preguntas por mensaje o en una llamada corta, mira el borrador, abre una cuenta de pagos a su nombre (a la escuela de Valencia le llevó unos 15 minutos) y añade dos líneas en la configuración de su dominio, o nos da acceso y lo hacemos nosotros.",
     "afterQ": "¿Quién se ocupa de ella después del lanzamiento?",
-    "afterA": "La misma persona que la hizo. Escribes a Gabriel por WhatsApp o por correo y recibes respuesta en menos de 24 horas. Cualquier cambio que pidas más adelante tiene su precio por escrito antes de que empiece el trabajo. Cada año no pagas nada a Likwiid por mantenerla en marcha. Lo que pagas cada año es tu dominio y el hosting de tu web, directamente a los proveedores.",
+    "afterA": "La misma persona que la hizo. Usted escribe a Gabriel por WhatsApp o por correo y recibe respuesta en menos de 24 horas. Cualquier cambio que pida más adelante tiene su precio por escrito antes de que empiece el trabajo. Si la página funciona en su propio hosting, no paga nada a Likwiid por mantenerla en marcha, solo su dominio y su hosting, directamente a los proveedores.",
     "payQ": "¿Cómo y cuándo pago?",
-    "payA": "Pagas una parte cuando nos ponemos de acuerdo, y el resto solo cuando tu página está en marcha. Si no llega a ponerse en marcha, no pagas el resto.",
+    "payA": "Usted paga una parte cuando nos ponemos de acuerdo, y el resto solo cuando su página está en marcha. Si no llega a ponerse en marcha, no paga el resto.",
     "platformQ": "Una plataforma de reservas ya me funciona. ¿Necesito esto?",
-    "platformA": "Si una plataforma ya te funciona bien y la comisión no te molesta, esto no es para ti. Una página de reservas en tu propia web es para los huéspedes que ya te buscan directamente.",
+    "platformA": "Si una plataforma ya le funciona bien y la comisión no le molesta, esto no es para usted. Una página de reservas en su propia web es para los huéspedes que ya le buscan directamente.",
     "moneyQ": "¿Cómo llega el dinero a mi cuenta?",
-    "moneyA": "Los pagos con tarjeta entran en una cuenta de pagos abierta a tu nombre, por ejemplo Stripe. El dinero va del huésped a ti. Likwiid nunca lo tiene en sus manos.",
-    "stopQ": "¿Qué pasa si dejo de trabajar con vosotros?",
-    "stopA": "La página, las reservas y la lista de huéspedes son tuyas y se quedan contigo. Tu dominio y tu cuenta de pagos están a tu nombre desde el primer día.",
+    "moneyA": "Los pagos con tarjeta entran en una cuenta de pagos abierta a su nombre, por ejemplo Stripe. El dinero va del huésped a usted. Likwiid nunca lo tiene en sus manos.",
+    "noCardQ": "¿Y si en mi país no puedo abrir una cuenta para cobrar con tarjeta?",
+    "noCardA": "Entonces los huéspedes envían una solicitud de reserva en lugar de pagar en línea. Usted la confirma personalmente y cobra la señal como lo hace hoy.",
+    "stopQ": "¿Qué pasa si dejo de trabajar con ustedes?",
+    "stopA": "La página, las reservas y la lista de huéspedes son suyas y se quedan con usted. Su dominio y su cuenta de pagos están a su nombre desde el primer día. Si la página funciona en su propio hosting, sigue recibiendo reservas sin nosotros.",
     "termsQ": "¿Ven los huéspedes mis condiciones de cancelación antes de reservar?",
-    "termsA": "Sí. Tus condiciones de cancelación y de pago están en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
+    "termsA": "Sí. Sus condiciones de cancelación y de pago están en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
     "languageQ": "¿Funciona en el idioma de mis huéspedes?",
-    "languageA": "Hoy los pasos de la reserva están en inglés, francés, español, portugués y polaco. Cada paso, cada texto y cada precio se muestran en el idioma que elige el huésped, sin nada a medio traducir. ¿Necesitas otro idioma? Pregunta y te decimos qué hace falta."
+    "languageA": "Hoy los pasos de la reserva están en inglés, francés, español, portugués y polaco. Cada paso, cada texto y cada precio se muestran en el idioma que elige el huésped, sin nada a medio traducir. ¿Necesita otro idioma? Pregunte y le decimos qué hace falta."
   },
   "software": {
     "documentTitle": "Otro software que hemos hecho: apps e ingeniería | Likwiid",
     "crumb": "Otro software",
     "title": "Otro software que hemos hecho",
-    "subtitle": "Apps móviles y web para clientes y para nuestro propio estudio, y los servicios de ingeniería que hay detrás. Si llevas un hotel, una casa de huéspedes o una escuela, empieza por el trabajo de reservas.",
+    "subtitle": "Apps móviles y web para clientes y para nuestro propio estudio, y los servicios de ingeniería que hay detrás. Si lleva un hotel, una casa rural o una escuela, empiece por el trabajo de reservas.",
     "backToWork": "Ver el trabajo de reservas",
     "servicesHeading": "Servicios de ingeniería",
-    "cta": "Pregunta por un proyecto de software"
+    "cta": "Pregunte por un proyecto de software"
   }
 }
