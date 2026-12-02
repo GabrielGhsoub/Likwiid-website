@@ -841,6 +841,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://likwiid.com/direct/schools/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://likwiid.com/es/direct/schools/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://likwiid.com/pt/direct/schools/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://likwiid.com/direct/padel-clubs/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
