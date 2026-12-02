@@ -255,6 +255,8 @@
 }
 
 html {
+  /* Anchors and keyboard focus land below the fixed navbar, not under it. */
+  scroll-padding-top: 5.5rem;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeSpeed;

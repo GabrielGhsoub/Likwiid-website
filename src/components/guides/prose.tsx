@@ -65,7 +65,7 @@ export function A({ to, children }: Children & { to: string }) {
   const split = to.search(/[?#]/)
   const href = split === -1 ? withTrailingSlash(to) : `${withTrailingSlash(to.slice(0, split))}${to.slice(split)}`
   return (
-    <Link to={href} className="font-medium text-accent-gold underline-offset-2 hover:underline">
+    <Link to={href} className="font-medium text-accent-gold underline decoration-accent-gold/40 underline-offset-2 hover:decoration-accent-gold">
       {children}
     </Link>
   )
@@ -74,7 +74,7 @@ export function A({ to, children }: Children & { to: string }) {
 /** A link to another website (sources, official pages). Opens in a new tab. */
 export function Ext({ href, children }: Children & { href: string }) {
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="font-medium text-accent-gold underline-offset-2 hover:underline">
+    <a href={href} target="_blank" rel="noopener noreferrer" className="font-medium text-accent-gold underline decoration-accent-gold/40 underline-offset-2 hover:decoration-accent-gold">
       {children}
     </a>
   )
