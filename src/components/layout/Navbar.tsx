@@ -9,8 +9,22 @@ import { useTheme } from '../../hooks/useTheme'
 import { LanguageLinks } from '../ui/LanguageLinks'
 import { Logo } from '../ui/Logo'
 import { useLocalizedPath } from '../../i18n/useLocalizedPath'
+import { PREFIXED_LANGUAGES } from '../../i18n/localeRoutes'
 
-const navKey = (path: string) => (path === '/' ? 'home' : path.replace(/^\//, ''))
+type NavLink = { key: string; path: string; sections: readonly string[] }
+const LINKS: readonly NavLink[] = NAV_LINKS
+
+// The path without its language prefix: /fr/direct/padel-clubs -> /direct/padel-clubs.
+function withoutLanguage(pathname: string): string {
+  const segments = pathname.split('/').filter(Boolean)
+  if ((PREFIXED_LANGUAGES as readonly string[]).includes(segments[0] ?? '')) segments.shift()
+  return `/${segments.join('/')}`
+}
+
+const splitHash = (path: string): [string, string] => {
+  const i = path.indexOf('#')
+  return i === -1 ? [path, ''] : [path.slice(0, i), path.slice(i)]
+}
 
 const MOBILE_DRAWER_INITIAL = { x: '100%' }
 const MOBILE_DRAWER_ANIMATE = { x: 0 }
@@ -37,7 +51,17 @@ export function Navbar() {
   const localize = useLocalizedPath()
   const trimSlash = (path: string) => path.replace(/\/+$/, '')
   const currentPath = trimSlash(location.pathname)
-  const isActive = (path: string) => currentPath === trimSlash(localize(path))
+  const barePath = withoutLanguage(currentPath)
+  // A link with a hash (Prices) is current only on its own anchor; then the page link
+  // (Booking pages) steps aside. Otherwise a link is current on its sections and their children.
+  const hashLink = LINKS.find((link) => {
+    const [path, hash] = splitHash(link.path)
+    return hash !== '' && barePath === path && location.hash === hash
+  })
+  const isActive = (link: NavLink) =>
+    hashLink
+      ? link === hashLink
+      : link.sections.some((section) => barePath === section || barePath.startsWith(`${section}/`))
   const { theme, toggleTheme } = useTheme()
   const isPrivateWalkthroughRoute =
     currentPath === '/beit-toureef-walkthrough' || currentPath === '/beit-toureef-poc'
@@ -169,31 +193,40 @@ export function Navbar() {
             <Logo className="h-5 md:h-6" accent={logoAccent} />
           </Link>
 
-          <div className="hidden md:flex items-center gap-8">
-            {NAV_LINKS.map((link) => (
-              <Link
-                key={link.path}
-                to={localize(link.path)}
-                aria-current={isActive(link.path) ? 'page' : undefined}
-                className={cn(
-                  'inline-flex min-h-11 items-center text-sm font-medium transition-colors duration-200 no-underline relative',
-                  isPrivateWalkthroughRoute
-                    ? isPocLight
-                      ? isActive(link.path) ? 'text-[#252017] font-semibold' : 'text-[#6B6258] hover:text-[#252017]'
-                      : isActive(link.path) ? 'text-[#FFF8EA] font-semibold' : 'text-[#D9D0C4] hover:text-[#FFF8EA]'
-                    : isActive(link.path) ? 'text-text-primary font-semibold' : 'text-text-secondary hover:text-text-primary',
-                )}
-              >
-                {t(`nav.${navKey(link.path)}`)}
-                {isActive(link.path) && (
-                  <m.div
-                    className="absolute bottom-2 left-0 right-0 h-px bg-current"
-                    layoutId="navbar-indicator"
-                    transition={INDICATOR_TRANSITION}
-                  />
-                )}
-              </Link>
-            ))}
+          <div className="hidden md:flex items-center gap-4 lg:gap-8">
+            {LINKS.map((link) => {
+              const active = isActive(link)
+              // Contact is the one action in the bar: a small button, except on the private
+              // walkthrough, which keeps its own palette.
+              const asButton = link.key === 'contact' && !isPrivateWalkthroughRoute
+              return (
+                <Link
+                  key={link.key}
+                  to={localize(link.path)}
+                  aria-current={active ? 'page' : undefined}
+                  className={cn(
+                    'inline-flex items-center whitespace-nowrap text-sm font-medium transition-colors duration-200 no-underline relative',
+                    asButton
+                      ? 'min-h-9 rounded-full border border-accent-gold bg-accent-gold px-4 text-text-inverse hover:border-accent-gold-hover hover:bg-accent-gold-hover'
+                      : 'min-h-11',
+                    !asButton && (isPrivateWalkthroughRoute
+                      ? isPocLight
+                        ? active ? 'text-[#252017] font-semibold' : 'text-[#6B6258] hover:text-[#252017]'
+                        : active ? 'text-[#FFF8EA] font-semibold' : 'text-[#D9D0C4] hover:text-[#FFF8EA]'
+                      : active ? 'text-text-primary font-semibold' : 'text-text-secondary hover:text-text-primary'),
+                  )}
+                >
+                  {t(`nav.${link.key}`)}
+                  {active && !asButton && (
+                    <m.div
+                      className="absolute bottom-2 left-0 right-0 h-px bg-current"
+                      layoutId="navbar-indicator"
+                      transition={INDICATOR_TRANSITION}
+                    />
+                  )}
+                </Link>
+              )
+            })}
             <LanguageLinks />
             <button
               onClick={toggleTheme}
@@ -301,9 +334,9 @@ export function Navbar() {
                 {/* Navigation Links */}
                 <nav className="flex-1 px-6 py-6 overflow-y-auto">
                   <div className="flex flex-col gap-1">
-                    {NAV_LINKS.map((link, i) => (
+                    {LINKS.map((link, i) => (
                       <m.div
-                        key={link.path}
+                        key={link.key}
                         initial={MOBILE_LINK_INITIAL}
                         animate={MOBILE_LINK_ANIMATE}
                         exit={MOBILE_LINK_EXIT}
@@ -312,23 +345,23 @@ export function Navbar() {
                         <Link
                           to={localize(link.path)}
                           onClick={closeMobile}
-                          aria-current={isActive(link.path) ? 'page' : undefined}
+                          aria-current={isActive(link) ? 'page' : undefined}
                           className={cn(
-                            'block px-4 py-3 rounded-lg font-[family-name:var(--font-display)] font-medium no-underline transition-[background-color,color] duration-200 text-base',
+                            'flex min-h-11 items-center px-4 py-3 rounded-lg font-[family-name:var(--font-display)] font-medium no-underline transition-[background-color,color] duration-200 text-base',
                             isPrivateWalkthroughRoute
                               ? isPocLight
-                                ? isActive(link.path)
+                                ? isActive(link)
                                   ? 'bg-[#D7B56D]/18 text-[#7A5B22]'
                                   : 'text-[#252017] hover:bg-[#D8CAB5]/35 hover:text-[#7A5B22]'
-                                : isActive(link.path)
+                                : isActive(link)
                                   ? 'bg-[#D7B56D]/12 text-[#E9C56F]'
                                   : 'text-[#FFF8EA] hover:bg-[#EEE1C6]/10 hover:text-[#E9C56F]'
-                              : isActive(link.path)
+                              : isActive(link)
                                 ? 'bg-accent-gold/10 text-accent-gold'
                                 : 'text-text-primary hover:bg-bg-tertiary hover:text-accent-gold',
                           )}
                         >
-                          {t(`nav.${navKey(link.path)}`)}
+                          {t(`nav.${link.key}`)}
                         </Link>
                       </m.div>
                     ))}

@@ -14,12 +14,15 @@ export const SOCIAL = {
   phone: '+961 76 160 979',
 } as const
 
+// Owner words only. `key` is the nav.* label; `sections` are the paths (and their children)
+// that mark the link as the current page, so /direct/guesthouses/ marks Booking pages.
+// Prices lands on the price block of /direct/ (PriceBlock's default id="price").
 export const NAV_LINKS = [
-  { label: 'Work', path: '/work' },
-  { label: 'Services', path: '/services' },
-  { label: 'Products', path: '/products' },
-  { label: 'Guides', path: '/guides' },
-  { label: 'Contact', path: '/contact' },
+  { key: 'work', path: '/work', sections: ['/work', '/software'] },
+  { key: 'direct', path: '/direct', sections: ['/direct'] },
+  { key: 'prices', path: '/direct#price', sections: [] },
+  { key: 'guides', path: '/guides', sections: ['/guides', '/tools'] },
+  { key: 'contact', path: '/contact', sections: ['/contact'] },
 ] as const
 
 export const FORM_ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT || 'https://api.likwiid.com/submit'

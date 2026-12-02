@@ -9,7 +9,9 @@
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
     "menuLabel": "Menu de navegação",
-    "guides": "Guias"
+    "guides": "Guias",
+    "direct": "Páginas de reservas",
+    "prices": "Preços"
   },
   "theme": {
     "light": "Modo claro",
@@ -32,7 +34,11 @@
     "portfolioCalculator": "Calculadora de custos de portfólio",
     "otherSoftware": "Outro software que construímos",
     "direct": "Likwiid Direct",
-    "work": "O que construímos"
+    "work": "O que construímos",
+    "forOwners": "Para proprietários",
+    "forPhotographers": "Para fotógrafos",
+    "forApps": "Aplicações e software",
+    "navLabel": "Ligações do site"
   },
   "home": {
     "documentTitle": "Motor de reservas para hotéis, passeios e escolas | Likwiid",

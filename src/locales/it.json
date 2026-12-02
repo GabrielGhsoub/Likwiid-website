@@ -9,7 +9,9 @@
     "openMenu": "Apri il menu",
     "closeMenu": "Chiudi il menu",
     "menuLabel": "Menu di navigazione",
-    "guides": "Guide"
+    "guides": "Guide",
+    "direct": "Pagine di prenotazione",
+    "prices": "Prezzi"
   },
   "theme": {
     "light": "Tema chiaro",
@@ -32,7 +34,11 @@
     "portfolioCalculator": "Calcolatore del costo di un portfolio",
     "otherSoftware": "Altro software che abbiamo realizzato",
     "direct": "Likwiid Direct",
-    "work": "Cosa abbiamo realizzato"
+    "work": "Cosa abbiamo realizzato",
+    "forOwners": "Per i proprietari",
+    "forPhotographers": "Per i fotografi",
+    "forApps": "App e software",
+    "navLabel": "Link del sito"
   },
   "home": {
     "documentTitle": "Motore di prenotazione per B&B, hotel e scuole | Likwiid",
