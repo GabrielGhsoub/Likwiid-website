@@ -80,7 +80,8 @@ export async function render(url: string): Promise<{ html: string; lang: Lang }>
 /**
  * Every Direct market page (/pt/direct/alojamento-local/, /direct/padel-clubs/, ...) with the
  * meta scripts/prerender.mjs writes into its head. `path` has no leading or trailing slash.
- * `cluster` is true for a page that exists in every language, false for a one-language page.
+ * `cluster` is true for a page that exists in every language, false otherwise. `languages`
+ * lists every language the page exists in, for hreflang on a page in some languages only.
  */
 export function directMarketPages() {
   return DIRECT_MARKET_ROUTES.map(({ market, lang, path }) => {
@@ -98,6 +99,7 @@ export function directMarketPages() {
       crumb: content.crumb,
       faq: content.faq,
       cluster: SUPPORTED_LANGUAGES.every((other) => languages.includes(other)),
+      languages: [...languages],
     }
   })
 }

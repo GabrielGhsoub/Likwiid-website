@@ -5,6 +5,7 @@ import casaRural from './casa-rural'
 import agriturismoBb from './agriturismo-bb'
 import chambresDHotes from './chambres-d-hotes'
 import guesthouses from './guesthouses'
+import schools from './schools'
 import padelClubs from './padel-clubs'
 import diveCentres from './dive-centres'
 
@@ -16,6 +17,7 @@ export const DIRECT_MARKET_CONTENT: Record<DirectMarket, DirectMarketContents> =
   'agriturismo-bb': agriturismoBb,
   'chambres-d-hotes': chambresDHotes,
   guesthouses,
+  schools,
   'padel-clubs': padelClubs,
   'dive-centres': diveCentres,
 }
