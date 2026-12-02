@@ -1737,6 +1737,9 @@
     "text": "Sou o Gabriel Ghoussoub. Sou eu que construo e sou eu que lhe respondo, em 24 horas.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "whatsapp": {
+    "prefill": "Olá Gabriel, estava a ler {{page}}. O meu site é: "
+  },
   "sticky": {
     "whatsapp": "WhatsApp do Gabriel"
   },

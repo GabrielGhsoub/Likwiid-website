@@ -9,6 +9,7 @@ import { Button } from '../components/ui/Button'
 import { WhatsAppIcon } from '../components/ui/WhatsAppIcon'
 import { useFormSubmit } from '../hooks/useFormSubmit'
 import { SOCIAL } from '../utils/constants'
+import { useWhatsAppHref } from '../hooks/useWhatsAppHref'
 import { track, umamiAttrs, getAttribution, attributionEventData } from '../utils/analytics'
 import type { ContactFormData } from '../types'
 import { useLocalizedPath } from '../i18n/useLocalizedPath'
@@ -31,6 +32,7 @@ const TRANSITION_SPRING = { type: 'spring' as const, stiffness: 200, damping: 14
 
 export default function Contact() {
   const { t, i18n } = useTranslation()
+  const whatsappHref = useWhatsAppHref()
   const localize = useLocalizedPath()
   const { status, submit, reset } = useFormSubmit()
   const fromHtml = useMountedFromHtml()
@@ -151,7 +153,7 @@ export default function Contact() {
 
               <div className="mt-8 space-y-1">
                 <a
-                  href={SOCIAL.whatsapp}
+                  href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 py-2 text-text-secondary hover:text-text-primary transition-colors"
@@ -225,7 +227,7 @@ export default function Contact() {
                       components={{
                         whatsapp: (
                           <a
-                            href={SOCIAL.whatsapp}
+                            href={whatsappHref}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-accent-gold hover:underline"

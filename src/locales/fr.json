@@ -1733,6 +1733,9 @@
     "text": "Je suis Gabriel Ghoussoub. Je réalise le travail et je vous réponds moi-même sous 24 heures.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "whatsapp": {
+    "prefill": "Bonjour Gabriel, je lisais {{page}}. Mon site web : "
+  },
   "sticky": {
     "whatsapp": "WhatsApp Gabriel"
   },

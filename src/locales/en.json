@@ -690,6 +690,9 @@
     "text": "I'm Gabriel Ghoussoub. I build it, and I answer you myself within 24 hours.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "whatsapp": {
+    "prefill": "Hello Gabriel, I was reading {{page}}. My website is: "
+  },
   "sticky": {
     "whatsapp": "WhatsApp Gabriel"
   },
