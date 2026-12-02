@@ -1,7 +1,9 @@
 import { DIRECT_DEMO_ORIGIN, FRAME_DEMO_ORIGIN, withLikwiidReturn, type DemoTheme } from '../config/demoOrigins'
 
-// Languages the Direct demo ships with; other site languages fall back to the demo default.
+// Languages the Direct demo ships with. Other site languages (French, Italian) get the English
+// demo: the demo's own default is Portuguese, which those visitors are less likely to read.
 const DIRECT_DEMO_LANGS = ['pt', 'en', 'es'] as const
+const DIRECT_DEMO_FALLBACK = 'en'
 
 /** Full-page Direct demo URL for a property slug, in the visitor's language when the
     demo supports it. backPath is the likwiid.com page the demo's "Back to Likwiid"
@@ -15,7 +17,8 @@ export function directDemoHref(
 ): string {
   const base = `${DIRECT_DEMO_ORIGIN}/p/${slug}`
   const short = (lang ?? '').slice(0, 2)
-  const localized = (DIRECT_DEMO_LANGS as readonly string[]).includes(short) ? `${base}?lang=${short}` : base
+  const demoLang = (DIRECT_DEMO_LANGS as readonly string[]).includes(short) ? short : DIRECT_DEMO_FALLBACK
+  const localized = `${base}?lang=${demoLang}`
   return withLikwiidReturn(localized, backPath, theme)
 }
 
