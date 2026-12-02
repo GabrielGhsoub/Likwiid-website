@@ -143,7 +143,7 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
     metrics: [
       { value: '3', label: 'Steps to book a seat' },
       { value: '30 min', label: 'Seat hold while paying' },
-      { value: '15 Oct 2026', label: 'Live with real payments since' },
+      { value: '15 Oct 2026', label: 'Went live with real payments' },
     ],
     keyFeatures: [
       {

@@ -3,22 +3,22 @@ import type { DirectMarketContent } from '../types'
 const pt: DirectMarketContent = {
   market: 'dive-centres',
   lang: 'pt',
-  docTitle: 'Reservas para centros de mergulho sem comissões | Likwiid',
+  docTitle: 'Sistema de reservas para centros de mergulho | Likwiid',
   description:
     'Reserva de mergulhos e cursos no site do seu centro: lugares por saída, cursos de vários dias, aluguer de equipamento e certificações pedidas antes do mergulho.',
   crumb: 'Centros de mergulho',
-  eyebrow: 'Likwiid Direct para centros de mergulho',
+  eyebrow: 'Likwiid Direct: sistema de reservas para centros de mergulho',
   h1: 'Reservas de mergulhos e cursos, com a papelada tratada antes de o barco sair.',
   lead: 'O mergulhador reserva e envia os documentos no site do seu centro. Cada reserva chega diretamente a si.',
   intro: [
     'Uma reserva de mergulho nunca é só uma data. Precisa da certificação do mergulhador, do equipamento que vai alugar e, por vezes, de uma declaração médica, e normalmente recolhe tudo por e-mail, uma pergunta de cada vez, ou ao balcão na manhã do mergulho.',
-    'O Likwiid Direct recebe reservas de mergulhos, batismos e cursos no site do seu centro. Mantém um número de lugares por saída e por curso, pede os documentos que cada atividade exige e envia cada reserva diretamente para si, sem passar por uma plataforma que fica com uma parte.',
+    'O Likwiid Direct, um sistema de reservas online, recebe reservas de mergulhos, batismos e cursos no site do seu centro. Mantém um número de lugares por saída e por curso, pede os documentos que cada atividade exige e envia cada reserva diretamente para si, sem passar por uma plataforma que fica com uma parte.',
   ],
   demo: 'escuela-likwiid',
   ctaDemo: 'Experimente a demo mais próxima',
   ctaTalk: 'Faça uma pergunta',
   demoNote:
-    'Ainda não existe uma demo de mergulho. A mais próxima é a Escuela Likwiid, uma escola de vela fictícia, em espanhol e inglês, com cursos de vários dias, lugares por sessão e um passo de documentos. Os ficheiros ficam no seu browser e o pagamento é simulado.',
+    'Ainda não existe uma demo de mergulho. A mais próxima é a Escuela Likwiid, uma escola náutica fictícia, em espanhol e inglês, com cursos de vários dias, lugares por sessão e um passo de documentos. Os ficheiros ficam no seu browser e o pagamento é simulado.',
   sections: [
     {
       kind: 'points',
@@ -98,9 +98,9 @@ const pt: DirectMarketContent = {
       a: 'Não há comissão sobre nenhum mergulho nem curso, nem mensalidade paga à Likwiid. Uma página de reservas no site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo com reservas custa de 900 a 1700 €, uma única vez.',
     },
   ],
-  closingTitle: 'Conte-nos como o seu centro reserva hoje',
+  closingTitle: 'Conte-nos como o seu centro gere hoje as reservas',
   closingBody:
-    'Envie-nos as suas saídas, os seus cursos e o que pede aos mergulhadores antes de virem. Respondemos em 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
+    'Envie-nos as suas saídas, os seus cursos e o que pede aos mergulhadores antes de virem. Respondemos em menos de 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
   directCrumb: 'Likwiid Direct',
   backToDirect: 'Tudo o que o Likwiid Direct faz',
   breadcrumbLabel: 'Navegação estrutural',
