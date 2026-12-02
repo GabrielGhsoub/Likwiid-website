@@ -96,7 +96,7 @@ const pt: DirectMarketContent = {
   ],
   closingTitle: 'Conte-nos sobre o seu alojamento',
   closingBody:
-    'Quantos quartos ou casas tem, onde anuncia hoje e como recebe os sinais. Respondemos em 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
+    'Quantos quartos ou casas tem, onde anuncia hoje e como recebe os sinais. Respondemos em menos de 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
   directCrumb: 'Likwiid Direct',
   backToDirect: 'Tudo o que o Likwiid Direct faz',
   breadcrumbLabel: 'Navegação estrutural',
