@@ -35,7 +35,7 @@
     "work": "Nos réalisations"
   },
   "home": {
-    "documentTitle": "Réservation pour petits hôtels, excursions, écoles | Likwiid",
+    "documentTitle": "Moteur de réservation : hôtels, excursions, écoles | Likwiid",
     "proofEyebrow": "Un vrai client",
     "proofTitle": "Créé pour une école nautique à Valence",
     "proofBody": "À la Escuela Náutica de Valencia, les élèves choisissent un jour de cours et paient en ligne l'acompte de leur place, sur le domaine de l'école et sur son propre compte de paiement. La page reçoit de vraies réservations depuis le 15 octobre 2026, et l'école y gère ses jours de cours.",
@@ -61,7 +61,7 @@
   },
   "hero": {
     "title": "Une page de réservation sur votre <em>propre</em> site. Vos clients réservent et vous paient directement.",
-    "description": "Pour les petits hôtels, maisons d'hôtes, gîtes ruraux, organisateurs d'excursions, écoles et studios. Sans commission.",
+    "description": "Réservation en ligne pour les petits hôtels, maisons d'hôtes, gîtes ruraux, organisateurs d'excursions, écoles et studios. Sans commission.",
     "ctaPrimary": "Voir un exemple en ligne",
     "ctaWhatsapp": "Écrire sur WhatsApp"
   },
@@ -158,9 +158,9 @@
     "whatsappNote": "WhatsApp fonctionne depuis n'importe quel pays."
   },
   "services": {
-    "documentTitle": "Page de réservation et site pour petites entreprises | Likwiid",
-    "title": "Ce que nous faisons",
-    "subtitle": "Deux types de travaux pour les petits hôtels, maisons d'hôtes, organisateurs d'excursions et écoles. Chacun est réalisé par la personne à qui vous parlez.",
+    "documentTitle": "Réservation en ligne et site pour petites structures | Likwiid",
+    "title": "Réservation en ligne et sites pour petits hôtels, excursions et écoles",
+    "subtitle": "Deux types de travaux. Chacun est réalisé par la personne à qui vous parlez.",
     "bookingLink": "Voir comment fonctionne la page de réservation",
     "howTitle": "Notre façon de travailler",
     "step1": "Vous envoyez un message, et Gabriel répond sous 24 heures.",
@@ -198,7 +198,7 @@
     "close": "Fermer"
   },
   "hospitality": {
-    "heading": "Petits hôtels, maisons d'hôtes et organisateurs d'excursions",
+    "heading": "Réservation en ligne pour petits hôtels, maisons d'hôtes et organisateurs d'excursions",
     "body": "Nous créons des sites simples et rapides où vos clients réservent et vous paient directement, sans commission pour les plateformes de réservation. Disponibilités réelles, acomptes et rappels automatiques, dans les langues de vos clients. Le site, les réservations et votre fichier clients vous appartiennent.",
     "cta": "Parlez-nous de votre établissement",
     "directLink": "Voir Likwiid Direct, notre moteur de réservation, en action",
@@ -235,7 +235,7 @@
     "framePrice": "Environ 400 €, une seule fois, ou environ 900 €, une seule fois, avec galeries clients, boutique de tirages et réservation."
   },
   "portfolio": {
-    "documentTitle": "Nos réalisations : page de réservation et démos | Likwiid",
+    "documentTitle": "Nos réalisations : réservation en ligne et démos | Likwiid",
     "title": "Nos réalisations",
     "subtitle": "Commencez par la page de réservation que nous avons créée pour une école nautique à Valence. Puis essayez vous-même deux démos.",
     "hospitalityBody": "Des sites de réservation où vos clients réservent et vous paient directement, sans commission. Le site, les réservations et votre fichier clients vous appartiennent.",
@@ -772,7 +772,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Réservations pour une école nautique",
-      "headline": "Page de réservation pour une école nautique à Valence",
+      "headline": "Réservation en ligne pour une école nautique à Valence",
       "subtitle": "Réservation en ligne et acompte par place pour une école nautique à Valence",
       "oneLiner": "Une page de réservation où l'élève choisit le jour du cours et paie en ligne l'acompte de sa place.",
       "description": "La Escuela Náutica de Valencia prépare à la Licencia de Navegación, avec des sorties pratiques sur son propre bateau et cinq places par jour. L'élève choisit désormais un jour, saisit ses informations et paie un acompte pour réserver sa place, sur une page hébergée sous le domaine de l'école.",
@@ -1696,7 +1696,7 @@
   },
   "seo": {
     "home": {
-      "description": "Une page de réservation sur votre propre site, pour petits hôtels, maisons d'hôtes, excursions et écoles. Paiement direct. De 300 à 1 700 €, une seule fois."
+      "description": "Un moteur de réservation sur votre propre site, pour petits hôtels, maisons d'hôtes, excursions et écoles. Paiement direct. De 300 à 1 700 €, une seule fois."
     },
     "services": {
       "description": "Une page de réservation ajoutée à votre site, de 300 à 600 €, ou un site complet avec réservation, de 900 à 1 700 €. Une seule fois, sans commission."

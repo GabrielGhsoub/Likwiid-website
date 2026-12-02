@@ -35,7 +35,7 @@
     "work": "O que construímos"
   },
   "home": {
-    "documentTitle": "Reservas para pequenos hotéis, passeios e escolas | Likwiid",
+    "documentTitle": "Motor de reservas para hotéis, passeios e escolas | Likwiid",
     "proofEyebrow": "Um cliente real",
     "proofTitle": "Feito para uma escola náutica em Valência",
     "proofBody": "Na Escuela Náutica de Valencia, os alunos escolhem um dia de curso e pagam online o sinal do lugar, no domínio da própria escola e na sua própria conta de pagamentos. A página recebe reservas reais desde 15 de outubro de 2026, e a escola gere a partir dela os seus dias de curso.",
@@ -61,7 +61,7 @@
   },
   "hero": {
     "title": "Uma página de reservas no seu <em>próprio</em> site. Os hóspedes reservam e pagam-lhe diretamente.",
-    "description": "Para pequenos hotéis, casas de hóspedes, casas de turismo rural, operadores turísticos, escolas e estúdios. Sem comissões.",
+    "description": "Sistema de reservas para pequenos hotéis, casas de hóspedes, casas de turismo rural, operadores turísticos, escolas e estúdios. Sem comissões.",
     "ctaPrimary": "Veja um exemplo em funcionamento",
     "ctaWhatsapp": "Escreva-nos por WhatsApp"
   },
@@ -158,9 +158,9 @@
     "whatsappNote": "O WhatsApp funciona a partir de qualquer país."
   },
   "services": {
-    "documentTitle": "Páginas de reservas e sites para pequenos negócios | Likwiid",
-    "title": "O que fazemos",
-    "subtitle": "Dois tipos de trabalho para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Cada um é construído pela pessoa com quem fala.",
+    "documentTitle": "Sistemas de reservas e sites para pequenos negócios | Likwiid",
+    "title": "Sistemas de reservas e sites para pequenos hotéis, passeios e escolas",
+    "subtitle": "Dois tipos de trabalho. Cada um é construído pela pessoa com quem fala.",
     "bookingLink": "Veja como funciona a página de reservas",
     "howTitle": "Como trabalhamos",
     "step1": "Envia uma mensagem e o Gabriel responde em 24 horas.",
@@ -198,7 +198,7 @@
     "close": "Fechar"
   },
   "hospitality": {
-    "heading": "Pequenos hotéis, casas de hóspedes e operadores turísticos",
+    "heading": "Sistema de reservas para pequenos hotéis, casas de hóspedes e operadores turísticos",
     "body": "Criamos sites simples e rápidos onde os seus hóspedes reservam e pagam diretamente, sem comissões para plataformas de reservas. Disponibilidade real, sinais e lembretes automáticos, nas línguas que os seus hóspedes falam. O site, as reservas e a lista de hóspedes são seus.",
     "cta": "Fale-nos do seu alojamento",
     "directLink": "Veja o Likwiid Direct, o nosso motor de reservas, a funcionar ao vivo",
@@ -235,7 +235,7 @@
     "framePrice": "Cerca de 400 €, uma única vez, ou cerca de 900 €, uma única vez, com galerias para clientes, loja de impressões e reservas."
   },
   "portfolio": {
-    "documentTitle": "O que construímos: página de reservas real e demos | Likwiid",
+    "documentTitle": "O que construímos: sistema de reservas real e demos | Likwiid",
     "title": "O que construímos",
     "subtitle": "Comece pela página de reservas que construímos para uma escola náutica em Valência. Depois experimente duas demos.",
     "hospitalityBody": "Sites de reservas onde os hóspedes reservam e lhe pagam diretamente, sem comissões. O site, as reservas e a lista de hóspedes são seus.",
@@ -776,7 +776,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Reservas para uma escola náutica",
-      "headline": "Página de reservas para uma escola náutica em Valência",
+      "headline": "Sistema de reservas para uma escola náutica em Valência",
       "subtitle": "Reservas online e sinal de lugar para uma escola náutica em Valência",
       "oneLiner": "Uma página de reservas onde o aluno escolhe o dia do curso e paga online o sinal do seu lugar.",
       "description": "A Escuela Náutica de Valencia dá o curso de Licencia de Navegación, com aulas práticas no seu próprio barco e cinco lugares por dia. Agora o aluno escolhe um dia, preenche os seus dados e paga um sinal para reservar o lugar, numa página dentro do domínio da escola.",
@@ -1700,7 +1700,7 @@
   },
   "seo": {
     "home": {
-      "description": "Página de reservas no seu site para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Pagam-lhe diretamente. De 300 a 1700 €, uma única vez."
+      "description": "Sistema de reservas no seu site para pequenos hotéis, casas de hóspedes, operadores turísticos e escolas. Pagam-lhe diretamente. De 300 a 1700 €, uma única vez."
     },
     "services": {
       "description": "Uma página de reservas no seu site por 300 a 600 €, ou um site completo com reservas por 900 a 1700 €. Paga uma única vez, sem comissões."

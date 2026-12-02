@@ -35,7 +35,7 @@
     "work": "What we have built"
   },
   "home": {
-    "documentTitle": "Booking pages for small hotels, tours and schools | Likwiid",
+    "documentTitle": "Booking system for small hotels, tours and schools | Likwiid",
     "proofEyebrow": "A real client",
     "proofTitle": "Built for a boat licence school in Valencia",
     "proofBody": "At Escuela Náutica de Valencia, students pick a course day and pay a seat deposit online, on the school's own domain and its own payment account. The page has taken real bookings since 15 October 2026, and the school runs its course days from it.",
@@ -61,7 +61,7 @@
   },
   "hero": {
     "title": "A booking page on your <em>own</em> website. Guests book and pay you directly.",
-    "description": "For small hotels, guesthouses, rural houses, tour operators, schools and studios. No commission.",
+    "description": "Online booking for small hotels, guesthouses, rural houses, tour operators, schools and studios. No commission.",
     "ctaPrimary": "See a live example",
     "ctaWhatsapp": "Message on WhatsApp"
   },
@@ -158,9 +158,9 @@
     "whatsappNote": "WhatsApp works from any country."
   },
   "services": {
-    "documentTitle": "Booking pages and websites for small businesses | Likwiid",
-    "title": "What we do",
-    "subtitle": "Two kinds of work for small hotels, guesthouses, tour operators and schools. Each one is built by the person you talk to.",
+    "documentTitle": "Booking systems and websites for small businesses | Likwiid",
+    "title": "Booking systems and websites for small hotels, tours and schools",
+    "subtitle": "Two kinds of work. Each one is built by the person you talk to.",
     "bookingLink": "See how the booking page works",
     "howTitle": "How we work",
     "step1": "You send a message, and Gabriel replies within 24 hours.",
@@ -198,7 +198,7 @@
     "close": "Close"
   },
   "hospitality": {
-    "heading": "Small hotels, guesthouses & tour operators",
+    "heading": "Booking systems for small hotels, guesthouses and tour operators",
     "body": "We build simple, fast websites where your guests book and pay you directly, with no commission going to booking platforms. Real availability, deposits, and automatic reminders, in the languages your guests speak. You own the site, the bookings, and your guest list.",
     "cta": "Tell us about your property",
     "directLink": "See Likwiid Direct, our booking engine, running live",
@@ -235,7 +235,7 @@
     "framePrice": "Around EUR 400 once, or around EUR 900 once with client galleries, print shop and booking."
   },
   "portfolio": {
-    "documentTitle": "What We Have Built: a Live Booking Page and Demos | Likwiid",
+    "documentTitle": "What We Have Built: a Live Booking System and Demos | Likwiid",
     "title": "What we have built",
     "subtitle": "Start with the booking page we built for a boat licence school in Valencia. Then try two demos yourself.",
     "hospitalityBody": "Booking websites where guests book and pay you directly, with no commission. You own the site, the bookings and your guest list.",
@@ -649,7 +649,7 @@
   },
   "seo": {
     "home": {
-      "description": "A booking page on your own website for small hotels, guesthouses, tour operators and schools. Guests book and pay you directly. From EUR 300 to 1,700, once."
+      "description": "A booking system on your own website for small hotels, guesthouses, tour operators and schools. Guests book and pay you directly. From EUR 300 to 1,700, once."
     },
     "services": {
       "description": "A booking page added to your website for EUR 300 to 600, or a complete website with booking for EUR 900 to 1,700. Paid once, with no commission."
