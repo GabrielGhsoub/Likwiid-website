@@ -1740,6 +1740,12 @@
     "text": "Soy Gabriel Ghoussoub. Lo hago yo, y te respondo yo mismo en menos de 24 horas.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "ownerWork": {
+    "title": "Otros dos clientes",
+    "body": "Negocios reales, con nombre, y lo que hicimos para cada uno.",
+    "giteLine": "Un albergue familiar de senderismo en el Atlas Medio de Marruecos. Los cambios que pidió el propietario en su web, publicados el 1 de diciembre de 2026, y una vista previa del mismo contenido pensada para el móvil.",
+    "padelLine": "Reserva de pistas, partidos y ligas para jugadores de pádel en el Líbano. Disponible en el App Store y Google Play."
+  },
   "whatsapp": {
     "prefill": "Hola Gabriel, estaba leyendo {{page}}. Mi web es: "
   },

@@ -14,7 +14,8 @@ const escuela = projects.find((p) => p.slug === ESCUELA_SLUG)
 export const ESCUELA_PHONE_IMAGE = '/images/projects/escuela-nautica/phone-top.webp'
 
 // The one named tourism client, shown as the lead proof on Home, Work and Direct.
-export function EscuelaProof({ flush = false }: { flush?: boolean }) {
+// `priority` is for pages where the phone is the largest thing on the first screen (/work/).
+export function EscuelaProof({ flush = false, priority = false }: { flush?: boolean; priority?: boolean }) {
   const { t } = useTranslation()
   const localize = useLocalizedPath()
   if (!escuela) return null
@@ -30,8 +31,8 @@ export function EscuelaProof({ flush = false }: { flush?: boolean }) {
               alt={t('home.proofImageAlt')}
               width={600}
               height={1299}
-              loading="eager"
-              fetchPriority="high"
+              loading={priority ? 'eager' : 'lazy'}
+              fetchPriority={priority ? 'high' : 'auto'}
               decoding="async"
               className="block h-auto w-full"
             />

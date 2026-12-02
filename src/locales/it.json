@@ -1740,6 +1740,12 @@
     "text": "Sono Gabriel Ghoussoub. Lo realizzo io e ti rispondo io, entro 24 ore.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "ownerWork": {
+    "title": "Altri due clienti",
+    "body": "Attività reali, con il loro nome, e quello che abbiamo realizzato per ciascuna.",
+    "giteLine": "Un gîte familiare per escursionisti nel Medio Atlante, in Marocco. Le modifiche al sito chieste dal proprietario, online dal 1º dicembre 2026, e un'anteprima dello stesso contenuto pensata per il telefono.",
+    "padelLine": "Prenotazione campi, partite e campionati per i giocatori di padel in Libano. Disponibile su App Store e Google Play."
+  },
   "whatsapp": {
     "prefill": "Buongiorno Gabriel, stavo leggendo {{page}}. Il mio sito è: "
   },

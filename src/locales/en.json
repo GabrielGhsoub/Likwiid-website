@@ -690,6 +690,12 @@
     "text": "I'm Gabriel Ghoussoub. I build it, and I answer you myself within 24 hours.",
     "photoAlt": "Gabriel Ghoussoub"
   },
+  "ownerWork": {
+    "title": "Two more clients",
+    "body": "Real businesses, named, with what we built for each.",
+    "giteLine": "A family hiking gîte in Morocco's Middle Atlas. The website changes the owner asked for, live since 1 December 2026, and a phone first preview of the same content.",
+    "padelLine": "Court booking, matches and leagues for padel players in Lebanon. Live on the App Store and Google Play."
+  },
   "whatsapp": {
     "prefill": "Hello Gabriel, I was reading {{page}}. My website is: "
   },
