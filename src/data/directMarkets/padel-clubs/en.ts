@@ -84,7 +84,7 @@ const en: DirectMarketContent = {
     },
     {
       q: 'What does it cost, and do you take a commission?',
-      a: 'There is no commission on any booking and no monthly fee to Likwiid. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once.',
+      a: 'There is no commission on any booking. A booking page on the website you already have costs EUR 300 to 600, once. A complete new website with booking costs EUR 900 to 1,700, once. Or we host the page for you for EUR 15 a month, with no setup fee.',
     },
   ],
   closingTitle: 'Tell us how your club books today',
