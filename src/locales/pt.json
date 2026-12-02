@@ -193,7 +193,9 @@
     "next": "Captura seguinte",
     "regionLabel": "Capturas de ecrã de {{title}}",
     "slideAlt": "Captura de ecrã {{index}} de {{title}}",
-    "goToSlide": "Ir para a captura {{index}}"
+    "goToSlide": "Ir para a captura {{index}}",
+    "enlarge": "Ampliar a captura de ecrã",
+    "close": "Fechar"
   },
   "hospitality": {
     "heading": "Pequenos hotéis, casas de hóspedes e operadores turísticos",
@@ -774,6 +776,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Reservas para uma escola náutica",
+      "headline": "Página de reservas para uma escola náutica em Valência",
       "subtitle": "Reservas online e sinal de lugar para uma escola náutica em Valência",
       "oneLiner": "Uma página de reservas onde o aluno escolhe o dia do curso e paga online o sinal do seu lugar.",
       "description": "A Escuela Náutica de Valencia dá o curso de Licencia de Navegación, com aulas práticas no seu próprio barco e cinco lugares por dia. Agora o aluno escolhe um dia, preenche os seus dados e paga um sinal para reservar o lugar, numa página dentro do domínio da escola.",

@@ -99,6 +99,8 @@ const projectCatalog: Project[] = [
     status: 'live',
     slug: 'escuela-nautica-valencia',
     title: 'Boat Licence Course Booking',
+    headline: 'Booking page for a boat licence school in Valencia',
+    heroImage: '/images/projects/escuela-nautica/phone-top.webp',
     subtitle: 'Online booking and seat deposits for a boat licence school in Valencia',
     client: 'Escuela Náutica de Valencia',
     category: 'Enterprise',
@@ -481,6 +483,8 @@ const projectCatalog: Project[] = [
     platformLabel: 'Website, phone first',
     liveUrl: 'https://gabrielghsoub.github.io/gite-de-la-gorge-preview/',
     liveLabel: 'See the preview',
+    heroImage: '/images/projects/gite-de-la-gorge/phone-home.webp',
+    forOwners: true,
   },
 ]
 

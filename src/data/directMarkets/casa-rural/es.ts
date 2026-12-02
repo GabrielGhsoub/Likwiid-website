@@ -9,6 +9,7 @@ const es: DirectMarketContent = {
   crumb: 'Casas rurales',
   eyebrow: 'Likwiid Direct para casas rurales',
   h1: 'Reservas directas para tu casa rural, completa o por habitaciones.',
+  lead: 'El huésped elige las fechas y paga la señal con tarjeta en tu propia web. Sin comisión por reserva.',
   intro: [
     'En una casa rural, buena parte de las reservas empieza con una llamada o un WhatsApp: si está libre el puente, cuántos caben, si se admiten perros, cuánto es la señal. Luego llega la transferencia, que hay que cuadrar con el banco, y la fecha que hay que cerrar a mano en cada portal.',
     'Likwiid Direct lleva todo eso a la web de tu casa. El huésped ve qué fechas están libres, elige la casa completa o una habitación, añade los extras y paga la señal con tarjeta o te envía una solicitud. Sin comisión por reserva y sin intermediarios entre tú y quien vuelve cada año.',

@@ -193,7 +193,9 @@
     "next": "Next screenshot",
     "regionLabel": "{{title}} screenshots",
     "slideAlt": "{{title}} screenshot {{index}}",
-    "goToSlide": "Go to screenshot {{index}}"
+    "goToSlide": "Go to screenshot {{index}}",
+    "enlarge": "Enlarge screenshot",
+    "close": "Close"
   },
   "hospitality": {
     "heading": "Small hotels, guesthouses & tour operators",

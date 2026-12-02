@@ -9,6 +9,7 @@ const fr: DirectMarketContent = {
   crumb: 'Chambres d\'hôtes et gîtes',
   eyebrow: 'Likwiid Direct pour chambres d\'hôtes et gîtes',
   h1: 'La réservation directe pour vos chambres d\'hôtes et votre gîte, sans commission.',
+  lead: "Le client choisit ses dates et verse un acompte par carte sur votre propre site. L'argent arrive sur votre compte.",
   intro: [
     'Beaucoup de chambres d\'hôtes ont un site soigné, des photos de la maison et du jardin, et au bout du parcours un simple formulaire de contact. Le client qui voulait réserver tout de suite repart sur une plateforme, et c\'est elle qui prélève sa commission sur la nuit.',
     'Likwiid Direct ajoute la réservation au site que vous avez déjà. Le client choisit ses dates et sa chambre, ajoute la table d\'hôtes ou un panier pique-nique, voit le total, puis verse un acompte par carte ou vous envoie une demande. La réservation arrive chez vous, sans commission.',

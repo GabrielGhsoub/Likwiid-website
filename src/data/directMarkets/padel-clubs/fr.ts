@@ -9,6 +9,7 @@ const fr: DirectMarketContent = {
   crumb: 'Clubs de padel',
   eyebrow: 'Likwiid Direct pour les clubs de padel',
   h1: 'La réservation des terrains de padel, sur le site de votre club.',
+  lead: 'Le joueur choisit un créneau et un terrain et réserve en quelques gestes. Chaque réservation arrive directement chez vous.',
   intro: [
     'Beaucoup de clubs prennent encore les réservations par WhatsApp et dans un tableur partagé, ou passent par une application tierce qui garde la relation avec le joueur et prélève une part de chaque réservation.',
     'Likwiid Direct installe la réservation des terrains sur le site que vous avez déjà. Le joueur choisit un créneau et un terrain, voit le prix et réserve en quelques gestes. Vous fixez les terrains, les horaires et les règles, et chaque réservation arrive directement chez vous.',

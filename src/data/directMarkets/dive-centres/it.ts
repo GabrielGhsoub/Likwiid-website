@@ -9,6 +9,7 @@ const it: DirectMarketContent = {
   crumb: 'Diving center',
   eyebrow: 'Likwiid Direct per diving center',
   h1: 'Prenotazioni di immersioni e corsi, con le carte in regola prima che parta la barca.',
+  lead: 'Il subacqueo prenota e invia i documenti sul sito del tuo diving. Ogni prenotazione arriva direttamente a te.',
   intro: [
     'Una prenotazione di immersione non è mai solo una data. Ti servono il brevetto del subacqueo, l\'attrezzatura che vuole noleggiare e a volte un certificato medico, e di solito li raccogli via email, una domanda alla volta, o al banco la mattina dell\'uscita.',
     'Likwiid Direct riceve sul sito del tuo diving le prenotazioni di immersioni, battesimi e corsi. Tiene un numero di posti per uscita e per corso, chiede i documenti che ogni attività richiede e manda ogni prenotazione direttamente a te, senza passare da una piattaforma che trattiene una quota.',
