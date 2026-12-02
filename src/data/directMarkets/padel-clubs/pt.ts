@@ -87,9 +87,9 @@ const pt: DirectMarketContent = {
       a: 'Não há comissão sobre nenhuma reserva nem mensalidade paga à Likwiid. Uma página de reservas no site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo com reservas custa de 900 a 1700 €, uma única vez.',
     },
   ],
-  closingTitle: 'Conte-nos como o seu clube reserva hoje',
+  closingTitle: 'Conte-nos como o seu clube gere hoje as reservas',
   closingBody:
-    'Envie-nos os campos, o horário de funcionamento e a forma como os jogadores reservam agora. Respondemos em 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
+    'Envie-nos os campos, o horário de funcionamento e a forma como os jogadores reservam agora. Respondemos em menos de 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
   directCrumb: 'Likwiid Direct',
   backToDirect: 'Tudo o que o Likwiid Direct faz',
   breadcrumbLabel: 'Navegação estrutural',

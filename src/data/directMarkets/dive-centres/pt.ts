@@ -18,7 +18,7 @@ const pt: DirectMarketContent = {
   ctaDemo: 'Experimente a demo mais próxima',
   ctaTalk: 'Faça uma pergunta',
   demoNote:
-    'Ainda não existe uma demo de mergulho. A mais próxima é a Escuela Likwiid, uma escola de vela fictícia, em espanhol e inglês, com cursos de vários dias, lugares por sessão e um passo de documentos. Os ficheiros ficam no seu browser e o pagamento é simulado.',
+    'Ainda não existe uma demo de mergulho. A mais próxima é a Escuela Likwiid, uma escola náutica fictícia, em espanhol e inglês, com cursos de vários dias, lugares por sessão e um passo de documentos. Os ficheiros ficam no seu browser e o pagamento é simulado.',
   sections: [
     {
       kind: 'points',
@@ -98,9 +98,9 @@ const pt: DirectMarketContent = {
       a: 'Não há comissão sobre nenhum mergulho nem curso, nem mensalidade paga à Likwiid. Uma página de reservas no site que já tem custa de 300 a 600 €, uma única vez. Um site novo completo com reservas custa de 900 a 1700 €, uma única vez.',
     },
   ],
-  closingTitle: 'Conte-nos como o seu centro reserva hoje',
+  closingTitle: 'Conte-nos como o seu centro gere hoje as reservas',
   closingBody:
-    'Envie-nos as suas saídas, os seus cursos e o que pede aos mergulhadores antes de virem. Respondemos em 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
+    'Envie-nos as suas saídas, os seus cursos e o que pede aos mergulhadores antes de virem. Respondemos em menos de 24 horas com a forma como o Likwiid Direct encaixaria, e com o que não faria.',
   directCrumb: 'Likwiid Direct',
   backToDirect: 'Tudo o que o Likwiid Direct faz',
   breadcrumbLabel: 'Navegação estrutural',
