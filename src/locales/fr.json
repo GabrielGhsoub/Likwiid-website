@@ -38,10 +38,10 @@
     "documentTitle": "Moteur de réservation : hôtels, excursions, écoles | Likwiid",
     "proofEyebrow": "Un vrai client",
     "proofTitle": "Créé pour une école nautique à Valence",
-    "proofBody": "À la Escuela Náutica de Valencia, les élèves choisissent un jour de cours et paient en ligne l'acompte de leur place, sur le domaine de l'école et sur son propre compte de paiement. La page reçoit de vraies réservations depuis le 15 octobre 2026, et l'école y gère ses jours de cours.",
+    "proofBody": "À l'Escuela Náutica de Valencia, les élèves choisissent un jour de cours et paient en ligne l'acompte de leur place, sur le domaine de l'école et sur son propre compte de paiement. La page reçoit de vraies réservations depuis le 15 octobre 2026, et l'école y gère ses jours de cours.",
     "proofLive": "Ouvrir la page en ligne",
-    "proofCase": "Lire comment cela s'est fait",
-    "proofImageAlt": "La page de réservation de la Escuela Náutica de Valencia sur un téléphone",
+    "proofCase": "Voir comment nous avons procédé",
+    "proofImageAlt": "La page de réservation de l'Escuela Náutica de Valencia sur un téléphone",
     "changesTitle": "Ce qui change pour vous",
     "change1": "Vos clients voient vos vraies disponibilités et vos vrais prix.",
     "change2": "Vous confirmez chaque demande vous-même, ou vous laissez vos clients verser un acompte par carte.",
@@ -61,7 +61,7 @@
   },
   "hero": {
     "title": "Une page de réservation sur votre <em>propre</em> site. Vos clients réservent et vous paient directement.",
-    "description": "Réservation en ligne pour les petits hôtels, maisons d'hôtes, gîtes ruraux, organisateurs d'excursions, écoles et studios. Sans commission.",
+    "description": "Réservation en ligne pour les petits hôtels, maisons d'hôtes, gîtes ruraux, organisateurs d'excursions, écoles et studios de yoga ou de danse. Sans commission.",
     "ctaPrimary": "Voir un exemple en ligne",
     "ctaWhatsapp": "Écrire sur WhatsApp"
   },
@@ -93,13 +93,13 @@
     "photoAlt": "Gabriel Ghoussoub, fondateur de Likwiid",
     "role": "Fondateur. Il réalise tout lui-même.",
     "bio1": "Gabriel est ingénieur et crée des logiciels depuis plus de cinq ans. Il réalise chaque page lui-même et répond lui-même à chaque message.",
-    "bio3": "Il est basé à Beyrouth.",
+    "bio3": "Il vit à Beyrouth.",
     "promise": "Chaque message reçoit une réponse de Gabriel, pas d'une équipe commerciale.",
     "cta": "Écrire à Gabriel",
     "cofounderRole": "Cofondateur",
     "cofounderPhotoAlt": "Emile Bechaalany, cofondateur de Likwiid",
-    "cofounderLine1": "Emile est cofondateur de Likwiid et s'occupe de la relation client : premiers échanges, propositions et suivi de chaque projet, du lancement à la mise en ligne.",
-    "cofounderLine2": "Il est basé en France et accompagne des clients en Europe et autour de la Méditerranée, en français comme en anglais.",
+    "cofounderLine1": "Emile est cofondateur de Likwiid et s'occupe de la relation client : premiers échanges, propositions et suivi de chaque projet, du démarrage à la mise en ligne.",
+    "cofounderLine2": "Il vit en France et accompagne des clients en Europe et autour de la Méditerranée, en français comme en anglais.",
     "title": "Deux personnes, pas d'équipe commerciale",
     "languages": "Écrivez-nous en anglais, espagnol, portugais, italien ou français. Nous répondons dans votre langue."
   },
@@ -112,7 +112,7 @@
     "whatsappNote": "WhatsApp fonctionne depuis n'importe quel pays, gratuitement."
   },
   "contact": {
-    "documentTitle": "Une question sur votre page de réservation ou site ? | Likwiid",
+    "documentTitle": "Une question sur votre site ou vos réservations ? | Likwiid",
     "heading": "Posez-nous vos questions",
     "subheading": "Une ligne suffit.",
     "introTitle": "Vous écrivez à deux personnes, pas à la boîte mail d'une entreprise.",
@@ -124,11 +124,11 @@
     "stepsTitle": "Après l'envoi",
     "step1": "Gabriel répond à votre message sous 24 heures.",
     "step2": "Nous posons quelques questions, par message ou lors d'un court appel. Vous n'avez rien à préparer.",
-    "step3": "Vous recevez un prix fixe par écrit. Vous êtes libre de dire non.",
+    "step3": "Vous recevez un devis à prix fixe. Vous êtes libre de dire non.",
     "fastestReply": "réponse la plus rapide",
     "successTitle": "Message bien reçu.",
     "successBody": "Gabriel vous répondra depuis une adresse likwiid.com sous 24 heures.",
-    "successHurry": "Pressé ? <whatsapp>Écrivez-nous sur WhatsApp</whatsapp>.",
+    "successHurry": "C'est urgent ? <whatsapp>Écrivez-nous sur WhatsApp</whatsapp>.",
     "successBrowseWork": "Découvrez nos réalisations en attendant",
     "sendAnother": "Envoyer un autre message",
     "labelName": "Nom",
@@ -165,7 +165,7 @@
     "howTitle": "Notre façon de travailler",
     "step1": "Vous envoyez un message, et Gabriel répond sous 24 heures.",
     "step2": "Nous échangeons lors d'un court appel, ou nous continuons par écrit si vous préférez.",
-    "step3": "Vous recevez un prix fixe par écrit en quelques jours.",
+    "step3": "Vous recevez un devis à prix fixe en quelques jours.",
     "founderLine": "Deux personnes, pas d'équipe commerciale. Vous parlez directement à ceux qui réalisent votre page.",
     "kind1Title": "Une page de réservation sur le site que vous avez déjà",
     "kind1Body": "Votre site reste tel qu'il est. Nous ajoutons une page où vos clients choisissent leurs dates, voient le prix et réservent ou envoient une demande. Nous l'installons pour vous.",
@@ -181,7 +181,7 @@
     "exampleLink": "Voir celle qui est en service pour une école nautique",
     "afterTitle": "Après la mise en ligne",
     "afterBody1": "La personne qui a créé votre page continue de s'en occuper. Vous écrivez à Gabriel par WhatsApp ou par e-mail et vous recevez une réponse sous 24 heures.",
-    "afterBody2": "Si quelque chose que nous avons créé cesse de fonctionner, nous le réparons. Si vous voulez quelque chose de nouveau plus tard, vous recevez le prix par écrit avant le début du travail.",
+    "afterBody2": "Si quelque chose que nous avons créé cesse de fonctionner, nous le réparons. Si vous voulez quelque chose de nouveau plus tard, vous recevez un devis écrit avant le début du travail.",
     "afterBody3": "La page, les réservations et le fichier clients sont à vous. Si vous arrêtez de travailler avec nous, ils restent chez vous.",
     "afterBody4": "Chaque année, vous ne payez rien à Likwiid pour la faire fonctionner. Ce que vous payez chaque année, c'est votre domaine et votre hébergement, directement aux prestataires.",
     "softwareTitle": "Applications et autres logiciels",
@@ -249,7 +249,7 @@
     "studioHeading": "Produits du studio",
     "studioProductLabel": "Produit studio",
     "studioIntro": "Des produits que nous concevons, développons et lançons sous le nom Likwiid. Les mêmes exigences, notre propre feuille de route.",
-    "statusLive": "En production",
+    "statusLive": "En ligne",
     "statusShipped": "Livré",
     "statusInDevelopment": "En développement",
     "filterAll": "Tous",
@@ -265,7 +265,7 @@
     "eyebrow": "Moteur de réservation sans commission",
     "heroTitle": "Des réservations qui arrivent directement chez vous.",
     "heroSubtitle": "Likwiid Direct est un moteur de réservation directe pour les chambres d'hôtes et les expériences. Pas de commission, pas d'intermédiaire, pas de dépendance. Vous gardez votre domaine, votre compte de paiement et votre fichier clients.",
-    "audience": "Conçu pour les petits hôtels, maisons d'hôtes, organisateurs d'excursions, salons et cliniques.",
+    "audience": "Conçu pour les petits hôtels, maisons d'hôtes, organisateurs d'excursions, salons de beauté et cabinets de soins.",
     "ctaDemo": "Essayer la démo en ligne",
     "ctaTalk": "Posez une question sur votre établissement",
     "demoTitle": "Essayez par vous-même",
@@ -281,7 +281,7 @@
     "feature5Title": "Places restantes, et une liste d'attente quand c'est complet",
     "feature5Desc": "Les cours, visites et séances ont une capacité par créneau. Les clients voient combien de places il reste, et quand un créneau est complet, ils peuvent s'inscrire sur la liste d'attente au lieu de partir.",
     "feature6Title": "Vos règles, appliquées avant même qu'on vous pose la question",
-    "feature6Desc": "Séjour minimum et maximum, délai de prévenance, jours laissés libres entre deux réservations, prix saisonniers et périodes de fermeture. Le calendrier ne propose que ce que vous accepteriez.",
+    "feature6Desc": "Séjour minimum et maximum, le préavis dont vous avez besoin, jours laissés libres entre deux réservations, prix saisonniers et périodes de fermeture. Le calendrier ne propose que ce que vous accepteriez.",
     "feature7Title": "Vos conditions, acceptées avant tout envoi",
     "feature7Desc": "Vos conditions d'annulation et de paiement figurent à la dernière étape, et personne ne peut réserver ni envoyer une demande sans cocher la case confirmant qu'il les a lues.",
     "feature8Title": "Un espace propriétaire à vos couleurs",
@@ -312,7 +312,7 @@
       "padel-clubs": "Clubs de padel",
       "dive-centres": "Centres de plongée"
     },
-    "scarcity": "Notre première page de réservation en service est celle que nous avons créée pour Escuela Náutica de Valencia. Likwiid Direct reprend la même idée pour les hébergements, et aucun établissement payant ne l'utilise encore. Le premier bénéficie donc du bas de la fourchette de prix, en échange de l'autorisation de montrer le résultat. Si une plateforme vous convient déjà et que la commission ne vous dérange pas, ce produit n'est pas pour vous.",
+    "scarcity": "Notre première page de réservation en service est celle que nous avons créée pour l'Escuela Náutica de Valencia. Likwiid Direct reprend la même idée pour les hébergements, et aucun établissement payant ne l'utilise encore. Le premier bénéficie donc du bas de la fourchette de prix, en échange de l'autorisation de montrer le résultat. Si une plateforme vous convient déjà et que la commission ne vous dérange pas, ce produit n'est pas pour vous.",
     "demoLaunch": "Lancer la démo complète",
     "demoPreviewAlt": "Aperçu du parcours de réservation Likwiid Direct",
     "demoCard1Title": "Un séjour en maison d'hôtes",
@@ -349,13 +349,13 @@
     "ownerCaption": "Une illustration de la vue propriétaire.",
     "siteTitle": "Besoin du site complet ?",
     "siteBody": "Nous concevons et réalisons aussi le site complet autour, fait pour bien se lire sur un téléphone, en 2 à 4 semaines.",
-    "siteItem1": "Une conception et une réalisation faciles à lire sur un téléphone",
+    "siteItem1": "Un site conçu et réalisé pour bien se lire sur un téléphone",
     "siteItem2": "Parcours de réservation ou de commande en ligne",
-    "siteItem3": "Bouton WhatsApp en un clic intégré",
+    "siteItem3": "Bouton WhatsApp intégré, pour vous écrire en un clic",
     "siteItem4": "Hébergement et configuration du domaine",
     "siteItem5": "Formation pour que votre équipe puisse le gérer",
     "siteItem6": "Une vraie personne qui répond sous 24 heures",
-    "proofBody": "Notre première page de réservation en service est celle que nous avons créée pour Escuela Náutica de Valencia, une école nautique. Les élèves choisissent un jour de cours et paient l'acompte de leur place sur le domaine de l'école.",
+    "proofBody": "Notre première page de réservation en service est celle que nous avons créée pour l'Escuela Náutica de Valencia, une école nautique. Les élèves choisissent un jour de cours et paient l'acompte de leur place sur le domaine de l'école.",
     "proofLink": "Voir l'étude de cas de l'école nautique",
     "faqTitle": "Les questions des propriétaires"
   },
@@ -579,7 +579,7 @@
     "recordingHardCuts": "Raccourci : chaque saut du chrono de course est une coupe",
     "overview": "Aperçu",
     "keyFeatures": "Fonctionnalités clés",
-    "businessImpact": "Impact business",
+    "businessImpact": "Ce que cela change pour l'activité",
     "technicalDetails": "Détails techniques",
     "technicalDetailsSub": "Stack, architecture et notes d'ingénierie",
     "techStack": "Stack technique",
@@ -694,7 +694,7 @@
       "metrics": [
         {
           "value": "2",
-          "label": "Stores d'applications, en ligne"
+          "label": "Boutiques d'applications où elle est publiée"
         },
         {
           "value": "3",
@@ -775,13 +775,13 @@
       "headline": "Réservation en ligne pour une école nautique à Valence",
       "subtitle": "Réservation en ligne et acompte par place pour une école nautique à Valence",
       "oneLiner": "Une page de réservation où l'élève choisit le jour du cours et paie en ligne l'acompte de sa place.",
-      "description": "La Escuela Náutica de Valencia prépare à la Licencia de Navegación, avec des sorties pratiques sur son propre bateau et cinq places par jour. L'élève choisit désormais un jour, saisit ses informations et paie un acompte pour réserver sa place, sur une page hébergée sous le domaine de l'école.",
-      "previewAlt": "Page de réservation de la Escuela Náutica de Valencia pour le cours de Licencia de Navegación",
+      "description": "L'Escuela Náutica de Valencia prépare à la Licencia de Navegación, avec des sorties pratiques sur son propre bateau et cinq places par jour. L'élève choisit désormais un jour, saisit ses informations et paie un acompte pour réserver sa place, sur une page hébergée sous le domaine de l'école.",
+      "previewAlt": "Page de réservation de l'Escuela Náutica de Valencia pour le cours de Licencia de Navegación",
       "seoDescription": "Page de réservation pour une école nautique à Valence : l'élève choisit le jour, saisit ses informations et paie l'acompte de sa place par carte.",
       "challenge": "Chaque jour de cours compte cinq places sur le bateau. L'école voulait que les élèves puissent choisir un jour et garantir leur place en ligne, sous son propre domaine et avec son propre compte Stripe, sur l'hébergement qu'elle avait déjà.",
       "approach": "Nous avons créé une page de réservation en trois étapes : choisir le jour, saisir ses informations, payer l'acompte par carte. La place est bloquée 30 minutes pendant que l'élève paie et libérée si le paiement n'aboutit pas. Le site principal de l'école reste inchangé.",
-      "results": "La page a été mise en service avec de vrais paiements le 15 octobre 2026, et l'école y gère ses vrais jours de cours depuis cette date. Elle est en espagnol, avec une option en anglais. Chaque paiement envoie un reçu à l'élève et une notification à l'école, les élèves reçoivent un e-mail de rappel la veille, et l'école gère les jours et les places depuis son propre panneau.",
-      "businessResult": "La Escuela Náutica de Valencia prend désormais les réservations et les acomptes en ligne, sous son propre domaine et avec son propre compte Stripe.",
+      "results": "La page a été mise en service avec de vrais paiements le 15 octobre 2026, et l'école y gère ses vrais jours de cours depuis cette date. Elle est en espagnol, avec une option en anglais. Chaque paiement envoie un reçu à l'élève et une notification à l'école, les élèves reçoivent un e-mail de rappel la veille, et l'école gère les jours et les places depuis son propre espace de gestion.",
+      "businessResult": "L'Escuela Náutica de Valencia prend désormais les réservations et les acomptes en ligne, sous son propre domaine et avec son propre compte Stripe.",
       "liveLabel": "Voir le site",
       "role": "Design, développement et mise en ligne",
       "metrics": [
@@ -791,11 +791,11 @@
         },
         {
           "value": "30 min",
-          "label": "De place bloquée pendant le paiement"
+          "label": "Place bloquée pendant le paiement"
         },
         {
           "value": "15 oct. 2026",
-          "label": "En service avec de vrais paiements depuis le"
+          "label": "Mise en service, avec de vrais paiements"
         }
       ],
       "keyFeatures": [
@@ -862,8 +862,8 @@
         "Du prototype statique à une page connectée à Stripe en cinq jours"
       ],
       "companion": {
-        "title": "Le panneau de l'école",
-        "summary": "Avec un mot de passe, l'école voit les réservations de chaque jour et ajoute à la main les élèves qui ont réservé par téléphone, pour que les places vendues hors du site soient comptées aussi. Elle imprime ou exporte la liste d'un jour, annule un jour entier en prévenant les élèves, et rembourse un paiement depuis le panneau. Le formulaire officiel du permis est rempli à partir de la réservation, en PDF. Les numéros de pièce d'identité sont supprimés 30 jours après le cours."
+        "title": "L'espace de gestion de l'école",
+        "summary": "Avec un mot de passe, l'école voit les réservations de chaque jour et ajoute à la main les élèves qui ont réservé par téléphone, pour que les places vendues hors du site soient comptées aussi. Elle imprime ou exporte la liste d'un jour, annule un jour entier en prévenant les élèves, et rembourse un paiement depuis cet espace. Le formulaire officiel du permis est rempli à partir de la réservation, en PDF. Les numéros de pièce d'identité sont supprimés 30 jours après le cours."
       }
     },
     "gcg-website": {
@@ -1604,7 +1604,7 @@
     "booking": {
       "title": "Sites de réservation pour l'hôtellerie et les rendez-vous",
       "shortDescription": "Des sites où vos clients réservent et vous paient directement.",
-      "longDescription": "Pour les petits hôtels, maisons d'hôtes, organisateurs d'excursions, salons et cliniques qui veulent des réservations sans payer de commission à une plateforme. Vos clients voient les vraies disponibilités, versent un acompte et reçoivent des rappels, et vous gardez le site, les réservations et votre fichier clients.",
+      "longDescription": "Pour les petits hôtels, maisons d'hôtes, organisateurs d'excursions, salons de beauté et cabinets de soins qui veulent des réservations sans payer de commission à une plateforme. Vos clients voient les vraies disponibilités, versent un acompte et reçoivent des rappels, et vous gardez le site, les réservations et votre fichier clients.",
       "deliverables": [
         "Conception et développement, pensés d'abord pour le téléphone",
         "Réservation en ligne avec acompte par carte",
@@ -1702,7 +1702,7 @@
       "description": "Une page de réservation ajoutée à votre site, de 300 à 600 €, ou un site complet avec réservation, de 900 à 1 700 €. Une seule fois, sans commission."
     },
     "work": {
-      "description": "La page de réservation créée pour Escuela Náutica de Valencia, en service avec de vrais paiements, et deux démos de Likwiid Direct à parcourir."
+      "description": "La page de réservation créée pour l'Escuela Náutica de Valencia, en service avec de vrais paiements, et deux démos de Likwiid Direct à parcourir."
     },
     "products": {
       "description": "Likwiid Direct, un moteur de réservation sans commission pour petits hébergements, et Likwiid Frame, un portfolio à vous pour photographes. Avec démos."
@@ -1749,7 +1749,7 @@
     "prefill": "Bonjour Gabriel, je lisais {{page}}. Mon site web : "
   },
   "sticky": {
-    "whatsapp": "WhatsApp Gabriel"
+    "whatsapp": "Gabriel sur WhatsApp"
   },
   "price": {
     "title": "Combien ça coûte",
@@ -1761,7 +1761,7 @@
     "band3Price": "environ 400 €, ou environ 900 € avec galeries où vos clients choisissent leurs photos, boutique de tirages et réservation",
     "noFee": "Aucune commission sur les réservations et aucun abonnement mensuel à payer à Likwiid.",
     "running": "Vous payez directement aux prestataires les frais habituels de tout site : votre domaine, votre hébergement, et les frais de carte de votre propre compte de paiement.",
-    "written": "Vous recevez le prix exact par écrit avant que quoi que ce soit ne commence.",
+    "written": "Vous recevez un devis écrit, au prix exact, avant le début du travail.",
     "terms": "Vous payez une partie quand nous nous mettons d'accord, et le solde seulement quand votre page est en ligne. Si elle n'est pas mise en ligne, vous ne payez pas le solde.",
     "firstProperty": "Aucun établissement payant n'utilise encore Likwiid Direct. Le premier bénéficie du bas de la fourchette de prix, en échange de l'autorisation de montrer le résultat.",
     "short": "Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois."
@@ -1772,7 +1772,7 @@
     "siteQ": "Ai-je besoin d'un nouveau site ?",
     "siteA": "Non. La page de réservation se place sur le site que vous avez déjà, et nous l'installons pour vous. Si vous n'avez pas de site, ou si vous en voulez un nouveau, nous le réalisons aussi.",
     "afterQ": "Qui s'en occupe après la mise en ligne ?",
-    "afterA": "La personne qui l'a créée. Vous écrivez à Gabriel par WhatsApp ou par e-mail et vous recevez une réponse sous 24 heures. Tout changement demandé plus tard reçoit un prix par écrit avant le début du travail. Chaque année, vous ne payez rien à Likwiid pour la faire fonctionner. Ce que vous payez chaque année, c'est votre domaine et votre hébergement, directement aux prestataires.",
+    "afterA": "La personne qui l'a créée. Vous écrivez à Gabriel par WhatsApp ou par e-mail et vous recevez une réponse sous 24 heures. Tout changement demandé plus tard fait l'objet d'un devis écrit avant le début du travail. Chaque année, vous ne payez rien à Likwiid pour la faire fonctionner. Ce que vous payez chaque année, c'est votre domaine et votre hébergement, directement aux prestataires.",
     "payQ": "Comment et quand est-ce que je paie ?",
     "payA": "Vous payez une partie quand nous nous mettons d'accord, et le solde seulement quand votre page est en ligne. Si elle n'est pas mise en ligne, vous ne payez pas le solde.",
     "platformQ": "Une plateforme de réservation fonctionne déjà bien pour moi. Ai-je besoin de cela ?",

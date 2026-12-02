@@ -70,7 +70,7 @@ const fr: DirectMarketContent = {
       kind: 'proof',
       id: 'proof',
       title: 'Une page de réservation qui reçoit déjà de vraies réservations',
-      body: 'Notre première page de réservation en service est celle que nous avons créée pour Escuela Náutica de Valencia, une école nautique. Les élèves réservent et paient sur le site de l\'école. Likwiid Direct reprend la même idée pour les hébergements, et aucun établissement payant ne l\'utilise encore.',
+      body: 'Notre première page de réservation en service est celle que nous avons créée pour l\'Escuela Náutica de Valencia, une école nautique. Les élèves réservent et paient sur le site de l\'école. Likwiid Direct reprend la même idée pour les hébergements, et aucun établissement payant ne l\'utilise encore.',
       linkLabel: 'Lire comment fonctionne la page de réservation de l\'école',
       to: '/work/escuela-nautica-valencia',
     },
