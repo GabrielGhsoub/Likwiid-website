@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom'
 import { m } from 'framer-motion'
 import { Mail, Github, Linkedin, Check, AlertCircle, ChevronDown } from 'lucide-react'
 import { PageTransition } from '../components/layout/PageTransition'
-import { SectionHeading } from '../components/ui/SectionHeading'
 import { Button } from '../components/ui/Button'
 import { WhatsAppIcon } from '../components/ui/WhatsAppIcon'
 import { useFormSubmit } from '../hooks/useFormSubmit'
@@ -90,118 +89,46 @@ export default function Contact() {
 
   return (
     <PageTransition>
-      <div className="pt-28 pb-16 px-6">
+      <div className="px-6 pb-16 pt-24 md:pt-28">
         <div className="mx-auto max-w-[1200px]">
-          <SectionHeading as="h1" title={t('contact.heading')} subtitle={t('contact.subheading')} />
+          {/* Small heading on a phone so the WhatsApp button and the first field fit on the
+              first screen. Desktop keeps the size of the other page headings. */}
+          <div className="mb-5 md:mb-10">
+            <h1 className="text-[1.75rem] font-bold leading-[1.12] tracking-tight text-text-primary font-[family-name:var(--font-display)] md:text-5xl md:leading-none">
+              {t('contact.heading')}
+            </h1>
+            <p className="mt-2 max-w-2xl text-base text-text-secondary md:mt-4 md:text-lg">
+              {t('contact.subheading')}
+            </p>
+          </div>
 
-          <div className="grid md:grid-cols-2 gap-16">
+          {/* Source order is the phone order: intro line, WhatsApp button, form, then the
+              explanatory blocks. Desktop places them by grid cell: explanatory column on the
+              left, form on the right from the first row. */}
+          <div className="grid md:grid-cols-2 md:grid-rows-[auto_auto_1fr] md:gap-x-16">
             {/* Not opacity-gated: this column holds the page's largest contentful paint, so it
                 must show on the first frame rather than wait for the animation bundle. */}
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold font-[family-name:var(--font-display)] text-text-primary">
-                {t('contact.introTitle')}
-              </h2>
-              <p className="mt-4 text-text-secondary leading-relaxed">
+            <div className="md:col-start-1 md:row-start-2 md:mt-4">
+              <p className="text-text-secondary leading-relaxed">
                 {t('contact.introBody')}
               </p>
-              <p className="mt-3 text-text-tertiary text-sm">
-                {t('contact.locationNote')}
-              </p>
-              <p className="mt-2 text-text-tertiary text-sm">{t('contact.callNote')}</p>
-
-              <div className="mt-8 flex items-center gap-4 rounded-lg border border-border bg-bg-secondary/50 p-4">
-                <div className="flex shrink-0 -space-x-3">
-                  <img
-                    src="/gabriel.webp"
-                    srcSet="/gabriel-112.webp 112w, /gabriel-560.webp 560w"
-                    sizes="72px"
-                    alt={t('contact.founderPhotoAlt')}
-                    width={72}
-                    height={72}
-                    loading="lazy"
-                    className="h-[72px] w-[72px] rounded-full border-2 border-border object-cover"
-                  />
-                  <img
-                    src="/emile.webp"
-                    srcSet="/emile-112.webp 112w, /emile.webp 640w"
-                    sizes="72px"
-                    alt={t('contact.cofounderPhotoAlt')}
-                    width={72}
-                    height={72}
-                    loading="lazy"
-                    className="h-[72px] w-[72px] rounded-full border-2 border-border object-cover"
-                  />
-                </div>
-                <p className="text-text-secondary text-sm leading-relaxed">
-                  {t('contact.founderNote')}
-                </p>
-              </div>
-
-              <div className="mt-8">
-                <h3 className="text-sm font-medium text-text-primary uppercase tracking-wider font-[family-name:var(--font-mono)]">
-                  {t('contact.stepsTitle')}
-                </h3>
-                <ol className="mt-3 space-y-2.5">
-                  {(['step1', 'step2', 'step3'] as const).map((step, i) => (
-                    <li key={step} className="flex gap-3 text-text-secondary text-sm leading-relaxed">
-                      <span className="text-accent-gold font-[family-name:var(--font-mono)] shrink-0">{i + 1}.</span>
-                      {t(`contact.${step}`)}
-                    </li>
-                  ))}
-                </ol>
-              </div>
-
-              <div className="mt-8 space-y-1">
-                <a
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 py-2 text-text-secondary hover:text-text-primary transition-colors"
-                  {...umamiAttrs('cta-whatsapp', { location: 'contact' })}
-                >
-                  <WhatsAppIcon size={20} className="text-accent-gold" />
-                  <span>
-                    WhatsApp: {SOCIAL.phone}{' '}
-                    <span className="text-text-tertiary text-sm">({t('contact.fastestReply')}. {t('contact.whatsappNote')})</span>
-                  </span>
-                </a>
-                <a
-                  href={`mailto:${SOCIAL.email}`}
-                  className="flex items-center gap-3 py-2 text-text-secondary hover:text-text-primary transition-colors"
-                  {...umamiAttrs('cta-email', { location: 'contact' })}
-                >
-                  <Mail size={20} className="text-accent-gold" />
-                  {SOCIAL.email}
-                </a>
-              </div>
-
-              <div className="mt-6 flex items-center gap-5">
-                <a
-                  href={SOCIAL.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
-                  className="p-2 -m-2 text-text-tertiary hover:text-text-primary transition-colors"
-                  {...umamiAttrs('social-click', { network: 'github', location: 'contact' })}
-                >
-                  <Github size={18} />
-                </a>
-                <a
-                  href={SOCIAL.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  className="p-2 -m-2 text-text-tertiary hover:text-text-primary transition-colors"
-                  {...umamiAttrs('social-click', { network: 'linkedin', location: 'contact' })}
-                >
-                  <Linkedin size={18} />
-                </a>
-              </div>
+              <Button
+                variant="secondary"
+                size="lg"
+                href={whatsappHref}
+                className="mt-4 w-full sm:w-auto md:mt-6"
+                umamiEvent="cta-whatsapp"
+                umamiData={{ location: 'contact-top' }}
+              >
+                <WhatsAppIcon size={18} className="text-accent-gold" />
+                {t('hero.ctaWhatsapp')}
+              </Button>
             </div>
 
             {/* Entrance only on client-side navigation: in the prerendered HTML the form is
                 visible from the first paint. */}
             <m.div
+              className="mt-7 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0"
               initial={fromHtml ? false : FADE_UP_INITIAL}
               animate={FADE_UP_ANIMATE}
               transition={TRANSITION_DELAY_02}
@@ -237,12 +164,12 @@ export default function Contact() {
                       }}
                     />
                   </p>
-                  <Link to={localize('/work')} className="mt-5 text-accent-gold text-sm hover:underline">
+                  <Link to={localize('/work')} className="mt-3 inline-flex min-h-11 items-center text-accent-gold text-sm hover:underline">
                     {t('contact.successBrowseWork')}
                   </Link>
                   <button
                     onClick={reset}
-                    className="mt-3 py-2 px-4 text-text-tertiary text-sm hover:text-text-primary hover:underline cursor-pointer"
+                    className="mt-1 min-h-11 py-2 px-4 text-text-tertiary text-sm hover:text-text-primary hover:underline cursor-pointer"
                   >
                     {t('contact.sendAnother')}
                   </button>
@@ -268,7 +195,7 @@ export default function Contact() {
                       aria-invalid={!!errors.name}
                       aria-describedby={errors.name ? 'name-error' : undefined}
                       onChange={() => errors.name && setErrors(prev => { const next = { ...prev }; delete next.name; return next })}
-                      className={`w-full px-4 py-3 rounded-lg bg-bg-secondary border ${errors.name ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300`}
+                      className={`w-full px-4 py-3 text-base rounded-lg bg-bg-secondary border ${errors.name ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300`}
                       placeholder={t('contact.placeholderName')}
                     />
                     {errors.name && <p id="name-error" className="mt-1 text-error-base text-xs">{errors.name}</p>}
@@ -288,7 +215,7 @@ export default function Contact() {
                       aria-invalid={!!errors.email}
                       aria-describedby={errors.email ? 'email-error' : undefined}
                       onChange={() => errors.email && setErrors(prev => { const next = { ...prev }; delete next.email; return next })}
-                      className={`w-full px-4 py-3 rounded-lg bg-bg-secondary border ${errors.email ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300`}
+                      className={`w-full px-4 py-3 text-base rounded-lg bg-bg-secondary border ${errors.email ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300`}
                       placeholder={t('contact.placeholderEmail')}
                     />
                     {errors.email && <p id="email-error" className="mt-1 text-error-base text-xs">{errors.email}</p>}
@@ -304,7 +231,7 @@ export default function Contact() {
                       type="text"
                       autoComplete="url"
                       inputMode="url"
-                      className="w-full px-4 py-3 rounded-lg bg-bg-secondary border border-border text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300"
+                      className="w-full px-4 py-3 text-base rounded-lg bg-bg-secondary border border-border text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300"
                       placeholder={t('contact.placeholderCompany')}
                     />
                   </div>
@@ -317,7 +244,7 @@ export default function Contact() {
                       <select
                         id="projectType"
                         name="projectType"
-                        className="w-full px-4 py-3 rounded-lg bg-bg-secondary border border-border text-text-primary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300 appearance-none"
+                        className="w-full px-4 py-3 text-base rounded-lg bg-bg-secondary border border-border text-text-primary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300 appearance-none"
                       >
                         <option value="">{t('contact.selectPlaceholder')}</option>
                         {PROJECT_TYPES.map((pt) => (
@@ -343,7 +270,7 @@ export default function Contact() {
                       aria-describedby={errors.message ? 'message-error' : undefined}
                       onChange={() => errors.message && setErrors(prev => { const next = { ...prev }; delete next.message; return next })}
                       rows={5}
-                      className={`w-full px-4 py-3 rounded-lg bg-bg-secondary border ${errors.message ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300 resize-none`}
+                      className={`w-full px-4 py-3 text-base rounded-lg bg-bg-secondary border ${errors.message ? 'border-error-base' : 'border-border'} text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-accent-gold focus:shadow-[0_0_0_3px_var(--color-accent-gold-dim)] transition-[border-color,box-shadow] duration-300 resize-none`}
                       placeholder={t('contact.placeholderMessage')}
                     />
                     {errors.message && <p id="message-error" className="mt-1 text-error-base text-xs">{errors.message}</p>}
@@ -361,13 +288,113 @@ export default function Contact() {
                     </div>
                   )}
 
-                  <Button type="submit" variant="primary" size="lg" disabled={status === 'submitting'} aria-busy={status === 'submitting'}>
+                  <Button type="submit" variant="primary" size="lg" className="w-full sm:w-auto" disabled={status === 'submitting'} aria-busy={status === 'submitting'}>
                     {status === 'submitting' ? t('contact.submitSending') : t('contact.submitSend')}
                   </Button>
                   <p className="text-text-tertiary text-xs">{t('contact.privacyNote')}</p>
                 </form>
               )}
             </m.div>
+
+            <h2 className="mt-10 border-t border-border pt-8 text-2xl font-bold text-text-primary font-[family-name:var(--font-display)] md:col-start-1 md:row-start-1 md:mt-0 md:border-0 md:pt-0 md:text-3xl">
+              {t('contact.introTitle')}
+            </h2>
+
+            <div className="md:col-start-1 md:row-start-3">
+              <p className="mt-4 text-text-tertiary text-sm md:mt-6">
+                {t('contact.locationNote')}
+              </p>
+              <p className="mt-2 text-text-tertiary text-sm">{t('contact.callNote')}</p>
+
+              <div className="mt-8 flex items-center gap-4 rounded-lg border border-border bg-bg-secondary/50 p-4">
+                <div className="flex shrink-0 -space-x-3">
+                  <img
+                    src="/gabriel.webp"
+                    srcSet="/gabriel-112.webp 112w, /gabriel-560.webp 560w"
+                    sizes="72px"
+                    alt={t('contact.founderPhotoAlt')}
+                    width={72}
+                    height={72}
+                    loading="lazy"
+                    className="h-14 w-14 rounded-full border-2 border-border object-cover md:h-[72px] md:w-[72px]"
+                  />
+                  <img
+                    src="/emile.webp"
+                    srcSet="/emile-112.webp 112w, /emile.webp 640w"
+                    sizes="72px"
+                    alt={t('contact.cofounderPhotoAlt')}
+                    width={72}
+                    height={72}
+                    loading="lazy"
+                    className="h-14 w-14 rounded-full border-2 border-border object-cover md:h-[72px] md:w-[72px]"
+                  />
+                </div>
+                <p className="text-text-secondary text-sm leading-relaxed">
+                  {t('contact.founderNote')}
+                </p>
+              </div>
+
+              <div className="mt-8">
+                <h3 className="text-sm font-medium text-text-primary uppercase tracking-wider font-[family-name:var(--font-mono)]">
+                  {t('contact.stepsTitle')}
+                </h3>
+                <ol className="mt-3 space-y-2.5">
+                  {(['step1', 'step2', 'step3'] as const).map((step, i) => (
+                    <li key={step} className="flex gap-3 text-text-secondary text-sm leading-relaxed">
+                      <span className="text-accent-gold font-[family-name:var(--font-mono)] shrink-0">{i + 1}.</span>
+                      {t(`contact.${step}`)}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              <div className="mt-8 space-y-1">
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center gap-3 py-2 text-text-secondary hover:text-text-primary transition-colors"
+                  {...umamiAttrs('cta-whatsapp', { location: 'contact' })}
+                >
+                  <WhatsAppIcon size={20} className="shrink-0 text-accent-gold" />
+                  <span>
+                    WhatsApp: {SOCIAL.phone}{' '}
+                    <span className="text-text-tertiary text-sm">({t('contact.fastestReply')}. {t('contact.whatsappNote')})</span>
+                  </span>
+                </a>
+                <a
+                  href={`mailto:${SOCIAL.email}`}
+                  className="flex min-h-11 items-center gap-3 py-2 text-text-secondary hover:text-text-primary transition-colors"
+                  {...umamiAttrs('cta-email', { location: 'contact' })}
+                >
+                  <Mail size={20} className="shrink-0 text-accent-gold" />
+                  {SOCIAL.email}
+                </a>
+              </div>
+
+              <div className="mt-6 flex items-center gap-7">
+                <a
+                  href={SOCIAL.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  className="-m-[13px] flex h-11 w-11 items-center justify-center text-text-tertiary hover:text-text-primary transition-colors"
+                  {...umamiAttrs('social-click', { network: 'github', location: 'contact' })}
+                >
+                  <Github size={18} />
+                </a>
+                <a
+                  href={SOCIAL.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  className="-m-[13px] flex h-11 w-11 items-center justify-center text-text-tertiary hover:text-text-primary transition-colors"
+                  {...umamiAttrs('social-click', { network: 'linkedin', location: 'contact' })}
+                >
+                  <Linkedin size={18} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
