@@ -9,7 +9,9 @@
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "menuLabel": "Menú de navegación",
-    "guides": "Guías"
+    "guides": "Guías",
+    "direct": "Páginas de reservas",
+    "prices": "Precios"
   },
   "theme": {
     "light": "Modo claro",
@@ -32,7 +34,11 @@
     "portfolioCalculator": "Calculadora de costes de portfolio",
     "otherSoftware": "Otro software que hemos hecho",
     "direct": "Likwiid Direct",
-    "work": "Lo que hemos hecho"
+    "work": "Lo que hemos hecho",
+    "forOwners": "Para propietarios",
+    "forPhotographers": "Para fotógrafos",
+    "forApps": "Apps y software",
+    "navLabel": "Enlaces del sitio"
   },
   "home": {
     "documentTitle": "Reservas para alojamientos, actividades y escuelas | Likwiid",

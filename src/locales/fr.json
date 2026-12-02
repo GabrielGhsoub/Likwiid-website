@@ -9,7 +9,9 @@
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "menuLabel": "Menu de navigation",
-    "guides": "Guides"
+    "guides": "Guides",
+    "direct": "Pages de réservation",
+    "prices": "Tarifs"
   },
   "theme": {
     "light": "Mode clair",
@@ -32,7 +34,11 @@
     "portfolioCalculator": "Calculateur du coût d'un portfolio",
     "otherSoftware": "Les autres logiciels que nous avons créés",
     "direct": "Likwiid Direct",
-    "work": "Nos réalisations"
+    "work": "Nos réalisations",
+    "forOwners": "Pour les propriétaires",
+    "forPhotographers": "Pour les photographes",
+    "forApps": "Applications et logiciels",
+    "navLabel": "Liens du site"
   },
   "home": {
     "documentTitle": "Réservation pour petits hôtels, excursions, écoles | Likwiid",
