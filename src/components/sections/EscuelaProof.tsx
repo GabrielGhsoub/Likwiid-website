@@ -30,7 +30,8 @@ export function EscuelaProof({ flush = false }: { flush?: boolean }) {
               alt={t('home.proofImageAlt')}
               width={600}
               height={1299}
-              loading="lazy"
+              loading="eager"
+              fetchPriority="high"
               decoding="async"
               className="block h-auto w-full"
             />

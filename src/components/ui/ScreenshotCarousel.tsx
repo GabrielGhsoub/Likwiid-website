@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect } from 'react'
+import { useState, useCallback, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { m, AnimatePresence } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
@@ -24,15 +24,33 @@ export function ScreenshotCarousel({ images, title, platform }: ScreenshotCarous
   const [direction, setDirection] = useState(0)
   const Frame = platform === 'mobile' ? PhoneFrame : BrowserFrame
 
-  // Warm the adjacent slides so a swipe or click reveals the next image immediately.
+  // Warm the adjacent slides so a swipe or click reveals the next image immediately, but only
+  // once the carousel is close to the screen: on a long page it often starts far below the fold.
+  const regionRef = useRef<HTMLDivElement>(null)
+  const [near, setNear] = useState(() => typeof IntersectionObserver === 'undefined')
   useEffect(() => {
-    if (images.length <= 1) return
+    const el = regionRef.current
+    if (!el || typeof IntersectionObserver === 'undefined') return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return
+        setNear(true)
+        observer.disconnect()
+      },
+      { rootMargin: '300px 0px' },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
+    if (!near || images.length <= 1) return
     const neighbors = [(current + 1) % images.length, (current - 1 + images.length) % images.length]
     neighbors.forEach((i) => {
       const img = new Image()
       img.src = images[i]
     })
-  }, [current, images])
+  }, [near, current, images])
 
   const paginate = useCallback((dir: number) => {
     setDirection(dir)
@@ -60,6 +78,7 @@ export function ScreenshotCarousel({ images, title, platform }: ScreenshotCarous
 
   return (
     <div
+      ref={regionRef}
       className="flex flex-col items-center gap-4"
       role="region"
       aria-roledescription="carousel"
@@ -103,6 +122,7 @@ export function ScreenshotCarousel({ images, title, platform }: ScreenshotCarous
                     alt={t('carousel.slideAlt', { title, index: current + 1 })}
                     className={`absolute inset-0 block h-full w-full ${platform === 'mobile' ? 'object-contain' : 'object-cover object-top'}`}
                     draggable={false}
+                    loading="lazy"
                     decoding="async"
                   />
                 </div>

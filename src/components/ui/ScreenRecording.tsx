@@ -31,7 +31,7 @@ export function ScreenRecording({ video, title, platform }: ScreenRecordingProps
             controls
             playsInline
             muted
-            preload="metadata"
+            preload="none"
             aria-label={label}
             title={label}
           />
