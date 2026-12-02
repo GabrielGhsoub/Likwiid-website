@@ -13,7 +13,7 @@ interface PriceBlockProps {
 }
 
 const BANDS = ['band1', 'band2', 'band3'] as const
-const NOTES = ['noFee', 'running', 'written', 'terms'] as const
+const NOTES = ['noFee', 'drivers', 'running', 'hosted', 'written', 'terms'] as const
 
 // One price block for the whole site, so every page states the same figures.
 export function PriceBlock({ showFrame = true, showFirstProperty = true, id = 'price', flush = false }: PriceBlockProps) {
