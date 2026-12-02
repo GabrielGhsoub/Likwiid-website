@@ -49,7 +49,7 @@ const fr: DirectMarketContent = {
       items: [
         { title: 'Terrains et créneaux', desc: 'Chaque terrain a ses créneaux et son prix. Un créneau ne s\'affiche complet que lorsque tous les terrains sont réservés.' },
         { title: 'Une liste d\'attente aux heures pleines', desc: 'Quand tout est pris, le joueur s\'inscrit sur la liste d\'attente au lieu de vous écrire. Rien n\'est débité, et vous proposez la place depuis votre espace quand elle se libère.' },
-        { title: 'Des annulations encadrées', desc: 'Vous fixez le délai de prévenance. Annulé assez tôt, l\'acompte devient un avoir pour une autre réservation ; annulé trop tard, il reste au club.' },
+        { title: 'Des annulations encadrées', desc: 'Vous fixez le délai d\'annulation. Annulé assez tôt, l\'acompte devient un avoir pour une autre réservation ; annulé trop tard, il reste au club.' },
         { title: 'Délais et fermetures', desc: 'Le délai minimum avant une réservation et les dates fermées pour les congés, les travaux ou un week-end de tournoi.' },
         { title: 'Vos conditions, acceptées d\'abord', desc: 'Vos conditions d\'annulation et de paiement figurent à la dernière étape, et personne ne réserve sans cocher qu\'il les a lues.' },
         { title: 'Un espace pour l\'accueil', desc: 'Des réservations à rechercher et exporter, des demandes à accepter ou refuser et un calendrier où vous bloquez des dates en un clic.' },
@@ -87,7 +87,7 @@ const fr: DirectMarketContent = {
       a: 'Aucune commission sur aucune réservation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
     },
   ],
-  closingTitle: 'Racontez-nous comment votre club réserve aujourd\'hui',
+  closingTitle: 'Racontez-nous comment votre club prend ses réservations aujourd\'hui',
   closingBody:
     'Envoyez-nous vos terrains, vos horaires et la façon dont les joueurs réservent aujourd\'hui. Nous répondons sous 24 heures avec la façon dont Likwiid Direct s\'intégrerait, et ce qu\'il ne ferait pas.',
   directCrumb: 'Likwiid Direct',

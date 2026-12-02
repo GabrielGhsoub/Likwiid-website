@@ -70,7 +70,7 @@ const fr: DirectMarketContent = {
       kind: 'proof',
       id: 'proof',
       title: 'Déjà en service pour une école nautique',
-      body: 'La page de réservation que nous avons créée pour Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
+      body: 'La page de réservation que nous avons créée pour l\'Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
       linkLabel: 'Lire comment fonctionne la page de réservation de l\'école',
       to: '/work/escuela-nautica-valencia',
     },
@@ -98,7 +98,7 @@ const fr: DirectMarketContent = {
       a: 'Aucune commission sur aucune plongée ni aucune formation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
     },
   ],
-  closingTitle: 'Racontez-nous comment votre centre réserve aujourd\'hui',
+  closingTitle: 'Racontez-nous comment votre centre prend ses réservations aujourd\'hui',
   closingBody:
     'Envoyez-nous vos sorties, vos formations et ce que vous demandez aux plongeurs avant leur venue. Nous répondons sous 24 heures avec la façon dont Likwiid Direct s\'intégrerait, et ce qu\'il ne ferait pas.',
   directCrumb: 'Likwiid Direct',
