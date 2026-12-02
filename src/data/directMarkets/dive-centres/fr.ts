@@ -95,7 +95,7 @@ const fr: DirectMarketContent = {
     },
     {
       q: 'Combien ça coûte, et prenez-vous une commission ?',
-      a: 'Aucune commission sur aucune plongée ni aucune formation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
+      a: 'Aucune commission sur aucune plongée ni aucune formation. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois. Ou bien nous hébergeons la page à votre place pour 15 € par mois, sans frais de mise en place.',
     },
   ],
   closingTitle: 'Racontez-nous comment votre centre prend ses réservations aujourd\'hui',
