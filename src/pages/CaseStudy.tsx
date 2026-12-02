@@ -11,6 +11,8 @@ import { ScreenshotCarousel } from '../components/ui/ScreenshotCarousel'
 import { ScreenRecording } from '../components/ui/ScreenRecording'
 import { WhatsAppIcon } from '../components/ui/WhatsAppIcon'
 import { ClientQuote } from '../components/sections/ClientQuote'
+import { PhoneFrame } from '../components/ui/DeviceFrame'
+import { cardImageProps } from '../utils/responsiveImages'
 import { useLocalizedProjects } from '../i18n/localizedContent'
 import { useWhatsAppHref } from '../hooks/useWhatsAppHref'
 import { umamiAttrs } from '../utils/analytics'
@@ -71,7 +73,7 @@ function Reveal({ children, className }: { children: ReactNode; className?: stri
 }
 
 export default function CaseStudy() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const whatsappHref = useWhatsAppHref()
   const localize = useLocalizedPath()
   const { slug } = useParams<{ slug: string }>()
@@ -135,17 +137,106 @@ export default function CaseStudy() {
     ? t(`projectsData.${project.slug}.companion.summary`, { defaultValue: companion.summary })
     : ''
 
+  // Owner pages open on the client's page on a phone, with the client's own short words.
+  const ownerHero = project.forOwners ? project.heroImage : undefined
+  const pageLang = (i18n.resolvedLanguage ?? i18n.language ?? 'en').slice(0, 2)
+  const shortQuote = project.secondQuote ?? project.quote
+  const heroQuoteLang = shortQuote ? ([pageLang, 'en', shortQuote.originalLang] as const).find((l) => l && shortQuote.text[l as keyof typeof shortQuote.text]?.trim()) : undefined
+  const heroQuote =
+    ownerHero && shortQuote && heroQuoteLang
+      ? {
+          text: shortQuote.text[heroQuoteLang as keyof typeof shortQuote.text]!.trim(),
+          lang: heroQuoteLang,
+          name: shortQuote.name,
+          role: shortQuote.role,
+          translated: shortQuote.originalLang !== undefined && heroQuoteLang !== shortQuote.originalLang,
+        }
+      : undefined
+
+  const contactButtons = (
+    <>
+      <Link
+        to={localize('/contact')}
+        className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full bg-accent-gold px-5 py-2.5 text-sm font-semibold text-text-inverse no-underline transition-opacity hover:opacity-90"
+        {...umamiAttrs('cta-start-project', { location: 'case-study', project: project.slug })}
+      >
+        {t('caseStudy.startProject')}
+        <ArrowRight size={15} />
+      </Link>
+      <a
+        href={whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-text-primary no-underline transition-colors hover:border-border-hover"
+        {...umamiAttrs('cta-whatsapp', { location: 'case-study', project: project.slug })}
+      >
+        <WhatsAppIcon size={16} />
+        {t('caseStudy.whatsapp')}
+      </a>
+    </>
+  )
+
   const storeLinkClass =
     'inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs font-medium text-text-primary transition-colors hover:border-border-hover'
 
+  const heroLinks = (
+    <>
+      {heroTags.map((tech) => (
+        <Badge key={tech}>{tech}</Badge>
+      ))}
+      {project.liveUrl && (
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={storeLinkClass}
+          {...umamiAttrs('store-link', { store: project.liveLabel ? 'web' : 'ios', project: project.slug, location: 'case-study' })}
+        >
+          <ExternalLink size={12} /> {project.liveLabel ?? t('caseStudy.appStore')}
+        </a>
+      )}
+      {project.iosUrl && (
+        <a
+          href={project.iosUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={storeLinkClass}
+          {...umamiAttrs('store-link', { store: 'ios', project: project.slug, location: 'case-study' })}
+        >
+          <ExternalLink size={12} /> {t('caseStudy.appStore')}
+        </a>
+      )}
+      {project.androidUrl && (
+        <a
+          href={project.androidUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={storeLinkClass}
+          {...umamiAttrs('store-link', { store: 'android', project: project.slug, location: 'case-study' })}
+        >
+          <ExternalLink size={12} /> {project.androidLabel ?? t('caseStudy.playStore')}
+        </a>
+      )}
+    </>
+  )
+
+  const metricItems = metrics.map((metric) => (
+    <div key={metric.label} title={metric.basis} className="flex flex-col-reverse justify-end">
+      <dt className="mt-1 text-sm leading-snug text-text-secondary">{metric.label}</dt>
+      <dd className={`font-bold leading-tight tabular-nums text-text-primary font-[family-name:var(--font-display)] ${ownerHero ? 'text-2xl' : 'text-2xl md:text-3xl'}`}>
+        {metric.value}
+      </dd>
+    </div>
+  ))
+
   return (
     <PageTransition key={slug}>
-      <div className="px-6 pb-16 pt-28">
+      <div className="px-6 pb-16 pt-24 md:pt-28">
         <div className="relative mx-auto max-w-[820px]">
           {/* ---------- Back link ---------- */}
           <Link
             to={localize('/work')}
-            className="mb-8 inline-flex w-fit items-center gap-2 py-1 text-sm text-text-secondary transition-colors hover:text-text-primary"
+            className="mb-5 inline-flex min-h-11 w-fit items-center gap-2 py-1 text-sm text-text-secondary transition-colors hover:text-text-primary md:mb-8"
           >
             <ArrowLeft size={14} /> {t('caseStudy.backToWork')}
           </Link>
@@ -154,49 +245,59 @@ export default function CaseStudy() {
           {/* Above the fold: the entrance only plays on client-side navigation. In the
               prerendered HTML it is visible from the first paint. */}
           <m.div initial={fromHtml ? false : FADE_UP_INITIAL} animate={FADE_UP_VISIBLE} transition={TRANSITION_BASE}>
-            <h1 className="text-3xl font-bold leading-[1.08] tracking-tight text-text-primary font-[family-name:var(--font-display)] md:text-5xl">
-              {project.title}
+            <h1 className="text-[1.75rem] font-bold leading-[1.1] tracking-tight text-text-primary font-[family-name:var(--font-display)] md:text-5xl md:leading-[1.08]">
+              {project.headline ?? project.title}
             </h1>
-            {lead && <p className="mt-4 max-w-2xl text-lg leading-relaxed text-text-secondary md:text-xl">{lead}</p>}
+            {lead && <p className="mt-3 max-w-2xl text-base leading-relaxed text-text-secondary md:mt-4 md:text-xl">{lead}</p>}
 
-            <div className="mt-6 flex flex-wrap items-center gap-2">
-              {heroTags.map((tech) => (
-                <Badge key={tech}>{tech}</Badge>
-              ))}
-              {project.liveUrl && (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={storeLinkClass}
-                  {...umamiAttrs('store-link', { store: project.liveLabel ? 'web' : 'ios', project: project.slug, location: 'case-study' })}
-                >
-                  <ExternalLink size={12} /> {project.liveLabel ?? t('caseStudy.appStore')}
-                </a>
-              )}
-              {project.iosUrl && (
-                <a
-                  href={project.iosUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={storeLinkClass}
-                  {...umamiAttrs('store-link', { store: 'ios', project: project.slug, location: 'case-study' })}
-                >
-                  <ExternalLink size={12} /> {t('caseStudy.appStore')}
-                </a>
-              )}
-              {project.androidUrl && (
-                <a
-                  href={project.androidUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={storeLinkClass}
-                  {...umamiAttrs('store-link', { store: 'android', project: project.slug, location: 'case-study' })}
-                >
-                  <ExternalLink size={12} /> {project.androidLabel ?? t('caseStudy.playStore')}
-                </a>
-              )}
-            </div>
+            {/* ---------- Owner pages: the client's page on a phone, the client's words and the
+                way to write, all on the first screen ---------- */}
+            {ownerHero && (
+              <div className="mt-6 grid grid-cols-[112px_minmax(0,1fr)] items-start gap-4 sm:grid-cols-[200px_minmax(0,1fr)] sm:grid-rows-[auto_auto_auto_1fr] sm:gap-x-10 md:mt-8">
+                <div className="sm:row-span-4">
+                  <PhoneFrame>
+                    <img
+                      src={ownerHero}
+                      {...cardImageProps(ownerHero, '(min-width: 640px) 188px, 100px')}
+                      alt={project.previewAlt ?? project.title}
+                      width={600}
+                      height={1299}
+                      loading="eager"
+                      fetchPriority="high"
+                      decoding="async"
+                      className="block h-auto w-full"
+                    />
+                  </PhoneFrame>
+                </div>
+                <div className="min-w-0">
+                  {heroQuote && (
+                    <figure className="m-0">
+                      <blockquote lang={heroQuote.lang !== pageLang ? heroQuote.lang : undefined} className="m-0">
+                        <p className="m-0 text-[15px] font-medium leading-snug text-text-primary font-[family-name:var(--font-display)] sm:text-xl sm:leading-snug">
+                          &ldquo;{heroQuote.text}&rdquo;
+                        </p>
+                      </blockquote>
+                      <figcaption className="mt-2 text-sm leading-snug text-text-secondary sm:mt-3">
+                        {heroQuote.name}, {heroQuote.role}
+                        {heroQuote.translated && <span className="block text-xs text-text-tertiary">{t('caseStudy.quoteTranslatedEs')}</span>}
+                      </figcaption>
+                    </figure>
+                  )}
+                  {!heroQuote && project.businessResult && (
+                    <p className="m-0 text-[15px] font-medium leading-snug text-text-primary font-[family-name:var(--font-display)] sm:text-xl sm:leading-snug">
+                      {project.businessResult}
+                    </p>
+                  )}
+                </div>
+                <div className="col-span-2 flex flex-col gap-3 sm:col-span-1 sm:col-start-2 sm:flex-row sm:flex-wrap sm:items-center">{contactButtons}</div>
+                <div className="col-span-2 flex flex-wrap items-center gap-2 sm:col-span-1 sm:col-start-2">{heroLinks}</div>
+                {metrics.length > 0 && (
+                  <dl className="col-span-2 mt-3 grid grid-cols-2 gap-x-4 gap-y-5 sm:col-span-1 sm:col-start-2 sm:mt-2 lg:grid-cols-3">{metricItems}</dl>
+                )}
+              </div>
+            )}
+
+            {!ownerHero && <div className="mt-6 flex flex-wrap items-center gap-2">{heroLinks}</div>}
 
             {/* ---------- Screen recording of the real app ---------- */}
             {/* Above the facts so a phone visitor sees it on the first screen. */}
@@ -206,8 +307,8 @@ export default function CaseStudy() {
               </div>
             )}
 
-            {/* ---------- Meta strip ---------- */}
-            {facts.length > 0 && (
+            {/* ---------- Meta strip (owner pages show it lower, after the overview) ---------- */}
+            {!ownerHero && facts.length > 0 && (
               <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-4 border-y border-border py-5">
                 {facts.map((f) => (
                   <div key={f.label} className="min-w-0">
@@ -220,19 +321,11 @@ export default function CaseStudy() {
               </dl>
             )}
 
-            {/* ---------- Metrics ---------- */}
-            {metrics.length > 0 && (
-              <dl className={`mt-8 grid grid-cols-2 gap-x-4 gap-y-6 ${METRIC_COLS[Math.max(metrics.length, 2)] ?? 'sm:grid-cols-4'}`}>
-                {metrics.map((metric) => (
-                  <div key={metric.label} title={metric.basis} className="flex flex-col-reverse justify-end">
-                    <dt className="mt-1 text-sm leading-snug text-text-secondary">{metric.label}</dt>
-                    <dd className="text-2xl font-bold leading-tight tabular-nums text-text-primary font-[family-name:var(--font-display)] md:text-3xl">
-                      {metric.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+            {/* ---------- Metrics, then the way to write ---------- */}
+            {!ownerHero && metrics.length > 0 && (
+              <dl className={`mt-8 grid grid-cols-2 gap-x-4 gap-y-6 ${METRIC_COLS[Math.max(metrics.length, 2)] ?? 'sm:grid-cols-4'}`}>{metricItems}</dl>
             )}
+            {!ownerHero && <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">{contactButtons}</div>}
 
             {/* ---------- Now open source (links to the app's section on /open-source/) ---------- */}
             {project.openSource && (
@@ -281,6 +374,21 @@ export default function CaseStudy() {
             </Reveal>
           )}
 
+          {ownerHero && facts.length > 0 && (
+            <Reveal className="mt-10">
+              <dl className="flex flex-wrap gap-x-8 gap-y-4 border-y border-border py-5">
+                {facts.map((f) => (
+                  <div key={f.label} className="min-w-0">
+                    <dt className="text-[11px] uppercase tracking-wider text-text-tertiary font-[family-name:var(--font-mono)]">
+                      {f.label}
+                    </dt>
+                    <dd className="mt-1 text-sm text-text-primary">{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
+          )}
+
           {/* ---------- Challenge, Approach, Outcome ---------- */}
           {steps.length > 0 && (
             <Reveal className="mt-12">
@@ -288,7 +396,7 @@ export default function CaseStudy() {
                 {steps.map((step) => (
                   <div key={step.label} className="flex flex-col bg-bg-secondary p-5">
                     <SubTitle>{step.label}</SubTitle>
-                    <p className="text-sm leading-relaxed text-text-secondary">{step.content}</p>
+                    <p className="text-base leading-relaxed text-text-secondary">{step.content}</p>
                   </div>
                 ))}
               </div>
@@ -304,11 +412,11 @@ export default function CaseStudy() {
                   <li key={feature.title} className="flex items-start gap-3 rounded-lg border border-border bg-bg-secondary p-4">
                     <Check size={16} strokeWidth={2.5} className="mt-0.5 shrink-0 text-accent-gold" aria-hidden="true" />
                     <div className="min-w-0">
-                      <h3 className="text-sm font-semibold leading-snug text-text-primary font-[family-name:var(--font-display)]">
+                      <h3 className="text-base font-semibold leading-snug text-text-primary font-[family-name:var(--font-display)]">
                         {feature.title}
                       </h3>
                       {feature.description && (
-                        <p className="mt-1 text-sm leading-snug text-text-secondary">{feature.description}</p>
+                        <p className="mt-1 text-base leading-relaxed text-text-secondary">{feature.description}</p>
                       )}
                     </div>
                   </li>
@@ -348,7 +456,7 @@ export default function CaseStudy() {
           {isClientWork && project.quote && (
             <Reveal className="mt-16">
               <ClientQuote quote={project.quote} />
-              {project.secondQuote && <ClientQuote quote={project.secondQuote} compact className="mt-6" />}
+              {project.secondQuote && !heroQuote && <ClientQuote quote={project.secondQuote} compact className="mt-6" />}
             </Reveal>
           )}
 
@@ -403,7 +511,7 @@ export default function CaseStudy() {
                             {architecture.map((note) => (
                               <div key={note.area} className="grid gap-1 py-4 sm:grid-cols-[180px_1fr] sm:gap-6">
                                 <dt className="font-medium text-text-primary font-[family-name:var(--font-display)]">{note.area}</dt>
-                                {note.detail && <dd className="text-sm leading-relaxed text-text-secondary">{note.detail}</dd>}
+                                {note.detail && <dd className="text-base leading-relaxed text-text-secondary">{note.detail}</dd>}
                               </div>
                             ))}
                           </dl>
@@ -417,7 +525,7 @@ export default function CaseStudy() {
                             {highlights.map((item, i) => (
                               <li key={i} className="flex items-start gap-3">
                                 <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-text-tertiary" aria-hidden="true" />
-                                <span className="text-sm leading-relaxed text-text-secondary">{item}</span>
+                                <span className="text-base leading-relaxed text-text-secondary">{item}</span>
                               </li>
                             ))}
                           </ul>
@@ -443,44 +551,12 @@ export default function CaseStudy() {
                 {t('caseStudy.similarProject')}
               </h2>
               <p className="mt-2 max-w-xl text-text-secondary">{t('caseStudy.similarProjectBody')}</p>
-              <div className="mt-6 flex flex-wrap items-center gap-3">
-                <Link
-                  to={localize('/contact')}
-                  className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-accent-gold px-5 py-2.5 text-sm font-semibold text-text-inverse no-underline transition-opacity hover:opacity-90"
-                  {...umamiAttrs('cta-start-project', { location: 'case-study', project: project.slug })}
-                >
-                  {t('caseStudy.startProject')}
-                  <ArrowRight size={15} />
-                </Link>
-                <a
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-text-primary no-underline transition-colors hover:border-border-hover"
-                  {...umamiAttrs('cta-whatsapp', { location: 'case-study', project: project.slug })}
-                >
-                  <WhatsAppIcon size={16} />
-                  {t('caseStudy.whatsapp')}
-                </a>
-              </div>
+              <div className="mt-6 flex flex-wrap items-center gap-3">{contactButtons}</div>
             </section>
           </Reveal>
 
-          {/* ---------- Next project ---------- */}
-          {project.forOwners && (
-            <div className="mt-16 border-t border-border pt-8">
-              <Link to={localize('/direct')} className="group flex items-center justify-between no-underline">
-                <div>
-                  <span className="text-xs uppercase tracking-wider text-text-tertiary">{t('caseStudy.nextDirectLabel')}</span>
-                  <h2 className="text-xl font-semibold text-text-primary transition-colors font-[family-name:var(--font-display)] group-hover:text-accent-gold">
-                    {t('caseStudy.nextDirect')}
-                  </h2>
-                </div>
-                <ArrowRight className="text-text-tertiary transition-colors group-hover:text-accent-gold" size={24} />
-              </Link>
-            </div>
-          )}
-          {!project.forOwners && nextProject && nextProject.slug !== project.slug && (
+          {/* ---------- Next project (the list opens with the work for owners) ---------- */}
+          {nextProject && nextProject.slug !== project.slug && (
             <div className="mt-16 border-t border-border pt-8">
               <Link to={localize(`/work/${nextProject.slug}`)} className="group flex items-center justify-between no-underline">
                 <div>
