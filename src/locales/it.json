@@ -870,6 +870,7 @@
     "gcg-website": {
       "liveLabel": "Vedi il sito",
       "title": "Sito web di GCG",
+      "seoDescription": "Sito per una società di consulenza scientifica, con un percorso chiaro per ogni pubblico: aziende, gruppi di ricerca, studenti, famiglie e investitori.",
       "subtitle": "Sito per una società di consulenza scientifica con un percorso chiaro per ogni pubblico",
       "oneLiner": "Sito per una società di consulenza scientifica, con un percorso chiaro per ogni pubblico.",
       "description": "Ghoussoub Consulting Group offre supporto alla ricerca, ripetizioni e consulenza sugli investimenti a clienti molto diversi tra loro. Il nuovo sito dà a ogni pubblico un punto di partenza chiaro e un modo semplice per mettersi in contatto.",
@@ -950,6 +951,7 @@
     },
     "voxflow": {
       "title": "VoxFlow",
+      "seoDescription": "Un'app privata e offline che guida 10 minuti di esercizio vocale al giorno, con registrazioni che non lasciano mai il telefono.",
       "subtitle": "Un'app per l'esercizio vocale quotidiano che funziona completamente offline",
       "oneLiner": "Un'app privata e offline che ti guida in 10 minuti di esercizio vocale al giorno.",
       "description": "VoxFlow riunisce timer, istruzioni, registratore e letture per il recupero della voce in una routine tranquilla di 10 minuti. Non richiede un account e conserva ogni registrazione sul telefono.",
@@ -1272,6 +1274,7 @@
     },
     "breathebreak": {
       "title": "BreatheBreak",
+      "seoDescription": "Un'app per la barra dei menu del Mac che ricorda di fare brevi pause per respirare, e resta in silenzio durante le chiamate.",
       "subtitle": "Promemoria per respirare nella barra dei menu del Mac, per le lunghe giornate davanti allo schermo",
       "oneLiner": "Un'app per la barra dei menu del Mac che ricorda a chi lavora alla scrivania di fare brevi pause per respirare.",
       "description": "BreatheBreak sta nella barra dei menu del Mac e propone brevi esercizi di respirazione durante la giornata di lavoro. Resta in silenzio durante le chiamate, in modalità Full immersion e fuori dall'orario di lavoro.",
@@ -1736,6 +1739,15 @@
   "founderLine": {
     "text": "Sono Gabriel Ghoussoub. Lo realizzo io e ti rispondo io, entro 24 ore.",
     "photoAlt": "Gabriel Ghoussoub"
+  },
+  "ownerWork": {
+    "title": "Altri due clienti",
+    "body": "Attività reali, con il loro nome, e quello che abbiamo realizzato per ciascuna.",
+    "giteLine": "Un gîte familiare per escursionisti nel Medio Atlante, in Marocco. Le modifiche al sito chieste dal proprietario, online dal 1º dicembre 2026, e un'anteprima dello stesso contenuto pensata per il telefono.",
+    "padelLine": "Prenotazione campi, partite e campionati per i giocatori di padel in Libano. Disponibile su App Store e Google Play."
+  },
+  "whatsapp": {
+    "prefill": "Buongiorno Gabriel, stavo leggendo {{page}}. Il mio sito è: "
   },
   "sticky": {
     "whatsapp": "Gabriel su WhatsApp"

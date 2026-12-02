@@ -246,7 +246,8 @@ export default function PortfolioCostCalculator() {
             </h2>
             <p className="mt-4 max-w-3xl text-text-secondary leading-relaxed">{t('tools.portfolio.ctaBody')}</p>
             <p className="mt-4 max-w-3xl font-medium text-text-primary leading-relaxed">
-              {t('price.band3Name')}: {t('price.band3Price')}.
+              {/* French sets a no-break space before the colon. */}
+              {t('price.band3Name')}{lang === 'fr' ? '\u00a0:' : ':'} {t('price.band3Price')}.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Button variant="primary" size="lg" href="/frame" umamiEvent="tool-cta" umamiData={{ tool: 'portfolio-cost-calculator', target: 'frame' }}>

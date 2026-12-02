@@ -158,7 +158,7 @@ type WorkFilter = 'all' | 'client' | 'studio'
 // The tourism pages lead with the booking work. Everything else Likwiid has built lives
 // here: client apps, our own apps, and the engineering services behind them.
 const OTHER_SERVICE_IDS = ['products', 'ai', 'architecture']
-const LEAD_TOURISM_SLUG = 'escuela-nautica-valencia'
+const LEAD_OWNER_SLUGS: readonly string[] = ['escuela-nautica-valencia', 'gite-de-la-gorge']
 
 export default function Software() {
   const { t } = useTranslation()
@@ -169,9 +169,10 @@ export default function Software() {
 
   const lang = useCurrentLanguage()
   // Case studies without a translation are left out of the translated lists, so a reader
-  // never lands on an English page from a Spanish one. The boat licence school leads /work/.
+  // never lands on an English page from a Spanish one. The boat licence school and the gîte
+  // lead /work/.
   const localizedProjects = useLocalizedProjects().filter(
-    (p) => p.slug !== LEAD_TOURISM_SLUG && (lang === DEFAULT_LANGUAGE || isLocalizedCaseStudy(p.slug)),
+    (p) => !LEAD_OWNER_SLUGS.includes(p.slug) && (lang === DEFAULT_LANGUAGE || isLocalizedCaseStudy(p.slug)),
   )
   const otherServices = useLocalizedServices().filter((s) => OTHER_SERVICE_IDS.includes(s.id))
   const clientProjects = localizedProjects.filter((p) => p.client !== 'Likwiid')

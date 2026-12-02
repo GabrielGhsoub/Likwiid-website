@@ -30,10 +30,10 @@ export default {
         'Richiesta di prenotazione o prenotazione immediata? Pro e contro per strutture e attività, soluzioni miste e come rispondere e rifiutare le richieste.',
     },
     fr: {
-      title: 'Demande de réservation ou réservation instantanée : que choisir ?',
-      docTitle: 'Demande ou réservation instantanée ? | Likwiid',
+      title: 'Demande de réservation ou réservation instantanée : que choisir ?',
+      docTitle: 'Demande ou réservation instantanée ? | Likwiid',
       description:
-        'Demande de réservation ou réservation instantanée ? Avantages et limites pour hébergements et activités, formules mixtes, et comment répondre et refuser.',
+        'Demande de réservation ou réservation instantanée ? Avantages et limites pour hébergements et activités, formules mixtes, et comment répondre et refuser.',
     },
   },
 } satisfies GuideMeta

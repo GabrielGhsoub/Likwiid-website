@@ -1,4 +1,5 @@
-"""Open Graph cards for the product pages: public/og-direct.png and public/og-frame.png.
+"""Open Graph cards for the product pages (public/og-direct.png, one per language, and
+public/og-frame.png) and for client work (public/og-escuela.png, public/og-padel.png).
 
 Text is drawn as outlines from the site's own font files (Mona Sans, Inter), so the
 render does not depend on installed fonts. The Likwiid wordmark is reused from
@@ -153,6 +154,125 @@ def card(product, lines, shot, crop, url_text):
 """
 
 
+def phone_shot(path, width):
+    """Resize a phone capture to 2x the drawn width and embed it as a JPEG data URI."""
+    tmp = os.path.join(TMP, os.path.basename(path) + ".phone.jpg")
+    subprocess.run(["magick", path, "-resize", f"{width * 2}x", "-quality", "90", tmp], check=True)
+    w, h = map(int, subprocess.run(["magick", "identify", "-format", "%w %h", tmp], capture_output=True, text=True, check=True).stdout.split())
+    return "data:image/jpeg;base64," + base64.b64encode(open(tmp, "rb").read()).decode(), width * h / w
+
+
+def work_card(headline, small, shot, url_text):
+    """Client work: a headline that says what was built, one line of proof, the page on a phone.
+
+    The wordmark stays small so the card reads as the client's project, not as a Likwiid product.
+    """
+    x0 = 80
+    k = 44 / WM_EM
+    wm_top = 70
+
+    head_size, head_lead = 62, 72
+    block = (len(headline) - 1) * head_lead + 64
+    head_y = (H - block) / 2 + 40
+    head = []
+    room = W - 96 - 268 - 10 - 36 - x0  # up to the phone, with a gap
+    for i, line in enumerate(headline):
+        p, width = MONA.path(line, head_size, tracking=-0.012 * head_size)
+        if width > room:
+            raise ValueError(f"headline line too wide ({width:.0f} > {room}): {line}")
+        head.append(f'<path transform="translate({x0 - 2} {num(head_y + i * head_lead)})" d="{p}" fill="{FG}"/>')
+    small_path, small_width = INTER.path(small, 28)
+    if small_width > room:
+        raise ValueError(f"small line too wide ({small_width:.0f} > {room}): {small}")
+    small_y = head_y + (len(headline) - 1) * head_lead + 64
+
+    url_path, _ = INTER_MED.path(url_text, 24, tracking=0.2)
+    url_y = H - 74
+
+    # The phone stands on the right, cut off by the bottom edge of the card.
+    pw = 268
+    uri, ih = phone_shot(shot, pw)
+    bezel = 10
+    px = W - 96 - pw
+    py = 62
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+  <defs>
+    <radialGradient id="glow" cx="{num(px + pw / 2)}" cy="{num(H / 2)}" r="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="{TEAL}" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="{TEAL}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="screen"><rect x="{num(px)}" y="{num(py)}" width="{pw}" height="{num(ih)}" rx="26"/></clipPath>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="{W}" height="{H}" fill="{BG}"/>
+  <rect width="{W}" height="{H}" fill="url(#glow)"/>
+  <rect x="0" y="0" width="{W}" height="6" fill="{ACC}"/>
+  <g transform="translate({x0} {wm_top}) scale({k:.4f})">
+    <path d="{WM_LETTERS}" fill="{FG}"/>
+    <path d="{WM_DROPS}" fill="{ACC}"/>
+  </g>
+  {"".join(head)}
+  <path transform="translate({x0} {num(small_y)})" d="{small_path}" fill="{SUB}"/>
+  <path transform="translate({x0} {url_y})" d="{url_path}" fill="{MUTED}"/>
+  <g filter="url(#shadow)">
+    <rect x="{num(px - bezel)}" y="{num(py - bezel)}" width="{pw + 2 * bezel}" height="{num(ih + 2 * bezel)}" rx="36" fill="#1B1E25"/>
+  </g>
+  <rect x="{num(px - bezel + 0.5)}" y="{num(py - bezel + 0.5)}" width="{pw + 2 * bezel - 1}" height="{num(ih + 2 * bezel - 1)}" rx="35.5" fill="none" stroke="#2A2E38"/>
+  <g clip-path="url(#screen)">
+    <image x="{num(px)}" y="{num(py)}" width="{pw}" height="{num(ih)}" preserveAspectRatio="xMidYMin slice" xlink:href="{uri}"/>
+  </g>
+</svg>
+"""
+
+
+ESCUELA_SHOT = os.path.join(PUB, "images", "projects", "escuela-nautica", "phone-top.webp")
+WORK_CARDS = {
+    "og-escuela": dict(
+        headline=["A booking page for", "a boat licence school", "in Valencia"],
+        small="Live with real payments since 15 October 2026",
+        shot=ESCUELA_SHOT,
+        url_text="likwiid.com/work/escuela-nautica-valencia",
+    ),
+    "og-escuela-es": dict(
+        headline=["Página de reservas", "para una escuela", "náutica de Valencia"],
+        small="Con pagos reales desde el 15 de octubre de 2026",
+        shot=ESCUELA_SHOT,
+        url_text="likwiid.com/es/work/escuela-nautica-valencia",
+    ),
+    "og-escuela-fr": dict(
+        headline=["Page de réservation", "pour une école", "nautique à Valence"],
+        small="De vrais paiements depuis le 15 octobre 2026",
+        shot=ESCUELA_SHOT,
+        url_text="likwiid.com/fr/work/escuela-nautica-valencia",
+    ),
+    "og-escuela-it": dict(
+        headline=["Pagina di prenotazione", "per una scuola nautica", "di Valencia"],
+        small="Attiva con pagamenti reali dal 15 ottobre 2026",
+        shot=ESCUELA_SHOT,
+        url_text="likwiid.com/it/work/escuela-nautica-valencia",
+    ),
+    "og-escuela-pt": dict(
+        headline=["Página de reservas", "para uma escola", "náutica em Valência"],
+        small="Com pagamentos reais desde 15 de outubro de 2026",
+        shot=ESCUELA_SHOT,
+        url_text="likwiid.com/pt/work/escuela-nautica-valencia",
+    ),
+    "og-padel": dict(
+        headline=["Padel booking", "and league app", "in Lebanon"],
+        small="On the App Store and Google Play",
+        shot=os.path.join(PUB, "images", "projects", "padel", "league.webp"),
+        url_text="likwiid.com/work/padel-booking",
+    ),
+}
+
+DIRECT_SHOT = dict(shot=os.path.join(PUB, "direct-demo-atelier-preview.jpg"), crop="1200x820+0+8")
+
+
 CARDS = {
     "og-direct": dict(
         product="Direct",
@@ -161,6 +281,11 @@ CARDS = {
         crop="1200x820+0+8",
         url_text="likwiid.com/direct",
     ),
+    # The Direct card in each page language: the hero title of that language's Direct page.
+    "og-direct-fr": dict(product="Direct", lines=["Des réservations", "qui arrivent directement", "chez vous."], url_text="likwiid.com/fr/direct", **DIRECT_SHOT),
+    "og-direct-es": dict(product="Direct", lines=["Reservas que llegan", "directamente a ti."], url_text="likwiid.com/es/direct", **DIRECT_SHOT),
+    "og-direct-it": dict(product="Direct", lines=["Prenotazioni che", "arrivano dritte a te."], url_text="likwiid.com/it/direct", **DIRECT_SHOT),
+    "og-direct-pt": dict(product="Direct", lines=["Reservas que chegam", "diretamente até si."], url_text="likwiid.com/pt/direct", **DIRECT_SHOT),
     "og-frame": dict(
         product="Frame",
         lines=["A portfolio you own,", "down to the files."],
@@ -184,10 +309,15 @@ CARDS = {
     ),
 }
 
-for name, spec in CARDS.items():
+# Optional third argument: comma separated card names, to rebuild only those.
+ONLY = set(sys.argv[3].split(",")) if len(sys.argv) > 3 else None
+SVGS = {name: card(**spec) for name, spec in CARDS.items() if not ONLY or name in ONLY}
+SVGS.update({name: work_card(**spec) for name, spec in WORK_CARDS.items() if not ONLY or name in ONLY})
+
+for name, svg in SVGS.items():
     svg_path = os.path.join(TMP, f"{name}.svg")
     raw_png = os.path.join(TMP, f"{name}.raw.png")
-    open(svg_path, "w").write(card(**spec))
+    open(svg_path, "w").write(svg)
     subprocess.run(["rsvg-convert", "-w", str(W), svg_path, "-o", raw_png], check=True)
     out = os.path.join(OUT, f"{name}.png")
     # Palette PNG via libimagequant keeps the photo and the glow clean at a small size.

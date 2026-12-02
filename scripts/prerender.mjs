@@ -3,7 +3,7 @@
 // into #root by the server bundle (src/entry-server.tsx, built to dist-ssr/ by
 // `vite build --ssr`). The browser hydrates that HTML (src/main.tsx), so visitors, email link
 // scanners, social previews and no-JS crawlers all get the real page before any JavaScript.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -195,7 +195,7 @@ for (const lang of LANGUAGES) {
 // Case studies with a localized URL in every language (/pt/work/padel-booking/, ...); the rest
 // are English only. Their translated title and description come from projectsData.<slug>.
 // Keep in sync with LOCALIZED_CASE_STUDIES in src/i18n/localeRoutes.ts and public/sitemap.xml.
-const LOCALIZED_CASE_STUDIES = ['parallel', 'padel-booking', 'escuela-nautica-valencia', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'sems-energy-management', 'gite-de-la-gorge']
+const LOCALIZED_CASE_STUDIES = ['parallel', 'padel-booking', 'escuela-nautica-valencia', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'sems-energy-management', 'gite-de-la-gorge', 'gcg-website', 'voxflow', 'breathebreak']
 const caseStudyTitle = (lang, heading) => locales[lang].caseStudy.docTitle.replace('{{title}}', heading)
 
 // Open source case studies: their structured data says where the code lives and under which licence.
@@ -283,7 +283,7 @@ for (const page of directMarketPages()) {
       { name: page.crumb, path: page.path },
     ],
     faq: page.faq,
-    ogImage: 'og-direct.png',
+    ogImageKey: 'direct',
     // The rendered page must be the market page itself, not the 404 page.
     marker: `data-direct-market="${page.market}"`,
   }
@@ -489,9 +489,78 @@ const OG_IMAGES = {
   'work/sems-energy-management': 'og-sems.png',
   'work/gite-de-la-gorge': 'og-gite.png',
   'work/parallel': 'og-parallel.png',
+  'work/escuela-nautica-valencia': 'og-escuela.png',
+  'work/padel-booking': 'og-padel.png',
 }
-const ogImageUrl = (path, meta) =>
-  `${SITE_URL}/${meta.ogImage ?? OG_IMAGES[path.replace(/^(?:pt|es|it|fr)\//, '')] ?? 'og-image.png'}`
+// Cards whose text is translated: the page gets the card in its own language.
+const OG_IMAGES_BY_LANG = {
+  direct: { fr: 'og-direct-fr.png', es: 'og-direct-es.png', it: 'og-direct-it.png', pt: 'og-direct-pt.png' },
+  'work/escuela-nautica-valencia': { fr: 'og-escuela-fr.png', es: 'og-escuela-es.png', it: 'og-escuela-it.png', pt: 'og-escuela-pt.png' },
+}
+// meta.ogImageKey points a page at another page's card (the Direct market pages use the Direct one).
+const ogImageUrl = (path, meta) => {
+  const key = meta.ogImageKey ?? path.replace(/^(?:pt|es|it|fr)\//, '')
+  const file = meta.ogImage ?? OG_IMAGES_BY_LANG[key]?.[meta.lang ?? 'en'] ?? OG_IMAGES[key] ?? 'og-image.png'
+  return `${SITE_URL}/${file}`
+}
+
+// Script preloads for a landing page. Vite's manifest (build.manifest in vite.config.ts) says
+// which hashed files a page's own chunk and its language bundle live in. Without these links
+// the browser only learns about them after the entry script runs (src/main.tsx awaits both
+// before the first render), which costs a round trip on every landing that is not the
+// English home page. Keep the tables in sync with src/routes.ts.
+const manifest = JSON.parse(readFileSync(join(dist, '.vite', 'manifest.json'), 'utf8'))
+const PAGE_SOURCES = {
+  work: 'Portfolio',
+  direct: 'Direct',
+  frame: 'Frame',
+  products: 'Products',
+  services: 'Services',
+  contact: 'Contact',
+  guides: 'Guides',
+  'open-source': 'OpenSource',
+  software: 'Software',
+  privacy: 'Privacy',
+  'tools/ota-commission-calculator': 'OtaCommissionCalculator',
+  'tools/portfolio-cost-calculator': 'PortfolioCostCalculator',
+}
+const pascalCase = (slug) => slug.split('-').map((part) => part[0].toUpperCase() + part.slice(1)).join('')
+
+function pageSource(path) {
+  const bare = path.replace(/^(?:pt|es|it|fr)(?:\/|$)/, '')
+  if (PAGE_SOURCES[bare]) return `src/pages/${PAGE_SOURCES[bare]}.tsx`
+  if (/^work\/[^/]+$/.test(bare)) return 'src/pages/CaseStudy.tsx'
+  const market = bare.match(/^direct\/([^/]+)$/)
+  if (market) return `src/pages/directMarkets/${pascalCase(market[1])}.tsx`
+  return undefined
+}
+
+// A chunk's file plus every file it imports statically.
+function chunkFiles(key, seen = new Set()) {
+  const chunk = manifest[key]
+  if (!chunk) throw new Error(`prerender: "${key}" is not in the build manifest`)
+  if (seen.has(chunk.file)) return seen
+  seen.add(chunk.file)
+  for (const dep of chunk.imports ?? []) chunkFiles(dep, seen)
+  return seen
+}
+
+const entryKey = Object.keys(manifest).find((key) => manifest[key].isEntry)
+if (!entryKey) throw new Error('prerender: no entry in the build manifest')
+// The entry and its static imports are already in the HTML Vite wrote.
+const entryFiles = chunkFiles(entryKey)
+
+function scriptPreloads(path, meta) {
+  const files = new Set()
+  const source = pageSource(path)
+  if (source) chunkFiles(source, files)
+  const lang = meta.lang ?? 'en'
+  if (lang !== 'en') chunkFiles(`src/locales/${lang}.json`, files)
+  return [...files]
+    .filter((file) => !entryFiles.has(file))
+    .map((file) => `    <link rel="modulepreload" crossorigin href="/${file}" />`)
+    .join('\n')
+}
 
 function renderRoute(path, meta) {
   let html = baseHtml
@@ -591,6 +660,17 @@ function renderRoute(path, meta) {
     )
   }
 
+  // The video poster is the largest thing on the first screen of a case study with a recording.
+  if (meta.video) {
+    html = html.replace(
+      '</head>',
+      `  <link rel="preload" as="image" href="${meta.video.poster}" fetchpriority="high" />\n  </head>`
+    )
+  }
+
+  const preloads = scriptPreloads(path, meta)
+  if (preloads) html = html.replace('</head>', `${preloads}\n  </head>`)
+
   const hreflang = hreflangLanguages(meta)
   if (hreflang.length) {
     html = html.replace('</head>', `${hreflangLinks(path, hreflang)}\n  </head>`)
@@ -674,6 +754,9 @@ const redirects = {
   'work/linkedin-templates-extension': { target: canonicalUrl('work') },
   'work/padel-admin-portal': { target: canonicalUrl('work/padel-booking') },
   'work/personal-fitness-tracker': { target: canonicalUrl('work/basemile') },
+  // /tools/ has no index: the calculators are listed on the guides page of each language.
+  tools: { target: canonicalUrl('guides') },
+  ...Object.fromEntries(PREFIXED_LANGUAGES.map((lang) => [`${lang}/tools`, { target: canonicalUrl(`${lang}/guides`) }])),
 }
 
 const redirectStub = (target, canonical) => `<!doctype html>
@@ -696,5 +779,8 @@ for (const [path, { target, canonical }] of Object.entries(redirects)) {
   mkdirSync(join(dist, path), { recursive: true })
   writeFileSync(join(dist, path, 'index.html'), redirectStub(target, canonical ?? target))
 }
+
+// The manifest was only needed here: keep it out of the deployed site.
+rmSync(join(dist, '.vite'), { recursive: true, force: true })
 
 console.log(`prerender: wrote ${count} routes, ${Object.keys(redirects).length} redirect stubs + 404.html`)

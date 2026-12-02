@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Hero } from '../components/sections/Hero'
 import { EscuelaProof } from '../components/sections/EscuelaProof'
+import { OwnerWork } from '../components/sections/OwnerWork'
 import { WhatChanges } from '../components/sections/WhatChanges'
 import { PriceBlock } from '../components/sections/PriceBlock'
 import { HowItWorks } from '../components/sections/HowItWorks'
@@ -21,6 +22,7 @@ export default function Home() {
     <PageTransition>
       <Hero />
       <EscuelaProof />
+      <OwnerWork location="home" />
       <AppsSection />
       <WhatChanges />
       <PriceBlock />

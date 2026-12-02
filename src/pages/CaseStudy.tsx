@@ -12,7 +12,7 @@ import { ScreenRecording } from '../components/ui/ScreenRecording'
 import { WhatsAppIcon } from '../components/ui/WhatsAppIcon'
 import { ClientQuote } from '../components/sections/ClientQuote'
 import { useLocalizedProjects } from '../i18n/localizedContent'
-import { SOCIAL } from '../utils/constants'
+import { useWhatsAppHref } from '../hooks/useWhatsAppHref'
 import { umamiAttrs } from '../utils/analytics'
 import { useLocalizedPath } from '../i18n/useLocalizedPath'
 import { useMountedFromHtml } from '../hooks/useHydrated'
@@ -72,6 +72,7 @@ function Reveal({ children, className }: { children: ReactNode; className?: stri
 
 export default function CaseStudy() {
   const { t } = useTranslation()
+  const whatsappHref = useWhatsAppHref()
   const localize = useLocalizedPath()
   const { slug } = useParams<{ slug: string }>()
   const projects = useLocalizedProjects()
@@ -445,14 +446,14 @@ export default function CaseStudy() {
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <Link
                   to={localize('/contact')}
-                  className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-accent-gold px-5 py-2.5 text-sm font-semibold text-white no-underline transition-opacity hover:opacity-90"
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-accent-gold px-5 py-2.5 text-sm font-semibold text-text-inverse no-underline transition-opacity hover:opacity-90"
                   {...umamiAttrs('cta-start-project', { location: 'case-study', project: project.slug })}
                 >
                   {t('caseStudy.startProject')}
                   <ArrowRight size={15} />
                 </Link>
                 <a
-                  href={SOCIAL.whatsapp}
+                  href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-text-primary no-underline transition-colors hover:border-border-hover"

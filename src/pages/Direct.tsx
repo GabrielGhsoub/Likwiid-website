@@ -36,7 +36,8 @@ const OWNER_MOCK_GUESTS = '2'
 // money format (420,00 € in Spanish, Portuguese, Italian and French).
 function formatEur(lang: string, amount: number): string {
   if (lang === 'en') return `EUR ${amount.toFixed(2)}`
-  return new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR' }).format(amount)
+  // 'pt' alone resolves to the Brazilian layout (€ 420,00); Portugal writes 420,00 €.
+  return new Intl.NumberFormat(lang === 'pt' ? 'pt-PT' : lang, { style: 'currency', currency: 'EUR' }).format(amount)
 }
 
 const DIRECT_FAQ: readonly FaqKey[] = ['cost', 'site', 'after', 'money', 'pay', 'stop', 'terms', 'language']

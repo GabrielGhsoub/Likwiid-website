@@ -3,6 +3,7 @@ import { Github, Linkedin, Mail } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SOCIAL } from '../../utils/constants'
+import { useWhatsAppHref } from '../../hooks/useWhatsAppHref'
 import { WhatsAppIcon } from '../ui/WhatsAppIcon'
 import { Logo } from '../ui/Logo'
 import { umamiAttrs } from '../../utils/analytics'
@@ -21,13 +22,14 @@ const buildYear = () => __BUILD_YEAR__
 
 export function Footer() {
   const { t } = useTranslation()
+  const whatsappHref = useWhatsAppHref()
   const year = useSyncExternalStore(subscribeNever, currentYear, buildYear)
   const localize = useLocalizedPath()
   const lang = useCurrentLanguage()
   const markets = DIRECT_MARKET_SLUGS.filter((market) => directMarketLanguages(market).includes(lang))
   return (
     <footer className="mt-0 border-t border-border">
-      <div className="mx-auto max-w-[1200px] px-6 py-8 flex flex-col gap-2">
+      <div className="mx-auto max-w-[1200px] px-6 pt-8 pb-24 md:pb-8 flex flex-col gap-2">
         {/* Where to go next: the product, the pages per trade, the guides and the calculators. */}
         <nav aria-label={t('footer.work')} className="mb-4 grid gap-6 border-b border-border pb-6 sm:grid-cols-3">
           <ul className="m-0 flex list-none flex-col p-0">
@@ -85,7 +87,7 @@ export function Footer() {
 
           <div className="flex shrink-0 items-center gap-2 sm:-mr-3">
             <a
-              href={SOCIAL.whatsapp}
+              href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 text-text-secondary hover:text-text-primary transition-colors"

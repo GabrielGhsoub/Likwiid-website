@@ -3,47 +3,47 @@ import { A, B, H2, Li, Note, P, Summary, Table, Ul } from '../../../components/g
 
 const sources = [
   {
-    label: 'Booking.com for Partners : Comprendre votre commission (consulté en octobre 2026)',
+    label: 'Booking.com for Partners : Comprendre votre commission (consulté en octobre 2026)',
     href: 'https://partner.booking.com/fr/aide/commission-factures-et-taxes/factures/comprendre-votre-commission',
   },
   {
-    label: 'Booking.com for Partners : Joining Payments by Booking.com, en anglais (consulté en octobre 2026)',
+    label: 'Booking.com for Partners : Joining Payments by Booking.com, en anglais (consulté en octobre 2026)',
     href: 'https://partner.booking.com/en-gb/help/payments-payouts-invoices/payments-bookingcom/joining-payments-bookingcom',
   },
   {
-    label: 'Booking.com for Partners : Understanding the Preferred Partner Programme, en anglais (consulté en octobre 2026)',
+    label: 'Booking.com for Partners : Understanding the Preferred Partner Programme, en anglais (consulté en octobre 2026)',
     href: 'https://partner.booking.com/en-gb/help/performance/tools-programmes/understanding-preferred-partner-programme',
   },
   {
-    label: 'Booking.com for Partners : Understanding the Genius marketing programme, en anglais (consulté en octobre 2026)',
+    label: 'Booking.com for Partners : Understanding the Genius marketing programme, en anglais (consulté en octobre 2026)',
     href: 'https://partner.booking.com/en-gb/help/performance/tools-programmes/understanding-genius-marketing-programme',
   },
   {
-    label: 'Booking.com Developers : Get property commission, commission contractuelle et Visibility Booster (consulté en octobre 2026)',
+    label: 'Booking.com Developers : Get property commission, commission contractuelle et Visibility Booster (consulté en octobre 2026)',
     href: 'https://developers.booking.com/connectivity/docs/b_xml-getcommissionoverride',
   },
   {
-    label: "Commission européenne : La Commission désigne Booking comme contrôleur d'accès, IP/24/2561, 13 mai 2024",
+    label: "Commission européenne : La Commission désigne Booking comme contrôleur d'accès, IP/24/2561, 13 mai 2024",
     href: 'https://ec.europa.eu/commission/presscorner/detail/fr/ip_24_2561',
   },
   {
-    label: 'Commission européenne, DMA : Booking must comply with all relevant obligations under the DMA, 14 novembre 2024',
+    label: 'Commission européenne, DMA : Booking must comply with all relevant obligations under the DMA, 14 novembre 2024',
     href: 'https://digital-markets-act.ec.europa.eu/booking-must-comply-all-relevant-obligations-under-digital-markets-act-2024-11-14_en',
   },
   {
-    label: 'Commission européenne, DMA : fiche sur la liberté tarifaire des hébergeurs présents sur Booking.com, 28 septembre 2026',
+    label: 'Commission européenne, DMA : fiche sur la liberté tarifaire des hébergeurs présents sur Booking.com, 28 septembre 2026',
     href: 'https://digital-markets-act.ec.europa.eu/factsheet-how-dma-ensures-businesses-using-bookingcom-are-free-set-their-prices-and-bookingcom-2026-09-28_en',
   },
   {
-    label: 'impots.gouv.fr : Prestations entre assujettis, modifié le 14 février 2025 (consulté en octobre 2026)',
+    label: 'impots.gouv.fr : Prestations entre assujettis, modifié le 14 février 2025 (consulté en octobre 2026)',
     href: 'https://www.impots.gouv.fr/professionnel/prestations-entre-assujettis',
   },
   {
-    label: "L'Europe est à vous (Union européenne) : TVA transfrontalière, achat de services dans un autre pays de l'UE (consulté en octobre 2026)",
+    label: "L'Europe est à vous (Union européenne) : TVA transfrontalière, achat de services dans un autre pays de l'UE (consulté en octobre 2026)",
     href: 'https://europa.eu/youreurope/business/finance-and-tax/vat/cross-border-vat/index_fr.htm',
   },
   {
-    label: "GLEIF : fiche de l'entité Booking.com B.V., Amsterdam, Pays-Bas (consulté en octobre 2026)",
+    label: "GLEIF : fiche de l'entité Booking.com B.V., Amsterdam, Pays-Bas (consulté en octobre 2026)",
     href: 'https://search.gleif.org/#/record/7245009ZP4X4SZC79G88',
   },
 ]
@@ -52,7 +52,7 @@ export default function Guide() {
   return (
     <GuideLayout slug="booking-com-commission-costs" lang="fr" sources={sources}>
       <Summary>
-        <Li>La commission Booking.com est un pourcentage fixé dans votre contrat. Il varie selon le pays, le type d'hébergement et l'accord signé : le seul chiffre fiable est celui de votre extranet.</Li>
+        <Li>La commission Booking.com est un pourcentage fixé dans votre contrat. Il varie selon le pays, le type d'hébergement et l'accord signé : le seul chiffre fiable est celui de votre extranet.</Li>
         <Li>Elle porte sur le total payé par le client, frais de ménage compris et, dans la plupart des pays, TVA comprise. La taxe de séjour n'est pas concernée.</Li>
         <Li>Partenaire Préféré et Accélérateur de visibilité ajoutent de la commission. Genius n'en ajoute pas, mais c'est vous qui financez la remise.</Li>
         <Li>En France, la TVA sur une prestation achetée à un prestataire d'un autre pays de l'UE est en principe due par le client, par autoliquidation.</Li>
@@ -67,20 +67,20 @@ export default function Guide() {
         Finances, dans le relevé des réservations.
       </P>
       <P>
-        Il n'existe pas de taux officiel unique : les exemples de ce guide utilisent donc 15 pour cent, simplement comme
+        Il n'existe pas de taux officiel unique : les exemples de ce guide utilisent donc 15 pour cent, simplement comme
         chiffre rond. Remplacez-le par le vôtre. Le reste reflète les pages de Booking.com et les sources européennes et
-        françaises en octobre 2026 ; les conditions évoluent, vérifiez toujours dans votre extranet.
+        françaises en octobre 2026 ; les conditions évoluent, vérifiez toujours dans votre extranet.
       </P>
       <P>
         Il est juste de dire ce que la commission achète. Booking.com indique promouvoir les établissements sur les moteurs
-        de recherche en 45 langues et via plus de 17 500 sites affiliés, en plus de sa propre clientèle. Pour une chambre
+        de recherche en 45 langues et via plus de 17 500 sites affiliés, en plus de sa propre clientèle. Pour une chambre
         d'hôtes ou un gîte sans budget marketing, cette visibilité est réelle, surtout auprès des voyageurs étrangers. Et
         vous ne payez que lorsqu'une réservation a lieu.
       </P>
 
       <H2>Sur quoi porte la commission</H2>
       <P>
-        La commission s'applique au montant total de la réservation : le tarif plus les frais supplémentaires que vous
+        La commission s'applique au montant total de la réservation : le tarif plus les frais supplémentaires que vous
         facturez, comme le ménage ou le service, une fois le départ du client effectué. Booking.com ne prend pas de
         commission sur les taxes locales comme la taxe de séjour, mais dans la plupart des pays, il en prend sur la TVA. Vos
         Conditions Générales de Prestation précisent ce qui s'applique à votre cas.
@@ -88,11 +88,11 @@ export default function Guide() {
       <Ul>
         <Li><B>Vous payez une commission</B> sur les séjours effectués, les réservations non remboursables ou partiellement remboursables (même si le client ne vient pas), les frais d'annulation ou de non-présentation que vous facturez, et les surréservations.</Li>
         <Li><B>Vous n'en payez pas</B> si vous renoncez aux frais d'annulation ou de non-présentation, ou si vous signalez la carte du client comme invalide.</Li>
-        <Li><B>Attention au délai :</B> annulations et non-présentations doivent être signalées dans l'extranet dans les 48 heures suivant le départ. Sinon, la commission complète est facturée.</Li>
-        <Li><B>Le taux est figé</B> au moment de la réservation : si votre commission change, les réservations déjà faites gardent l'ancien taux.</Li>
+        <Li><B>Attention au délai :</B> annulations et non-présentations doivent être signalées dans l'extranet dans les 48 heures suivant le départ. Sinon, la commission complète est facturée.</Li>
+        <Li><B>Le taux est figé</B> au moment de la réservation : si votre commission change, les réservations déjà faites gardent l'ancien taux.</Li>
       </Ul>
 
-      <H2>Quand payer : facture mensuelle ou prélèvement sur les versements</H2>
+      <H2>Quand payer : facture mensuelle ou prélèvement sur les versements</H2>
       <P>
         Si vous encaissez vous-même vos clients, Booking.com vous envoie une facture par mois, pour toutes les réservations
         dont le départ a eu lieu le mois précédent. Elle se règle sous 14 jours, et une facture impayée peut entraîner la
@@ -108,9 +108,9 @@ export default function Guide() {
 
       <H2>Ce qui fait monter le coût réel</H2>
       <Ul>
-        <Li><B>Partenaire Préféré :</B> plus de visibilité dans les résultats et un badge, en échange de ce que Booking.com appelle une légère hausse de commission. Aucun chiffre unique n'est publié, et il faut notamment une note des commentaires d'au moins 7 sur 10.</Li>
-        <Li><B>Accélérateur de visibilité (Visibility Booster) :</B> une commission plus élevée que vous choisissez pour des dates précises, afin de mieux ressortir ces nuits-là. La documentation technique de Booking.com le décrit comme un remplacement de la commission, date par date.</Li>
-        <Li><B>Genius :</B> pas de commission en plus, mais une remise d'au moins 10 pour cent sur votre type de chambre le moins cher et le plus réservé. Booking.com confirme que la remise Genius standard est financée par l'établissement.</Li>
+        <Li><B>Partenaire Préféré :</B> plus de visibilité dans les résultats et un badge, en échange de ce que Booking.com appelle une légère hausse de commission. Aucun chiffre unique n'est publié, et il faut notamment une note des commentaires d'au moins 7 sur 10.</Li>
+        <Li><B>Accélérateur de visibilité (Visibility Booster) :</B> une commission plus élevée que vous choisissez pour des dates précises, afin de mieux ressortir ces nuits-là. La documentation technique de Booking.com le décrit comme un remplacement de la commission, date par date.</Li>
+        <Li><B>Genius :</B> pas de commission en plus, mais une remise d'au moins 10 pour cent sur votre type de chambre le moins cher et le plus réservé. Booking.com confirme que la remise Genius standard est financée par l'établissement.</Li>
       </Ul>
       <P>
         Tous sont facultatifs et vous pouvez en sortir. Si votre relevé affiche un taux supérieur à celui du contrat,
@@ -133,7 +133,7 @@ export default function Guide() {
         ]}
       />
       <P>
-        Regardez la troisième ligne : remise et commission s'additionnent. Le client Genius paie 90, la commission porte sur
+        Regardez la troisième ligne : remise et commission s'additionnent. Le client Genius paie 90, la commission porte sur
         ces 90 et il vous reste 76,5. Par rapport à votre prix affiché, le canal vous coûte 23,5, pas 15. Les frais de
         paiement éventuels s'ajoutent.
       </P>
@@ -176,8 +176,8 @@ export default function Guide() {
 
       <H2>Équilibrer vos canaux</H2>
       <P>
-        Quitter Booking.com est rarement la bonne décision pour un petit hébergement : il vous amène des clients que vous
-        n'atteindriez pas seul. L'objectif utile est de ne plus payer de commission sur ceux qui vous connaissent déjà : les
+        Quitter Booking.com est rarement la bonne décision pour un petit hébergement : il vous amène des clients que vous
+        n'atteindriez pas seul. L'objectif utile est de ne plus payer de commission sur ceux qui vous connaissent déjà : les
         habitués, ceux qui viennent par le bouche-à-oreille, ceux qui vous trouvent sur une carte puis cherchent votre site.
       </P>
       <Ul>
@@ -188,7 +188,7 @@ export default function Guide() {
       <P>
         <A to="/fr/direct/">Likwiid Direct</A> est un moteur de réservation sans commission qui ajoute un calendrier de
         réservation au site que vous avez déjà, avec les paiements versés sur votre propre compte. Il importe les dates
-        occupées de toute plateforme qui exporte un calendrier iCal, il fonctionne donc à côté de votre annonce Booking.com ;
+        occupées de toute plateforme qui exporte un calendrier iCal, il fonctionne donc à côté de votre annonce Booking.com ;
         ces synchronisations sont périodiques, pas instantanées. Avant de choisir un moteur de réservation, quel qu'il soit,
         lisez notre guide sur{' '}
         <A to="/fr/guides/booking-engine-questions/">les questions à poser à un moteur de réservation</A>.

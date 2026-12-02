@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { Button } from './Button'
 import { WhatsAppIcon } from './WhatsAppIcon'
-import { SOCIAL } from '../../utils/constants'
+import { useWhatsAppHref } from '../../hooks/useWhatsAppHref'
 
 interface WhatsAppButtonProps {
   location: string
@@ -11,8 +11,9 @@ interface WhatsAppButtonProps {
 
 export function WhatsAppButton({ location, variant = 'secondary', size = 'lg' }: WhatsAppButtonProps) {
   const { t } = useTranslation()
+  const href = useWhatsAppHref()
   return (
-    <Button variant={variant} size={size} href={SOCIAL.whatsapp} umamiEvent="cta-whatsapp" umamiData={{ location }}>
+    <Button variant={variant} size={size} href={href} umamiEvent="cta-whatsapp" umamiData={{ location }}>
       <WhatsAppIcon size={18} />
       {t('hero.ctaWhatsapp')}
     </Button>

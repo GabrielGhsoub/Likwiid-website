@@ -30,10 +30,10 @@ export default {
         'Caparra, pagamento completo o garanzia con carta? Come tutelare le prenotazioni dirette, cosa dice il Codice civile e come scrivere le cancellazioni.',
     },
     fr: {
-      title: 'Arrhes ou acompte : comment sécuriser vos réservations directes',
+      title: 'Arrhes ou acompte : comment sécuriser vos réservations directes',
       docTitle: 'Arrhes ou acompte sur les réservations directes | Likwiid',
       description:
-        "Arrhes, acompte, paiement intégral ou garantie par carte ? Comment sécuriser vos réservations directes et rédiger des conditions d'annulation claires.",
+        "Arrhes, acompte, paiement intégral ou garantie par carte ? Comment sécuriser vos réservations directes et rédiger des conditions d'annulation claires.",
     },
   },
 } satisfies GuideMeta

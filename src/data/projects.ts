@@ -484,19 +484,21 @@ const projectCatalog: Project[] = [
   },
 ]
 
-// Display order on /work and for "Next project" navigation.
+// Display order on /software and for "Next project" navigation: work for owners first, then
+// client apps, then our own apps, with the two that have nothing public to open last.
 const leadProjectIds = [
-  'parallel',
-  'padel-booking',
   'escuela-nautica-valencia',
   'gite-de-la-gorge',
+  'padel-booking',
+  'parallel',
   'gcg-website',
   'rag-regulation',
-  'voxflow',
   'basemile',
   'plateclimb',
-  'breathebreak',
+  'woop',
   'sems',
+  'voxflow',
+  'breathebreak',
 ]
 
 const leadProjectIdSet = new Set(leadProjectIds)

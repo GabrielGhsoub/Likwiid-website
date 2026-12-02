@@ -44,6 +44,9 @@ const REQUIRED_PAGES = {
       [`${lang}/work/sems-energy-management`, lang],
       [`${lang}/work/gite-de-la-gorge`, lang],
       [`${lang}/work/parallel`, lang],
+      [`${lang}/work/gcg-website`, lang],
+      [`${lang}/work/voxflow`, lang],
+      [`${lang}/work/breathebreak`, lang],
       [`${lang}/guides`, lang],
     ])
   ),
@@ -59,6 +62,9 @@ const REQUIRED_PAGES = {
   'work/sems-energy-management': 'en',
   'work/gite-de-la-gorge': 'en',
   'work/parallel': 'en',
+  'work/gcg-website': 'en',
+  'work/voxflow': 'en',
+  'work/breathebreak': 'en',
   // Open source apps page, in every language.
   ...Object.fromEntries(['en', 'pt', 'es', 'it', 'fr'].map((lang) => [lang === 'en' ? 'open-source' : `${lang}/open-source`, lang])),
   // The apps and other software page, and the privacy policy, in every language.
@@ -159,7 +165,7 @@ function visibleText(html) {
 }
 
 function decodeEntities(text) {
-  const named = { mdash: '\u2014', ndash: '\u2013', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', dollar: '$' }
+  const named = { mdash: '\u2014', ndash: '\u2013', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0', dollar: '$' }
   return text
     .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
     .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
@@ -294,6 +300,17 @@ for (const { file, text } of distHtml) {
       fail('9 links', `link to "${path}" without a trailing slash in ${rel(file)} line ${lineOf(text, match.index)}`)
     }
   }
+}
+
+// 10. French pages: the space before ? ! ; : is a no-break space (U+00A0), so the mark never
+//     starts a line by itself on a phone. Same for the space before a euro or percent sign.
+const FRENCH_PLAIN_SPACE = /[^\s\u00a0] (?:[?!;:](?=[\s\u00a0]|$)|[€%])/m
+for (const { file, text } of distHtml) {
+  if (!/<html lang="fr"/.test(text)) continue
+  // React writes an empty comment between two pieces of text: it is not a space.
+  const visible = visibleText(text.replaceAll('<!-- -->', ''))
+  const match = visible.match(FRENCH_PLAIN_SPACE)
+  if (match) fail('10 french spacing', `plain space before "${match[0].slice(-1)}" in ${rel(file)}: ${snippet(visible, match.index, match[0].length)}`)
 }
 
 if (violations.length > 0) {
