@@ -26,8 +26,8 @@ export default function Home() {
       <EscuelaProof />
       <OwnerWork location="home" />
       <WhatChanges />
-      <PriceBlock />
-      <HowItWorks />
+      <PriceBlock showFirstProperty={false} />
+      <HowItWorks showFirstProperty />
       <Founder />
       <FaqList title={t('home.faqTitle')} items={HOME_FAQ} />
       <ContactBlock />
