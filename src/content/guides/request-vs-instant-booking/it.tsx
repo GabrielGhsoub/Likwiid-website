@@ -16,61 +16,61 @@ export default function Guide() {
       ]}
     >
       <Summary>
-        <Li>Con la richiesta di prenotazione vedi ogni prenotazione prima di confermarla. Con la prenotazione immediata si conferma subito.</Li>
-        <Li>La prenotazione immediata chiede meno all'ospite. La richiesta chiede di più a te: rispondere in fretta, ogni volta.</Li>
+        <Li>Con la richiesta di prenotazione vede ogni prenotazione prima di confermarla. Con la prenotazione immediata si conferma subito.</Li>
+        <Li>La prenotazione immediata chiede meno all'ospite. La richiesta chiede di più a Lei: rispondere in fretta, ogni volta.</Li>
         <Li>Poche camere e accoglienza di persona vanno spesso d'accordo con le richieste. Orari fissi e posti contati, con la prenotazione immediata.</Li>
-        <Li>Non devi scegliere una volta per tutte: molti gestori combinano le due cose per date, anticipo o tipo di prenotazione.</Li>
+        <Li>Non deve scegliere una volta per tutte: molti gestori combinano le due cose per date, anticipo o tipo di prenotazione.</Li>
       </Summary>
 
-      <H2>Cosa cambia per l'ospite e per te</H2>
+      <H2>Cosa cambia per l'ospite e per Lei</H2>
       <P>
         Con la <B>richiesta di prenotazione</B>, l'ospite sceglie date o orario, numero di persone ed extra, poi invia la
-        richiesta. Non c'è ancora nulla di confermato. Tu la leggi e accetti, proponi un'altra data o rifiuti. Nel frattempo
-        l'ospite aspetta la tua risposta per organizzarsi.
+        richiesta. Non c'è ancora nulla di confermato. Lei la legge e accetta, propone un'altra data o rifiuta. Nel frattempo
+        l'ospite aspetta la Sua risposta per organizzarsi.
       </P>
       <P>
         Con la <B>prenotazione immediata</B>, l'ospite vede cosa è libero, sceglie e la prenotazione è confermata subito, di
-        solito con un pagamento o una caparra nello stesso passaggio. Tu lo scopri dopo. Il tuo lavoro non è più decidere
-        prenotazione per prenotazione, ma fissare le regole in anticipo: quali date sono aperte, quanto preavviso ti serve,
-        quali condizioni applichi.
+        solito con un pagamento o una caparra nello stesso passaggio. Lei lo scopre dopo. Il Suo lavoro non è più decidere
+        prenotazione per prenotazione, ma fissare le regole in anticipo: quali date sono aperte, quanto preavviso Le serve,
+        quali condizioni applica.
       </P>
       <P>
         Nessuna delle due è migliore in assoluto. Spostano lo sforzo in posti diversi: una nel quotidiano, richiesta per
         richiesta; l'altra nel calendario e nelle regole, da fare una volta e fare bene.
       </P>
 
-      <H2>Cosa guadagni e cosa perdi</H2>
+      <H2>Cosa guadagna e cosa perde</H2>
       <P>
         Oggi quasi tutti sono abituati a prenotare una camera o una lezione con un paio di tocchi. Un modulo che finisce con
-        "ti ricontatteremo" è un passo indietro, e c'è chi continua a cercare altrove mentre aspetta. In cambio, la richiesta
-        ti dà un controllo che la prenotazione immediata non ti dà: sai chi arriva prima di impegnarti.
+        "La ricontatteremo" è un passo indietro, e c'è chi continua a cercare altrove mentre aspetta. In cambio, la richiesta
+        Le dà un controllo che la prenotazione immediata non Le dà: sa chi arriva prima di impegnarsi.
       </P>
       <Table
         caption="Le due modalità a confronto"
         head={['', 'Richiesta di prenotazione', 'Prenotazione immediata']}
         rows={[
           ["Per l'ospite", 'Aspetta la risposta e può continuare a cercare', 'Certezza immediata'],
-          ['Controllo su chi prenota', 'Totale: decidi caso per caso', 'Tramite regole fissate prima'],
+          ['Controllo su chi prenota', 'Totale: decide caso per caso', 'Tramite regole fissate prima'],
           ['Calendario', 'Si può controllare a mano prima di confermare', 'Deve essere sempre giusto'],
-          ['Il tuo impegno', 'Rispondere in fretta a ogni richiesta', 'Onorare ogni prenotazione che il calendario accetta'],
-          ['Quando si paga', 'Dopo la tua conferma', 'Al momento della prenotazione'],
+          ['Il Suo impegno', 'Rispondere in fretta a ogni richiesta', 'Onorare ogni prenotazione che il calendario accetta'],
+          ['Quando si paga', 'Dopo la Sua conferma', 'Al momento della prenotazione'],
         ]}
       />
       <P>
-        Il calendario è il punto che molti gestori sottovalutano. Se la tua struttura è anche sui portali e i calendari sono
+        Il calendario è il punto che molti gestori sottovalutano. Se la Sua struttura è anche sui portali e i calendari sono
         collegati da file che si aggiornano a intervalli, e non in tempo reale, la prenotazione immediata può far finire due
-        ospiti sulla stessa notte nella finestra tra un aggiornamento e l'altro. Con le richieste, te ne accorgi prima di
+        ospiti sulla stessa notte nella finestra tra un aggiornamento e l'altro. Con le richieste, se ne accorge prima di
         dire di sì.
       </P>
       <P>
         Conta anche il momento del pagamento. Con la prenotazione immediata l'ospite mette dei soldi quando prenota, e questo
-        filtra chi sta solo guardando. Con la richiesta non si paga nulla finché non confermi, quindi ti serve un passo
+        filtra chi sta solo guardando. Con la richiesta non si paga nulla finché non conferma, quindi Le serve un passo
         successivo chiaro per il pagamento; altrimenti un ospite già accettato può ancora sparire.
       </P>
 
       <H2>Quando conviene la richiesta di prenotazione</H2>
       <P>
-        Pensa a un B&amp;B nelle Langhe con quattro camere, dove è la titolare ad accogliere ogni ospite e può fare il
+        Pensi a un B&amp;B nelle Langhe con quattro camere, dove è la titolare ad accogliere ogni ospite e può fare il
         check-in solo in certe fasce orarie. Due camere hanno il bagno in comune, la casa non è adatta ai bambini piccoli e
         lei preferisce parlare prima con chi si ferma una settimana o più. Qui la richiesta ha senso: ogni prenotazione è una
         conversazione, e una prenotazione sbagliata costa più di una prenotazione lenta.
@@ -79,23 +79,23 @@ export default function Guide() {
         <Li>Poche unità, dove un singolo errore pesa molto.</Li>
         <Li>Arrivi da coordinare: consegna delle chiavi, arrivo in tarda serata, strada di montagna o traghetto.</Li>
         <Li>Gruppi, animali, feste o soggiorni lunghi che conviene valutare prima di accettare.</Li>
-        <Li>Un calendario condiviso con altri canali che non riesci ancora a tenere perfettamente allineato.</Li>
+        <Li>Un calendario condiviso con altri canali che non riesce ancora a tenere perfettamente allineato.</Li>
         <Li>Proposte su misura: visite private, menù dedicati, pacchetti di più giorni.</Li>
       </Ul>
 
       <H2>Quando conviene la prenotazione immediata</H2>
       <P>
-        Ora pensa a un circolo di padel con quattro campi e turni da un'ora e mezza, o a uno studio di yoga con dodici
+        Ora pensi a un circolo di padel con quattro campi e turni da un'ora e mezza, o a uno studio di yoga con dodici
         tappetini per lezione. Ogni turno è lo stesso prodotto, i posti sono fissi e nessuno deve essere valutato per giocare
         una partita o seguire una lezione. Far aspettare una risposta a chi vuole un campo alle sette di sera aggiunge solo
         attrito, e il turno può restare vuoto mentre la richiesta giace nel telefono.
       </P>
       <Ul>
         <Li>Prodotti standard: la stessa tipologia di camera, la stessa lezione, la stessa durata.</Li>
-        <Li>Un numero di posti fisso che il sistema conta per te.</Li>
+        <Li>Un numero di posti fisso che il sistema conta per Lei.</Li>
         <Li>Poco anticipo: chi prenota per stasera o per domattina.</Li>
         <Li>Un calendario che vive in un posto solo, così ciò che risulta libero è libero davvero.</Li>
-        <Li>Condizioni chiare che sei disposto ad applicare senza trattare ogni caso.</Li>
+        <Li>Condizioni chiare da applicare senza trattare ogni caso.</Li>
       </Ul>
 
       <H2>Soluzioni miste</H2>
@@ -107,16 +107,16 @@ export default function Guide() {
         </Li>
         <Li>
           <B>Per anticipo o stagione.</B> Le prenotazioni fatte per tempo sono immediate, quelle dell'ultimo minuto passano
-          da una richiesta perché devi sapere se ci sarai. Oppure il contrario in alta stagione, quando vuoi riempire ogni
+          da una richiesta perché deve sapere se ci sarà. Oppure il contrario in alta stagione, quando vuole riempire ogni
           buco il prima possibile.
         </Li>
         <Li>
-          <B>Richiesta con tempi di risposta dichiarati.</B> Tieni le richieste, ma scrivi sulla pagina quando l'ospite
+          <B>Richiesta con tempi di risposta dichiarati.</B> Tenga le richieste, ma scriva sulla pagina quando l'ospite
           avrà notizie, per esempio entro poche ore durante il giorno. Una promessa chiara toglie gran parte del fastidio
           dell'attesa.
         </Li>
         <Li>
-          <B>Immediata con caparra.</B> Confermi subito, ma incassi con carta una parte del totale perché la prenotazione
+          <B>Immediata con caparra.</B> Conferma subito, ma incassa con carta una parte del totale perché la prenotazione
           abbia un impegno. La nostra guida su{' '}
           <A to="/it/guides/direct-booking-deposits/">come chiedere una caparra sulle prenotazioni dirette</A> spiega come
           fissare la percentuale e scrivere le condizioni.
@@ -129,40 +129,40 @@ export default function Guide() {
 
       <H2>Rispondere alle richieste: velocità e il no gentile</H2>
       <P>
-        Se scegli le richieste, la velocità della risposta fa parte di ciò che vendi. Un ospite che riceve risposta entro
+        Se sceglie le richieste, la velocità della risposta fa parte di ciò che vende. Un ospite che riceve risposta entro
         un'ora si sente seguito; uno che non sa nulla fino al giorno dopo potrebbe aver già prenotato altrove. Come termine
         di paragone, a ottobre 2026 uno dei grandi portali di affitti brevi concede agli host{' '}
-        <Ext href={RESPOND_URL}>24 ore per accettare o rifiutare una richiesta</Ext>, dopodiché la richiesta scade. Sul tuo sito nessuno ti impone scadenze, quindi fissane una tu e scrivila sulla pagina.
+        <Ext href={RESPOND_URL}>24 ore per accettare o rifiutare una richiesta</Ext>, dopodiché la richiesta scade. Sul Suo sito nessuno Le impone scadenze, quindi ne fissi una Lei e la scriva sulla pagina.
       </P>
       <P>
-        Rifiutare fa parte del mestiere. Di' di no presto, spiega il motivo in una frase quando puoi e offri un'alternativa
-        se ce l'hai: altre date, un'altra camera, una struttura amica nei dintorni. Un no chiaro oggi è più gentile di un
+        Rifiutare fa parte del mestiere. Dica di no presto, spieghi il motivo in una frase quando può e offra un'alternativa
+        se ce l'ha: altre date, un'altra camera, una struttura amica nei dintorni. Un no chiaro oggi è più gentile di un
         forse vago domani.
       </P>
       <Note title="Esempio di risposta per rifiutare">
         <p>
-          Grazie per la tua richiesta dal 12 al 15 maggio. Purtroppo in quelle date non possiamo ospitare un gruppo di sei
+          Grazie per la Sua richiesta dal 12 al 15 maggio. Purtroppo in quelle date non possiamo ospitare un gruppo di sei
           persone, perché la nostra camera più grande ne accoglie quattro. Abbiamo però due camere libere dal 19 maggio, se
-          le tue date sono flessibili. In ogni caso speriamo di accoglierti in un'altra occasione.
+          le Sue date sono flessibili. In ogni caso speriamo di accoglierLa in un'altra occasione.
         </p>
       </Note>
       <P>
-        Tieni pronte alcune risposte di questo tipo da adattare: accettare, proporre un'altra data, rifiutare. Un lavoro di
+        Tenga pronte alcune risposte di questo tipo da adattare: accettare, proporre un'altra data, rifiutare. Un lavoro di
         dieci minuti diventa di due, e rispondere in fretta diventa realistico anche nelle giornate piene.
       </P>
 
       <H2>Come funziona in Likwiid Direct</H2>
       <P>
-        <A to="/it/direct/">Likwiid Direct</A> offre entrambe le modalità, e passi dall'una all'altra dal pannello del
+        <A to="/it/direct/">Likwiid Direct</A> offre entrambe le modalità, e passa dall'una all'altra dal pannello del
         proprietario. In modalità richiesta, l'ospite sceglie date, numero di persone ed extra, vede un totale stimato e
-        invia la richiesta; non viene prenotato né addebitato nulla finché non confermi, proponi un'altra data o rifiuti dal
-        pannello. Con la prenotazione immediata, l'ospite paga con carta una caparra, una percentuale del totale, sul tuo
+        invia la richiesta; non viene prenotato né addebitato nulla finché non conferma, propone un'altra data o rifiuta dal
+        pannello. Con la prenotazione immediata, l'ospite paga con carta una caparra, una percentuale del totale, sul Suo
         conto di pagamento, e prima di pagare vede la caparra e il saldo da versare all'arrivo.
       </P>
       <P>
         Per le attività, ogni turno ha un numero di posti, l'ospite vede quanti ne restano e si apre una lista d'attesa
         quando il turno è pieno. Regole come il soggiorno minimo e il preavviso necessario valgono in entrambe le modalità, e
-        le tue condizioni di cancellazione e pagamento compaiono all'ultimo passaggio: nessuno può prenotare o inviare una
+        le Sue condizioni di cancellazione e pagamento compaiono all'ultimo passaggio: nessuno può prenotare o inviare una
         richiesta senza spuntare di averle lette.
       </P>
     </GuideLayout>
