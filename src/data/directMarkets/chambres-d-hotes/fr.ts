@@ -18,7 +18,7 @@ const fr: DirectMarketContent = {
   ctaDemo: 'Essayer la démo en ligne',
   ctaTalk: 'Posez une question',
   demoNote:
-    'Quinta Likwiid est une maison d\'hôtes fictive dans la vallée du Douro. Elle existe pour que vous puissiez parcourir le moteur exact que nous construirions pour vous. La démo est en portugais, anglais et espagnol, le paiement est simulé et aucun montant n\'est débité.',
+    'Quinta Likwiid est une maison d\'hôtes fictive dans la vallée du Douro. Elle existe pour que vous puissiez parcourir le moteur exact que nous construirions pour vous. La démo est en portugais, anglais et espagnol, le paiement est simulé et aucun montant n\'est débité. Votre page de réservation, elle, peut être entièrement en français.',
   sections: [
     {
       kind: 'points',
@@ -91,7 +91,7 @@ const fr: DirectMarketContent = {
     },
     {
       q: 'Combien ça coûte, et prenez-vous une commission ?',
-      a: 'Aucune commission sur aucune réservation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
+      a: 'Aucune commission sur aucune réservation. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois. Ou bien nous hébergeons la page à votre place pour 15 € par mois, sans frais de mise en place.',
     },
   ],
   closingTitle: 'Parlez-nous de votre maison',
