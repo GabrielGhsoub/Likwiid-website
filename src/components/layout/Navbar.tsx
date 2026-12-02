@@ -6,6 +6,7 @@ import { Menu, X, Sun, Moon } from 'lucide-react'
 import { NAV_LINKS } from '../../utils/constants'
 import { cn } from '../../utils/cn'
 import { useTheme } from '../../hooks/useTheme'
+import { useHydrated } from '../../hooks/useHydrated'
 import { LanguageLinks } from '../ui/LanguageLinks'
 import { Logo } from '../ui/Logo'
 import { useLocalizedPath } from '../../i18n/useLocalizedPath'
@@ -54,9 +55,11 @@ export function Navbar() {
   const barePath = withoutLanguage(currentPath)
   // A link with a hash (Prices) is current only on its own anchor; then the page link
   // (Booking pages) steps aside. Otherwise a link is current on its sections and their children.
+  // The prerendered HTML has no hash, so the hash only counts once hydration is done.
+  const hydrated = useHydrated()
   const hashLink = LINKS.find((link) => {
     const [path, hash] = splitHash(link.path)
-    return hash !== '' && barePath === path && location.hash === hash
+    return hydrated && hash !== '' && barePath === path && location.hash === hash
   })
   const isActive = (link: NavLink) =>
     hashLink
