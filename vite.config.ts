@@ -21,6 +21,8 @@ export default defineConfig(({ isSsrBuild }) => ({
         cssMinify: 'lightningcss',
         target: 'es2020',
         modulePreload: { polyfill: false },
+        // Read by scripts/prerender.mjs to preload each landing page's own chunk, then removed.
+        manifest: true,
         rollupOptions: {
           output: {
             // Function form so react-dom's client runtime (createRoot + internals) is actually
