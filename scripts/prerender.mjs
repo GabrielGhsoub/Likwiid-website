@@ -269,21 +269,27 @@ for (const [slug, keys] of Object.entries(LOCALIZED_TOOLS)) {
 
 // Likwiid Direct pages per market or kind of business. The page list (DIRECT_MARKETS in
 // src/i18n/localeRoutes.ts) and the copy (src/data/directMarkets) come from the server bundle.
-// A page in every language joins an hreflang cluster; a market page that exists in its
-// market's language only gets a self-referencing hreflang and no alternates.
+// A page in every language joins an hreflang cluster, a page in some languages links those, and
+// a market page that exists in its market's language only gets a self-referencing hreflang
+// and no alternates.
+// Share card per market page, when it is not the Direct one: the schools page leads with the
+// Escuela proof, so it gets the Escuela card in the reader's language.
+const DIRECT_MARKET_OG_KEYS = {
+  schools: 'work/escuela-nautica-valencia',
+}
 for (const page of directMarketPages()) {
   if (routes[page.path]) throw new Error(`prerender: "${page.path}" is defined twice`)
   routes[page.path] = {
     lang: page.lang,
     title: page.title,
     description: page.description,
-    hreflang: page.cluster ? true : 'self',
+    hreflang: page.cluster ? true : page.languages.length > 1 ? page.languages : 'self',
     breadcrumb: [
       { name: 'Likwiid Direct', path: localizedRoute(page.lang, 'direct') },
       { name: page.crumb, path: page.path },
     ],
     faq: page.faq,
-    ogImageKey: 'direct',
+    ogImageKey: DIRECT_MARKET_OG_KEYS[page.market] ?? 'direct',
     // The rendered page must be the market page itself, not the 404 page.
     marker: `data-direct-market="${page.market}"`,
   }
@@ -309,7 +315,8 @@ for (const guide of guideRoutes()) {
 }
 
 // Languages a route links with hreflang: every language for the localized pages, the listed
-// ones for a guide, only its own for a one-language Direct market page ('self'), none for
+// ones for a guide or a Direct page in some languages, only its own for a one-language Direct
+// market page ('self'), none for
 // English-only pages.
 const hreflangLanguages = (meta) => {
   if (meta.hreflang === true) return LANGUAGES
@@ -497,7 +504,8 @@ const OG_IMAGES_BY_LANG = {
   direct: { fr: 'og-direct-fr.png', es: 'og-direct-es.png', it: 'og-direct-it.png', pt: 'og-direct-pt.png' },
   'work/escuela-nautica-valencia': { fr: 'og-escuela-fr.png', es: 'og-escuela-es.png', it: 'og-escuela-it.png', pt: 'og-escuela-pt.png' },
 }
-// meta.ogImageKey points a page at another page's card (the Direct market pages use the Direct one).
+// meta.ogImageKey points a page at another page's card (the Direct market pages use the Direct
+// one, the schools page the Escuela one).
 const ogImageUrl = (path, meta) => {
   const key = meta.ogImageKey ?? path.replace(/^(?:pt|es|it|fr)\//, '')
   const file = meta.ogImage ?? OG_IMAGES_BY_LANG[key]?.[meta.lang ?? 'en'] ?? OG_IMAGES[key] ?? 'og-image.png'
