@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const pt: DirectMarketContent = {
   market: 'padel-clubs',
   lang: 'pt',
-  docTitle: 'Reservas de campos de padel sem comissões | Likwiid',
+  docTitle: 'Sistema de reservas para clubes de padel | Likwiid',
   description:
     'Reservas de campos no site do seu clube: horários por campo, lista de espera para as horas de ponta, regras de antecedência e de cancelamento. Sem comissões.',
   crumb: 'Clubes de padel',
-  eyebrow: 'Likwiid Direct para clubes de padel',
+  eyebrow: 'Likwiid Direct: sistema de reservas para clubes de padel',
   h1: 'Reservas de campos de padel no site do seu clube.',
   lead: 'O jogador escolhe a hora e o campo e reserva em poucos toques. Cada reserva chega diretamente a si.',
   intro: [
     'Muitos clubes ainda recebem reservas por WhatsApp e numa folha de cálculo partilhada, ou através de uma aplicação intermediária que fica com a relação com o jogador e cobra por cada reserva.',
-    'O Likwiid Direct leva a reserva de campos para o site que já tem. O jogador escolhe a hora e o campo, vê quanto custa e reserva em poucos toques. O clube define os campos, os horários e as regras, e cada reserva chega diretamente a si.',
+    'O Likwiid Direct leva um sistema de reservas de campos para o site que já tem. O jogador escolhe a hora e o campo, vê quanto custa e reserva em poucos toques. O clube define os campos, os horários e as regras, e cada reserva chega diretamente a si.',
   ],
   demo: 'atelier-likwiid',
   ctaDemo: 'Experimente a demo mais próxima',

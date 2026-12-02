@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const fr: DirectMarketContent = {
   market: 'padel-clubs',
   lang: 'fr',
-  docTitle: 'Réservation de terrains de padel sans commission | Likwiid',
+  docTitle: 'Réservation en ligne des terrains de padel | Likwiid',
   description:
     'Réservation des terrains sur le site de votre club : créneaux par terrain, liste d\'attente aux heures pleines, règles de délai et d\'annulation. Sans commission.',
   crumb: 'Clubs de padel',
-  eyebrow: 'Likwiid Direct pour les clubs de padel',
+  eyebrow: 'Likwiid Direct : réservation en ligne pour clubs de padel',
   h1: 'La réservation des terrains de padel, sur le site de votre club.',
   lead: 'Le joueur choisit un créneau et un terrain et réserve en quelques gestes. Chaque réservation arrive directement chez vous.',
   intro: [
     'Beaucoup de clubs prennent encore les réservations par WhatsApp et dans un tableur partagé, ou passent par une application tierce qui garde la relation avec le joueur et prélève une part de chaque réservation.',
-    'Likwiid Direct installe la réservation des terrains sur le site que vous avez déjà. Le joueur choisit un créneau et un terrain, voit le prix et réserve en quelques gestes. Vous fixez les terrains, les horaires et les règles, et chaque réservation arrive directement chez vous.',
+    'Likwiid Direct installe la réservation en ligne des terrains sur le site que vous avez déjà. Le joueur choisit un créneau et un terrain, voit le prix et réserve en quelques gestes. Vous fixez les terrains, les horaires et les règles, et chaque réservation arrive directement chez vous.',
   ],
   demo: 'atelier-likwiid',
   ctaDemo: 'Essayer la démo la plus proche',

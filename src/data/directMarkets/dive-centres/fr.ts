@@ -3,16 +3,16 @@ import type { DirectMarketContent } from '../types'
 const fr: DirectMarketContent = {
   market: 'dive-centres',
   lang: 'fr',
-  docTitle: 'Réservation pour centres de plongée sans commission | Likwiid',
+  docTitle: 'Moteur de réservation pour centres de plongée | Likwiid',
   description:
-    'Plongées et formations réservées sur votre site : places par sortie, formations sur plusieurs jours, location de matériel et cartes de niveau demandées.',
+    'Plongées et formations réservées en ligne sur votre site : places par sortie, formations de plusieurs jours, location de matériel et cartes de niveau demandées.',
   crumb: 'Centres de plongée',
-  eyebrow: 'Likwiid Direct pour les centres de plongée',
+  eyebrow: 'Likwiid Direct : réservation en ligne pour centres de plongée',
   h1: 'Plongées et formations réservées, avec les papiers en ordre avant le départ du bateau.',
   lead: 'Le plongeur réserve et envoie ses documents sur le site de votre centre. Chaque réservation vous arrive directement.',
   intro: [
     'Une réservation de plongée, ce n\'est jamais seulement une date. Il vous faut le niveau du plongeur, le matériel qu\'il veut louer et parfois un certificat médical, et vous les récupérez souvent par e-mail, une question après l\'autre, ou au comptoir le matin de la sortie.',
-    'Likwiid Direct prend les réservations de plongées, de baptêmes et de formations sur le site de votre centre. Il tient un nombre de places par sortie et par formation, demande les documents qu\'exige chaque activité et vous envoie chaque réservation directement, sans passer par une plateforme qui prélève sa part.',
+    'Likwiid Direct, moteur de réservation en ligne, prend les réservations de plongées, de baptêmes et de formations sur le site de votre centre. Il tient un nombre de places par sortie et par formation, demande les documents qu\'exige chaque activité et vous envoie chaque réservation directement, sans passer par une plateforme qui prélève sa part.',
   ],
   demo: 'escuela-likwiid',
   ctaDemo: 'Essayer la démo la plus proche',
