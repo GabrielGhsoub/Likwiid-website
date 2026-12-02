@@ -80,7 +80,7 @@ const it: DirectMarketContent = {
     },
     {
       q: 'Quanto costa, e prendete una commissione?',
-      a: 'Non c\'è nessuna commissione su nessuna prenotazione e nessun canone mensile da pagare a Likwiid. Una pagina di prenotazione sul sito che ha già costa da 300 a 600 €, una sola volta. Un sito nuovo e completo con la prenotazione costa da 900 a 1.700 €, una sola volta.',
+      a: 'Non c\'è nessuna commissione su nessuna prenotazione. Una pagina di prenotazione sul sito che ha già costa da 300 a 600 €, una sola volta. Un sito nuovo e completo con la prenotazione costa da 900 a 1.700 €, una sola volta. Oppure ospitiamo noi la pagina per Lei a 15 € al mese, senza costi di attivazione.',
     },
   ],
   closingTitle: 'Ci racconti della Sua struttura',
