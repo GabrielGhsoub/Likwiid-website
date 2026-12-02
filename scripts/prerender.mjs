@@ -127,7 +127,7 @@ const localizedRoute = (lang, page) => (lang === 'en' ? page : page ? `${lang}/$
 // The questions shown on Home and Direct, for their FAQPage data. Keep in sync with HOME_FAQ
 // in src/pages/Home.tsx and DIRECT_FAQ in src/pages/Direct.tsx.
 const HOME_FAQ = ['cost', 'site', 'after', 'pay', 'platform']
-const DIRECT_FAQ = ['cost', 'site', 'after', 'money', 'pay', 'stop', 'terms', 'language']
+const DIRECT_FAQ = ['cost', 'site', 'where', 'after', 'money', 'pay', 'time', 'stop', 'noCard', 'terms', 'language']
 const faqItems = (l, keys) =>
   keys.map((key) => {
     const q = l.faq?.[`${key}Q`]

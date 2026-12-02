@@ -45,7 +45,7 @@ function formatEur(lang: string, amount: number): string {
   return new Intl.NumberFormat(lang === 'pt' ? 'pt-PT' : lang, { style: 'currency', currency: 'EUR' }).format(amount)
 }
 
-const DIRECT_FAQ: readonly FaqKey[] = ['cost', 'site', 'after', 'money', 'pay', 'stop', 'terms', 'language']
+const DIRECT_FAQ: readonly FaqKey[] = ['cost', 'site', 'where', 'after', 'money', 'pay', 'time', 'stop', 'noCard', 'terms', 'language']
 
 // August 2026 starts on a Saturday; Monday-first grid needs 5 leading blanks.
 const CAL_LEADING_BLANKS = 5
@@ -175,10 +175,6 @@ export default function Direct() {
 
           <PriceBlock flush showFrame={false} showFirstProperty={false} />
 
-          {/* Honest scarcity, next to the price */}
-          <p className="-mt-4 max-w-3xl rounded-lg border border-border bg-bg-secondary/50 p-4 text-text-secondary leading-relaxed">
-            {t('direct.scarcity')}
-          </p>
           <Link
             to={localize('/contact')}
             className="mt-3 inline-flex min-h-11 items-center gap-1.5 font-medium text-accent-gold no-underline hover:underline"
@@ -213,6 +209,10 @@ export default function Direct() {
                 />
               ))}
             </div>
+            {/* Honest scarcity, with the demos rather than next to the price */}
+            <p className="mt-6 max-w-3xl rounded-lg border border-border bg-bg-secondary/50 p-4 text-text-secondary leading-relaxed">
+              {t('direct.scarcity')}
+            </p>
           </section>
 
           {/* Request mode leads: nothing confirms and nothing is charged until
