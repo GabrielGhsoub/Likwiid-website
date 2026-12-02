@@ -18,10 +18,10 @@ export default {
         'Sinal, pagamento total ou garantia de cartão? Como proteger as reservas diretas, o que diz o Código Civil sobre o sinal e como escrever o cancelamento.',
     },
     es: {
-      title: 'Cómo cobrar una señal en tus reservas directas',
+      title: 'Cómo cobrar una señal en sus reservas directas',
       docTitle: 'Cómo cobrar una señal en reservas directas | Likwiid',
       description:
-        '¿Señal, pago completo o garantía con tarjeta? Cómo asegurar tus reservas directas, qué son las arras y cómo redactar una política de cancelación clara.',
+        '¿Señal, pago completo o garantía con tarjeta? Cómo asegurar sus reservas directas, qué son las arras y cómo redactar una política de cancelación clara.',
     },
     it: {
       title: 'Come chiedere una caparra sulle prenotazioni dirette',

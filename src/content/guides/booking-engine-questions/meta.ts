@@ -19,9 +19,9 @@ export default {
     },
     es: {
       title: 'Preguntas que hacer a cualquier motor de reservas antes de firmar',
-      docTitle: 'Preguntas para tu motor de reservas antes de firmar | Likwiid',
+      docTitle: 'Preguntas para su motor de reservas antes de firmar | Likwiid',
       description:
-        'Comisiones, pagos, datos de huéspedes, exportación, contrato, sincronización y dominio: lo que debes preguntar a un motor de reservas antes de firmar.',
+        'Comisiones, pagos, datos de huéspedes, exportación, contrato, sincronización y dominio: lo que debe preguntar a un motor de reservas antes de firmar.',
     },
     it: {
       title: 'Le domande da fare a un motore di prenotazione prima di firmare',

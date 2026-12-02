@@ -18,13 +18,13 @@ export default {
         'Pedido de reserva ou reserva imediata? Vantagens e custos para alojamentos e atividades, soluções mistas e como responder e recusar pedidos.',
     },
     es: {
-      title: 'Solicitud de reserva o reserva instantánea: ¿cuál le va a tu negocio?',
+      title: 'Solicitud de reserva o reserva instantánea: ¿cuál le va a su negocio?',
       docTitle: '¿Solicitud de reserva o reserva instantánea? | Likwiid',
       description:
-        'Solicitud de reserva o reserva instantánea: qué ganas y qué pierdes con cada una, fórmulas mixtas y cómo contestar y rechazar solicitudes.',
+        'Solicitud de reserva o reserva instantánea: qué gana y qué pierde con cada una, fórmulas mixtas y cómo contestar y rechazar solicitudes.',
     },
     it: {
-      title: 'Richiesta di prenotazione o prenotazione immediata: quale fa per te?',
+      title: 'Richiesta di prenotazione o prenotazione immediata: quale fa per Lei?',
       docTitle: 'Richiesta o prenotazione immediata? | Likwiid',
       description:
         'Richiesta di prenotazione o prenotazione immediata? Pro e contro per strutture e attività, soluzioni miste e come rispondere e rifiutare le richieste.',
