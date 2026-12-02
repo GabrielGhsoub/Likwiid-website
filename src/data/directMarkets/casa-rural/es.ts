@@ -79,7 +79,7 @@ const es: DirectMarketContent = {
     },
     {
       q: '¿Cuánto cuesta, y cobran comisión?',
-      a: 'No hay comisión sobre ninguna reserva ni cuota mensual para Likwiid. Una página de reservas en la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas cuesta de 900 a 1.700 €, una sola vez.',
+      a: 'No hay comisión sobre ninguna reserva. Una página de reservas en la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas cuesta de 900 a 1.700 €, una sola vez. O bien le alojamos la página nosotros por 15 € al mes, sin coste de alta.',
     },
   ],
   closingTitle: 'Cuéntenos cómo es su casa rural',
