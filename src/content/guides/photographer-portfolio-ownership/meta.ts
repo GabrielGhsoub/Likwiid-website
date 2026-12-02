@@ -30,10 +30,10 @@ export default {
         'Cosa controlli davvero con un abbonamento e con un sito sul tuo dominio: esportazione, URL stabili, costo negli anni, selezione delle foto e velocità.',
     },
     fr: {
-      title: 'Votre portfolio vous appartient-il ? Abonnement ou site payé une fois',
-      docTitle: 'Portfolio photo : abonnement ou site à vous ? | Likwiid',
+      title: 'Votre portfolio vous appartient-il ? Abonnement ou site payé une fois',
+      docTitle: 'Portfolio photo : abonnement ou site à vous ? | Likwiid',
       description:
-        "Ce qu'un photographe maîtrise vraiment avec un abonnement ou un site sur son propre domaine : export, adresses stables, coût sur plusieurs années, épreuvage.",
+        "Ce qu'un photographe maîtrise vraiment avec un abonnement ou un site sur son propre domaine : export, adresses stables, coût sur plusieurs années, épreuvage.",
     },
   },
 } satisfies GuideMeta

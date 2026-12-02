@@ -5,7 +5,7 @@ const fr: DirectMarketContent = {
   lang: 'fr',
   docTitle: 'Réservation pour centres de plongée sans commission | Likwiid',
   description:
-    'Plongées et formations réservées sur votre site : places par sortie, formations sur plusieurs jours, location de matériel et cartes de niveau demandées.',
+    'Plongées et formations réservées sur votre site : places par sortie, formations sur plusieurs jours, location de matériel et cartes de niveau demandées.',
   crumb: 'Centres de plongée',
   eyebrow: 'Likwiid Direct pour les centres de plongée',
   h1: 'Plongées et formations réservées, avec les papiers en ordre avant le départ du bateau.',
@@ -62,14 +62,14 @@ const fr: DirectMarketContent = {
       title: 'Ce qu\'il ne décide pas à votre place',
       paragraphs: [
         'Likwiid Direct ne vérifie pas un niveau dans les registres d\'un organisme de formation et ne juge pas si quelqu\'un est apte à plonger. Il recueille la carte de niveau et le certificat et vous les met sous les yeux avant le jour J.',
-        'Pour les plongées qui demandent plus d\'attention, passez en mode demande : le plongeur envoie sa réservation avec ses documents, vous les vérifiez, et vous confirmez seulement ensuite. La décision reste la vôtre et celle de vos moniteurs.',
+        'Pour les plongées qui demandent plus d\'attention, passez en mode demande : le plongeur envoie sa réservation avec ses documents, vous les vérifiez, et vous confirmez seulement ensuite. La décision reste la vôtre et celle de vos moniteurs.',
       ],
     },
     {
       kind: 'proof',
       id: 'proof',
       title: 'Déjà en service pour une école nautique',
-      body: 'La page de réservation que nous avons créée pour Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
+      body: 'La page de réservation que nous avons créée pour Escuela Náutica de Valencia fonctionne de la même façon : des cours avec un nombre de places, le numéro de pièce d\'identité vérifié avec la réservation, et le paiement sur le site de l\'école. Elle reçoit de vraies réservations depuis octobre 2026.',
       linkLabel: 'Lire comment fonctionne la page de réservation de l\'école',
       to: '/work/escuela-nautica-valencia',
     },
@@ -77,24 +77,24 @@ const fr: DirectMarketContent = {
   faqTitle: 'Les questions des centres de plongée',
   faq: [
     {
-      q: 'Vérifie-t-il automatiquement le niveau du plongeur ?',
+      q: 'Vérifie-t-il automatiquement le niveau du plongeur ?',
       a: 'Non. Il demande la carte de niveau que requiert chaque activité et vous la montre avec la réservation. C\'est vous ou vos moniteurs qui décidez, et le mode demande vous permet de ne confirmer qu\'après l\'avoir vue.',
     },
     {
-      q: 'Peut-on réserver une formation sur plusieurs jours ?',
+      q: 'Peut-on réserver une formation sur plusieurs jours ?',
       a: 'Oui. Une formation se configure en sessions qui peuvent s\'étaler sur plusieurs jours, et chaque session est une seule réservation avec toutes ses dates et son propre nombre de places.',
     },
     {
-      q: 'Que se passe-t-il quand la météo annule une sortie ?',
+      q: 'Que se passe-t-il quand la météo annule une sortie ?',
       a: 'Vous annulez la sortie depuis votre espace propriétaire et les plongeurs inscrits reçoivent un avoir à utiliser à une autre date, sans remboursements à gérer à la main.',
     },
     {
-      q: 'Combien de temps les documents sont-ils conservés ?',
+      q: 'Combien de temps les documents sont-ils conservés ?',
       a: 'C\'est vous qui fixez combien de jours après l\'activité ils sont supprimés, et l\'étape de dépôt l\'indique au plongeur avant qu\'il n\'envoie quoi que ce soit.',
     },
     {
-      q: 'Combien ça coûte, et prenez-vous une commission ?',
-      a: 'Aucune commission sur aucune plongée ni aucune formation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
+      q: 'Combien ça coûte, et prenez-vous une commission ?',
+      a: 'Aucune commission sur aucune plongée ni aucune formation, et aucun abonnement mensuel à payer à Likwiid. Une page de réservation sur le site que vous avez déjà coûte de 300 à 600 €, une seule fois. Un nouveau site complet avec réservation coûte de 900 à 1 700 €, une seule fois.',
     },
   ],
   closingTitle: 'Racontez-nous comment votre centre réserve aujourd\'hui',

@@ -8,21 +8,21 @@ export default function Guide() {
       lang="fr"
       sources={[
         {
-          label: 'DGCCRF (economie.gouv.fr) : fiche pratique « Acompte, arrhes, avoir » (consultée en octobre 2026)',
+          label: 'DGCCRF (economie.gouv.fr) : fiche pratique « Acompte, arrhes, avoir » (consultée en octobre 2026)',
           href: 'https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/acompte-arrhes-avoir',
         },
         {
-          label: 'Journal officiel de l\'UE (eur-lex.europa.eu) : directive 2011/83/UE relative aux droits des consommateurs, article 16 (consultée en octobre 2026)',
+          label: 'Journal officiel de l\'UE (eur-lex.europa.eu) : directive 2011/83/UE relative aux droits des consommateurs, article 16 (consultée en octobre 2026)',
           href: 'https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32011L0083',
         },
         {
-          label: 'Journal officiel de l\'UE (eur-lex.europa.eu) : directive (UE) 2015/2366 concernant les services de paiement, article 97 (consultée en octobre 2026)',
+          label: 'Journal officiel de l\'UE (eur-lex.europa.eu) : directive (UE) 2015/2366 concernant les services de paiement, article 97 (consultée en octobre 2026)',
           href: 'https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32015L2366',
         },
       ]}
     >
       <Summary>
-        <Li>Un versement à la réservation est le juste milieu : assez pour engager le client, pas assez pour le faire fuir.</Li>
+        <Li>Un versement à la réservation est le juste milieu : assez pour engager le client, pas assez pour le faire fuir.</Li>
         <Li>Le paiement intégral convient aux réservations de dernière minute et aux activités à places limitées. La garantie par carte protège peu.</Li>
         <Li>En France, arrhes et acompte n'ont pas les mêmes effets, et une somme versée d'avance sans précision est considérée comme des arrhes. Écrivez le bon mot.</Li>
         <Li>Rédigez vos conditions d'annulation simplement et faites-les accepter avant le paiement.</Li>
@@ -43,7 +43,7 @@ export default function Guide() {
       <H2>Acompte, paiement intégral ou garantie par carte</H2>
       <P>
         <B>Le versement partiel</B>, qu'on appelle couramment acompte, est une part du total payée à la réservation. Le solde
-        est réglé plus tard : à l'arrivée, au départ ou un certain nombre de jours avant le séjour. C'est le choix le plus
+        est réglé plus tard : à l'arrivée, au départ ou un certain nombre de jours avant le séjour. C'est le choix le plus
         répandu dans les chambres d'hôtes, les gîtes et les petits hôtels, parce qu'il demande un vrai engagement sans exiger la
         totalité des mois à l'avance.
       </P>
@@ -56,7 +56,7 @@ export default function Guide() {
       <P>
         <B>La garantie par carte</B> signifie que le client laisse ses coordonnées bancaires et que rien n'est débité, sauf
         annulation tardive ou non-présentation. C'est l'option la plus confortable pour le client et la moins protectrice pour
-        vous : une empreinte bancaire expire en quelques jours, et dans l'Union européenne les paiements électroniques à
+        vous : une empreinte bancaire expire en quelques jours, et dans l'Union européenne les paiements électroniques à
         distance exigent en principe une authentification forte du client. Un numéro de carte envoyé par e-mail n'est donc pas
         une garantie fiable.
       </P>
@@ -71,9 +71,9 @@ export default function Guide() {
         ]}
       />
 
-      <H2>Arrhes ou acompte : la différence compte</H2>
+      <H2>Arrhes ou acompte : la différence compte</H2>
       <P>
-        Dans la conversation, on dit volontiers « acompte » pour toute somme versée à l'avance. Le droit de la consommation, lui,
+        Dans la conversation, on dit volontiers « acompte » pour toute somme versée à l'avance. Le droit de la consommation, lui,
         distingue deux notions, et la DGCCRF le rappelle dans sa fiche pratique.
       </P>
       <P>
@@ -87,43 +87,43 @@ export default function Guide() {
         peut être condamné à rembourser le double des arrhes versées.
       </P>
       <P>
-        Point clé : à défaut de précision, les sommes versées d'avance sont des arrhes (la DGCCRF renvoie aux articles L214-1 à
+        Point clé : à défaut de précision, les sommes versées d'avance sont des arrhes (la DGCCRF renvoie aux articles L214-1 à
         L214-4 du Code de la consommation). Choisissez donc le mot qui correspond à ce que vous voulez, écrivez-le dans vos
         conditions, et précisez ce qui se passe si le client annule comme si c'est vous qui annulez.
       </P>
       <Note title="Information générale">
         <p>
-          Ceci est une information générale, pas un conseil juridique. Chaque situation a ses particularités : faites relire vos
+          Ceci est une information générale, pas un conseil juridique. Chaque situation a ses particularités : faites relire vos
           conditions par votre expert-comptable ou votre avocat.
         </p>
       </Note>
 
-      <H2>Quel montant demander ?</H2>
+      <H2>Quel montant demander ?</H2>
       <P>
-        Il n'y a pas de chiffre universel : demandez-vous ce que vous perdez quand un client annule tard. Si une chambre annulée une semaine avant se reloue en général, un petit versement suffit. Si une place dans
+        Il n'y a pas de chiffre universel : demandez-vous ce que vous perdez quand un client annule tard. Si une chambre annulée une semaine avant se reloue en général, un petit versement suffit. Si une place dans
         une activité ne se remplit presque jamais, le versement doit en couvrir une plus grande part.
       </P>
       <P>
-        Raisonnez pour 100 de montant de réservation. Avec un versement de 30 %, le client paie 30 à la réservation et 70 à
+        Raisonnez pour 100 de montant de réservation. Avec un versement de 30 %, le client paie 30 à la réservation et 70 à
         l'arrivée. S'il annule pendant votre période d'annulation tardive, vous gardez les 30 selon vos conditions. S'il annule
         avant, vous remboursez les 30 ou vous les gardez sous forme d'avoir pour une autre date, selon ce que prévoient vos
         conditions.
       </P>
       <P>
-        Affichez aussi le montant avant que le client s'engage : un versement qui apparaît par surprise à la dernière étape fait
+        Affichez aussi le montant avant que le client s'engage : un versement qui apparaît par surprise à la dernière étape fait
         perdre des réservations.
       </P>
 
       <H2>Rédiger des conditions d'annulation compréhensibles</H2>
       <P>
-        De bonnes conditions répondent à trois questions en quelques lignes : jusqu'à quand le client peut annuler sans frais, ce
+        De bonnes conditions répondent à trois questions en quelques lignes : jusqu'à quand le client peut annuler sans frais, ce
         qu'il perd ensuite, et ce qui se passe s'il ne vient pas. Évitez le jargon juridique et les mots flous comme
-        « raisonnable ». Voici un exemple à adapter, qui retient ici le régime des arrhes :
+        « raisonnable ». Voici un exemple à adapter, qui retient ici le régime des arrhes :
       </P>
       <Note title="Exemple de rédaction">
         <p>
-          À la réservation, vous versez 30 % du montant total à titre d'arrhes. Le solde est réglé à l'arrivée. Vous pouvez
-          annuler sans frais jusqu'à 14 jours avant votre arrivée : nous vous remboursons alors les arrhes en totalité. En cas
+          À la réservation, vous versez 30 % du montant total à titre d'arrhes. Le solde est réglé à l'arrivée. Vous pouvez
+          annuler sans frais jusqu'à 14 jours avant votre arrivée : nous vous remboursons alors les arrhes en totalité. En cas
           d'annulation plus tardive ou de non-présentation, les arrhes restent acquises. Nous ne facturons rien au-delà des
           arrhes.
         </p>
@@ -138,11 +138,11 @@ export default function Guide() {
       <P>
         Beaucoup d'hébergeurs pensent que le client dispose toujours de 14 jours pour se rétracter après un achat en ligne. Pour
         l'hébergement autre qu'à des fins résidentielles et les activités de loisirs prévues à une date précise, ce n'est pas le
-        cas : la directive européenne relative aux droits des consommateurs exclut ces contrats du droit de rétractation. En
+        cas : la directive européenne relative aux droits des consommateurs exclut ces contrats du droit de rétractation. En
         règle générale, ce sont donc vos conditions d'annulation qui s'appliquent, raison de plus pour bien les écrire.
       </P>
       <P>
-        Fixez vos règles avant la première annulation. Les choix courants : remboursement intégral hors délai, aucun remboursement dans le délai, et un avoir pour un autre séjour comme
+        Fixez vos règles avant la première annulation. Les choix courants : remboursement intégral hors délai, aucun remboursement dans le délai, et un avoir pour un autre séjour comme
         geste commercial. L'avoir conserve la somme et la relation avec le client, mais indiquez sa durée de validité.
       </P>
       <P>
@@ -154,7 +154,7 @@ export default function Guide() {
       <Ul>
         <Li>Le montant versé et le solde, en chiffres et avant le paiement, pas seulement en pourcentage.</Li>
         <Li>Le mot exact, arrhes ou acompte, et ce qu'il implique en cas d'annulation.</Li>
-        <Li>Quand et comment le solde est réglé : à l'arrivée, par carte, par virement.</Li>
+        <Li>Quand et comment le solde est réglé : à l'arrivée, par carte, par virement.</Li>
         <Li>La date limite d'annulation sous forme de règle concrète (14 jours avant l'arrivée), pas de promesse vague.</Li>
         <Li>Qui contacter pour changer de dates, et si un changement compte comme une annulation.</Li>
       </Ul>
@@ -168,11 +168,11 @@ export default function Guide() {
         <A to="/fr/direct/">Likwiid Direct</A> encaisse par carte un acompte en pourcentage du total au moment de la réservation
         instantanée, directement sur votre propre compte de paiement, et montre au client ce qu'il verse et le solde dû à
         l'arrivée avant qu'il paie. Vos conditions d'annulation et de paiement s'affichent à la dernière étape, et personne ne
-        peut réserver sans cocher qu'il les a lues : c'est là que vous écrivez s'il s'agit d'arrhes ou d'un acompte. Votre espace
+        peut réserver sans cocher qu'il les a lues : c'est là que vous écrivez s'il s'agit d'arrhes ou d'un acompte. Votre espace
         propriétaire regroupe les réservations, les clients et leurs avoirs.
       </P>
       <P>
-        Si vous ne voulez pas encore encaisser en ligne, Direct fonctionne aussi en mode demande : le client envoie une demande
+        Si vous ne voulez pas encore encaisser en ligne, Direct fonctionne aussi en mode demande : le client envoie une demande
         avec ses dates et ses options, rien n'est débité et vous confirmez vous-même. Notre guide{' '}
         <A to="/fr/guides/request-vs-instant-booking/">demande de réservation ou réservation instantanée</A> explique quand
         choisir l'un ou l'autre.

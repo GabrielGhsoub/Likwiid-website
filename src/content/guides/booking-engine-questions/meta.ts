@@ -31,9 +31,9 @@ export default {
     },
     fr: {
       title: 'Les questions à poser à un moteur de réservation avant de signer',
-      docTitle: 'Moteur de réservation : les questions à poser | Likwiid',
+      docTitle: 'Moteur de réservation : les questions à poser | Likwiid',
       description:
-        'Commission, paiements, données clients, export, contrat, synchronisation et nom de domaine : ce qu’il faut demander à un moteur de réservation avant de signer.',
+        'Commission, paiements, données clients, export, contrat, synchronisation et nom de domaine : ce qu’il faut demander à un moteur de réservation avant de signer.',
     },
   },
 } satisfies GuideMeta
