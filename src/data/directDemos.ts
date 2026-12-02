@@ -17,3 +17,22 @@ export const DIRECT_DEMO_CARDS = [
     imageHeight: 844,
   },
 ] as const
+
+// First screen of each public demo on a phone, in the languages the demo has. Captured from
+// direct.likwiid.com; every screen carries the demo's own "DEMO" badge.
+const DEMO_PHONE_LANGS: Record<string, readonly string[]> = {
+  'quinta-likwiid': ['en', 'es', 'pt'],
+  'atelier-likwiid': ['en', 'es', 'pt'],
+  'escuela-likwiid': ['en', 'es'],
+}
+
+/** The phone screenshot that matches what the demo button opens for a reader of `lang`. */
+export function directDemoPhoneImage(demo: string, lang: string): string {
+  const langs = DEMO_PHONE_LANGS[demo] ?? ['en']
+  const short = lang.slice(0, 2)
+  // French and Italian readers get the English demo. The school demo has no Portuguese and
+  // shows Spanish to a Portuguese reader.
+  const wanted = short === 'fr' || short === 'it' ? 'en' : short
+  const shown = langs.includes(wanted) ? wanted : wanted === 'pt' && langs.includes('es') ? 'es' : 'en'
+  return `/images/direct-demos/${demo}-${shown}.webp`
+}
