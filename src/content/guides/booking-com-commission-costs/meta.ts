@@ -18,8 +18,8 @@ export default {
         'Como funciona a comissão do Booking.com, sobre que valores incide, o efeito do Genius e dos programas de visibilidade, e o IVA em autoliquidação em Portugal.',
     },
     es: {
-      title: 'Lo que de verdad le cuesta Booking.com a un alojamiento pequeño',
-      docTitle: 'Lo que cuesta Booking.com a un alojamiento pequeño | Likwiid',
+      title: 'Lo que de verdad le cuesta Booking.com a una casa rural o un hostal',
+      docTitle: 'Lo que cuesta Booking.com a una casa rural u hostal | Likwiid',
       description:
         'Cómo funciona la comisión de Booking.com, sobre qué se calcula, cómo la cambian Genius y los programas de visibilidad, y el IVA de la comisión en España.',
     },
