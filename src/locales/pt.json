@@ -870,6 +870,7 @@
     "gcg-website": {
       "liveLabel": "Ver o site",
       "title": "Site da GCG",
+      "seoDescription": "Site para uma consultora científica, com um percurso claro para cada público: empresas, equipas de investigação, estudantes, famílias e investidores.",
       "subtitle": "Site para uma consultora científica, com um percurso claro para cada público",
       "oneLiner": "Site para uma consultora científica, com um percurso claro para cada público.",
       "description": "O Ghoussoub Consulting Group oferece apoio à investigação, explicações e consultoria de investimento a clientes muito diferentes. O novo site dá a cada público o seu próprio ponto de partida e uma forma simples de entrar em contacto.",
@@ -950,6 +951,7 @@
     },
     "voxflow": {
       "title": "VoxFlow",
+      "seoDescription": "Uma aplicação privada e offline que orienta 10 minutos diários de prática vocal, com gravações que nunca saem do telemóvel.",
       "subtitle": "Uma aplicação de prática vocal diária que funciona totalmente offline",
       "oneLiner": "Uma aplicação privada e offline que orienta 10 minutos diários de prática vocal.",
       "description": "O VoxFlow junta o temporizador, as instruções, o gravador e as leituras sobre recuperação vocal numa rotina calma de 10 minutos. Não precisa de conta e guarda todas as gravações no telemóvel.",
@@ -1272,6 +1274,7 @@
     },
     "breathebreak": {
       "title": "BreatheBreak",
+      "seoDescription": "Uma aplicação para a barra de menus do Mac que lembra de fazer pausas curtas para respirar, e fica em silêncio durante as chamadas.",
       "subtitle": "Lembretes de respiração na barra de menus do Mac para dias longos em frente ao ecrã",
       "oneLiner": "Uma aplicação para a barra de menus do Mac que lembra quem trabalha ao computador de fazer pausas curtas para respirar.",
       "description": "O BreatheBreak fica na barra de menus do Mac e propõe exercícios de respiração curtos durante o dia de trabalho. Fica em silêncio durante chamadas, no modo Foco e fora do horário de trabalho.",

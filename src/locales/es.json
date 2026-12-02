@@ -870,6 +870,7 @@
     "gcg-website": {
       "liveLabel": "Ver la web",
       "title": "Web de GCG",
+      "seoDescription": "Web para una consultora científica, con un camino claro para cada público: empresas, equipos de investigación, estudiantes, familias e inversores.",
       "subtitle": "Web para una consultora científica con un camino claro para cada público",
       "oneLiner": "Web para una consultora científica, con un camino claro para cada público.",
       "description": "Ghoussoub Consulting Group ofrece apoyo a la investigación, clases particulares y asesoría de inversión a clientes muy distintos. La nueva web da a cada público su propio punto de partida y una forma sencilla de ponerse en contacto.",
@@ -950,6 +951,7 @@
     },
     "voxflow": {
       "title": "VoxFlow",
+      "seoDescription": "Una app privada y sin conexión que guía 10 minutos diarios de práctica vocal, con grabaciones que nunca salen del móvil.",
       "subtitle": "Una app de práctica vocal diaria que funciona totalmente sin conexión",
       "oneLiner": "Una app privada y sin conexión que guía 10 minutos diarios de práctica vocal.",
       "description": "VoxFlow reúne el temporizador, las instrucciones, la grabadora y las lecturas para la recuperación de la voz en una rutina tranquila de 10 minutos. No necesita cuenta y guarda todas las grabaciones en el móvil.",
@@ -1272,6 +1274,7 @@
     },
     "breathebreak": {
       "title": "BreatheBreak",
+      "seoDescription": "Una app para la barra de menús del Mac que recuerda hacer pausas cortas para respirar, y se mantiene en silencio durante las llamadas.",
       "subtitle": "Recordatorios de respiración en la barra de menús del Mac para los días largos frente a la pantalla",
       "oneLiner": "Una app para la barra de menús del Mac que recuerda a quien trabaja frente a la pantalla hacer pausas cortas para respirar.",
       "description": "BreatheBreak vive en la barra de menús del Mac y propone ejercicios de respiración cortos durante la jornada. Se mantiene en silencio durante las llamadas, en modo Concentración y fuera del horario laboral.",
