@@ -9,6 +9,7 @@ const it: DirectMarketContent = {
   crumb: 'Circoli di padel',
   eyebrow: 'Likwiid Direct per circoli di padel',
   h1: 'Prenotazione dei campi da padel sul sito del tuo circolo.',
+  lead: 'Il giocatore sceglie orario e campo e prenota in pochi tocchi. Ogni prenotazione arriva direttamente a te.',
   intro: [
     'Molti circoli raccolgono ancora le prenotazioni su WhatsApp e su un foglio condiviso, oppure tramite un\'app di terzi che si tiene il rapporto con il giocatore e trattiene una quota su ogni prenotazione.',
     'Likwiid Direct porta la prenotazione dei campi sul sito che hai già. Il giocatore sceglie orario e campo, vede quanto costa e prenota in pochi tocchi. Tu decidi campi, orari e regole, e ogni prenotazione arriva direttamente a te.',

@@ -193,7 +193,9 @@
     "next": "Captura siguiente",
     "regionLabel": "Capturas de pantalla de {{title}}",
     "slideAlt": "Captura de pantalla {{index}} de {{title}}",
-    "goToSlide": "Ir a la captura {{index}}"
+    "goToSlide": "Ir a la captura {{index}}",
+    "enlarge": "Ampliar la captura",
+    "close": "Cerrar"
   },
   "hospitality": {
     "heading": "Pequeños hoteles, casas de huéspedes y operadores turísticos",
@@ -774,6 +776,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Reservas para una escuela náutica",
+      "headline": "Página de reservas para una escuela náutica de Valencia",
       "subtitle": "Reservas online y señal de plaza para una escuela náutica de Valencia",
       "oneLiner": "Una página de reservas donde el alumno elige el día del curso y paga online la señal de su plaza.",
       "description": "La Escuela Náutica de Valencia imparte la Licencia de Navegación, con prácticas en su propio barco y cinco plazas por día. Ahora el alumno elige un día, rellena sus datos y paga una señal para reservar su plaza, en una página dentro del dominio de la escuela.",

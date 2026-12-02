@@ -193,7 +193,9 @@
     "next": "Screenshot successivo",
     "regionLabel": "Screenshot di {{title}}",
     "slideAlt": "Screenshot {{index}} di {{title}}",
-    "goToSlide": "Vai allo screenshot {{index}}"
+    "goToSlide": "Vai allo screenshot {{index}}",
+    "enlarge": "Ingrandisci la schermata",
+    "close": "Chiudi"
   },
   "hospitality": {
     "heading": "Piccoli hotel, guesthouse e tour operator",
@@ -774,6 +776,7 @@
     },
     "escuela-nautica-valencia": {
       "title": "Prenotazioni per una scuola nautica",
+      "headline": "Pagina di prenotazione per una scuola nautica di Valencia",
       "subtitle": "Prenotazioni online e acconto del posto per una scuola nautica di Valencia",
       "oneLiner": "Una pagina di prenotazione dove lo studente sceglie il giorno del corso e paga online l'acconto del posto.",
       "description": "La Escuela Náutica de Valencia tiene il corso per la Licencia de Navegación, con uscite pratiche sulla propria barca e cinque posti al giorno. Ora lo studente sceglie un giorno, inserisce i suoi dati e paga un acconto per tenersi il posto, su una pagina dentro il dominio della scuola.",

@@ -9,6 +9,7 @@ const it: DirectMarketContent = {
   crumb: 'Agriturismi e B&B',
   eyebrow: 'Likwiid Direct per agriturismi e B&B',
   h1: 'Prenotazioni dirette per agriturismi e B&B, con quello che offre l\'azienda.',
+  lead: "L'ospite sceglie le date, aggiunge la cena o la degustazione e versa una caparra sul tuo sito. Senza commissione.",
   intro: [
     'Un agriturismo non vende solo notti. Vende la cena con i prodotti dell\'azienda, la degustazione in cantina, la visita all\'uliveto. Un B&B vende la colazione fatta in casa e qualcuno che ti accoglie. Sui grandi portali tutto questo diventa una riga in fondo all\'annuncio, e su ogni notte si paga una commissione.',
     'Likwiid Direct mette la prenotazione sul sito che hai già. L\'ospite sceglie le date e la camera, aggiunge la cena o la degustazione e vede il totale aggiornarsi, poi versa una caparra con carta o ti invia una richiesta. Le prenotazioni arrivano a te, senza commissione.',

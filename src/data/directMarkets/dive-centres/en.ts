@@ -9,6 +9,7 @@ const en: DirectMarketContent = {
   crumb: 'Dive centres',
   eyebrow: 'Likwiid Direct for dive centres',
   h1: 'Dive and course bookings, with the paperwork in before the boat leaves.',
+  lead: 'Divers book and send their documents on your own website. Every booking comes straight to you.',
   intro: [
     'A dive booking is never just a date. You need the diver\'s certification, what equipment they need and sometimes a medical statement, and you usually collect it by email, one question at a time, or at the counter on the morning of the dive.',
     'Likwiid Direct takes bookings for dives, try dives and courses on your own website. It keeps a number of places per trip and per course, asks for the documents each activity needs, and sends every booking straight to you instead of through a platform that takes a cut.',

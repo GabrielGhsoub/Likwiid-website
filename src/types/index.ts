@@ -17,6 +17,10 @@ export interface Project {
   id: string
   slug: string
   title: string
+  // Case study h1 when it should say more than the card title: what was built, and for whom.
+  headline?: string
+  // Phone screenshot shown on the first screen of a case study written for owners.
+  heroImage?: string
   subtitle: string
   client: string
   // Honest delivery state shown on the work index: 'live' = running in production or in

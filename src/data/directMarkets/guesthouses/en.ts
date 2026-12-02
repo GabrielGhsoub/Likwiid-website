@@ -9,6 +9,7 @@ const en: DirectMarketContent = {
   crumb: 'Guesthouses and B&Bs',
   eyebrow: 'Likwiid Direct for guesthouses and B&Bs',
   h1: 'Direct bookings on your guesthouse website, with no commission.',
+  lead: 'Guests pick their dates and pay a deposit on your own website. The money goes to your own account.',
   intro: [
     'If you run a guesthouse, you know how it goes. A guest finds you on a booking platform, the commission comes out of your margin, and next year the same guest books through the same platform again. Your own website, if you have one, stops at a contact form and a phone number.',
     'Likwiid Direct turns that website into a place where guests can book. The guest picks the dates, the room or the whole house and any extras, then pays a deposit or sends you a request. It carries your name, the money goes to your own payment account, and there is no commission.',

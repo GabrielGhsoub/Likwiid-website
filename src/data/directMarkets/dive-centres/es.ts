@@ -9,6 +9,7 @@ const es: DirectMarketContent = {
   crumb: 'Centros de buceo',
   eyebrow: 'Likwiid Direct para centros de buceo',
   h1: 'Reservas de inmersiones y cursos, con el papeleo hecho antes de que salga el barco.',
+  lead: 'El buceador reserva y envía sus documentos en la web de tu centro. Cada reserva te llega directamente.',
   intro: [
     'Una reserva de buceo nunca es solo una fecha. Necesitas la titulación del buceador, el equipo que va a alquilar y a veces un certificado médico, y casi siempre lo recoges por email, pregunta a pregunta, o en el mostrador la mañana de la inmersión.',
     'Likwiid Direct recibe reservas de inmersiones, bautizos y cursos en la web de tu centro. Lleva un número de plazas por salida y por curso, pide los documentos que exige cada actividad y te envía cada reserva directamente, sin pasar por una plataforma que se queda una parte.',

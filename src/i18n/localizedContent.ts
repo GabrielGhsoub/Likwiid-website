@@ -42,6 +42,7 @@ function localizeProject(t: AnyT, p: Project): Project {
     approach: txString(t, `${ns}.approach`, p.approach),
     results: txString(t, `${ns}.results`, p.results),
   }
+  if (p.headline !== undefined) out.headline = txString(t, `${ns}.headline`, p.headline)
   if (p.oneLiner !== undefined) out.oneLiner = txString(t, `${ns}.oneLiner`, p.oneLiner)
   if (p.businessResult !== undefined) out.businessResult = txString(t, `${ns}.businessResult`, p.businessResult)
   if (p.liveLabel !== undefined) out.liveLabel = txString(t, `${ns}.liveLabel`, p.liveLabel)

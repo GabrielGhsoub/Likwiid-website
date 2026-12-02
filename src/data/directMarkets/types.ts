@@ -38,6 +38,9 @@ export interface DirectMarketContent {
   crumb: string
   eyebrow: string
   h1: string
+  /** One or two short sentences under the headline: what changes for the owner. */
+  lead: string
+  /** The longer opening, shown lower on the page. */
   intro: string[]
   /** The public demo closest to this kind of business. */
   demo: 'quinta-likwiid' | 'atelier-likwiid' | 'escuela-likwiid'

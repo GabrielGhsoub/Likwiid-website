@@ -9,6 +9,7 @@ const es: DirectMarketContent = {
   crumb: 'Clubes de pádel',
   eyebrow: 'Likwiid Direct para clubes de pádel',
   h1: 'Reserva de pistas de pádel en la web de tu club.',
+  lead: 'El jugador elige hora y pista y reserva en pocos toques. Cada reserva te llega directamente a ti.',
   intro: [
     'Muchos clubes siguen gestionando las reservas por WhatsApp y una hoja de cálculo compartida, o con una app de terceros que se queda con la relación con el jugador y cobra por cada reserva.',
     'Likwiid Direct lleva la reserva de pistas a la web que ya tienes. El jugador elige hora y pista, ve lo que cuesta y reserva en pocos toques. Tú decides las pistas, los horarios y las normas, y cada reserva te llega directamente a ti.',

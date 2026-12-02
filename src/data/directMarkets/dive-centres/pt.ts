@@ -9,6 +9,7 @@ const pt: DirectMarketContent = {
   crumb: 'Centros de mergulho',
   eyebrow: 'Likwiid Direct para centros de mergulho',
   h1: 'Reservas de mergulhos e cursos, com a papelada tratada antes de o barco sair.',
+  lead: 'O mergulhador reserva e envia os documentos no site do seu centro. Cada reserva chega diretamente a si.',
   intro: [
     'Uma reserva de mergulho nunca é só uma data. Precisa da certificação do mergulhador, do equipamento que vai alugar e, por vezes, de uma declaração médica, e normalmente recolhe tudo por e-mail, uma pergunta de cada vez, ou ao balcão na manhã do mergulho.',
     'O Likwiid Direct recebe reservas de mergulhos, batismos e cursos no site do seu centro. Mantém um número de lugares por saída e por curso, pede os documentos que cada atividade exige e envia cada reserva diretamente para si, sem passar por uma plataforma que fica com uma parte.',

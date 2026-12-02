@@ -9,6 +9,7 @@ const pt: DirectMarketContent = {
   crumb: 'Clubes de padel',
   eyebrow: 'Likwiid Direct para clubes de padel',
   h1: 'Reservas de campos de padel no site do seu clube.',
+  lead: 'O jogador escolhe a hora e o campo e reserva em poucos toques. Cada reserva chega diretamente a si.',
   intro: [
     'Muitos clubes ainda recebem reservas por WhatsApp e numa folha de cálculo partilhada, ou através de uma aplicação intermediária que fica com a relação com o jogador e cobra por cada reserva.',
     'O Likwiid Direct leva a reserva de campos para o site que já tem. O jogador escolhe a hora e o campo, vê quanto custa e reserva em poucos toques. O clube define os campos, os horários e as regras, e cada reserva chega diretamente a si.',
