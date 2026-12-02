@@ -177,7 +177,7 @@ export default function CaseStudy() {
   )
 
   const storeLinkClass =
-    'inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs font-medium text-text-primary transition-colors hover:border-border-hover'
+    'inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border px-4 py-1 text-xs font-medium text-text-primary transition-colors hover:border-border-hover sm:min-h-0 sm:px-3'
 
   const heroLinks = (
     <>
