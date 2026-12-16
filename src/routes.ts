@@ -26,6 +26,7 @@ export const DIRECT_MARKET_PAGES: Record<DirectMarket, PreloadableRoute> = {
   'agriturismo-bb': lazyRoute(() => import('./pages/directMarkets/AgriturismoBb')),
   'chambres-d-hotes': lazyRoute(() => import('./pages/directMarkets/ChambresDHotes')),
   guesthouses: lazyRoute(() => import('./pages/directMarkets/Guesthouses')),
+  schools: lazyRoute(() => import('./pages/directMarkets/Schools')),
   'padel-clubs': lazyRoute(() => import('./pages/directMarkets/PadelClubs')),
   'dive-centres': lazyRoute(() => import('./pages/directMarkets/DiveCentres')),
 }

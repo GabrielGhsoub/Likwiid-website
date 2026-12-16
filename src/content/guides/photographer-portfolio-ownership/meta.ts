@@ -18,16 +18,16 @@ export default {
         'O que um fotógrafo controla numa plataforma por subscrição e num site com domínio próprio: exportação, endereços, custo ao longo dos anos e provas de cliente.',
     },
     es: {
-      title: 'Tu portfolio, en propiedad: ¿suscripción o web de pago único?',
+      title: 'Su portfolio, en propiedad: ¿suscripción o web de pago único?',
       docTitle: 'Portfolio de fotógrafo: ¿suscripción o web propia? | Likwiid',
       description:
-        'Qué controlas de verdad en una plataforma de suscripción y en una web en tu propio dominio: exportar, URLs estables, coste a varios años, selección y fotos.',
+        'Qué controla de verdad en una plataforma de suscripción y en una web en su propio dominio: exportar, URLs estables, coste a varios años, selección y fotos.',
     },
     it: {
-      title: 'Il tuo portfolio è davvero tuo? Abbonamento o sito una tantum',
-      docTitle: 'Portfolio fotografico: abbonamento o sito tuo? | Likwiid',
+      title: 'Il Suo portfolio è davvero Suo? Abbonamento o sito una tantum',
+      docTitle: 'Portfolio fotografico: abbonamento o sito proprio? | Likwiid',
       description:
-        'Cosa controlli davvero con un abbonamento e con un sito sul tuo dominio: esportazione, URL stabili, costo negli anni, selezione delle foto e velocità.',
+        'Cosa controlla davvero con un abbonamento e con un sito sul Suo dominio: esportazione, URL stabili, costo negli anni, selezione delle foto e velocità.',
     },
     fr: {
       title: 'Votre portfolio vous appartient-il ? Abonnement ou site payé une fois',

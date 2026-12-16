@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { ChevronDown } from 'lucide-react'
 import { Reveal } from '../ui/Reveal'
 
-export type FaqKey = 'cost' | 'site' | 'after' | 'pay' | 'platform' | 'money' | 'stop' | 'terms' | 'language'
+export type FaqKey = 'cost' | 'site' | 'where' | 'after' | 'pay' | 'time' | 'platform' | 'money' | 'stop' | 'noCard' | 'terms' | 'language'
 
 interface FaqListProps {
   title: string

@@ -3,7 +3,8 @@ import { Reveal } from '../ui/Reveal'
 
 const STEPS = ['how1', 'how2', 'how3'] as const
 
-export function HowItWorks() {
+// The first property offer sits here on home, away from the price block.
+export function HowItWorks({ showFirstProperty = false }: { showFirstProperty?: boolean }) {
   const { t } = useTranslation()
   return (
     <section className="px-6 py-12 md:py-16" aria-labelledby="how-heading">
@@ -25,6 +26,11 @@ export function HowItWorks() {
           ))}
         </ol>
         <p className="mt-6 text-text-secondary">{t('home.howAfter')}</p>
+        {showFirstProperty && (
+          <p className="mt-6 max-w-3xl rounded-lg border border-border bg-bg-secondary/50 p-4 text-sm leading-relaxed text-text-secondary">
+            {t('price.firstProperty')}
+          </p>
+        )}
       </Reveal>
     </section>
   )

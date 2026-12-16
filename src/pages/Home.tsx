@@ -18,18 +18,20 @@ export default function Home() {
   const { t } = useTranslation()
   useEffect(() => { document.title = t('home.documentTitle') }, [t])
 
+  // The owner path comes first: proof, what changes, the price, how it works, then contact.
+  // The apps are for a different buyer, so they sit below the contact block.
   return (
     <PageTransition>
       <Hero />
       <EscuelaProof />
       <OwnerWork location="home" />
-      <AppsSection />
       <WhatChanges />
-      <PriceBlock />
-      <HowItWorks />
+      <PriceBlock showFirstProperty={false} />
+      <HowItWorks showFirstProperty />
       <Founder />
       <FaqList title={t('home.faqTitle')} items={HOME_FAQ} />
       <ContactBlock />
+      <AppsSection />
     </PageTransition>
   )
 }

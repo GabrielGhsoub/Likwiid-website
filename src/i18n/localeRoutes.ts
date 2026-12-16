@@ -81,7 +81,8 @@ function localizedToolOf(pathname: string): LocalizedTool | null {
 
 // Likwiid Direct pages for one market or one kind of business, under /direct/. A market page
 // exists only in its market's language (/pt/direct/alojamento-local/); a business type page
-// exists in every language (/direct/padel-clubs/, /fr/direct/padel-clubs/). Any other slug
+// exists in every language (/direct/padel-clubs/, /fr/direct/padel-clubs/) or in the languages
+// written for it (/direct/schools/, /es/direct/schools/, /pt/direct/schools/). Any other slug
 // under /direct/ is a 404. Keep in sync with src/data/directMarkets, public/sitemap.xml and
 // REQUIRED_PAGES in scripts/check-dist.mjs (prerender reads this list via the server bundle).
 export const DIRECT_MARKETS = {
@@ -90,6 +91,7 @@ export const DIRECT_MARKETS = {
   'agriturismo-bb': ['it'],
   'chambres-d-hotes': ['fr'],
   guesthouses: ['en'],
+  schools: ['en', 'es', 'pt'],
   'padel-clubs': SUPPORTED_LANGUAGES,
   'dive-centres': SUPPORTED_LANGUAGES,
 } as const satisfies Record<string, readonly Lang[]>
