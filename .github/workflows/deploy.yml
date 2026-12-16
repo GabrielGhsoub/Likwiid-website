@@ -5,6 +5,12 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  # Weekly, for the pictures of the demos (see "Take the demo pictures again" below). Early on
+  # Saturday, because that is when the school demo moves its sessions on by a week.
+  schedule:
+    - cron: '23 3 * * 6'
+  # The same run by hand, from the Actions tab.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -38,6 +44,12 @@ jobs:
           node-version: 20
           cache: 'npm'
       - run: npm ci
+      # A push goes out even when the demos cannot be reached: the pictures that are live stay.
+      # The weekly run stops instead, so nothing is deployed and GitHub emails about the failure.
+      - name: Take the demo pictures again
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: ${{ github.event_name == 'push' }}
+        run: npm run demo-pictures
       - run: npm run build
       - name: Check build output for outreach and brand constraints
         run: node scripts/check-dist.mjs
@@ -85,6 +97,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # Not after the weekly run: no page has changed then, only pictures.
       - name: Ping IndexNow with the sitemap URLs
+        if: github.event_name == 'push'
         continue-on-error: true
         run: node scripts/indexnow.mjs
