@@ -1796,7 +1796,7 @@
     "whereQ": "Où la page de réservation est-elle installée ?",
     "whereA": "Sur votre propre hébergement, à une adresse de votre propre domaine, par exemple reservations.votredomaine.fr. Les réservations y sont enregistrées et arrivent dans votre boîte mail.",
     "timeQ": "Combien de temps cela me demande-t-il ?",
-    "timeA": "Très peu. Vous répondez à quelques questions par message ou lors d'un court appel, vous regardez la première version, vous ouvrez un compte de paiement à votre nom (environ 15 minutes pour l'école de Valencia) et vous ajoutez deux lignes dans les réglages de votre domaine, ou vous nous donnez l'accès et nous le faisons.",
+    "timeA": "Très peu. Vous répondez à quelques questions par message ou lors d'un court appel, vous regardez la première version, vous ouvrez un compte de paiement à votre nom et vous ajoutez deux lignes dans les réglages de votre domaine, ou vous nous donnez l'accès et nous le faisons.",
     "noCardQ": "Et si je ne peux pas ouvrir de compte de paiement par carte dans mon pays ?",
     "noCardA": "Dans ce cas, vos clients envoient une demande de réservation au lieu de payer en ligne. Vous la confirmez vous-même et vous encaissez l'acompte comme vous le faites aujourd'hui.",
     "termsQ": "Mes clients voient-ils mes conditions d'annulation avant de réserver ?",
