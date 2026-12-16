@@ -1791,6 +1791,8 @@
     "languageA": "Oggi i passaggi della prenotazione sono in inglese, francese, spagnolo, portoghese e polacco. Ogni passaggio, ogni etichetta e ogni prezzo compare nella lingua scelta dall'ospite, senza nulla tradotto a metà. Ti serve un'altra lingua? Chiedi e ti diciamo cosa serve."
   },
   "software": {
+    "certificateLine": "Gabriel Ghoussoub, fondatore di Likwiid, ha la certificazione Claude Certified Architect, Foundations di Anthropic, valida fino a dicembre 2027.",
+    "certificateLink": "Certificato su Credly",
     "documentTitle": "Altro software realizzato: app e ingegneria | Likwiid",
     "crumb": "Altro software",
     "title": "Altro software che abbiamo realizzato",

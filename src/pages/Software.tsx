@@ -15,6 +15,7 @@ import { isLocalizedCaseStudy } from '../i18n/localeRoutes'
 import { DEFAULT_LANGUAGE } from '../i18n/detectLanguage'
 import { useLocalizedServices } from '../i18n/localizedContent'
 import { useRevealMotion } from '../hooks/useRevealMotion'
+import { founderCertificateUrl } from '../data/personal'
 
 
 const STATUS_STYLES: Record<ProjectStatus, string> = {
@@ -259,6 +260,19 @@ export default function Software() {
                 <div key={service.id} className="rounded-xl border border-border bg-bg-secondary p-5">
                   <h3 className="text-lg font-semibold text-text-primary font-[family-name:var(--font-display)]">{service.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-text-secondary">{service.longDescription}</p>
+                  {service.id === 'ai' && (
+                    <p className="mt-3 text-sm leading-relaxed text-text-secondary">
+                      {t('software.certificateLine')}{' '}
+                      <a
+                        href={founderCertificateUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-accent-gold no-underline hover:underline"
+                      >
+                        {t('software.certificateLink')}
+                      </a>
+                    </p>
+                  )}
                 </div>
               ))}
             </div>

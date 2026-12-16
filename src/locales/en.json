@@ -740,6 +740,8 @@
     "languageA": "Today the booking steps come in English, French, Spanish, Portuguese and Polish. Every step, every label and every price is shown in the language the guest picks, with nothing half translated. Need another language? Ask and we will tell you what it takes."
   },
   "software": {
+    "certificateLine": "Gabriel Ghoussoub, Likwiid's founder, holds Anthropic's Claude Certified Architect, Foundations certification, valid until December 2027.",
+    "certificateLink": "Certificate on Credly",
     "documentTitle": "Other Software We Have Built: Apps and Engineering | Likwiid",
     "crumb": "Other software",
     "title": "Other software we have built",

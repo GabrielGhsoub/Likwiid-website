@@ -1791,6 +1791,8 @@
     "languageA": "Hoje os passos da reserva existem em inglês, francês, espanhol, português e polaco. Cada passo, cada etiqueta e cada preço aparece na língua que o hóspede escolhe, sem nada meio traduzido. Precisa de outra língua? Pergunte e dizemos-lhe o que é preciso."
   },
   "software": {
+    "certificateLine": "Gabriel Ghoussoub, fundador da Likwiid, tem a certificação Claude Certified Architect, Foundations da Anthropic, válida até dezembro de 2027.",
+    "certificateLink": "Certificado no Credly",
     "documentTitle": "Outro software que construímos: apps e engenharia | Likwiid",
     "crumb": "Outro software",
     "title": "Outro software que construímos",
