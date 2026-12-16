@@ -19,7 +19,8 @@ export const DIRECT_DEMO_CARDS = [
 ] as const
 
 // First screen of each public demo on a phone, in the languages the demo has. Captured from
-// direct.likwiid.com; every screen carries the demo's own "DEMO" badge.
+// direct.likwiid.com by scripts/capture-demo-pictures.mjs, on every deploy and once a week; every
+// screen carries the demo's own "DEMO" badge. A new language or demo goes in that script too.
 const DEMO_PHONE_LANGS: Record<string, readonly string[]> = {
   'quinta-likwiid': ['en', 'es', 'pt'],
   'atelier-likwiid': ['en', 'es', 'pt'],
