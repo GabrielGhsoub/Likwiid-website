@@ -13,6 +13,7 @@ export const Privacy = lazyRoute(() => import('./pages/Privacy'))
 export const BeitToureefPoc = lazyRoute(() => import('./pages/BeitToureefPoc'))
 export const Direct = lazyRoute(() => import('./pages/Direct'))
 export const Frame = lazyRoute(() => import('./pages/Frame'))
+export const PieHome = lazyRoute(() => import('./pages/PieHome'))
 export const Products = lazyRoute(() => import('./pages/Products'))
 export const NotFound = lazyRoute(() => import('./pages/NotFound'))
 export const OtaCommissionCalculator = lazyRoute(() => import('./pages/OtaCommissionCalculator'))
@@ -40,6 +41,7 @@ const LOCALIZED_ROUTES: Record<LazyLocalizedPage, PreloadableRoute> = {
   work: Portfolio,
   direct: Direct,
   frame: Frame,
+  'pie-home': PieHome,
   products: Products,
   services: Services,
   contact: Contact,

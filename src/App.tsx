@@ -36,6 +36,7 @@ import {
   BeitToureefPoc,
   Direct,
   Frame,
+  PieHome,
   Products,
   NotFound,
   Guides,
@@ -55,6 +56,7 @@ function usePrefetchRoutes() {
       import('./pages/Services')
       import('./pages/Direct')
       import('./pages/Frame')
+      import('./pages/PieHome')
       import('./pages/Products')
       import('./pages/Portfolio')
       import('./pages/CaseStudy')
@@ -84,6 +86,7 @@ const LOCALIZED_ELEMENTS: Record<LocalizedPage, () => React.JSX.Element> = {
   work: () => <Portfolio />,
   direct: () => <Direct />,
   frame: () => <Frame />,
+  'pie-home': () => <PieHome />,
   products: () => <Products />,
   guides: () => <Guides />,
   'open-source': () => <OpenSource />,
@@ -251,6 +254,7 @@ export default function App() {
                 <Route path="/booking-websites" element={<Navigate to="/direct/" replace />} />
                 <Route path="/direct" element={<Direct />} />
                 <Route path="/frame" element={<Frame />} />
+                <Route path="/pie-home" element={<PieHome />} />
                 <Route path="/products" element={<Products />} />
                 <Route path="/open-source" element={<OpenSource />} />
                 <Route path="/software" element={<Software />} />
