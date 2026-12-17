@@ -73,6 +73,8 @@ const REQUIRED_PAGES = {
       ['software', 'privacy'].map((page) => [lang === 'en' ? page : `${lang}/${page}`, lang])
     )
   ),
+  // Pie Home, the home automation product, in every language.
+  ...Object.fromEntries(['en', 'pt', 'es', 'it', 'fr'].map((lang) => [lang === 'en' ? 'pie-home' : `${lang}/pie-home`, lang])),
   // Free calculators, in every language.
   ...Object.fromEntries(
     ['en', 'pt', 'es', 'it', 'fr'].flatMap((lang) =>

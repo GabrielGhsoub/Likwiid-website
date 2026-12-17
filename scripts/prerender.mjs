@@ -98,8 +98,8 @@ const caseStudies = {
   },
   'sems-energy-management': {
     description:
-      'SEMS is a home hub for Lebanon: power per circuit, curtains, AC and TVs from an app or wall screen, and voice that runs locally.',
-    heading: 'SEMS: Smart Energy Management System',
+      'Case study: Pie Home, a home hub that runs every day in a pilot home in Lebanon, with power per circuit, room control and a 7 inch wall screen.',
+    heading: 'Pie Home: local home automation',
   },
 }
 
@@ -135,6 +135,15 @@ const faqItems = (l, keys) =>
     if (!q || !a) throw new Error(`prerender: missing faq.${key} copy`)
     return { q, a }
   })
+// The questions on the Pie Home page. Keep in sync with FAQ in src/pages/PieHome.tsx.
+const PIE_HOME_FAQ = ['internet', 'solar', 'iphone', 'existing', 'price']
+const pieHomeFaq = (l) =>
+  PIE_HOME_FAQ.map((key) => {
+    const q = l.pieHome.faq?.[`${key}Q`]
+    const a = l.pieHome.faq?.[`${key}A`]
+    if (!q || !a) throw new Error(`prerender: missing pieHome.faq.${key} copy`)
+    return { q, a }
+  })
 const LOCALIZED_PAGES = {
   '': (l) => ({ title: l.home.documentTitle, description: l.seo.home.description, faq: faqItems(l, HOME_FAQ) }),
   services: (l) => ({ title: l.services.documentTitle, description: l.seo.services.description, crumb: l.nav.services }),
@@ -152,6 +161,13 @@ const LOCALIZED_PAGES = {
     description: l.seo.frame.description,
     crumb: 'Likwiid Frame',
     service: { name: 'Likwiid Frame', serviceType: l.seo.frame.serviceType },
+  }),
+  'pie-home': (l) => ({
+    title: l.pieHome.docTitle,
+    description: l.seo.pieHome.description,
+    crumb: 'Pie Home',
+    service: { name: 'Pie Home', serviceType: l.seo.pieHome.serviceType },
+    faq: pieHomeFaq(l),
   }),
   products: (l) => ({ title: l.products.docTitle, description: l.seo.products.description, crumb: l.nav.products }),
   guides: (l) => ({ title: l.guides.docTitle, description: l.seo.guides.description, crumb: l.guides.crumb }),
@@ -493,7 +509,6 @@ const OG_IMAGES = {
   'work/plateclimb': 'og-plateclimb.png',
   'work/woop': 'og-woop.png',
   'work/rag-regulation': 'og-rag-regulation.png',
-  'work/sems-energy-management': 'og-sems.png',
   'work/gite-de-la-gorge': 'og-gite.png',
   'work/parallel': 'og-parallel.png',
   'work/escuela-nautica-valencia': 'og-escuela.png',
@@ -522,6 +537,7 @@ const PAGE_SOURCES = {
   work: 'Portfolio',
   direct: 'Direct',
   frame: 'Frame',
+  'pie-home': 'PieHome',
   products: 'Products',
   services: 'Services',
   contact: 'Contact',
