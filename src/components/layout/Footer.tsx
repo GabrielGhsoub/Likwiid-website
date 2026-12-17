@@ -31,7 +31,7 @@ export function Footer() {
   return (
     <footer className="mt-0 border-t border-border">
       <div className="mx-auto max-w-[1200px] px-6 pt-8 pb-24 md:pb-8 flex flex-col gap-2">
-        {/* Three doors, one per audience: business owners, photographers, app and software
+        {/* One door per audience: business owners, photographers, home owners, app and software
             buyers. The owner door is the widest, with the pages per trade beside it. */}
         <nav aria-label={t('footer.navLabel')} className="mb-4 grid gap-6 border-b border-border pb-6 sm:grid-cols-2 lg:grid-cols-4">
           <div className="sm:col-span-2">
@@ -64,6 +64,10 @@ export function Footer() {
             <ul className="m-0 flex list-none flex-col p-0">
               <li><Link to={localize('/frame')} className={FOOTER_LINK}>Likwiid Frame</Link></li>
               <li><Link to={localize('/tools/portfolio-cost-calculator')} className={FOOTER_LINK}>{t('footer.portfolioCalculator')}</Link></li>
+            </ul>
+            <p className={`${FOOTER_HEADING} mt-4`}>{t('footer.forHomes')}</p>
+            <ul className="m-0 flex list-none flex-col p-0">
+              <li><Link to={localize('/pie-home')} className={FOOTER_LINK}>Pie Home</Link></li>
             </ul>
           </div>
           <div>

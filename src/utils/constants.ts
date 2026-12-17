@@ -21,6 +21,7 @@ export const NAV_LINKS = [
   { key: 'work', path: '/work', sections: ['/work', '/software'] },
   { key: 'direct', path: '/direct', sections: ['/direct'] },
   { key: 'prices', path: '/direct#price', sections: [] },
+  { key: 'pieHome', path: '/pie-home', sections: ['/pie-home'] },
   { key: 'guides', path: '/guides', sections: ['/guides', '/tools'] },
   { key: 'contact', path: '/contact', sections: ['/contact'] },
 ] as const

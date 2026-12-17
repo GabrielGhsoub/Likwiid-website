@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { ArrowRight, Play } from 'lucide-react'
 import { PageTransition } from '../components/layout/PageTransition'
 import { BrowserFrame } from '../components/ui/BrowserFrame'
+import { PieHomeVisual } from '../components/ui/WallScreen'
 import { BUTTON_LINK_SECONDARY_MD } from '../components/ui/buttonLink'
 import { Button } from '../components/ui/Button'
 import { directDemoHref, frameDemoHref } from '../utils/demoLinks'
@@ -13,7 +14,9 @@ import { useLocalizedPath } from '../i18n/useLocalizedPath'
 
 // Brand names are the same in every language, so they live here rather than in
 // the locale files. Copy lives under the "products" namespace.
+// Pie Home has no live demo: its second button asks for a quote.
 const PRODUCT_BLOCKS = [
+  { key: 'pieHome', name: 'Pie Home', to: '/pie-home', image: null },
   { key: 'direct', name: 'Likwiid Direct', to: '/direct', image: '/direct-demo-preview.jpg' },
   { key: 'frame', name: 'Likwiid Frame', to: '/frame', image: '/frame-demo-ana-preview.jpg' },
 ] as const
@@ -31,7 +34,7 @@ export default function Products() {
     document.title = t('products.docTitle')
   }, [t])
 
-  const demoHrefs: Record<(typeof PRODUCT_BLOCKS)[number]['key'], string> = {
+  const demoHrefs = {
     direct: directDemoHref(i18n.language ?? '', BACK_PATH, 'quinta-likwiid', theme),
     frame: frameDemoHref(BACK_PATH, 'ana-likwiid', 'p', theme),
   }
@@ -62,12 +65,15 @@ export default function Products() {
                     aria-hidden="true"
                     className={`block no-underline ${index % 2 === 1 ? 'lg:order-last' : ''}`}
                   >
-                    <BrowserFrame
-                      image={product.image}
-                      alt={t(`products.${product.key}ImageAlt`)}
-                      priority={index === 0}
-                      sizes="(min-width: 1248px) 600px, (min-width: 1024px) 50vw, 100vw"
-                    />
+                    {product.key === 'pieHome' ? (
+                      <PieHomeVisual wallAlt={t('products.pieHomeImageAlt')} phoneAlt={t('pieHome.phoneHeroAlt')} priority />
+                    ) : (
+                      <BrowserFrame
+                        image={product.image}
+                        alt={t(`products.${product.key}ImageAlt`)}
+                        sizes="(min-width: 1248px) 600px, (min-width: 1024px) 50vw, 100vw"
+                      />
+                    )}
                   </Link>
 
                   <div>
@@ -96,14 +102,20 @@ export default function Products() {
                         {t(`products.${product.key}PageLink`)}
                         <ArrowRight size={16} aria-hidden="true" />
                       </Button>
-                      <a
-                        href={demoHrefs[product.key]}
-                        className={BUTTON_LINK_SECONDARY_MD}
-                        {...umamiAttrs('demo-launch', { product: product.key, demo: 'default', location: 'products' })}
-                      >
-                        <Play size={16} aria-hidden="true" />
-                        {t(`products.${product.key}DemoLink`)}
-                      </a>
+                      {product.key === 'pieHome' ? (
+                        <Button variant="secondary" size="md" href="/contact" umamiEvent="cta-start-project" umamiData={{ location: 'products-pie-home' }}>
+                          {t('products.pieHomeQuoteLink')}
+                        </Button>
+                      ) : (
+                        <a
+                          href={demoHrefs[product.key]}
+                          className={BUTTON_LINK_SECONDARY_MD}
+                          {...umamiAttrs('demo-launch', { product: product.key, demo: 'default', location: 'products' })}
+                        >
+                          <Play size={16} aria-hidden="true" />
+                          {t(`products.${product.key}DemoLink`)}
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>

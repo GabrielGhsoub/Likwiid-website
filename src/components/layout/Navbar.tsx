@@ -196,7 +196,7 @@ export function Navbar() {
             <Logo className="h-5 md:h-6" accent={logoAccent} />
           </Link>
 
-          <div className="hidden md:flex items-center gap-4 lg:gap-8">
+          <div className="hidden md:flex items-center gap-2.5 min-[860px]:gap-4 lg:gap-8">
             {LINKS.map((link) => {
               const active = isActive(link)
               // Contact is the one action in the bar: a small button, except on the private
