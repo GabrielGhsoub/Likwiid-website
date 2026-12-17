@@ -2,15 +2,14 @@
 public/og-frame.png) and for client work (public/og-escuela.png, public/og-padel.png).
 
 Text is drawn as outlines from the site's own font files (Mona Sans, Inter), so the
-render does not depend on installed fonts. The Likwiid wordmark is reused from
-public/og-image.svg. Needs: fonttools, brotli, uharfbuzz, pillow, imagequant, rsvg-convert, magick.
+render does not depend on installed fonts. The Likwiid wordmark comes from likwiid_logo.py.
+Needs: fonttools, brotli, skia-pathops, uharfbuzz, pillow, imagequant, rsvg-convert, magick.
 
   python3 build_og_products.py /path/to/Likwiid-website [out_dir]
 """
 import base64
 import io
 import os
-import re
 import subprocess
 import sys
 import tempfile
@@ -21,6 +20,8 @@ from PIL import Image
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
+
+from likwiid_logo import wordmark
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else os.getcwd()
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(SITE, "public")
@@ -68,14 +69,10 @@ MONA = Face(os.path.join(PUB, "fonts/MonaSans-Variable-latin.woff2"), wght=650)
 INTER = Face(os.path.join(PUB, "fonts/Inter-Variable.woff2"), wght=400, opsz=32)
 INTER_MED = Face(os.path.join(PUB, "fonts/Inter-Variable.woff2"), wght=500, opsz=14)
 
-# Wordmark geometry from the existing OG card: 1 unit = 1/200 em of Mona Sans 650,
-# droplet tip at y=0, baseline at y=159.8.
-og = open(os.path.join(PUB, "og-image.svg")).read()
-wm_paths = re.findall(r'<path d="([^"]+)" fill="(#E8EAF0|#06B6D4)"/>', og)
-WM_LETTERS = next(d for d, c in wm_paths if c == FG)
-WM_DROPS = next(d for d, c in wm_paths if c == ACC)
-WM_W, WM_BASE, WM_EM = 576.0, 159.8, 200.0
-WM_TRACK = -14 / 1000  # wordmark tracking, em
+# One wordmark unit is 1/187 em of Mona Sans, so its x-height matches the product name below it.
+wm = wordmark()
+WM_LETTERS, WM_DOTS, WM_BASE, WM_EM = wm["letters"], wm["dots"], wm["base"], 187.0
+WM_TRACK = -14 / 1000  # product name tracking, em
 
 
 def screenshot(path, crop, width):
@@ -136,7 +133,7 @@ def card(product, lines, shot, crop, url_text):
   <rect x="0" y="0" width="{W}" height="6" fill="{ACC}"/>
   <g transform="translate({x0} {wm_top}) scale({k:.4f})">
     <path d="{WM_LETTERS}" fill="{FG}"/>
-    <path d="{WM_DROPS}" fill="{ACC}"/>
+    <path d="{WM_DOTS}" fill="{ACC}"/>
   </g>
   <path transform="translate({x0 - 2} {num(base2)})" d="{prod_path}" fill="{ACC}"/>
   {"".join(hero)}
@@ -214,7 +211,7 @@ def work_card(headline, small, shot, url_text):
   <rect x="0" y="0" width="{W}" height="6" fill="{ACC}"/>
   <g transform="translate({x0} {wm_top}) scale({k:.4f})">
     <path d="{WM_LETTERS}" fill="{FG}"/>
-    <path d="{WM_DROPS}" fill="{ACC}"/>
+    <path d="{WM_DOTS}" fill="{ACC}"/>
   </g>
   {"".join(head)}
   <path transform="translate({x0} {num(small_y)})" d="{small_path}" fill="{SUB}"/>
