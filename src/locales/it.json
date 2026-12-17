@@ -11,7 +11,8 @@
     "menuLabel": "Menu di navigazione",
     "guides": "Guide",
     "direct": "Pagine di prenotazione",
-    "prices": "Prezzi"
+    "prices": "Prezzi",
+    "pieHome": "Pie Home"
   },
   "theme": {
     "light": "Tema chiaro",
@@ -38,7 +39,8 @@
     "forOwners": "Per i proprietari",
     "forPhotographers": "Per i fotografi",
     "forApps": "App e software",
-    "navLabel": "Link del sito"
+    "navLabel": "Link del sito",
+    "forHomes": "Per le case"
   },
   "home": {
     "documentTitle": "Motore di prenotazione per B&B, hotel e scuole | Likwiid",
@@ -63,7 +65,14 @@
     "appsBasemileLine": "Un coach di corsa gratuito per le uscite tranquille guidate dalla frequenza cardiaca. Su App Store.",
     "appsPlateclimbLine": "Un diario di allenamento gratuito che funziona senza internet. Su App Store.",
     "appsCase": "Legga di più",
-    "appsAll": "Guardi l'altro software che abbiamo realizzato"
+    "appsAll": "Guardi l'altro software che abbiamo realizzato",
+    "pieHomeEyebrow": "Un prodotto diverso, per le case",
+    "pieHomeTitle": "Pie Home: una casa che funziona senza internet",
+    "pieHomeBody": "Realizziamo anche Pie Home, una domotica locale. Un piccolo computer in casa gestisce luci, tende, aria condizionata e TV da uno schermo a parete e da un'app sul telefono, e continua a farlo quando internet non va.",
+    "pieHomePoint1": "Tutto funziona dentro casa",
+    "pieHomePoint2": "Consumi per circuito, più solare e batterie se la casa li ha",
+    "pieHomePoint3": "Progettato per la Sua casa, con un preventivo prima di ogni lavoro",
+    "pieHomeLink": "Scopra Pie Home"
   },
   "hero": {
     "title": "Una pagina di prenotazione sul <em>Suo</em> sito. Gli ospiti prenotano e pagano direttamente Lei.",
@@ -217,9 +226,9 @@
     "csLinkLabel": "Visiti il sito"
   },
   "products": {
-    "docTitle": "Motore di prenotazione diretta e portfolio | Likwiid",
+    "docTitle": "Domotica, motore di prenotazione, portfolio foto | Likwiid",
     "title": "Prodotti",
-    "intro": "Due prodotti che abbiamo creato noi e che prepariamo per ogni cliente. Può provarli entrambi in una demo online.",
+    "intro": "Tre prodotti che abbiamo creato noi e che prepariamo per ogni cliente. Pie Home è mostrato con screenshot veri. Likwiid Direct e Likwiid Frame hanno ciascuno una demo online che può provare.",
     "demoNote": "I marchi delle demo sono di fantasia e ogni passaggio di pagamento è simulato.",
     "directDesc": "Una pagina di prenotazione per piccole strutture e attività, senza commissioni.",
     "directBody": "Likwiid Direct riceve le prenotazioni sul Suo sito: il Suo dominio, il Suo account di pagamento, la Sua lista ospiti. Senza commissioni e senza intermediari. La prepariamo per la Sua struttura.",
@@ -238,7 +247,16 @@
     "frameDemoLink": "Apra la demo online",
     "frameImageAlt": "Anteprima di un portfolio demo di Likwiid Frame",
     "directPrice": "Da 300 a 600 €, una sola volta, sul sito che ha già. Da 900 a 1.700 €, una sola volta, per un sito nuovo e completo con la prenotazione.",
-    "framePrice": "Circa 400 €, una sola volta, oppure circa 900 €, una sola volta, con gallerie per i clienti, negozio di stampe e prenotazioni."
+    "framePrice": "Circa 400 €, una sola volta, oppure circa 900 €, una sola volta, con gallerie per i clienti, negozio di stampe e prenotazioni.",
+    "pieHomeDesc": "Una domotica locale che continua a funzionare quando internet non va.",
+    "pieHomeBody": "Pie Home mette un piccolo computer in casa Sua. Gestisce luci, tende, aria condizionata e TV da uno schermo a parete e da un'app sul telefono. Tutto avviene dentro casa, quindi continua a funzionare senza internet. Scegliamo noi i dispositivi e lo prepariamo per la Sua casa.",
+    "pieHomePoint1": "Luci, tende, aria condizionata e TV rispondono senza internet",
+    "pieHomePoint2": "Consumi per circuito, più solare e batterie se la casa li ha",
+    "pieHomePoint3": "Uno schermo a parete da 7 pollici e un'app Android che mostrano la stessa cosa",
+    "pieHomePrice": "Il costo dipende dalle stanze, dai dispositivi e da che cosa c'è già. Chieda un preventivo.",
+    "pieHomePageLink": "Scopra Pie Home",
+    "pieHomeQuoteLink": "Chieda un preventivo",
+    "pieHomeImageAlt": "Schermo a parete Pie Home con la pagina iniziale di una casa demo"
   },
   "portfolio": {
     "documentTitle": "Cosa abbiamo realizzato: una pagina online e demo | Likwiid",
@@ -257,6 +275,7 @@
     "studioIntro": "Prodotti che progettiamo, sviluppiamo e lanciamo con il marchio Likwiid. Gli stessi standard, la nostra roadmap.",
     "statusLive": "Online",
     "statusShipped": "Consegnato",
+    "statusPilot": "Pilota",
     "statusInDevelopment": "In sviluppo",
     "filterAll": "Tutti",
     "filterLabel": "Filtra i progetti",
@@ -414,6 +433,78 @@
     "tier2Price": "circa 900 €",
     "tier2Desc": "Tutto ciò che include Portfolio, più la selezione per i clienti, il negozio di stampe e la prenotazione integrata.",
     "scarcity": "Questo motore non gestisce ancora il portfolio di nessun fotografo, quindi il primo portfolio vero ottiene la parte bassa di quella fascia in cambio del permesso di mostrare il lavoro finito. Se un abbonamento a una piattaforma Le basta già, è un ottimo modo di gestire uno studio, e questo prodotto non fa per Lei."
+  },
+  "pieHome": {
+    "docTitle": "Pie Home: domotica locale per la Sua casa | Likwiid",
+    "eyebrow": "Prodotto Likwiid",
+    "heroTitle": "La Sua casa continua a funzionare quando internet non va.",
+    "heroSubtitle": "Pie Home è una domotica locale. Un piccolo computer in casa Sua, l'hub, gestisce tutto da lì. Luci, tende, aria condizionata e TV continuano a rispondere dallo schermo a parete e dal Suo telefono in casa, con o senza internet.",
+    "ctaQuote": "Chieda un preventivo",
+    "ctaScreens": "Guardi gli schermi",
+    "wallHeroAlt": "Schermo a parete Pie Home, casa demo: ora, meteo, disegno della casa con pannelli solari, consumi e riquadri delle stanze",
+    "phoneHeroAlt": "Schermata iniziale dell'app Pie Home sul telefono per la stessa casa demo, in una mattina di sole",
+    "demoNote": "Sono l'app e lo schermo a parete veri, che mostrano una casa demo: numeri e nomi sono quindi inventati.",
+    "localTitle": "Locale vuol dire che funziona dentro casa Sua",
+    "localBody": "Ogni Pie Home che installiamo è una domotica locale completa. Un piccolo computer, l'hub, sta in casa e gestisce tutto da lì. Scegliamo e configuriamo dispositivi che funzionano senza il cloud del produttore, così luci, tende, aria condizionata e TV continuano a rispondere quando internet non va.",
+    "local1Title": "Funziona quando internet non va",
+    "local1Desc": "Lo schermo a parete e i telefoni parlano direttamente con l'hub sulla rete di casa. In casa non serve internet per accendere o spegnere una luce o chiudere una tenda.",
+    "local2Title": "Il Suo storico resta in casa",
+    "local2Desc": "L'hub conserva lo storico in casa, per esempio quanto ha consumato ogni circuito questa settimana. Non Le serve un account con noi per aprire l'app.",
+    "local3Title": "Dispositivi che funzionano senza il cloud del produttore",
+    "local3Desc": "Per ogni casa scegliamo dispositivi che l'hub può controllare dall'interno della casa, e li configuriamo così. Se un dispositivo che ha già non può farlo, Glielo diciamo.",
+    "needsTitle": "Che cosa ha ancora bisogno di internet",
+    "needsBody": "Tre cose: controllare la casa da fuori, le previsioni meteo e gli avvisi inviati al Suo telefono. In casa, le segnalazioni compaiono comunque sullo schermo a parete.",
+    "featuresTitle": "Che cosa può vedere e fare",
+    "roomsTitle": "Stanze",
+    "roomsDesc": "Ogni stanza ha il suo riquadro: luci, tende, telecomando della TV, aria condizionata con modalità, ventola e temperatura, più temperatura e umidità della stanza.",
+    "powerTitle": "Consumi",
+    "powerDesc": "Quanto consuma ogni circuito, con grafici a 24 ore e 7 giorni e kWh al giorno. Accenda o spenga un circuito dopo un passaggio di conferma. Veda se la casa va con rete elettrica, generatore o solare.",
+    "solarTitle": "Solare e batterie",
+    "solarDesc": "Per le case che hanno il solare: quanto producono i pannelli, quanto consuma la casa e il livello della batteria, per ora, giorno e settimana.",
+    "internetTitle": "Internet di casa",
+    "internetDesc": "Velocità in tempo reale, quali dispositivi e app usano la connessione, e pubblicità e tracker bloccati per ogni dispositivo della casa.",
+    "weatherTitle": "Meteo",
+    "weatherDesc": "Ora per ora e per 16 giorni, con vento, pioggia, UV e qualità dell'aria.",
+    "alertsTitle": "Avvisi",
+    "alertsDesc": "Il telefono La avvisa di una fuga di gas, di una perdita d'acqua o di un blackout. Ogni avviso richiede che sia installato il sensore corrispondente.",
+    "screensTitle": "Gli schermi",
+    "screensBody": "Uno schermo touch da 7 pollici a parete e un'app sul telefono mostrano la stessa casa. Quello che succede su uno schermo compare subito sugli altri. La sera i colori dello schermo a parete diventano caldi e tenui. Le immagini mostrano una casa demo, quindi numeri e nomi sono inventati.",
+    "shotRoomsCaption": "Schermo a parete: la camera da letto, con tende e aria condizionata",
+    "shotRoomsAlt": "Schermo a parete Pie Home con la camera da letto di una casa demo e i comandi di tende e aria condizionata",
+    "shotGraphCaption": "Schermo a parete: 24 ore di solare, consumi della casa e batterie",
+    "shotGraphAlt": "Schermo a parete Pie Home con un grafico a 24 ore di produzione solare, consumi e livello della batteria in una casa demo",
+    "shotInternetCaption": "Schermo a parete: velocità in tempo reale, dispositivi più attivi e tracker bloccati",
+    "shotInternetAlt": "Schermo a parete Pie Home, pagina internet di casa: velocità in tempo reale, dispositivi più attivi e tracker bloccati",
+    "shotWeatherCaption": "Schermo a parete: il meteo, ora per ora",
+    "shotWeatherAlt": "Schermo a parete Pie Home con le previsioni meteo ora per ora",
+    "howTitle": "Come si procede",
+    "how1Title": "Ci parli della casa",
+    "how1Desc": "Ci dica dove si trova la casa, quante stanze ha e quali dispositivi ci sono già.",
+    "how2Title": "Prepariamo il progetto e mandiamo un preventivo",
+    "how2Desc": "Verifichiamo quali dei Suoi dispositivi si possono controllare dall'interno della casa, scegliamo quelli da aggiungere e Le mandiamo un preventivo.",
+    "how3Title": "Installiamo e configuriamo",
+    "how3Desc": "Montiamo l'hub e lo schermo a parete e configuriamo i dispositivi. Ogni telefono si collega inquadrando un codice QR, senza password, e qualsiasi telefono si può rimuovere in seguito.",
+    "pilotTitle": "Dove funziona oggi",
+    "pilotBody": "Una casa pilota in Libano usa Pie Home ogni giorno. In quella casa gli interruttori con misura passano ancora dal cloud del produttore e comunicano poche volte al giorno, quindi le sue letture dei consumi non sono in diretta. Per le case dei clienti scegliamo misuratori che comunicano in locale. L'app per telefono è solo per Android, e i testi dell'app e dello schermo a parete oggi sono in inglese.",
+    "pilotLink": "Scopra la casa pilota",
+    "faqTitle": "Prima di chiedere un preventivo",
+    "faq": {
+      "internetQ": "Che cosa succede quando internet non va?",
+      "internetA": "La casa continua a funzionare. Lo schermo a parete e i telefoni in casa parlano con l'hub sulla rete di casa, quindi luci, tende, aria condizionata e TV rispondono comunque. Finché internet non torna, non può controllare la casa da fuori, le previsioni non si aggiornano e ai telefoni non arrivano avvisi.",
+      "solarQ": "Mi servono i pannelli solari?",
+      "solarA": "No. La pagina solare e batterie è per le case che hanno il solare. Senza, Pie Home Le dà comunque le stanze, i consumi per circuito, il meteo, internet di casa e gli avvisi.",
+      "iphoneQ": "C'è un'app per iPhone?",
+      "iphoneA": "Oggi no. L'app per telefono è solo per Android. Lo schermo a parete è lì per tutti in casa, qualunque telefono abbiano.",
+      "existingQ": "Può usare i dispositivi che ho già?",
+      "existingA": "Sì, se il dispositivo si può controllare dall'interno della casa, senza il cloud del produttore. Prima li verifichiamo uno per uno e Le diciamo quali funzioneranno e quali no.",
+      "priceQ": "Quanto costa?",
+      "priceA": "Non pubblichiamo un prezzo, perché dipende dalla casa: quante stanze, quali dispositivi e che cosa c'è già. Ci parli della casa e ci dica dove si trova, e Le mandiamo un preventivo."
+    },
+    "ctaTitle": "Chieda un preventivo",
+    "ctaBody": "Ci dica dove si trova la casa, quante stanze ha e che cosa è già installato. Le rispondiamo con un preventivo, oppure prima con delle domande.",
+    "phonesTitle": "La stessa casa sul Suo telefono",
+    "phoneShotRoomsAlt": "App Pie Home sul telefono con le stanze di una casa demo, un riquadro per stanza con la sua temperatura",
+    "phoneShotWeatherAlt": "App Pie Home sul telefono con le previsioni meteo per una casa demo"
   },
   "guides": {
     "docTitle": "Guide per strutture ricettive e fotografi | Likwiid",
@@ -622,7 +713,7 @@
       "seoDescription": "Parallel è un'app di sci e snowboard per le sei stazioni del Libano: previsioni sulla neve, mappe 3D e mappa di gruppo in diretta, su iOS e Android.",
       "challenge": "Una giornata sulle piste significa conoscere il meteo di quella montagna, ritrovare gli amici nella stazione e contattare un maestro. L'app deve mostrare posizioni in diretta su una mappa 3D con telefoni comuni, continuare a funzionare con poco segnale e lasciare abbastanza batteria per il ritorno.",
       "approach": "Abbiamo creato un'unica app per iOS e Android, con il suo server, il pannello di amministrazione e il sito pubblico, così una modifica li raggiunge tutti rapidamente. La mappa disegna le piste, gli impianti e ogni amico come uno sciatore sul terreno. La condivisione resta nelle mani di chi scia: il gruppo lo vede solo dopo il check-in, solo in una stazione, e ogni check-in finisce da solo dopo 8 ore.",
-      "results": "Parallel è all'esame di Apple e si prepara per Google Play in vista della stagione sciistica 2026/2027, e il suo sito è già online. Su un Galaxy S10+, l'app ora si apre in 1,3 secondi invece di 2,4, e un telefono a riposo non chiede più il GPS, mentre prima lo teneva acceso 19 minuti l'ora.",
+      "results": "Parallel è disponibile su App Store e Google Play da dicembre 2026, per la stagione sciistica 2026/2027, e anche il suo sito è online. Su un Galaxy S10+, l'app ora si apre in 1,3 secondi invece di 2,4, e un telefono a riposo non chiede più il GPS, mentre prima lo teneva acceso 19 minuti l'ora.",
       "role": "Responsabile tecnico, Gabriel Ghoussoub: architettura, app mobile, backend, infrastruttura e pubblicazione negli store",
       "liveLabel": "parallel-leb.com",
       "metrics": [
@@ -1359,15 +1450,15 @@
       ]
     },
     "sems-energy-management": {
-      "title": "SEMS: gestione energetica smart",
-      "subtitle": "Consumi per circuito, controllo della casa e voce in locale per le case in Libano, su un piccolo hub",
-      "oneLiner": "Un piccolo hub domestico che mostra quanto consuma ogni circuito e tiene controllo e voce dentro casa.",
-      "description": "Le case libanesi passano ogni giorno dalla rete elettrica al generatore e ai blackout. SEMS è un piccolo hub che sta in casa, legge ogni circuito misurato e controlla tende, aria condizionata e TV da un'app sul telefono, da uno schermo a parete o a voce.",
-      "previewAlt": "Schermata iniziale dell'app SEMS sul telefono con consumi, temperatura e comandi delle tende",
-      "seoDescription": "SEMS è un hub domestico per il Libano: consumi per circuito, tende, aria condizionata e TV da app o schermo a parete, con voce che funziona in locale.",
-      "challenge": "In Libano la corrente va e viene, e spesso con lei se ne va anche internet. Qui controllo e voce devono continuare a funzionare offline, il sistema deve ripartire da solo dopo un blackout e i consumi vanno mostrati per circuito, non come un solo totale per tutta la casa.",
-      "approach": "Abbiamo costruito un hub su Raspberry Pi con Home Assistant alla base. Sopra abbiamo scritto un nostro server, un'app Android abbinata con un codice QR e uno schermo a parete touch da 7 pollici. Riconoscimento vocale, intenti e risposte parlate girano tutti sull'hub, e l'hub controlla da solo la propria temperatura e la rete e si ripara.",
-      "results": "SEMS funziona in un'installazione pilota: 7 circuiti misurati con storico giornaliero e settimanale, 3 tende motorizzate, il condizionatore, 2 TV box, sensori nelle stanze e comandi vocali con pressione prolungata dal telefono. Per ora le letture dei circuiti arrivano poche volte al giorno, quindi non sono in diretta. Previsto: misura di tutta la casa al secondo e riconoscimento della fonte di energia, così i carichi pesanti partono solo con la corrente di rete. Gli screenshot mostrano dati di esempio.",
+      "title": "Pie Home",
+      "subtitle": "Consumi per circuito e controllo della casa su un piccolo hub, in funzione in una casa pilota in Libano",
+      "oneLiner": "Un piccolo hub domestico che mostra quanto consuma ogni circuito e comanda tende, aria condizionata e TV dall'interno della casa.",
+      "description": "Le case libanesi passano ogni giorno dalla rete elettrica al generatore e ai blackout. Pie Home è un piccolo hub che sta in casa, legge ogni circuito misurato e controlla tende, aria condizionata e TV da un'app sul telefono o da uno schermo a parete.",
+      "previewAlt": "Schermata iniziale dell'app Pie Home sul telefono con una casa demo",
+      "seoDescription": "Caso di studio: Pie Home, hub domestico in funzione ogni giorno in una casa pilota in Libano. Consumi per circuito, stanze e schermo a parete da 7 pollici.",
+      "challenge": "In Libano la corrente va e viene, e spesso con lei se ne va anche internet. Qui il controllo deve continuare a funzionare offline, il sistema deve ripartire da solo dopo un blackout e i consumi vanno mostrati per circuito, non come un solo totale per tutta la casa.",
+      "approach": "Abbiamo costruito un hub su Raspberry Pi con Home Assistant alla base. Sopra abbiamo scritto un nostro server, un'app Android abbinata con un codice QR e uno schermo a parete touch da 7 pollici. L'app e lo schermo parlano con l'hub sulla rete di casa, e l'hub controlla da solo la propria temperatura e la rete e si ripara.",
+      "results": "Pie Home funziona ogni giorno in una casa pilota in Libano: 7 circuiti misurati con storico giornaliero e settimanale, 3 tende motorizzate, il condizionatore, 2 TV box e sensori nelle stanze. L'app ha quattro schede, Home, Rooms, Energy e System, e ora comprende solare e batterie, meteo per 16 giorni e una pagina internet di casa con blocco della pubblicità. Le letture degli interruttori della casa pilota arrivano ancora poche volte al giorno tramite il cloud del produttore, quindi non sono in diretta. Per le case dei clienti scegliamo dispositivi che funzionano in locale. Previsto: misura di tutta la casa ogni secondo. Gli screenshot mostrano dati di esempio.",
       "role": "Hardware, architettura, design e sviluppo",
       "metrics": [
         {
@@ -1376,14 +1467,14 @@
           "basis": "watt, volt, ampere e kWh per ciascuno"
         },
         {
-          "value": "3",
-          "label": "Modi per controllarlo",
-          "basis": "app sul telefono, schermo a parete e voce"
+          "value": "2",
+          "label": "Schermi sempre allineati",
+          "basis": "app sul telefono e schermo a parete"
         },
         {
-          "value": "0",
-          "label": "Servizi cloud per la voce",
-          "basis": "riconoscimento e risposte girano sull'hub"
+          "value": "1",
+          "label": "Hub in casa",
+          "basis": "fa girare il server dell'app, lo schermo a parete e lo storico"
         }
       ],
       "keyFeatures": [
@@ -1396,16 +1487,16 @@
           "description": "Ogni circuito si può accendere o spegnere dall'app o dalla parete, sempre con un passaggio di conferma prima."
         },
         {
-          "title": "Controllo della casa",
-          "description": "Tende motorizzate a 433 MHz, aria condizionata tramite la rete locale e TV box con tasti del telecomando e volume."
+          "title": "Stanze",
+          "description": "Tende motorizzate a 433 MHz, aria condizionata tramite la rete locale, TV box con tasti del telecomando e volume, e temperatura e umidità di ogni stanza."
         },
         {
-          "title": "Voce in locale",
-          "description": "Premi e parla nell'app sul telefono. Riconoscimento vocale, intento e risposta parlata girano tutti sull'hub, senza cloud."
+          "title": "Solare e batterie",
+          "description": "Quanto producono i pannelli, quanto consuma la casa e il livello della batteria, per ora, giorno e settimana."
         },
         {
-          "title": "Sensori nelle stanze",
-          "description": "Letture di temperatura, umidità, pressione, luce, gas e perdite d'acqua, con notifiche push quando qualcosa non va."
+          "title": "Internet di casa",
+          "description": "Velocità in tempo reale, quali dispositivi e app usano la connessione, e pubblicità e tracker bloccati per ogni dispositivo della casa."
         },
         {
           "title": "Si prende cura di sé",
@@ -1419,27 +1510,22 @@
         },
         {
           "area": "Dispositivi",
-          "detail": "Schede ESP32 con ESPHome comandano le tende a 433 MHz e leggono i sensori nelle stanze. Gli interruttori Wi-Fi con misura, il condizionatore e i TV box si collegano tramite Home Assistant."
+          "detail": "Schede ESP32 con ESPHome comandano le tende a 433 MHz e leggono i sensori nelle stanze. Gli interruttori Wi-Fi con misura, il condizionatore e i TV box si collegano tramite Home Assistant. Gli interruttori della casa pilota comunicano ancora tramite il cloud del produttore. Per le case dei clienti scegliamo dispositivi che funzionano in locale."
         },
         {
           "area": "App",
-          "detail": "Un'app Android in React Native ed Expo con 5 schede, abbinata con un codice QR o digitato, e uno schermo a parete touch servito dall'hub. Fuori casa l'app si collega tramite un relay."
-        },
-        {
-          "area": "Voce",
-          "detail": "Speech to Phrase per il riconoscimento vocale, intenti di Home Assistant e Piper per le risposte parlate, tutto sul Pi."
+          "detail": "Un'app Android in React Native ed Expo con quattro schede (Home, Rooms, Energy, System), abbinata con un codice QR, e uno schermo a parete touch servito dall'hub. Fuori casa l'app si collega tramite un server intermedio."
         }
       ],
       "highlights": [
         "L'app sul telefono e lo schermo a parete calcolano lo storico dei consumi con le stesse regole, tenute insieme da un test condiviso, quindi mostrano gli stessi numeri",
-        "Le letture dichiarano i propri limiti: gli interruttori comunicano tramite il loro fornitore solo poche volte al giorno, e gli schermi lo dicono invece di fingere dati in tempo reale",
+        "Le letture dichiarano i propri limiti: gli interruttori della casa pilota comunicano tramite il cloud del produttore solo poche volte al giorno, e gli schermi lo dicono invece di fingere dati in tempo reale",
         "Ogni azione che toglie corrente o riavvia qualcosa richiede un secondo tocco, e il server accetta solo comandi da un elenco fisso",
-        "Previsto: misura di tutta la casa al secondo con un PZEM-004T su un ESP32 e riconoscimento di rete, generatore o blackout, così lo scaldabagno parte solo con la corrente di rete",
-        "Previsto: schede per generatore e tetto, livelli dei serbatoi d'acqua e carburante, sonde per lo scaldabagno solare e punti vocali in ogni stanza"
+        "Previsto: misura di tutta la casa ogni secondo"
       ],
       "companion": {
         "title": "Lo schermo a parete",
-        "summary": "Uno schermo touch da 7 pollici a parete mostra la stessa casa a colpo d'occhio: i consumi di ogni circuito, un totale della casa con grafici a 24 ore e 7 giorni, clima, TV e tende. Ogni interruttore che toglie corrente chiede prima un secondo tocco."
+        "summary": "Uno schermo touch da 7 pollici a parete mostra la stessa casa a colpo d'occhio: i consumi di ogni circuito, un totale della casa con grafici a 24 ore e 7 giorni, clima, TV e tende. Funziona senza internet, e ogni interruttore che toglie corrente chiede prima un secondo tocco."
       }
     },
     "rag-regulation": {
@@ -1720,7 +1806,7 @@
       "description": "La pagina di prenotazione realizzata per la Escuela Náutica de Valencia, online con pagamenti reali, e due demo di Likwiid Direct da provare."
     },
     "products": {
-      "description": "Likwiid Direct, un motore di prenotazione senza commissioni per piccole strutture, e Likwiid Frame, un portfolio Suo per fotografi. Entrambi con demo."
+      "description": "Tre prodotti Likwiid: Pie Home, una domotica locale. Likwiid Direct, un motore di prenotazione senza commissioni. Likwiid Frame, portfolio per fotografi."
     },
     "otaCalculator": {
       "description": "Calcolatore gratuito delle commissioni OTA per B&B, agriturismi e piccoli hotel: quanto Le costano i portali ogni anno e quanto terrebbe con il diretto."
@@ -1748,6 +1834,10 @@
     },
     "software": {
       "description": "App fatte per i clienti e per noi: un'app di sci, una piattaforma di prenotazione padel, app di corsa e allenamento. E servizi di ingegneria web, mobile e IA."
+    },
+    "pieHome": {
+      "description": "Pie Home è una domotica locale: un piccolo hub in casa Sua gestisce luci, tende, aria condizionata e TV, anche quando internet non va.",
+      "serviceType": "Domotica locale"
     }
   },
   "founderLine": {

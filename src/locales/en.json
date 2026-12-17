@@ -11,7 +11,8 @@
     "menuLabel": "Navigation menu",
     "guides": "Guides",
     "direct": "Booking pages",
-    "prices": "Prices"
+    "prices": "Prices",
+    "pieHome": "Pie Home"
   },
   "theme": {
     "light": "Light mode",
@@ -38,7 +39,8 @@
     "forOwners": "For business owners",
     "forPhotographers": "For photographers",
     "forApps": "Apps and software",
-    "navLabel": "Site links"
+    "navLabel": "Site links",
+    "forHomes": "For homes"
   },
   "home": {
     "documentTitle": "Booking system for small hotels, tours and schools | Likwiid",
@@ -63,7 +65,14 @@
     "appsBasemileLine": "A free running coach for easy heart rate runs. On the App Store.",
     "appsPlateclimbLine": "A free workout log that works without internet. On the App Store.",
     "appsCase": "Read more",
-    "appsAll": "See the other software we have built"
+    "appsAll": "See the other software we have built",
+    "pieHomeEyebrow": "A different product, for homes",
+    "pieHomeTitle": "Pie Home: a home that works without internet",
+    "pieHomeBody": "We also make Pie Home, a local home automation. A small computer in the home runs the lights, curtains, air conditioning and TVs from a wall screen and a phone app, and keeps doing it when the internet is down.",
+    "pieHomePoint1": "Everything runs inside the home",
+    "pieHomePoint2": "Power per circuit, and solar and batteries if the home has them",
+    "pieHomePoint3": "Planned for your home, with a quote before any work",
+    "pieHomeLink": "See Pie Home"
   },
   "hero": {
     "title": "A booking page on your <em>own</em> website. Guests book and pay you directly.",
@@ -217,9 +226,9 @@
     "csLinkLabel": "Visit the live site"
   },
   "products": {
-    "docTitle": "Direct Booking Engine and Photographer Portfolios | Likwiid",
+    "docTitle": "Home Automation, Booking Engine, Photo Portfolios | Likwiid",
     "title": "Products",
-    "intro": "Two products we built ourselves and set up for each client. You can try both in a live demo.",
+    "intro": "Three products we built ourselves and set up for each client. Pie Home is shown in real screenshots. Likwiid Direct and Likwiid Frame each have a live demo you can try.",
     "demoNote": "The demo brands are fictional and any payment step is simulated.",
     "directDesc": "A booking page for small stays and activities, with no commission.",
     "directBody": "Likwiid Direct takes bookings on your own website: your domain, your payment account, your guest list. No commission and no middleman. We set it up for your property.",
@@ -238,7 +247,16 @@
     "frameDemoLink": "Launch the live demo",
     "frameImageAlt": "Likwiid Frame demo portfolio preview",
     "directPrice": "EUR 300 to 600 once on the website you already have. EUR 900 to 1,700 once for a complete new website with booking.",
-    "framePrice": "Around EUR 400 once, or around EUR 900 once with client galleries, print shop and booking."
+    "framePrice": "Around EUR 400 once, or around EUR 900 once with client galleries, print shop and booking.",
+    "pieHomeDesc": "A local home automation that keeps working when the internet is down.",
+    "pieHomeBody": "Pie Home puts a small computer in your home. It runs the lights, curtains, air conditioning and TVs from a wall screen and a phone app. Everything happens inside the home, so it keeps working without internet. We choose the devices and set it up for your home.",
+    "pieHomePoint1": "Lights, curtains, air conditioning and TVs answer with no internet",
+    "pieHomePoint2": "Power per circuit, and solar and batteries if the home has them",
+    "pieHomePoint3": "A 7 inch wall screen and an Android app that show the same thing",
+    "pieHomePrice": "The cost depends on the rooms, the devices and what is already there. Ask for a quote.",
+    "pieHomePageLink": "See Pie Home",
+    "pieHomeQuoteLink": "Ask for a quote",
+    "pieHomeImageAlt": "Pie Home wall screen showing the home page of a demo house"
   },
   "portfolio": {
     "documentTitle": "What We Have Built: a Live Booking System and Demos | Likwiid",
@@ -257,6 +275,7 @@
     "studioIntro": "Products we design, build and ship under the Likwiid name. Same standards, our own roadmap.",
     "statusLive": "Live",
     "statusShipped": "Shipped",
+    "statusPilot": "Pilot",
     "statusInDevelopment": "In development",
     "filterAll": "All",
     "filterLabel": "Filter projects",
@@ -410,6 +429,78 @@
     "tier2Price": "around EUR 900",
     "tier2Desc": "Everything in Portfolio, plus client proofing, the print shop and the booking embed.",
     "scarcity": "This engine is not running any photographer's portfolio yet, so the first real one gets the lower end of that band in exchange for letting us show the finished work. If a platform subscription already serves you well, that is a fine way to run a studio, and this product is not for you."
+  },
+  "pieHome": {
+    "docTitle": "Pie Home: Local Home Automation for Your House | Likwiid",
+    "eyebrow": "Likwiid product",
+    "heroTitle": "Your home keeps working when the internet is down.",
+    "heroSubtitle": "Pie Home is a local home automation. A small computer in your home, the hub, runs everything there. Lights, curtains, air conditioning and TVs keep answering from the wall screen and from your phone at home, with or without internet.",
+    "ctaQuote": "Ask for a quote",
+    "ctaScreens": "See the screens",
+    "wallHeroAlt": "Pie Home wall screen in a demo house: time, weather, a drawing of the house with solar panels, power in use and room cards",
+    "phoneHeroAlt": "Pie Home phone app home screen for the same demo house on a sunny morning",
+    "demoNote": "These are the real app and wall screen showing a demo house, so the numbers and names are made up.",
+    "localTitle": "Local means it runs inside your home",
+    "localBody": "Every Pie Home we install is a full local home automation. A small computer, the hub, sits in the home and runs everything there. We choose and set up devices that work without their maker's cloud, so lights, curtains, air conditioning and TVs keep answering when the internet is down.",
+    "local1Title": "Works when the internet is down",
+    "local1Desc": "The wall screen and the phones talk to the hub directly over the home network. At home, you need no internet to switch a light or close a curtain.",
+    "local2Title": "Your history is kept at home",
+    "local2Desc": "The hub keeps the history in the home, such as what each circuit used this week. You do not need an account with us to open the app.",
+    "local3Title": "Devices that work without their maker's cloud",
+    "local3Desc": "For each home we pick devices the hub can control inside the home, and we set them up that way. If a device you own cannot do that, we tell you.",
+    "needsTitle": "What still needs the internet",
+    "needsBody": "Three things: controlling the home from outside, the weather forecast, and alerts sent to your phone. At home, warnings still show on the wall screen.",
+    "featuresTitle": "What you can see and do",
+    "roomsTitle": "Rooms",
+    "roomsDesc": "Every room has its card: lights, curtains, the TV remote, air conditioning with mode, fan and temperature, and the room's temperature and humidity.",
+    "powerTitle": "Power",
+    "powerDesc": "What each circuit uses, with 24 hour and 7 day graphs and kWh per day. Turn a circuit on or off after a confirm step. See if the home is on grid, generator or solar.",
+    "solarTitle": "Solar and batteries",
+    "solarDesc": "For homes that have solar: what the panels make, what the home uses and the battery level, by hour, day and week.",
+    "internetTitle": "Home internet",
+    "internetDesc": "Live speed, which devices and apps are using the connection, and ads and trackers blocked for every device in the home.",
+    "weatherTitle": "Weather",
+    "weatherDesc": "Hour by hour and for 16 days, with wind, rain, UV and air quality.",
+    "alertsTitle": "Alerts",
+    "alertsDesc": "Your phone tells you about a gas leak, a water leak or a power cut. Each alert needs the matching sensor installed.",
+    "screensTitle": "The screens",
+    "screensBody": "A 7 inch touch screen on the wall and an app on the phone show the same home. What happens on one screen shows on the others at once. In the evening the wall screen's colours turn warm and dim. The pictures show a demo house, so the numbers and names are made up.",
+    "shotRoomsCaption": "Wall screen: the bedroom, with curtains and air conditioning",
+    "shotRoomsAlt": "Pie Home wall screen showing the bedroom of a demo house, with controls for the curtains and the air conditioning",
+    "shotGraphCaption": "Wall screen: 24 hours of solar, home use and batteries",
+    "shotGraphAlt": "Pie Home wall screen with a 24 hour graph of solar production, home use and battery level in a demo house",
+    "shotInternetCaption": "Wall screen: live speed, busiest devices and blocked trackers",
+    "shotInternetAlt": "Pie Home wall screen showing the home internet page: live speed, the busiest devices and the trackers blocked",
+    "shotWeatherCaption": "Wall screen: the weather, hour by hour",
+    "shotWeatherAlt": "Pie Home wall screen showing the weather forecast hour by hour",
+    "howTitle": "How it goes",
+    "how1Title": "Tell us about the home",
+    "how1Desc": "Tell us where the home is, how many rooms it has and which devices are already there.",
+    "how2Title": "We plan it and send a quote",
+    "how2Desc": "We check which of your devices can be controlled inside the home, choose the ones to add, and send you a quote.",
+    "how3Title": "We install and set it up",
+    "how3Desc": "We put in the hub and the wall screen and set up the devices. Each phone joins by scanning a QR code, with no passwords, and any phone can be removed later.",
+    "pilotTitle": "Where it runs today",
+    "pilotBody": "One pilot home in Lebanon runs Pie Home every day. In that home the metered breakers still go through their maker's cloud and report a few times a day, so its power readings are not live. For client homes we pick meters that report locally. The phone app is for Android only, and the app and wall screen texts are in English today.",
+    "pilotLink": "See the pilot home",
+    "faqTitle": "Before you ask for a quote",
+    "faq": {
+      "internetQ": "What happens when the internet goes down?",
+      "internetA": "The home keeps working. The wall screen and the phones at home talk to the hub over the home network, so lights, curtains, air conditioning and TVs still answer. Until the internet is back you cannot control the home from outside, the forecast is not updated and no alerts are sent to phones.",
+      "solarQ": "Do I need solar panels?",
+      "solarA": "No. The solar and batteries page is for homes that have solar. Without it, Pie Home still gives you the rooms, power per circuit, weather, home internet and alerts.",
+      "iphoneQ": "Is there an iPhone app?",
+      "iphoneA": "Not today. The phone app is for Android only. The wall screen is there for everyone in the home, whatever phone they carry.",
+      "existingQ": "Can it use the devices I already have?",
+      "existingA": "Yes, if the device can be controlled inside the home, without its maker's cloud. We check each one first and tell you which will work and which will not.",
+      "priceQ": "What does it cost?",
+      "priceA": "We do not publish a price, because it depends on the home: how many rooms, which devices, and what is already there. Tell us about the home and where it is, and we send you a quote."
+    },
+    "ctaTitle": "Ask for a quote",
+    "ctaBody": "Tell us where the home is, how many rooms it has and what is already installed. We come back with a quote, or with questions first.",
+    "phonesTitle": "The same home on your phone",
+    "phoneShotRoomsAlt": "Pie Home phone app showing the rooms of a demo house, one card each with its temperature",
+    "phoneShotWeatherAlt": "Pie Home phone app showing the weather forecast for a demo house"
   },
   "guides": {
     "docTitle": "Guides for Small Stays and Photographers | Likwiid",
@@ -669,7 +760,7 @@
       "description": "The booking page we built for Escuela Náutica de Valencia, live with real payments, and two demos of Likwiid Direct you can click through."
     },
     "products": {
-      "description": "Likwiid Direct, a commission-free booking engine for small stays and experiences, and Likwiid Frame, a portfolio photographers own. Both with live demos."
+      "description": "Three Likwiid products: Pie Home, a local home automation. Likwiid Direct, a booking engine with no commission. Likwiid Frame, portfolios for photographers."
     },
     "otaCalculator": {
       "description": "Free OTA commission calculator for hotels, guesthouses and rentals: see what booking platforms cost you each year and what direct bookings would keep."
@@ -697,6 +788,10 @@
     },
     "software": {
       "description": "Apps we built for clients and for ourselves: a ski app, a padel booking platform, running and workout apps. Plus web, mobile and AI engineering services."
+    },
+    "pieHome": {
+      "description": "Pie Home is a local home automation: a small hub in your home runs lights, curtains, air conditioning and TVs, even when the internet is down.",
+      "serviceType": "Local home automation"
     }
   },
   "founderLine": {

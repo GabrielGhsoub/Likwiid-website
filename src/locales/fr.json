@@ -11,7 +11,8 @@
     "menuLabel": "Menu de navigation",
     "guides": "Guides",
     "direct": "Pages de réservation",
-    "prices": "Tarifs"
+    "prices": "Tarifs",
+    "pieHome": "Pie Home"
   },
   "theme": {
     "light": "Mode clair",
@@ -38,7 +39,8 @@
     "forOwners": "Pour les propriétaires",
     "forPhotographers": "Pour les photographes",
     "forApps": "Applications et logiciels",
-    "navLabel": "Liens du site"
+    "navLabel": "Liens du site",
+    "forHomes": "Pour les maisons"
   },
   "home": {
     "documentTitle": "Moteur de réservation : hôtels, excursions, écoles | Likwiid",
@@ -63,7 +65,14 @@
     "appsBasemileLine": "Un coach de course gratuit pour les sorties faciles, guidées par la fréquence cardiaque. Sur l'App Store.",
     "appsPlateclimbLine": "Un carnet d'entraînement gratuit qui fonctionne sans internet. Sur l'App Store.",
     "appsCase": "En savoir plus",
-    "appsAll": "Voir les autres logiciels que nous avons créés"
+    "appsAll": "Voir les autres logiciels que nous avons créés",
+    "pieHomeEyebrow": "Un autre produit, pour les maisons",
+    "pieHomeTitle": "Pie Home : une maison qui fonctionne sans internet",
+    "pieHomeBody": "Nous créons aussi Pie Home, une domotique locale. Un petit ordinateur dans la maison pilote les lumières, les rideaux, la climatisation et les téléviseurs depuis un écran mural et une appli mobile, et continue de le faire quand internet est coupé.",
+    "pieHomePoint1": "Tout tourne à l'intérieur de la maison",
+    "pieHomePoint2": "Consommation par circuit, et solaire et batteries si la maison en est équipée",
+    "pieHomePoint3": "Étudié pour votre maison, avec un devis avant tout travail",
+    "pieHomeLink": "Voir Pie Home"
   },
   "hero": {
     "title": "Une page de réservation sur votre <em>propre</em> site. Vos clients réservent et vous paient directement.",
@@ -217,9 +226,9 @@
     "csLinkLabel": "Visiter le site"
   },
   "products": {
-    "docTitle": "Moteur de réservation directe et portfolios | Likwiid",
+    "docTitle": "Domotique, moteur de réservation, portfolios photo | Likwiid",
     "title": "Produits",
-    "intro": "Deux produits que nous avons créés nous-mêmes et que nous mettons en place pour chaque client. Vous pouvez essayer les deux dans une démo en ligne.",
+    "intro": "Trois produits que nous avons créés nous-mêmes et que nous mettons en place pour chaque client. Pie Home est présenté par de vraies captures d'écran. Likwiid Direct et Likwiid Frame ont chacun une démo en ligne que vous pouvez essayer.",
     "demoNote": "Les marques des démos sont fictives et toute étape de paiement est simulée.",
     "directDesc": "Une page de réservation pour petits hébergements et activités, sans commission.",
     "directBody": "Likwiid Direct prend les réservations sur votre propre site : votre domaine, votre compte de paiement, votre fichier clients. Sans commission et sans intermédiaire. Nous le mettons en place pour votre établissement.",
@@ -238,7 +247,16 @@
     "frameDemoLink": "Lancer la démo en ligne",
     "frameImageAlt": "Aperçu d'un portfolio de démo Likwiid Frame",
     "directPrice": "De 300 à 600 €, une seule fois, sur le site que vous avez déjà. De 900 à 1 700 €, une seule fois, pour un nouveau site complet avec réservation.",
-    "framePrice": "Environ 400 €, une seule fois, ou environ 900 €, une seule fois, avec galeries clients, boutique de tirages et réservation."
+    "framePrice": "Environ 400 €, une seule fois, ou environ 900 €, une seule fois, avec galeries clients, boutique de tirages et réservation.",
+    "pieHomeDesc": "Une domotique locale qui continue de fonctionner quand internet est coupé.",
+    "pieHomeBody": "Pie Home installe un petit ordinateur chez vous. Il pilote les lumières, les rideaux, la climatisation et les téléviseurs depuis un écran mural et une appli mobile. Tout se passe à l'intérieur de la maison, et tout continue donc de fonctionner sans internet. Nous choisissons les appareils et nous le mettons en place pour votre maison.",
+    "pieHomePoint1": "Lumières, rideaux, climatisation et téléviseurs répondent sans internet",
+    "pieHomePoint2": "Consommation par circuit, et solaire et batteries si la maison en est équipée",
+    "pieHomePoint3": "Un écran mural de 7 pouces et une appli Android qui montrent la même chose",
+    "pieHomePrice": "Le coût dépend des pièces, des appareils et de ce qui est déjà en place. Demandez un devis.",
+    "pieHomePageLink": "Voir Pie Home",
+    "pieHomeQuoteLink": "Demander un devis",
+    "pieHomeImageAlt": "Écran mural Pie Home affichant la page d'accueil d'une maison de démonstration"
   },
   "portfolio": {
     "documentTitle": "Nos réalisations : réservation en ligne et démos | Likwiid",
@@ -257,6 +275,7 @@
     "studioIntro": "Des produits que nous concevons, développons et lançons sous le nom Likwiid. Les mêmes exigences, notre propre feuille de route.",
     "statusLive": "En ligne",
     "statusShipped": "Livré",
+    "statusPilot": "Pilote",
     "statusInDevelopment": "En développement",
     "filterAll": "Tous",
     "filterLabel": "Filtrer les projets",
@@ -410,6 +429,78 @@
     "tier2Price": "environ 900 €",
     "tier2Desc": "Tout ce que comprend Portfolio, plus la validation client, la boutique de tirages et la réservation intégrée.",
     "scarcity": "Ce moteur ne fait encore tourner le portfolio d'aucun photographe, donc le premier vrai portfolio bénéficie du bas de cette fourchette en échange de l'autorisation de montrer le résultat. Si un abonnement à une plateforme vous convient déjà, c'est une très bonne façon de gérer un studio, et ce produit n'est pas pour vous."
+  },
+  "pieHome": {
+    "docTitle": "Pie Home : la domotique locale pour votre maison | Likwiid",
+    "eyebrow": "Produit Likwiid",
+    "heroTitle": "Votre maison continue de fonctionner quand internet est coupé.",
+    "heroSubtitle": "Pie Home est une domotique locale. Un petit ordinateur installé chez vous, le boîtier, y fait tout tourner. Lumières, rideaux, climatisation et téléviseurs continuent de répondre depuis l'écran mural et depuis votre téléphone à la maison, avec ou sans internet.",
+    "ctaQuote": "Demander un devis",
+    "ctaScreens": "Voir les écrans",
+    "wallHeroAlt": "Écran mural Pie Home, maison de démo : heure, météo, dessin de la maison à panneaux solaires, consommation, cartes des pièces",
+    "phoneHeroAlt": "Écran d'accueil de l'appli mobile Pie Home pour la même maison de démonstration, un matin ensoleillé",
+    "demoNote": "Ce sont la vraie appli et le vrai écran mural, qui affichent une maison de démonstration : les chiffres et les noms sont donc inventés.",
+    "localTitle": "Local veut dire que tout tourne chez vous",
+    "localBody": "Chaque Pie Home que nous installons est une domotique locale complète. Un petit ordinateur, le boîtier, se trouve dans la maison et y fait tout tourner. Nous choisissons et configurons des appareils qui fonctionnent sans le cloud de leur fabricant : lumières, rideaux, climatisation et téléviseurs continuent donc de répondre quand internet est coupé.",
+    "local1Title": "Fonctionne quand internet est coupé",
+    "local1Desc": "L'écran mural et les téléphones parlent directement au boîtier par le réseau de la maison. Chez vous, pas besoin d'internet pour allumer ou éteindre une lumière ou fermer un rideau.",
+    "local2Title": "Votre historique reste à la maison",
+    "local2Desc": "Le boîtier conserve l'historique dans la maison, par exemple ce que chaque circuit a consommé cette semaine. Vous n'avez pas besoin d'un compte chez nous pour ouvrir l'appli.",
+    "local3Title": "Des appareils qui fonctionnent sans le cloud du fabricant",
+    "local3Desc": "Pour chaque maison, nous choisissons des appareils que le boîtier peut commander de l'intérieur de la maison, et les configurons ainsi. Si l'un de vos appareils ne le permet pas, nous vous le disons.",
+    "needsTitle": "Ce qui a encore besoin d'internet",
+    "needsBody": "Trois choses : piloter la maison de l'extérieur, les prévisions météo et les alertes envoyées sur votre téléphone. À la maison, les avertissements s'affichent toujours sur l'écran mural.",
+    "featuresTitle": "Ce que vous pouvez voir et faire",
+    "roomsTitle": "Pièces",
+    "roomsDesc": "Chaque pièce a sa carte : lumières, rideaux, télécommande TV, climatisation avec mode, ventilation et température, ainsi que la température et l'humidité de la pièce.",
+    "powerTitle": "Consommation",
+    "powerDesc": "Ce que consomme chaque circuit : graphiques sur 24 heures et 7 jours, kWh par jour. Allumez ou coupez un circuit après confirmation. Voyez si la maison est sur réseau, groupe électrogène ou solaire.",
+    "solarTitle": "Solaire et batteries",
+    "solarDesc": "Pour les maisons équipées en solaire : ce que produisent les panneaux, ce que consomme la maison et le niveau de la batterie, par heure, par jour et par semaine.",
+    "internetTitle": "Internet de la maison",
+    "internetDesc": "Le débit en direct, les appareils et les applis qui utilisent la connexion, et les publicités et traqueurs bloqués pour tous les appareils de la maison.",
+    "weatherTitle": "Météo",
+    "weatherDesc": "Heure par heure et sur 16 jours, avec le vent, la pluie, les UV et la qualité de l'air.",
+    "alertsTitle": "Alertes",
+    "alertsDesc": "Votre téléphone vous prévient d'une fuite de gaz, d'une fuite d'eau ou d'une coupure de courant. Chaque alerte nécessite que le capteur correspondant soit installé.",
+    "screensTitle": "Les écrans",
+    "screensBody": "Un écran tactile de 7 pouces au mur et une appli sur le téléphone montrent la même maison. Ce qui se passe sur un écran apparaît aussitôt sur les autres. Le soir, les couleurs de l'écran mural deviennent chaudes et s'atténuent. Les images montrent une maison de démonstration : les chiffres et les noms sont donc inventés.",
+    "shotRoomsCaption": "Écran mural : la chambre, avec rideaux et climatisation",
+    "shotRoomsAlt": "Écran mural Pie Home montrant la chambre d'une maison de démonstration, avec les commandes des rideaux et de la climatisation",
+    "shotGraphCaption": "Écran mural : 24 heures de solaire, de consommation et de batteries",
+    "shotGraphAlt": "Écran mural Pie Home : graphique sur 24 heures de la production solaire, de la consommation et de la batterie, maison de démo",
+    "shotInternetCaption": "Écran mural : débit en direct, appareils les plus actifs et traqueurs bloqués",
+    "shotInternetAlt": "Écran mural Pie Home, page internet de la maison : débit en direct, appareils les plus actifs et traqueurs bloqués",
+    "shotWeatherCaption": "Écran mural : la météo, heure par heure",
+    "shotWeatherAlt": "Écran mural Pie Home affichant les prévisions météo heure par heure",
+    "howTitle": "Comment ça se passe",
+    "how1Title": "Parlez-nous de la maison",
+    "how1Desc": "Dites-nous où se trouve la maison, combien de pièces elle compte et quels appareils s'y trouvent déjà.",
+    "how2Title": "Nous préparons le projet et envoyons un devis",
+    "how2Desc": "Nous vérifions lesquels de vos appareils peuvent être commandés de l'intérieur de la maison, nous choisissons ceux à ajouter et nous vous envoyons un devis.",
+    "how3Title": "Nous installons et configurons",
+    "how3Desc": "Nous posons le boîtier et l'écran mural et nous configurons les appareils. Chaque téléphone se connecte en scannant un QR code, sans mot de passe, et tout téléphone peut être retiré plus tard.",
+    "pilotTitle": "Où il tourne aujourd'hui",
+    "pilotBody": "Une maison pilote au Liban fait tourner Pie Home tous les jours. Dans cette maison, les disjoncteurs mesurés passent encore par le cloud de leur fabricant et remontent leurs données quelques fois par jour : ses mesures de consommation ne sont donc pas en direct. Pour les maisons de nos clients, nous choisissons des compteurs qui remontent leurs données en local. L'appli mobile existe uniquement pour Android, et les textes de l'appli et de l'écran mural sont aujourd'hui en anglais.",
+    "pilotLink": "Voir la maison pilote",
+    "faqTitle": "Avant de demander un devis",
+    "faq": {
+      "internetQ": "Que se passe-t-il quand internet est coupé ?",
+      "internetA": "La maison continue de fonctionner. L'écran mural et les téléphones à la maison parlent au boîtier par le réseau de la maison : lumières, rideaux, climatisation et téléviseurs répondent toujours. Jusqu'au retour d'internet, pas de pilotage de l'extérieur, pas de mise à jour des prévisions et aucune alerte envoyée aux téléphones.",
+      "solarQ": "Ai-je besoin de panneaux solaires ?",
+      "solarA": "Non. La page solaire et batteries est destinée aux maisons équipées en solaire. Sans cela, Pie Home vous donne quand même les pièces, la consommation par circuit, la météo, l'internet de la maison et les alertes.",
+      "iphoneQ": "Existe-t-il une appli iPhone ?",
+      "iphoneA": "Pas aujourd'hui. L'appli mobile existe uniquement pour Android. L'écran mural est là pour tous les habitants de la maison, quel que soit leur téléphone.",
+      "existingQ": "Peut-il utiliser les appareils que j'ai déjà ?",
+      "existingA": "Oui, si l'appareil peut être commandé de l'intérieur de la maison, sans le cloud de son fabricant. Nous vérifions d'abord chacun d'eux et nous vous disons lesquels fonctionneront et lesquels non.",
+      "priceQ": "Combien ça coûte ?",
+      "priceA": "Nous ne publions pas de prix, car il dépend de la maison : le nombre de pièces, les appareils et ce qui est déjà en place. Parlez-nous de la maison et dites-nous où elle se trouve, et nous vous envoyons un devis."
+    },
+    "ctaTitle": "Demander un devis",
+    "ctaBody": "Dites-nous où se trouve la maison, combien de pièces elle compte et ce qui est déjà installé. Nous revenons vers vous avec un devis, ou d'abord avec des questions.",
+    "phonesTitle": "La même maison sur votre téléphone",
+    "phoneShotRoomsAlt": "Appli mobile Pie Home montrant les pièces d'une maison de démonstration, une carte par pièce avec sa température",
+    "phoneShotWeatherAlt": "Appli mobile Pie Home affichant les prévisions météo pour une maison de démonstration"
   },
   "guides": {
     "docTitle": "Guides pour hébergements et photographes | Likwiid",
@@ -618,7 +709,7 @@
       "seoDescription": "Parallel, l'application de ski et de snowboard pour les six stations du Liban : enneigement, cartes 3D et carte d'équipe en direct, sur iOS et Android.",
       "challenge": "Une journée sur les pistes, c'est connaître la météo de cette montagne, retrouver ses amis dans la station et joindre un moniteur. L'application doit afficher des positions en direct sur une carte 3D avec des téléphones ordinaires, continuer à fonctionner avec un réseau mobile faible et laisser assez de batterie pour le retour.",
       "approach": "Nous avons créé une seule application pour iOS et Android, avec son serveur, son tableau de bord d'administration et son site public, pour qu'une modification les atteigne tous rapidement. La carte dessine les pistes, les remontées et chaque ami en skieur sur le relief. Le partage reste entre les mains du skieur : votre équipe vous voit seulement après votre arrivée signalée, seulement dans une station, et chaque signalement prend fin de lui-même après 8 heures.",
-      "results": "Parallel est en cours d'examen chez Apple et se prépare pour Google Play avant la saison de ski 2026 à 2027, et son site est en ligne. Sur un Galaxy S10+, l'application s'ouvre maintenant en 1,3 seconde au lieu de 2,4, et un téléphone au repos ne demande plus aucun GPS, alors qu'il le faisait tourner 19 minutes par heure.",
+      "results": "Parallel est sorti sur l'App Store et Google Play en décembre 2026, pour la saison de ski 2026 à 2027, et son site est en ligne lui aussi. Sur un Galaxy S10+, l'application s'ouvre maintenant en 1,3 seconde au lieu de 2,4, et un téléphone au repos ne demande plus aucun GPS, alors qu'il le faisait tourner 19 minutes par heure.",
       "role": "Responsable technique, Gabriel Ghoussoub : architecture, application mobile, backend, infrastructure et publication sur les stores",
       "liveLabel": "parallel-leb.com",
       "metrics": [
@@ -1355,15 +1446,15 @@
       ]
     },
     "sems-energy-management": {
-      "title": "SEMS : gestion de l'énergie",
-      "subtitle": "Consommation par circuit, pilotage de la maison et voix en local pour les foyers au Liban, sur un seul petit boîtier",
-      "oneLiner": "Un petit boîtier domestique qui montre ce que consomme chaque circuit et garde la commande et la voix à l'intérieur de la maison.",
-      "description": "Les foyers libanais passent chaque jour du réseau au groupe électrogène, puis aux coupures. SEMS est un petit boîtier installé dans la maison. Il lit chaque circuit mesuré et commande rideaux, climatisation et téléviseurs depuis une appli mobile, un écran mural ou la voix.",
-      "previewAlt": "Écran d'accueil de l'appli SEMS avec les commandes de consommation, de température et de rideaux",
-      "seoDescription": "SEMS est un boîtier domestique pour le Liban : consommation par circuit, rideaux, clim et TV depuis une appli ou un écran mural, voix en local.",
-      "challenge": "Au Liban, le courant du réseau va et vient, et internet part souvent avec lui. La commande et la voix doivent y fonctionner hors ligne, le système doit repartir seul après une coupure, et la consommation doit s'afficher par circuit, pas comme un seul total pour la maison.",
-      "approach": "Nous avons construit un boîtier sur Raspberry Pi, avec Home Assistant en dessous. Par-dessus, nous avons écrit notre propre serveur, une appli Android appairée par QR code et un écran mural tactile de 7 pouces. La reconnaissance vocale, les intentions et les réponses parlées tournent toutes sur le boîtier, qui surveille aussi sa température et son réseau et se répare seul.",
-      "results": "SEMS tourne dans une installation pilote : 7 circuits mesurés avec historique quotidien et hebdomadaire, 3 rideaux motorisés, la climatisation, 2 boîtiers TV, des capteurs de pièce et la voix en appui long depuis le téléphone. Pour l'instant, les mesures des circuits arrivent quelques fois par jour : elles ne sont pas en direct. Prévu ensuite : une mesure de toute la maison à la seconde et la détection de la source d'énergie, pour que les charges lourdes ne tournent que sur le réseau. Les captures d'écran montrent des données de démonstration.",
+      "title": "Pie Home",
+      "subtitle": "Consommation par circuit et pilotage de la maison sur un seul petit boîtier, en service dans une maison pilote au Liban",
+      "oneLiner": "Un petit boîtier domestique qui montre ce que consomme chaque circuit et commande rideaux, climatisation et téléviseurs de l'intérieur de la maison.",
+      "description": "Les foyers libanais passent chaque jour du réseau au groupe électrogène, puis aux coupures. Pie Home est un petit boîtier installé dans la maison. Il lit chaque circuit mesuré et commande rideaux, climatisation et téléviseurs depuis une appli mobile ou un écran mural.",
+      "previewAlt": "Écran d'accueil de l'appli mobile Pie Home affichant une maison de démonstration",
+      "seoDescription": "Étude de cas : Pie Home, un boîtier domestique en service chaque jour dans une maison pilote au Liban. Consommation par circuit, pièces, écran mural 7 pouces.",
+      "challenge": "Au Liban, le courant du réseau va et vient, et internet part souvent avec lui. La commande doit y fonctionner hors ligne, le système doit repartir seul après une coupure, et la consommation doit s'afficher par circuit, pas comme un seul total pour la maison.",
+      "approach": "Nous avons construit un boîtier sur Raspberry Pi, avec Home Assistant en dessous. Par-dessus, nous avons écrit notre propre serveur, une appli Android appairée par QR code et un écran mural tactile de 7 pouces. L'appli et l'écran parlent au boîtier par le réseau de la maison, et le boîtier surveille sa température et son réseau et se répare seul.",
+      "results": "Pie Home tourne tous les jours dans une maison pilote au Liban : 7 circuits mesurés avec historique quotidien et hebdomadaire, 3 rideaux motorisés, la climatisation, 2 boîtiers TV et des capteurs de pièce. L'appli a quatre onglets, Home, Rooms, Energy et System, et couvre désormais le solaire et les batteries, la météo sur 16 jours et une page internet de la maison avec blocage des publicités. Les mesures des disjoncteurs de la maison pilote arrivent encore quelques fois par jour via le cloud de leur fabricant : elles ne sont donc pas en direct. Pour les maisons de nos clients, nous choisissons des appareils qui fonctionnent en local. Prévu ensuite : une mesure de toute la maison chaque seconde. Les captures d'écran montrent des données de démonstration.",
       "role": "Matériel, architecture, conception et développement",
       "metrics": [
         {
@@ -1372,14 +1463,14 @@
           "basis": "watts, volts, ampères et kWh pour chacun"
         },
         {
-          "value": "3",
-          "label": "Façons de le piloter",
-          "basis": "appli mobile, écran mural et voix"
+          "value": "2",
+          "label": "Écrans toujours synchronisés",
+          "basis": "appli mobile et écran mural"
         },
         {
-          "value": "0",
-          "label": "Service cloud pour la voix",
-          "basis": "la reconnaissance et les réponses tournent sur le boîtier"
+          "value": "1",
+          "label": "Boîtier dans la maison",
+          "basis": "fait tourner le serveur de l'appli, l'écran mural et l'historique"
         }
       ],
       "keyFeatures": [
@@ -1392,16 +1483,16 @@
           "description": "Chaque circuit peut être allumé ou coupé depuis l'appli ou le mur, toujours avec une étape de confirmation avant."
         },
         {
-          "title": "Pilotage de la maison",
-          "description": "Rideaux motorisés en 433 MHz, climatisation via le réseau local, et boîtiers TV avec touches de télécommande et volume."
+          "title": "Pièces",
+          "description": "Rideaux motorisés en 433 MHz, climatisation via le réseau local, boîtiers TV avec touches de télécommande et volume, et température et humidité de chaque pièce."
         },
         {
-          "title": "Voix en local",
-          "description": "Appui long dans l'appli du téléphone. La reconnaissance vocale, l'intention et la réponse parlée tournent sur le boîtier, sans cloud."
+          "title": "Solaire et batteries",
+          "description": "Ce que produisent les panneaux, ce que consomme la maison et le niveau de la batterie, par heure, par jour et par semaine."
         },
         {
-          "title": "Capteurs de pièce",
-          "description": "Mesures de température, d'humidité, de pression, de lumière, de gaz et de fuite d'eau, avec des alertes push en cas de problème."
+          "title": "Internet de la maison",
+          "description": "Le débit en direct, les appareils et les applis qui utilisent la connexion, et les publicités et traqueurs bloqués pour tous les appareils de la maison."
         },
         {
           "title": "Se surveille lui-même",
@@ -1415,27 +1506,22 @@
         },
         {
           "area": "Appareils",
-          "detail": "Des cartes ESP32 sous ESPHome commandent les rideaux en 433 MHz et lisent les capteurs de pièce. Les disjoncteurs Wi-Fi mesurés, la climatisation et les boîtiers TV rejoignent le système via Home Assistant."
+          "detail": "Des cartes ESP32 sous ESPHome commandent les rideaux en 433 MHz et lisent les capteurs de pièce. Les disjoncteurs Wi-Fi mesurés, la climatisation et les boîtiers TV rejoignent le système via Home Assistant. Les disjoncteurs de la maison pilote passent encore par le cloud de leur fabricant. Pour les maisons de nos clients, nous choisissons des appareils qui fonctionnent en local."
         },
         {
           "area": "Applis",
-          "detail": "Une appli Android en React Native et Expo avec 5 onglets, appairée par QR code ou par un code saisi, et un écran mural tactile servi par le boîtier. Hors de la maison, l'appli se connecte via un relais."
-        },
-        {
-          "area": "Voix",
-          "detail": "Speech to Phrase pour la reconnaissance vocale, les intentions de Home Assistant et Piper pour les réponses parlées, le tout sur le Pi."
+          "detail": "Une appli Android en React Native et Expo avec quatre onglets (Home, Rooms, Energy, System), appairée par QR code, et un écran mural tactile servi par le boîtier. Hors de la maison, l'appli se connecte via un serveur relais."
         }
       ],
       "highlights": [
         "L'appli du téléphone et l'écran mural calculent l'historique de consommation avec les mêmes règles, garanties par un test partagé, si bien que les deux affichent les mêmes chiffres",
-        "Les mesures restent honnêtes sur leurs limites : les disjoncteurs ne remontent leurs données via leur fabricant que quelques fois par jour, et les écrans l'indiquent au lieu de simuler des données en direct",
+        "Les mesures restent honnêtes sur leurs limites : les disjoncteurs de la maison pilote ne remontent leurs données via le cloud de leur fabricant que quelques fois par jour, et les écrans l'indiquent au lieu de simuler des données en direct",
         "Toute action qui coupe le courant ou redémarre quelque chose demande un second appui, et le serveur n'accepte que les commandes d'une liste autorisée fixe",
-        "Prévu : une mesure de toute la maison à la seconde avec un PZEM-004T sur un ESP32, et la détection du réseau, du groupe électrogène ou d'une coupure pour que le chauffe-eau ne tourne que sur le réseau",
-        "Prévu : des cartes pour le groupe électrogène et le toit, les niveaux des réservoirs d'eau et de carburant, des sondes pour le chauffe-eau solaire et des points vocaux dans chaque pièce"
+        "Prévu : une mesure de toute la maison chaque seconde"
       ],
       "companion": {
         "title": "L'écran mural",
-        "summary": "Un écran tactile de 7 pouces au mur montre la même maison d'un coup d'œil : consommation de chaque circuit, total de la maison avec graphiques sur 24 heures et 7 jours, climat, TV et rideaux. Chaque interrupteur qui coupe le courant demande d'abord un second appui."
+        "summary": "Un écran tactile de 7 pouces au mur montre la même maison d'un coup d'œil : consommation de chaque circuit, total de la maison avec graphiques sur 24 heures et 7 jours, climat, TV et rideaux. Il fonctionne sans internet, et chaque interrupteur qui coupe le courant demande d'abord un second appui."
       }
     },
     "rag-regulation": {
@@ -1716,7 +1802,7 @@
       "description": "La page de réservation créée pour l'Escuela Náutica de Valencia, en service avec de vrais paiements, et deux démos de Likwiid Direct à parcourir."
     },
     "products": {
-      "description": "Likwiid Direct, un moteur de réservation sans commission pour petits hébergements, et Likwiid Frame, un portfolio à vous pour photographes. Avec démos."
+      "description": "Trois produits Likwiid : Pie Home, une domotique locale. Likwiid Direct, moteur de réservation sans commission. Likwiid Frame, des portfolios pour photographes."
     },
     "otaCalculator": {
       "description": "Calculateur gratuit de commissions OTA pour chambres d'hôtes, gîtes et petits hôtels : ce que coûtent les plateformes et ce que le direct vous ferait garder."
@@ -1744,6 +1830,10 @@
     },
     "software": {
       "description": "Des applications créées pour des clients et pour nous : ski, réservation de padel, course et musculation. Et nos services d'ingénierie web, mobile et IA."
+    },
+    "pieHome": {
+      "description": "Pie Home est une domotique locale : un petit boîtier chez vous pilote lumières, rideaux, climatisation et téléviseurs, même quand internet est coupé.",
+      "serviceType": "Domotique locale"
     }
   },
   "founderLine": {
