@@ -33,8 +33,8 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
         description: 'Pistes and lifts over the terrain, and 30 landmarks across the six resorts with their height, history and tips.',
       },
       {
-        title: 'Monitors and schools',
-        description: 'Ski and snowboard monitors and schools listed by resort, with their profile and a direct line on WhatsApp.',
+        title: 'Instructors and schools',
+        description: 'Ski and snowboard instructors and schools listed by resort, with their profile and a direct line on WhatsApp.',
       },
       {
         title: 'Arabic, English and French',

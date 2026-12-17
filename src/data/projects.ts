@@ -18,7 +18,7 @@ const projectCatalog: Project[] = [
     year: '2026',
     oneLiner: "A ski and snowboard app for Lebanon's six resorts, with a live squad map and snow forecasts.",
     description:
-      "Parallel brings Lebanon's six ski resorts into one app: Mzaar, Cedars, Laqlouq, Faqra, Zaarour and Qanat Bakish. Riders get a forecast for each mountain, 3D resort maps, a live map of their friends and a direct line to monitors and schools, in Arabic, English and French. Gabriel Ghoussoub leads the engineering for Parallel Inc.",
+      "Parallel brings Lebanon's six ski resorts into one app: Mzaar, Cedars, Laqlouq, Faqra, Zaarour and Qanat Bakish. Riders get a forecast for each mountain, 3D resort maps, a live map of their friends and a direct line to instructors and schools, in Arabic, English and French. Gabriel Ghoussoub leads the engineering for Parallel Inc.",
     challenge:
       'A day on the slopes means knowing the weather on that mountain, finding your friends across a resort and reaching an instructor. The app has to draw live positions on a 3D map on ordinary phones, keep working on a weak mobile signal and leave enough battery for the drive home.',
     approach:
@@ -31,8 +31,7 @@ const projectCatalog: Project[] = [
       '/images/projects/parallel/map.webp',
       '/images/projects/parallel/squad.webp',
       '/images/projects/parallel/forecast.webp',
-      '/images/projects/parallel/monitors.webp',
-      '/images/projects/parallel/events.webp',
+      '/images/projects/parallel/ski-day.webp',
     ],
     previewImage: '/images/projects/parallel/map.webp',
     previewAlt: 'Parallel map of Mzaar with pistes, lifts and three friends drawn as skiers',
