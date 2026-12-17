@@ -504,6 +504,8 @@ function hreflangLinks(path, langs) {
 const OG_IMAGES = {
   direct: 'og-direct.png',
   frame: 'og-frame.png',
+  'pie-home': 'og-pie-home.png',
+  'work/sems-energy-management': 'og-pie-home.png',
   'open-source': 'og-open-source.png',
   'work/basemile': 'og-basemile.png',
   'work/plateclimb': 'og-plateclimb.png',
@@ -517,6 +519,8 @@ const OG_IMAGES = {
 // Cards whose text is translated: the page gets the card in its own language.
 const OG_IMAGES_BY_LANG = {
   direct: { fr: 'og-direct-fr.png', es: 'og-direct-es.png', it: 'og-direct-it.png', pt: 'og-direct-pt.png' },
+  'pie-home': { fr: 'og-pie-home-fr.png', es: 'og-pie-home-es.png', it: 'og-pie-home-it.png', pt: 'og-pie-home-pt.png' },
+  'work/sems-energy-management': { fr: 'og-pie-home-fr.png', es: 'og-pie-home-es.png', it: 'og-pie-home-it.png', pt: 'og-pie-home-pt.png' },
   'work/escuela-nautica-valencia': { fr: 'og-escuela-fr.png', es: 'og-escuela-es.png', it: 'og-escuela-it.png', pt: 'og-escuela-pt.png' },
 }
 // meta.ogImageKey points a page at another page's card (the Direct market pages use the Direct

@@ -90,7 +90,10 @@ def card(product, lines, shot, crop, url_text):
     wm_top = 118
     base1 = wm_top + WM_BASE * k
     base2 = base1 + size * 0.98
-    prod_path, _ = MONA.path(product, size, tracking=WM_TRACK * size)
+    prod_path, prod_w = MONA.path(product, size, tracking=WM_TRACK * size)
+    if prod_w > 455:  # keep a long name clear of the screenshot, which starts at x = 592
+        fit = size * 455 / prod_w
+        prod_path, _ = MONA.path(product, fit, tracking=WM_TRACK * fit)
 
     hero_size, hero_lead = 40, 52
     hero_y = base2 + 82
@@ -269,6 +272,8 @@ WORK_CARDS = {
 
 DIRECT_SHOT = dict(shot=os.path.join(PUB, "direct-demo-atelier-preview.jpg"), crop="1200x820+0+8")
 
+PIE_HOME_SHOT = dict(shot=os.path.join(PUB, "images", "projects", "pie-home", "wall-home.webp"), crop="1600x938+0+0")
+
 
 CARDS = {
     "og-direct": dict(
@@ -297,6 +302,12 @@ CARDS = {
         crop="960x600+0+0",
         url_text="likwiid.com/work/sems-energy-management",
     ),
+    # Pie Home in each page language. Its case study under /work/ uses the same card.
+    "og-pie-home": dict(product="Pie Home", lines=["A home that works", "without internet."], url_text="likwiid.com/pie-home", **PIE_HOME_SHOT),
+    "og-pie-home-fr": dict(product="Pie Home", lines=["Une maison qui", "fonctionne sans internet."], url_text="likwiid.com/fr/pie-home", **PIE_HOME_SHOT),
+    "og-pie-home-es": dict(product="Pie Home", lines=["Una casa que funciona", "sin internet."], url_text="likwiid.com/es/pie-home", **PIE_HOME_SHOT),
+    "og-pie-home-it": dict(product="Pie Home", lines=["Una casa che funziona", "senza internet."], url_text="likwiid.com/it/pie-home", **PIE_HOME_SHOT),
+    "og-pie-home-pt": dict(product="Pie Home", lines=["Uma casa que funciona", "sem internet."], url_text="likwiid.com/pt/pie-home", **PIE_HOME_SHOT),
     "og-gite": dict(
         product="Gîte",
         lines=["Changes made as asked,", "a preview made for phones."],
