@@ -11,7 +11,7 @@ export interface Service {
   deliverables: string[]
 }
 
-export type ProjectStatus = 'live' | 'shipped' | 'inDevelopment'
+export type ProjectStatus = 'live' | 'shipped' | 'pilot' | 'inDevelopment'
 
 export interface Project {
   id: string
@@ -24,7 +24,8 @@ export interface Project {
   subtitle: string
   client: string
   // Honest delivery state shown on the work index: 'live' = running in production or in
-  // app stores, 'shipped' = finished build not publicly released, 'inDevelopment'.
+  // app stores, 'shipped' = finished build not publicly released, 'pilot' = in daily use in one pilot
+  // installation, 'inDevelopment'.
   status: ProjectStatus
   category: ProjectCategory
   year: string
@@ -49,6 +50,8 @@ export interface Project {
   // App Store listing for an app whose liveUrl already points elsewhere (e.g. its source on
   // GitHub). Shown with the same "App Store" label as a liveUrl that has no liveLabel.
   iosUrl?: string
+  // The product page on this site, when the project is also one of our products.
+  productPage?: { name: string; path: string }
   androidUrl?: string
   // Label for androidUrl when it is not a Play Store listing (e.g. an APK on GitHub Releases).
   androidLabel?: string

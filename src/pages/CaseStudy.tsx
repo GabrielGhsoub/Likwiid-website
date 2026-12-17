@@ -184,6 +184,15 @@ export default function CaseStudy() {
       {heroTags.map((tech) => (
         <Badge key={tech}>{tech}</Badge>
       ))}
+      {project.productPage && (
+        <Link
+          to={localize(project.productPage.path)}
+          className={storeLinkClass}
+          {...umamiAttrs('product-open', { product: project.slug, location: 'case-study' })}
+        >
+          <ArrowRight size={12} aria-hidden="true" /> {t('productsStrip.seeProduct', { name: project.productPage.name })}
+        </Link>
+      )}
       {project.liveUrl && (
         <a
           href={project.liveUrl}

@@ -21,6 +21,7 @@ import { founderCertificateUrl } from '../data/personal'
 const STATUS_STYLES: Record<ProjectStatus, string> = {
   live: 'border-accent-gold/40 text-accent-gold',
   shipped: 'border-border text-text-secondary',
+  pilot: 'border-accent-gold/40 text-accent-gold',
   inDevelopment: 'border-border text-text-tertiary',
 }
 

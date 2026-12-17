@@ -414,41 +414,42 @@ const projectCatalog: Project[] = [
   },
   {
     id: 'sems',
-    status: 'inDevelopment',
+    status: 'pilot',
     slug: 'sems-energy-management',
-    title: 'SEMS: Smart Energy Management System',
-    subtitle: 'Per circuit power, home control and local voice for homes in Lebanon, on one small hub',
+    title: 'Pie Home',
+    subtitle: 'Per circuit power and home control on one small hub, running in a pilot home in Lebanon',
     client: 'Likwiid',
     category: 'IoT',
     year: '2026',
-    oneLiner: 'A small home hub that shows what each circuit draws and keeps control and voice inside the home.',
+    oneLiner: 'A small home hub that shows what each circuit draws and runs the curtains, air conditioning and TVs from inside the home.',
     description:
-      'Lebanese homes move between grid power, a generator and power cuts every day. SEMS is a small hub that sits in the home, reads every metered circuit, and controls curtains, air conditioning and TVs from a phone app, a wall screen or by voice.',
+      'Lebanese homes move between grid power, a generator and power cuts every day. Pie Home is a small hub that sits in the home, reads every metered circuit, and controls curtains, air conditioning and TVs from a phone app or a wall screen.',
     challenge:
-      'Grid power in Lebanon comes and goes, and the internet often goes with it. Control and voice here have to keep working offline, the system has to recover on its own after a cut, and power has to show per circuit, not as one total for the house.',
+      'Grid power in Lebanon comes and goes, and the internet often goes with it. Control here has to keep working offline, the system has to recover on its own after a cut, and power has to show per circuit, not as one total for the house.',
     approach:
-      'We built a hub on a Raspberry Pi with Home Assistant underneath. On top we wrote our own server, an Android app paired by QR code, and a 7 inch touch wall screen. Speech to text, intents and spoken replies all run on the hub, and the hub watches its own temperature and network and fixes itself.',
+      'We built a hub on a Raspberry Pi with Home Assistant underneath. On top we wrote our own server, an Android app paired by QR code, and a 7 inch touch wall screen. The app and the screen talk to the hub over the home network, and the hub watches its own temperature and network and fixes itself.',
     results:
-      'SEMS is running in a pilot installation: 7 metered circuits with daily and weekly history, 3 motorized curtains, the air conditioner, 2 TV boxes, room sensors and hold to talk voice from the phone. Circuit readings arrive a few times a day for now, so they are not live. Planned next: one second whole house metering and power source detection, so heavy loads run only on grid power. The screenshots show demo data.',
-    techStack: ['Raspberry Pi', 'Home Assistant', 'ESPHome', 'ESP32', 'TypeScript', 'Fastify', 'SQLite', 'React Native', 'Expo', 'Python', 'Piper', 'Docker'],
+      'Pie Home runs every day in one pilot home in Lebanon: 7 metered circuits with daily and weekly history, 3 motorized curtains, the air conditioner, 2 TV boxes and room sensors. The app has four tabs, Home, Rooms, Energy and System, and now covers solar and batteries, weather for 16 days and a home internet page with ad blocking. Readings from the pilot\'s breakers still arrive a few times a day through their maker\'s cloud, so they are not live. For client homes we choose devices that work locally. Planned next: one second whole house metering. The screenshots show demo data.',
+    techStack: ['Raspberry Pi', 'Home Assistant', 'ESPHome', 'ESP32', 'TypeScript', 'Fastify', 'SQLite', 'React Native', 'Expo', 'Python', 'Docker'],
     images: [
-      '/images/projects/sems/phone-home.webp',
-      '/images/projects/sems/phone-power.webp',
-      '/images/projects/sems/phone-circuit.webp',
+      '/images/projects/pie-home/phone-home.webp',
+      '/images/projects/pie-home/phone-rooms.webp',
+      '/images/projects/pie-home/phone-weather.webp',
     ],
-    previewAlt: 'SEMS phone app home screen with power, temperature and curtain controls',
+    previewAlt: 'Pie Home phone app home screen showing a demo house',
     companion: {
       title: 'The wall screen',
       summary:
-        'A 7 inch touch screen on the wall shows the same home at a glance: power for each circuit, a house total with 24 hour and 7 day graphs, climate, TV and curtains. Every switch that cuts power asks for a second tap first.',
+        'A 7 inch touch screen on the wall shows the same home at a glance: power for each circuit, a house total with 24 hour and 7 day graphs, climate, TV and curtains. It works with no internet, and every switch that cuts power asks for a second tap first.',
       platform: 'web',
       images: [
-        '/images/projects/sems/wall-power.webp',
-        '/images/projects/sems/wall-home.webp',
-        '/images/projects/sems/wall-climate.webp',
+        '/images/projects/pie-home/case-wall-home.webp',
+        '/images/projects/pie-home/case-wall-breakers.webp',
+        '/images/projects/pie-home/case-wall-graph.webp',
       ],
     },
     featured: false,
+    productPage: { name: 'Pie Home', path: '/pie-home' },
     platform: 'mobile',
   },
   {
@@ -491,7 +492,7 @@ const projectCatalog: Project[] = [
 ]
 
 // Display order on /software and for "Next project" navigation: work for owners first, then
-// client apps, then our own apps, with the two that have nothing public to open last.
+// client apps, then our own apps, with the ones that have nothing public to open last.
 const leadProjectIds = [
   'escuela-nautica-valencia',
   'gite-de-la-gorge',

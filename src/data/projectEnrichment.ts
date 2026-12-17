@@ -699,8 +699,8 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
     role: 'Hardware, architecture, design and development',
     metrics: [
       { value: '7', label: 'Metered circuits', basis: 'watts, volts, amps and kWh each' },
-      { value: '3', label: 'Ways to control it', basis: 'phone app, wall screen and voice' },
-      { value: '0', label: 'Cloud services for voice', basis: 'speech and replies run on the hub' },
+      { value: '2', label: 'Screens that stay in step', basis: 'phone app and wall screen' },
+      { value: '1', label: 'Hub in the home', basis: 'runs the app\'s server, the wall screen and the history' },
     ],
     keyFeatures: [
       {
@@ -712,16 +712,16 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
         description: 'Each circuit can be turned on or off from the app or the wall, always with a confirm step first.',
       },
       {
-        title: 'Home control',
-        description: 'Motorized curtains over 433 MHz, the air conditioner over the local network, and TV boxes with remote keys and volume.',
+        title: 'Rooms',
+        description: 'Motorized curtains over 433 MHz, the air conditioner over the local network, TV boxes with remote keys and volume, and temperature and humidity for each room.',
       },
       {
-        title: 'Local voice',
-        description: 'Hold to talk in the phone app. Speech to text, the intent and the spoken reply all run on the hub, with no cloud.',
+        title: 'Solar and batteries',
+        description: 'What the panels make, what the home uses and the battery level, by hour, day and week.',
       },
       {
-        title: 'Room sensors',
-        description: 'Temperature, humidity, pressure, light, gas and water leak readings, with push alerts when something is wrong.',
+        title: 'Home internet',
+        description: 'Live speed, which devices and apps use the connection, and ads and trackers blocked for every device in the home.',
       },
       {
         title: 'Looks after itself',
@@ -735,23 +735,18 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
       },
       {
         area: 'Devices',
-        detail: 'ESP32 boards on ESPHome drive the curtains over 433 MHz and read the room sensors. Metered Wi-Fi breakers, the air conditioner and the TV boxes join through Home Assistant.',
+        detail: 'ESP32 boards on ESPHome drive the curtains over 433 MHz and read the room sensors. Metered Wi-Fi breakers, the air conditioner and the TV boxes join through Home Assistant. The pilot\'s breakers still report through their maker\'s cloud. For client homes we choose devices that work locally.',
       },
       {
         area: 'Apps',
-        detail: 'An Android app in React Native and Expo with 5 tabs, paired by QR code or a typed code, and a touch wall screen served by the hub. Away from home the app connects through a relay.',
-      },
-      {
-        area: 'Voice',
-        detail: 'Speech to Phrase for speech to text, Home Assistant intents and Piper for spoken replies, all on the Pi.',
+        detail: 'An Android app in React Native and Expo with four tabs (Home, Rooms, Energy, System), paired by QR code, and a touch wall screen served by the hub. Away from home the app connects through a relay.',
       },
     ],
     highlights: [
       'The phone app and the wall screen compute power history with the same rules, held together by a shared test, so both show the same numbers',
-      'Readings are honest about their limits: the breakers report through their vendor only a few times a day, and the screens say so instead of faking live data',
+      'Readings are honest about their limits: the pilot\'s breakers report through their maker\'s cloud only a few times a day, and the screens say so instead of faking live data',
       'Every action that cuts power or restarts something needs a second tap, and the server only accepts commands from a fixed allowlist',
-      'Planned: one second whole house metering with a PZEM-004T on an ESP32, and detecting grid, generator or cut so the water heater runs only on grid power',
-      'Planned: generator and roof boards, water and fuel tank levels, solar water heater probes and voice points in each room',
+      'Planned: one second whole house metering',
     ],
   },
 }
