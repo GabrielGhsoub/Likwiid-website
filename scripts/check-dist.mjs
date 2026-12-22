@@ -51,8 +51,6 @@ const REQUIRED_PAGES = {
       [`${lang}/work/gite-de-la-gorge`, lang],
       [`${lang}/work/parallel`, lang],
       [`${lang}/work/gcg-website`, lang],
-      [`${lang}/work/voxflow`, lang],
-      [`${lang}/work/breathebreak`, lang],
       [`${lang}/guides`, lang],
     ])
   ),
@@ -69,8 +67,6 @@ const REQUIRED_PAGES = {
   'work/gite-de-la-gorge': 'en',
   'work/parallel': 'en',
   'work/gcg-website': 'en',
-  'work/voxflow': 'en',
-  'work/breathebreak': 'en',
   // Open source apps page, in every language.
   ...Object.fromEntries(['en', 'pt', 'es', 'it', 'fr'].map((lang) => [lang === 'en' ? 'open-source' : `${lang}/open-source`, lang])),
   // The apps and other software page, and the privacy policy, in every language.
@@ -166,6 +162,10 @@ const REQUIRED_REDIRECTS = {
   'work/linkedin-templates-extension': '/work/',
   'work/padel-admin-portal': '/work/padel-booking/',
   'work/personal-fitness-tracker': '/work/basemile/',
+  'work/voxflow': '/work/',
+  'work/breathebreak': '/work/',
+  'fr/work/voxflow': '/fr/work/',
+  'fr/work/breathebreak': '/fr/work/',
   tools: '/guides/',
   'pt/tools': '/pt/guides/',
   'es/tools': '/es/guides/',

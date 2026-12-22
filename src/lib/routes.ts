@@ -15,8 +15,6 @@ export const CASE_STUDIES = [
   'sems-energy-management',
   'gite-de-la-gorge',
   'gcg-website',
-  'voxflow',
-  'breathebreak',
 ] as const
 
 /** Free calculators, each at /tools/<slug>/ in every language. */
@@ -65,6 +63,8 @@ export const MOVED: Record<string, { target: string; canonical?: string }> = {
   'work/linkedin-templates-extension': { target: '/work/' },
   'work/padel-admin-portal': { target: '/work/padel-booking/' },
   'work/personal-fitness-tracker': { target: '/work/basemile/' },
+  'work/voxflow': { target: '/work/' },
+  'work/breathebreak': { target: '/work/' },
   // /tools/ has no index: the calculators are listed on the guides page of each language.
   tools: { target: '/guides/' },
   // The home system was first published as Pie Home.
@@ -72,4 +72,10 @@ export const MOVED: Record<string, { target: string; canonical?: string }> = {
   // The four languages the site had when these addresses were live.
   ...Object.fromEntries(['pt', 'es', 'it', 'fr'].map((lang) => [`${lang}/tools`, { target: `/${lang}/guides/` }])),
   ...Object.fromEntries(['pt', 'es', 'it', 'fr'].map((lang) => [`${lang}/pie-home`, { target: `/${lang}/likwiid-home/` }])),
+  // Two case studies taken off the site, in every language they were published in.
+  ...Object.fromEntries(
+    LANGS.filter((lang) => lang !== 'en').flatMap((lang) =>
+      ['voxflow', 'breathebreak'].map((slug) => [`${lang}/work/${slug}`, { target: `/${lang}/work/` }]),
+    ),
+  ),
 }

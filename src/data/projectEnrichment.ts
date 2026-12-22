@@ -391,68 +391,6 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
       'Every number on this page comes from the evaluation results committed in the repository',
     ],
   },
-  voxflow: {
-    role: 'Design, development and release',
-    metrics: [
-      { value: '10 min', label: 'Daily routine' },
-      { value: '6', label: 'Practice phases' },
-      { value: '3', label: 'Ways to compare recordings' },
-    ],
-    keyFeatures: [
-      {
-        title: 'A guided 10 minute routine',
-        description: 'Six phases tell you what to do, when to breathe and which note to aim for. Pause, skip or restart any time.',
-      },
-      {
-        title: 'Hear your progress',
-        description: 'Play an early recording against a recent one, one after the other or interleaved.',
-      },
-      {
-        title: 'Live feedback while recording',
-        description: 'The app tells you if you are too quiet or too loud. Recordings never leave the phone.',
-      },
-      {
-        title: 'No account, no internet',
-        description: 'Everything is stored on the device and nothing is sent anywhere.',
-      },
-      {
-        title: 'A short learning library',
-        description: 'Ten articles with simple diagrams unlock as you progress.',
-      },
-      {
-        title: 'Progress without pressure',
-        description: 'A calendar and a weekly goal, with no points or leaderboards.',
-      },
-    ],
-    architecture: [
-      {
-        area: 'Routine engine',
-        detail: 'Pure time-indexed timeline (six phases summing to 600s) derives phase, instruction, breath cue and pitch from one clock.',
-      },
-      {
-        area: 'App shell',
-        detail: 'React Native 0.81, Expo SDK 54 and Expo Router, React 19, TypeScript; expo-haptics and expo-keep-awake for sessions.',
-      },
-      {
-        area: 'Local data layer',
-        detail: 'Versioned, namespaced AsyncStorage with schema validation on read; context persists every mutation.',
-      },
-      {
-        area: 'Audio capture & playback',
-        detail: 'expo-audio HIGH_QUALITY recording with live metering; waveforms derived from file bytes; run-token A/B playback.',
-      },
-      {
-        area: 'Offline content & export',
-        detail: 'Bundled articles with react-native-svg diagrams, 35 passages in EN, AR (RTL), FR, IT; JSON export via expo-file-system.',
-      },
-    ],
-    highlights: [
-      'Three A/B compare modes with run-token playback cancellation',
-      'Zero runtime network calls: every byte stays on the device',
-      'Waveforms rendered deterministically from the actual audio file bytes',
-      'Ten milestone-gated articles with seven hand-drawn anatomy diagrams',
-    ],
-  },
   basemile: {
     role: 'Design, development and open source release',
     metrics: [
@@ -635,64 +573,6 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
       'No streaks or scores: "Let it go" counts as an outcome, next to "Achieved"',
       '15 unit tests for reminder timing and 11 database tests on the emulator',
       'GPL-3.0-or-later, with SPDX licence headers on the source files',
-    ],
-  },
-  breathebreak: {
-    role: 'Design, development and release',
-    metrics: [
-      { value: '4', label: 'Breathing exercises' },
-      { value: '3', label: 'Reminder levels' },
-    ],
-    keyFeatures: [
-      {
-        title: 'Knows when to stay quiet',
-        description: 'Skips reminders outside work hours, during calls and in Focus mode.',
-      },
-      {
-        title: 'Adapts to your habits',
-        description: 'Suggests more or fewer reminders based on how many sessions you complete each week.',
-      },
-      {
-        title: 'Gentle by default',
-        description: 'Most reminders are a small icon pulse or a corner note. Only some open a full exercise.',
-      },
-      {
-        title: 'Breath hold tracking',
-        description: 'A daily breath hold check with streaks, averages and a 7 day chart.',
-      },
-      {
-        title: 'Your data stays on your Mac',
-        description: 'Every session is stored locally, with one click export to a spreadsheet.',
-      },
-      {
-        title: 'Runs in the background',
-        description: 'No Dock icon, and it can start automatically when you log in.',
-      },
-    ],
-    architecture: [
-      {
-        area: 'App shell',
-        detail: 'SwiftUI MenuBarExtra window scene as an LSUIElement agent on macOS 14+; @MainActor AppState as source of truth, OverlayCoordinator bridges Combine to AppKit.',
-      },
-      {
-        area: 'Scheduling',
-        detail: 'DispatchSourceTimer with persisted next-fire date and one-shot-then-repeat for snooze; Control Pause uses UNCalendarNotificationTrigger.',
-      },
-      {
-        area: 'OS integration',
-        detail: 'Focus inferred from DoNotDisturb Assertions.json plus controlcenter/ncprefs; meetings via NSWorkspace bundle-ID polling; launch at login via SMAppService.',
-      },
-      {
-        area: 'Data layer',
-        detail: 'SwiftData @Model BreathSession with #Predicate fetches for streaks, Control Pause averages and weekly rate; Swift Charts trend; CSV export.',
-      },
-    ],
-    highlights: [
-      'Solved the App Sandbox Focus-mode gap (no public API) by parsing DoNotDisturb Assertions.json with fallbacks, throttled and cached',
-      'Three-tier interruption design (icon pulse, edge toast, NSPanel overlay) keyed to cycle count and Buteyko-inspired training phase',
-      'TrainingPhase state machine offers to level up at 80%+ weekly completion or ease off below 50%',
-      'Declarative breathing engine: each exercise is an array of BreathPhase values the overlay and toast animate identically',
-      'Defensive audio with a three-approach fallback (NSSound named, NSSound from file, AudioServices)',
     ],
   },
   'sems-energy-management': {

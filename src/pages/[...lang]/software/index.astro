@@ -17,7 +17,7 @@ const path = '/software/'
 
 // The booking work for owners leads the Work page; this page holds the apps and the rest.
 const clients = ['padel-booking', 'parallel', 'gcg-website'].map((slug) => workCard(lang, slug))
-const own = ['sems-energy-management', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'voxflow', 'breathebreak'].map((slug) => workCard(lang, slug))
+const own = ['sems-energy-management', 'basemile', 'plateclimb', 'woop', 'rag-regulation'].map((slug) => workCard(lang, slug))
 // English copy is in src/data/services.ts; the other languages overlay it from servicesData.
 const engineering = ['products', 'ai', 'architecture'].map((id) => {
   const s = services.find((x) => x.id === id)!

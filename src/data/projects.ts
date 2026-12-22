@@ -223,35 +223,6 @@ const projectCatalog: Project[] = [
     liveLabel: 'Source on GitHub',
   },
   {
-    id: 'voxflow',
-    status: 'shipped',
-    slug: 'voxflow',
-    title: 'VoxFlow',
-    subtitle: 'A daily voice practice app that works fully offline',
-    client: 'Likwiid',
-    category: 'Mobile',
-    year: '2026',
-    oneLiner: 'A private, offline app that guides people through 10 minutes of daily voice practice.',
-    description:
-      'VoxFlow puts the timer, instructions, recorder and reading material for voice recovery into one calm 10 minute routine. It needs no account and keeps every recording on the phone.',
-    challenge:
-      'People doing voice exercises had to juggle a timer, notes, a recorder and articles. Most apps also add streak pressure and cloud accounts, which this audience does not want.',
-    approach:
-      'We built one guided routine that tells the user what to do at each moment. Recordings stay private, and users can play an early recording next to a recent one to hear their progress.',
-    results:
-      'A finished Android app with onboarding, guided sessions, a recordings library, side by side comparison, a progress calendar and a short learning library. It works with no internet connection.',
-    techStack: ['React Native', 'Expo', 'TypeScript', 'Expo Router', 'expo-audio', 'AsyncStorage', 'react-native-svg'],
-    images: [
-      '/images/projects/voxflow/practice.webp',
-      '/images/projects/voxflow/session.webp',
-      '/images/projects/voxflow/progress.webp',
-      '/images/projects/voxflow/compare.webp',
-    ],
-    previewAlt: 'VoxFlow daily practice screen',
-    featured: true,
-    platform: 'mobile',
-  },
-  {
     id: 'basemile',
     status: 'live',
     slug: 'basemile',
@@ -382,36 +353,6 @@ const projectCatalog: Project[] = [
     openSource: { name: 'WOOP', anchor: 'woop' },
   },
   {
-    id: 'breathebreak',
-    status: 'shipped',
-    slug: 'breathebreak',
-    title: 'BreatheBreak',
-    subtitle: 'Breathing reminders in the Mac menu bar for long screen days',
-    client: 'Likwiid',
-    category: 'Enterprise',
-    year: '2026',
-    oneLiner: 'A Mac menu bar app that reminds desk workers to take short breathing breaks.',
-    description:
-      'BreatheBreak sits in the Mac menu bar and prompts short breathing exercises during the workday. It stays quiet during calls, in Focus mode and outside working hours.',
-    challenge:
-      'Breathing apps only help if you use them in the middle of a task, but opening one breaks your focus. The reminders had to be there all day without getting in the way.',
-    approach:
-      'We built three levels of reminder, from a small icon pulse to a full screen exercise that appears only now and then. The schedule adapts to how often the user actually completes a session.',
-    results:
-      'A finished Mac app with a countdown, snooze, guided breathing exercises and a simple breath hold test with a 7 day trend. All data stays on the Mac.',
-    techStack: ['Swift', 'SwiftUI', 'AppKit', 'SwiftData', 'Swift Charts', 'Combine', 'UserNotifications'],
-    images: [
-      '/images/projects/breathebreak/menubar.webp',
-      '/images/projects/breathebreak/overlay.webp',
-      '/images/projects/breathebreak/settings.webp',
-      '/images/projects/breathebreak/flow.webp',
-    ],
-    previewAlt: 'BreatheBreak menu bar countdown',
-    featured: false,
-    platform: 'web',
-    platformLabel: 'macOS · Menu bar',
-  },
-  {
     id: 'sems',
     status: 'pilot',
     slug: 'sems-energy-management',
@@ -503,8 +444,6 @@ const leadProjectIds = [
   'plateclimb',
   'woop',
   'sems',
-  'voxflow',
-  'breathebreak',
 ]
 
 const leadProjectIdSet = new Set(leadProjectIds)

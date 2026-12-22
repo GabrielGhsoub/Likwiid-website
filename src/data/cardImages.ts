@@ -2,7 +2,6 @@
 // Original screenshot -> its srcset candidates as [url, width], smallest first, the original last.
 export const CARD_IMAGES: Record<string, ReadonlyArray<readonly [string, number]>> = {
   '/images/projects/basemile/ios-live-run.webp': [['/images/projects/basemile/ios-live-run-card-sm.webp', 240], ['/images/projects/basemile/ios-live-run-card.webp', 360], ['/images/projects/basemile/ios-live-run.webp', 600]],
-  '/images/projects/breathebreak/menubar.webp': [['/images/projects/breathebreak/menubar-card.webp', 720], ['/images/projects/breathebreak/menubar.webp', 1440]],
   '/images/projects/escuela-nautica-panel/login.webp': [['/images/projects/escuela-nautica-panel/login-card.webp', 720], ['/images/projects/escuela-nautica-panel/login.webp', 1440]],
   '/images/projects/escuela-nautica/booking.webp': [['/images/projects/escuela-nautica/booking-card.webp', 720], ['/images/projects/escuela-nautica/booking.webp', 1440]],
   '/images/projects/escuela-nautica/phone-top.webp': [['/images/projects/escuela-nautica/phone-top-card-sm.webp', 240], ['/images/projects/escuela-nautica/phone-top-card.webp', 360], ['/images/projects/escuela-nautica/phone-top.webp', 600]],
@@ -17,6 +16,5 @@ export const CARD_IMAGES: Record<string, ReadonlyArray<readonly [string, number]
   '/images/projects/plateclimb/ios-day.webp': [['/images/projects/plateclimb/ios-day-card-sm.webp', 240], ['/images/projects/plateclimb/ios-day-card.webp', 360], ['/images/projects/plateclimb/ios-day.webp', 600]],
   '/images/projects/plateclimb/ios-week.webp': [['/images/projects/plateclimb/ios-week-card-sm.webp', 240], ['/images/projects/plateclimb/ios-week-card.webp', 360], ['/images/projects/plateclimb/ios-week.webp', 600]],
   '/images/projects/rag-regulation/answer.webp': [['/images/projects/rag-regulation/answer-card.webp', 720], ['/images/projects/rag-regulation/answer.webp', 1440]],
-  '/images/projects/voxflow/practice.webp': [['/images/projects/voxflow/practice-card-sm.webp', 240], ['/images/projects/voxflow/practice-card.webp', 360], ['/images/projects/voxflow/practice.webp', 430]],
   '/images/projects/woop/today.webp': [['/images/projects/woop/today-card-sm.webp', 240], ['/images/projects/woop/today-card.webp', 360], ['/images/projects/woop/today.webp', 540]],
 }

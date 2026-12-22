@@ -33,11 +33,6 @@ export const CASE_STUDY_SEO: Record<string, { heading: string; description: stri
     description:
       'Open source question answering over five EU acts in English and German, with answers that cite the exact article and paragraph. Java, Spring AI, pgvector.',
   },
-  voxflow: {
-    heading: 'VoxFlow',
-    description:
-      'A private, offline app that guides people through 10 minutes of daily voice practice, with recordings that never leave the phone.',
-  },
   basemile: {
     heading: 'BaseMile',
     description:
@@ -52,11 +47,6 @@ export const CASE_STUDY_SEO: Record<string, { heading: string; description: stri
     heading: 'WOOP',
     description:
       'WOOP is a free, open source Android planner for WOOP goal setting: if-then plans, check-ins and reminders. No internet permission, no account.',
-  },
-  breathebreak: {
-    heading: 'BreatheBreak',
-    description:
-      'A Mac menu bar app that reminds desk workers to take short breathing breaks, and stays quiet during calls and Focus mode.',
   },
   'sems-energy-management': {
     heading: 'Likwiid Home: local home automation',
