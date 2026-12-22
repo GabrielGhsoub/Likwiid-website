@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolio",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Studio software a Beirut",
+    "title": [
+      "Fatto per i clienti.",
+      "Usato ogni giorno."
+    ],
+    "sub": "Sistemi di prenotazione, app e siti per attività reali, un sistema di energia per la casa e app gratuite open source. Lei parla con chi realizza il Suo progetto.",
+    "cta": "Veda i progetti"
+  },
+  "products": {
+    "tagFrame": "Portfolio fotografici",
+    "tagPie": "Domotica",
+    "priceDirect": "Da 300 €, una sola volta",
+    "priceFrame": "Da circa 400 €, una sola volta",
+    "pricePie": "Prezzo su preventivo",
+    "demo": "Demo dal vivo"
+  },
+  "work": {
+    "sub": "Clienti veri e app sugli store.",
+    "all": "Tutti i progetti"
+  },
+  "team": {
+    "eyebrow": "Lo studio"
+  },
+  "cta": {
+    "title": "Ci dica cosa Le serve."
+  },
+  "pie": {
+    "sub": "Un piccolo computer in casa Sua comanda luci, tende, aria condizionata e TV. Con o senza internet.",
+    "notes": "Buono a sapersi"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Software su misura, energia di casa, open source",
+    "homeDescription": "Uno studio software di due persone a Beirut. Sistemi di prenotazione, app e siti per i clienti, il sistema di energia Likwiid Home e app gratuite open source."
+  },
+  "clients": {
+    "eyebrow": "Lavori per i clienti",
+    "title": "Online, e in uso",
+    "sub": "Sistemi di prenotazione, app e siti realizzati per clienti reali.",
+    "all": "Veda tutti i progetti"
+  },
+  "home": {
+    "eyebrow": "Domotica ed energia",
+    "title": "Gestisca la Sua casa. Veda la Sua energia. Ne consumi meno",
+    "body": "Likwiid Home è un sistema di domotica ed energia che progettiamo e installiamo per la Sua casa. Gestisce le stanze, misura i consumi per circuito e segue rete, generatore, solare e batteria. I comandi delle stanze e lo schermo a parete continuano a funzionare senza internet.",
+    "points": [
+      "I comandi delle stanze funzionano senza internet",
+      "Consumi per circuito, solare e batterie",
+      "Schermo a parete e app sul telefono"
+    ],
+    "cta": "Scopra Likwiid Home",
+    "quote": "Chieda un preventivo"
+  },
+  "oss": {
+    "eyebrow": "Open source",
+    "title": "App che regaliamo",
+    "body": "BaseMile, PlateClimb e WOOP sono gratuite, senza account e senza tracciamento. Il codice è pubblico, con licenza GPL.",
+    "cta": "Veda le app open source"
+  },
+  "also": {
+    "eyebrow": "Altri progetti dello studio"
+  }
+}

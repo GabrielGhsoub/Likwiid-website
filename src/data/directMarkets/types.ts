@@ -1,5 +1,5 @@
-import type { Lang } from '../../i18n/detectLanguage'
-import type { DirectMarket } from '../../i18n/localeRoutes'
+import type { Lang } from '../../i18n'
+import type { DirectMarket } from '../../lib/routes'
 
 // Copy for one Likwiid Direct market page in one language. Each page is written for its own
 // market, so the sections differ in kind, order and number from page to page; the layout in

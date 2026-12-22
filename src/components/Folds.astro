@@ -1,0 +1,25 @@
+---
+// Rows that open to show a line of detail: the title is always visible, the detail on demand.
+interface Props {
+  items: { title: string; body: string }[]
+  /** Rows sharing a name close each other. */
+  name?: string
+}
+const { items, name } = Astro.props
+---
+
+<div class="faq" data-rv>
+  {
+    items.map((item) => (
+      <details name={name}>
+        <summary>
+          <span>{item.title}</span>
+          <i aria-hidden="true" />
+        </summary>
+        <div class="faq-a">
+          <p>{item.body}</p>
+        </div>
+      </details>
+    ))
+  }
+</div>

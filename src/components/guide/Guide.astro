@@ -1,0 +1,111 @@
+---
+// The shell of every guide article: heading, byline, the text, its sources and a way to write.
+// An article is src/guides/<slug>/<lang>.astro; its listing and search copy is in the meta.ts
+// beside it.
+import Base from '../../layouts/Base.astro'
+import Icon from '../Icon.astro'
+import { formatLocale, href, useT, type Lang } from '../../i18n'
+import { track } from '../../lib/site'
+import { article, breadcrumbs } from '../../lib/seo'
+import { switcherPaths } from '../../lib/routes'
+import { GUIDE_META, guideLangs } from '../../guides'
+import type { GuideSource } from '../../guides/types'
+
+interface Props {
+  slug: string
+  lang: Lang
+  /** Sources for figures and legal claims, listed under the article. */
+  sources?: GuideSource[]
+}
+const { slug, lang, sources = [] } = Astro.props
+const t = useT(lang)
+const meta = GUIDE_META[slug]
+const copy = meta?.copy[lang]
+if (!meta || !copy) throw new Error(`Guide "${slug}" has no ${lang} copy in its meta.ts`)
+
+const path = `/guides/${slug}/`
+const langs = guideLangs(slug)
+// A date in the guide's language, in UTC (the ISO date is midnight UTC).
+const date = (iso: string) => new Intl.DateTimeFormat(formatLocale(lang), { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(iso))
+const updated = meta.dateModified !== meta.datePublished ? date(meta.dateModified) : null
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={copy.docTitle}
+  description={copy.description}
+  ogType="article"
+  langs={langs}
+  switcher={switcherPaths(path, langs, '/guides/')}
+  jsonLd={[
+    breadcrumbs(lang, [
+      { name: t('guides.crumb'), path: '/guides/' },
+      { name: copy.title, path },
+    ]),
+    article(lang, path, { headline: copy.title, description: copy.description, datePublished: meta.datePublished, dateModified: meta.dateModified, image: 'og-image.png' }),
+  ]}
+>
+  <article lang={lang}>
+    <header class="wrap phead phead-long">
+      <a class="crumbs rise" href={href(lang, '/guides/')}>
+        <Icon name="left" class="size-4" />
+        {t('guides.allGuides')}
+      </a>
+      <p class="eyebrow rise mt-8" style="--i:1">{t('guides.eyebrow')}</p>
+      <h1 class="lines now mt-5">
+        <span class="ln"><span style="--i:1">{copy.title}</span></span>
+      </h1>
+      <p class="rise mt-6 text-sm text-muted" style="--i:3">
+        {t('guides.byline', { name: 'Gabriel Ghoussoub' })}
+        <span aria-hidden="true"> · </span>
+        <time datetime={meta.datePublished}>{t('guides.published', { date: date(meta.datePublished) })}</time>
+        {
+          updated && (
+            <>
+              <span aria-hidden="true"> · </span>
+              <time datetime={meta.dateModified}>{t('guides.updated', { date: updated })}</time>
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    <div class="wrap mt-12">
+      <div class="prose">
+        <slot />
+        {
+          sources.length > 0 && (
+            <section aria-labelledby="guide-sources">
+              <h2 id="guide-sources">{t('guides.sourcesTitle')}</h2>
+              <ol class="fine mt-4 break-words">
+                {sources.map((source) => (
+                  <li>
+                    <a href={source.href} target="_blank" rel="noopener noreferrer">
+                      {source.label}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )
+        }
+      </div>
+    </div>
+  </article>
+
+  <section class="wrap mt-[clamp(5rem,12vw,10rem)]">
+    <div class="cta night" data-glow data-rv="scale">
+      <h2 class="lines max-w-[16ch]">
+        <span class="ln"><span>{t('guides.ctaTitle')}</span></span>
+      </h2>
+      <p class="mt-6 max-w-[46ch] text-[1.05rem] text-muted">{t('guides.ctaBody')}</p>
+      <div class="mt-8">
+        <a class="btn btn-solid" href={href(lang, '/contact/')} {...track('cta-start-project', { location: `guide-${slug}` })}>
+          {t('guides.ctaButton')}
+          <Icon name="arrow" class="arr" />
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>

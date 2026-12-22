@@ -1,0 +1,40 @@
+---
+// One project: its picture in a phone or a browser, its name, whose it is, and its state.
+import { href, type Lang } from '../i18n'
+import { track } from '../lib/site'
+import { cardSrcset, type WorkCardData } from '../lib/projects'
+
+interface Props {
+  lang: Lang
+  card: WorkCardData
+  location: string
+  i?: number
+}
+const { lang, card, location, i = 0 } = Astro.props
+---
+
+<a class="wcard" href={href(lang, `/work/${card.slug}/`)} data-rv style={`--i:${Math.min(i, 5)}`} draggable="false" {...track('case-study-open', { project: card.slug, location })}>
+  <div class="wcard-media">
+    {
+      card.phone ? (
+        <div class="phone">
+          <img src={card.src} srcset={cardSrcset(card.src)} sizes="200px" alt="" loading="lazy" decoding="async" draggable="false" />
+        </div>
+      ) : (
+        <div class="browser">
+          <div class="browser-bar">
+            <i />
+            <i />
+            <i />
+          </div>
+          <img src={card.src} srcset={cardSrcset(card.src)} sizes="460px" alt="" loading="lazy" decoding="async" draggable="false" />
+        </div>
+      )
+    }
+  </div>
+  <div class="wcard-head mt-4 flex items-center justify-between gap-3">
+    <h3 class="text-[1.15rem] tracking-[-0.02em]">{card.title}</h3>
+    <span class:list={['status shrink-0', card.live && 'status-live']}>{card.status}</span>
+  </div>
+  <p class="mt-1 text-sm text-muted">{card.owner}</p>
+</a>

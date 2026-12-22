@@ -1,0 +1,164 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Stage from '../../../components/Stage.astro'
+import DemoCard from '../../../components/DemoCard.astro'
+import Reads from '../../../components/Reads.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { frameDemoHref, track } from '../../../lib/site'
+import { breadcrumbs, service } from '../../../lib/seo'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/frame/'
+const description = t('seo.frame.description')
+
+// The two public demo portfolios. Both brands are fictional: one engine wearing two brands
+// is the product story.
+const demos = [
+  { id: 'ana', slug: 'ana-likwiid', n: 1, image: '/frame-demo-ana-preview' },
+  { id: 'studio', slug: 'studio-likwiid', n: 2, image: '/frame-demo-studio-preview' },
+]
+// feature5 is the booking calendar by Likwiid Direct, so its tile links to that product.
+const features = [
+  { key: 'feature3' },
+  { key: 'feature4' },
+  { key: 'feature5', to: '/direct/', link: 'synergyLink' },
+  { key: 'feature6' },
+]
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={t('frame.docTitle')}
+  description={description}
+  ogImage="og-frame.png"
+  jsonLd={[breadcrumbs(lang, [{ name: 'Likwiid Frame', path }]), service(lang, path, 'Likwiid Frame', t('seo.frame.serviceType'), description)]}
+>
+  <div class="wrap">
+    <Stage tone="frame" eyebrow={t('site.products.tagFrame')} name="Likwiid Frame" transition="title-frame" title={t('frame.heroTitle')} sub={t('products.frameDesc')}>
+      <Fragment slot="actions">
+        <a class="btn btn-solid" href={frameDemoHref(lang, path)} data-demo {...track('demo-launch', { product: 'frame', demo: 'ana', location: 'frame-hero' })}>
+          {t('frame.ctaDemo')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'frame-hero' })}>{t('frame.ctaTalk')}</a>
+      </Fragment>
+      <Fragment slot="shots">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i></div>
+          <img
+            src="/frame-demo-ana-preview.webp"
+            srcset="/frame-demo-ana-preview-640.webp 640w, /frame-demo-ana-preview.webp 1280w"
+            sizes="(min-width: 64rem) 62rem, 92vw"
+            width="1280"
+            height="800"
+            alt={t('frame.demoCard1PreviewAlt')}
+            fetchpriority="high"
+          />
+        </div>
+        <div class="browser drift" style="--drift:2rem">
+          <div class="browser-bar"><i></i><i></i><i></i></div>
+          <img src="/frame-demo-studio-preview-640.webp" width="640" height="400" alt="" />
+        </div>
+      </Fragment>
+    </Stage>
+  </div>
+
+  <section id="demo" class="wrap sec scroll-mt-24" aria-labelledby="demo-title">
+    <h2 id="demo-title" class="lines h2">
+      <span class="ln"><span>{t('frame.demoTitle')}</span></span>
+    </h2>
+    <div class="dgrid mt-10">
+      {
+        demos.map((demo, i) => (
+          <DemoCard
+            href={frameDemoHref(lang, path, demo.slug)}
+            image={`${demo.image}.webp`}
+            srcset={`${demo.image}-640.webp 640w, ${demo.image}.webp 1280w`}
+            width={1280}
+            height={800}
+            alt={t(`frame.demoCard${demo.n}PreviewAlt`)}
+            name={t(`frame.demoCard${demo.n}Brand`)}
+            description={t(`frame.demoCard${demo.n}Title`)}
+            label={t('frame.demoLaunch')}
+            product="frame"
+            demo={demo.id}
+            location="frame-demos"
+            i={i}
+          />
+        ))
+      }
+    </div>
+    <p class="mt-4 max-w-[80ch] text-sm text-muted" data-rv>{t('frame.demoNote')}</p>
+    <div class="note mt-8 flex flex-wrap items-center justify-between gap-6" data-rv>
+      <div class="max-w-[60ch]">
+        <h3>{t('frame.adminTitle')}</h3>
+        <p>{t('frame.adminBody')}</p>
+      </div>
+      <a class="btn btn-line" href={frameDemoHref(lang, path, 'ana-likwiid', 'admin')} data-demo {...track('demo-launch', { product: 'frame', demo: 'ana-admin', location: 'frame-demos' })}>
+        {t('frame.adminLink')}
+        <Icon name="arrow" class="arr" />
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="pain-title">
+    <h2 id="pain-title" class="lines h2 max-w-[16ch]">
+      <span class="ln"><span>{t('frame.painTitle')}</span></span>
+    </h2>
+    <p class="lead mt-6" data-rv>{t('frame.painBody')}</p>
+    <div class="bento mt-12">
+      {
+        features.map((f, i) => (
+          <article class="tile tile-plain" data-glow data-rv style={`--i:${i % 2}`}>
+            <div class="tile-text">
+              <h3>{t(`frame.${f.key}Title`)}</h3>
+              <p>{t(`frame.${f.key}Desc`)}</p>
+              {f.to && (
+                <a class="ulink mt-4 inline-flex items-center gap-2 font-semibold" href={href(lang, f.to)}>
+                  {t(`frame.${f.link}`)}
+                  <Icon name="arrow" class="arr size-4" />
+                </a>
+              )}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+    <p class="mt-6 max-w-[70ch] text-sm text-muted" data-rv>{t('frame.pipelineNote')}</p>
+  </section>
+
+  <section id="price" class="wrap sec scroll-mt-24" aria-labelledby="price-title">
+    <h2 id="price-title" class="lines h2">
+      <span class="ln"><span>{t('frame.priceTitle')}</span></span>
+    </h2>
+    <div class="bands mt-10">
+      {
+        [1, 2].map((n, i) => (
+          <div class="band" data-rv style={`--i:${i}`}>
+            <div>
+              <p class="!text-ink font-display text-lg font-semibold tracking-tight">{t(`frame.tier${n}Name`)}</p>
+              <p class="mt-2 !max-w-[40ch]">{t(`frame.tier${n}Desc`)}</p>
+            </div>
+            <strong>{t(`frame.tier${n}Price`)}</strong>
+          </div>
+        ))
+      }
+    </div>
+    <p class="mt-6 max-w-[80ch] text-muted" data-rv>{t('frame.priceIntro')}</p>
+  </section>
+
+  <div class="wrap sec">
+    <div class="note" data-rv>
+      <p class="!mt-0 max-w-[80ch]">{t('frame.scarcity')}</p>
+    </div>
+  </div>
+
+  <Reads lang={lang} slugs={['photographer-portfolio-ownership']} tool={{ path: '/tools/portfolio-cost-calculator/', label: t('tools.portfolio.crossLink') }} />
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('frame.ctaTalk')} location="frame-footer" />
+</Base>

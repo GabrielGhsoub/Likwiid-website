@@ -272,7 +272,7 @@ WORK_CARDS = {
 
 DIRECT_SHOT = dict(shot=os.path.join(PUB, "direct-demo-atelier-preview.jpg"), crop="1200x820+0+8")
 
-PIE_HOME_SHOT = dict(shot=os.path.join(PUB, "images", "projects", "pie-home", "wall-home.webp"), crop="1600x938+0+0")
+HOME_SHOT = dict(shot=os.path.join(PUB, "images", "projects", "pie-home", "wall-home.webp"), crop="1600x938+0+0")
 
 
 CARDS = {
@@ -295,12 +295,12 @@ CARDS = {
         crop="1264x756+8+8",
         url_text="likwiid.com/frame",
     ),
-    # Pie Home in each page language. Its case study under /work/ uses the same card.
-    "og-pie-home": dict(product="Pie Home", lines=["A home that works", "without internet."], url_text="likwiid.com/pie-home", **PIE_HOME_SHOT),
-    "og-pie-home-fr": dict(product="Pie Home", lines=["Une maison qui", "fonctionne sans internet."], url_text="likwiid.com/fr/pie-home", **PIE_HOME_SHOT),
-    "og-pie-home-es": dict(product="Pie Home", lines=["Una casa que funciona", "sin internet."], url_text="likwiid.com/es/pie-home", **PIE_HOME_SHOT),
-    "og-pie-home-it": dict(product="Pie Home", lines=["Una casa che funziona", "senza internet."], url_text="likwiid.com/it/pie-home", **PIE_HOME_SHOT),
-    "og-pie-home-pt": dict(product="Pie Home", lines=["Uma casa que funciona", "sem internet."], url_text="likwiid.com/pt/pie-home", **PIE_HOME_SHOT),
+    # Likwiid Home in each page language. Its case study under /work/ uses the same card.
+    "og-likwiid-home": dict(product="Home", lines=["Run your home.", "See your power."], url_text="likwiid.com/likwiid-home", **HOME_SHOT),
+    "og-likwiid-home-fr": dict(product="Home", lines=["Pilotez votre maison.", "Voyez votre énergie."], url_text="likwiid.com/fr/likwiid-home", **HOME_SHOT),
+    "og-likwiid-home-es": dict(product="Home", lines=["Controla tu casa.", "Ve tu energía."], url_text="likwiid.com/es/likwiid-home", **HOME_SHOT),
+    "og-likwiid-home-it": dict(product="Home", lines=["Gestisci la tua casa.", "Vedi la tua energia."], url_text="likwiid.com/it/likwiid-home", **HOME_SHOT),
+    "og-likwiid-home-pt": dict(product="Home", lines=["Controle a sua casa.", "Veja a sua energia."], url_text="likwiid.com/pt/likwiid-home", **HOME_SHOT),
     "og-gite": dict(
         product="Gîte",
         lines=["Changes made as asked,", "a preview made for phones."],

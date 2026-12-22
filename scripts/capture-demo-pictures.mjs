@@ -56,7 +56,7 @@ const phone = (name, lang, steps) => ({
   screen: PHONE,
   files: [{ path: `images/direct-demos/${slug(name)}-${lang}.webp`, width: 600, height: 1298 }],
 })
-// Sizes: the same as DIRECT_DEMO_CARDS there and DEMO_PREVIEWS in src/utils/responsiveImages.ts.
+// Sizes: the same as DIRECT_DEMO_CARDS there, and the 640 and 1280 wide previews the pages name in srcset.
 const preview = (name, file, width, height, steps) => ({
   name,
   lang: 'en',

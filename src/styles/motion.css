@@ -1,0 +1,345 @@
+/* The motion kit: small opt-in effects placed from page markup. scripts/motion.ts drives the
+   ones that need the pointer or the scroll position.
+
+   Logo                       the wordmark's dots drop in on load, ripple on hover and when idle
+   data-tilt                  a card leans toward the pointer; [data-tilt-layer="2"] children shift by depth
+   data-magnet                a button eases a few pixels toward the pointer
+   data-count="1234"          a number counts up once when seen
+   .marquee > .marquee-track  an endless strip
+   data-rv="wipe"             a picture wiped into view
+   data-parallax="0.15"       a picture that moves slower than the page inside its clipped frame
+   .shine                     a headline word with a slow accent sweep
+   .progress[data-progress]   the reading line at the top of long pages
+   .float-a, .float-b         decorative pictures that hover in place
+   data-stagger               children of a grid appear one after another
+
+   Only transform, opacity and clip-path ever animate, so nothing here moves the layout.
+   Everything that moves sits inside "prefers-reduced-motion: no-preference": with reduced
+   motion, or with scripts off, each element rests in its final place.
+
+   Who owns which property, so effects can share an element: tilt, magnet and the floats use
+   "transform"; reveals and parallax use "translate" and "scale". Two effects that use the
+   same one need two elements, one inside the other. */
+
+@layer components {
+  /* ---------- The wordmark's three dots ---------- */
+  /* Squash and stretch happen against the foot of each dot, as if it stood on the letter. */
+  .logo-dot {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    --o: var(--d, 0);
+  }
+  /* In a right-to-left page the wave runs the other way. 2 is the last dot's index. */
+  [dir="rtl"] .logo-dot {
+    --o: calc(2 - var(--d, 0));
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Fills backwards only: once a dot has landed nothing holds it, and without the script
+       the logo still ends at rest. Lengths are in the drawing's own units (158 tall). */
+    .logo-dot {
+      animation: logo-drop 0.95s linear calc(var(--o) * 130ms + 250ms) backwards;
+    }
+    /* The script sets is-live once the drop is over, so ending a ripple cannot replay it. */
+    .logo.is-live .logo-dot {
+      animation: none;
+    }
+    .logo.is-rippling .logo-dot {
+      animation: logo-ripple 0.85s ease-in-out calc(var(--o) * 110ms) both;
+    }
+    .logo.is-soft {
+      --amp: 0.5;
+    }
+  }
+  @keyframes logo-drop {
+    0% {
+      opacity: 0;
+      translate: 0 -80px;
+      scale: 0.86 1.2;
+      animation-timing-function: cubic-bezier(0.55, 0, 0.85, 0.5);
+    }
+    14% {
+      opacity: 1;
+    }
+    50% {
+      translate: 0 0;
+      scale: 1.26 0.7;
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+    }
+    74% {
+      translate: 0 -10px;
+      scale: 0.95 1.08;
+      animation-timing-function: ease-in-out;
+    }
+    100% {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1 1;
+    }
+  }
+  @keyframes logo-ripple {
+    0%,
+    100% {
+      translate: 0 0;
+      scale: 1 1;
+    }
+    20% {
+      translate: 0 0;
+      scale: calc(1 + 0.2 * var(--amp, 1)) calc(1 - 0.24 * var(--amp, 1));
+    }
+    50% {
+      translate: 0 calc(-34px * var(--amp, 1));
+      scale: calc(1 - 0.08 * var(--amp, 1)) calc(1 + 0.14 * var(--amp, 1));
+    }
+    80% {
+      translate: 0 0;
+      scale: calc(1 + 0.1 * var(--amp, 1)) calc(1 - 0.12 * var(--amp, 1));
+    }
+  }
+
+  /* The big mark: the script leans and breathes each dot around its own centre. */
+  .mark [data-mark-dot] {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+  }
+
+  /* ---------- Magnet ---------- */
+  /* A transform does nothing on a plain inline link. Any class or utility overrides this. */
+  :where([data-magnet]) {
+    display: inline-block;
+  }
+
+  /* ---------- Numbers that count up ---------- */
+  /* Equal-width digits on one line in a box of its own, so the digits do not jitter while
+     they run and the text around them never moves. */
+  [data-count] {
+    display: inline-block;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- An endless strip ---------- */
+  /* At rest (reduced motion) the items wrap, so all of them can be read. */
+  .marquee-track {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--marquee-gap, 3rem);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* One clipped row as soon as scripts are known to run, so nothing jumps when it starts.
+       The trailing space equals the gap: half the strip is then exactly one set of items. */
+    html.js .marquee {
+      overflow: clip;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+    html.js .marquee-track {
+      flex-wrap: nowrap;
+      width: max-content;
+      padding-inline-end: var(--marquee-gap, 3rem);
+    }
+    html.js .marquee-track > * {
+      flex: none;
+    }
+    /* The script copies the items, sets the duration from the strip's length, then starts it. */
+    .marquee.is-live .marquee-track {
+      animation: marquee 40s linear infinite;
+    }
+    .marquee[data-reverse] .marquee-track {
+      animation-direction: reverse;
+    }
+    .marquee:hover .marquee-track,
+    .marquee:focus-within .marquee-track,
+    .marquee.is-off .marquee-track {
+      animation-play-state: paused;
+    }
+    [dir="rtl"] .marquee-track {
+      --marquee-to: 50%;
+    }
+  }
+  @keyframes marquee {
+    to {
+      translate: var(--marquee-to, -50%) 0;
+    }
+  }
+
+  /* ---------- A picture that moves slower than the page ---------- */
+  /* The script copies the attribute's number into --p. The picture grows by that share and
+     travels by the same share, so its frame (which must clip) never shows a gap. */
+  [data-parallax] {
+    --p: 0;
+  }
+  /* The timeline goes through var() on purpose, here and for the reading line below. Written
+     plainly, the build's minifier folds it into the "animation" shorthand, browsers reject
+     that line whole, and the effect is lost in the built site while still working in dev. */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      html.js [data-parallax] {
+        scale: calc(1 + var(--p));
+        animation: parallax linear both;
+        animation-timeline: var(--timeline, view());
+      }
+    }
+  }
+  @keyframes parallax {
+    from {
+      translate: 0 calc(var(--p) * -50%);
+    }
+    to {
+      translate: 0 calc(var(--p) * 50%);
+    }
+  }
+
+  /* ---------- A word with a slow accent sweep ---------- */
+  .shine {
+    position: relative;
+    display: inline-block;
+  }
+  /* The script adds this layer: the same word in the accent colour, seen through a soft band.
+     The band slides one way while the word inside slides back by the same amount, so the
+     letters stay put and only transforms run. The word comes from an attribute, so the page
+     text holds it once. */
+  .shine-glint {
+    position: absolute;
+    inset: 0;
+    color: var(--accent);
+    pointer-events: none;
+    user-select: none;
+    -webkit-mask-image: linear-gradient(100deg, transparent 25%, #000 50%, transparent 75%);
+    mask-image: linear-gradient(100deg, transparent 25%, #000 50%, transparent 75%);
+    translate: -100% 0;
+  }
+  .shine-glint::before {
+    content: attr(data-text);
+    display: block;
+    translate: 100% 0;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .shine-glint {
+      animation: shine-band 6.5s cubic-bezier(0.4, 0, 0.6, 1) 1.2s infinite;
+    }
+    .shine-glint::before {
+      animation: shine-word 6.5s cubic-bezier(0.4, 0, 0.6, 1) 1.2s infinite;
+    }
+    [dir="rtl"] .shine-glint,
+    [dir="rtl"] .shine-glint::before {
+      animation-direction: reverse;
+    }
+  }
+  /* The two must stay exact mirrors of each other. The band rests off the word between passes. */
+  @keyframes shine-band {
+    from {
+      translate: -100% 0;
+    }
+    55%,
+    to {
+      translate: 100% 0;
+    }
+  }
+  @keyframes shine-word {
+    from {
+      translate: 100% 0;
+    }
+    55%,
+    to {
+      translate: -100% 0;
+    }
+  }
+
+  /* ---------- The reading line ---------- */
+  /* Pinned to the top edge of the window, beneath the menu. It grows from the side the text
+     starts on. The script shows it (is-on) only on pages long enough to need it. */
+  .progress {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 40;
+    height: 2px;
+    background: var(--accent);
+    transform-origin: 0 50%;
+    scale: 0 1;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s;
+  }
+  [dir="rtl"] .progress {
+    transform-origin: 100% 50%;
+  }
+  .progress.is-on {
+    opacity: 1;
+  }
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .progress {
+        animation: progress linear both;
+        animation-timeline: var(--timeline, scroll(root block));
+      }
+    }
+  }
+  @keyframes progress {
+    to {
+      scale: 1 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .progress {
+      display: none;
+    }
+  }
+
+  /* ---------- Decorative pictures that hover in place ---------- */
+  /* Different lengths and starting points, so two side by side never move together. */
+  @media (prefers-reduced-motion: no-preference) {
+    .float-a {
+      animation: float-a 7s ease-in-out infinite alternate;
+    }
+    .float-b {
+      animation: float-b 9.5s ease-in-out -4s infinite alternate;
+    }
+  }
+  @keyframes float-a {
+    from {
+      transform: translate3d(0, 0.45rem, 0) rotate(-0.5deg);
+    }
+    to {
+      transform: translate3d(0, -0.45rem, 0) rotate(0.5deg);
+    }
+  }
+  @keyframes float-b {
+    from {
+      transform: translate3d(0.2rem, -0.4rem, 0) rotate(0.45deg);
+    }
+    to {
+      transform: translate3d(-0.2rem, 0.4rem, 0) rotate(-0.45deg);
+    }
+  }
+}
+
+/* ---------- A picture wiped into view ---------- */
+/* Outside the layer on purpose: the reveal rules in global.css are outside every layer, and
+   a layered rule can never win over them. The extra [data-rv] lifts these just above them.
+   The picture does not rise like other reveals: it is uncovered from the side the text starts
+   on while it settles from slightly large. The clip reaches 5rem past the box so a shadow is
+   uncovered with it, and it is let go at the end. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-rv="wipe"][data-rv] {
+    translate: none;
+    transition: opacity 0.3s linear calc(var(--i, 0) * 85ms);
+  }
+  html.js [data-rv="wipe"].in {
+    animation: wipe-in 1.3s var(--ease-flow) calc(var(--i, 0) * 85ms) backwards;
+  }
+  [dir="rtl"] [data-rv="wipe"] {
+    --wipe-a: calc(100% + 5rem);
+    --wipe-b: -5rem;
+  }
+}
+@keyframes wipe-in {
+  from {
+    clip-path: inset(-5rem var(--wipe-b, calc(100% + 5rem)) -5rem var(--wipe-a, -5rem));
+    scale: 1.08;
+  }
+  to {
+    clip-path: inset(-5rem);
+    scale: 1;
+  }
+}

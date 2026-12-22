@@ -1,0 +1,2080 @@
+{
+  "nav": {
+    "services": "Diensten",
+    "work": "Werk",
+    "products": "Producten",
+    "contact": "Contact",
+    "skipToContent": "Naar de inhoud",
+    "mainNav": "Hoofdnavigatie",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "menuLabel": "Navigatiemenu",
+    "guides": "Gidsen",
+    "direct": "Boekingspagina's",
+    "prices": "Prijzen",
+    "pieHome": "Likwiid Home"
+  },
+  "theme": {
+    "light": "Lichte modus",
+    "dark": "Donkere modus",
+    "toLight": "Naar lichte modus",
+    "toDark": "Naar donkere modus"
+  },
+  "language": {
+    "change": "Taal wijzigen",
+    "label": "Taal"
+  },
+  "footer": {
+    "copyright": "© {{year}} Likwiid. Opgericht door Gabriel Ghoussoub.",
+    "legal": "Likwiid is de handelsnaam van Gabriel Ghoussoub, een zelfstandige softwareontwikkelaar gevestigd in Libanon.",
+    "privacy": "Privacybeleid",
+    "tagline": "Gabriel beantwoordt elk bericht binnen 24 uur. Emile sluit aan zodra er een project op tafel ligt.",
+    "byTrade": "Per branche",
+    "calculators": "Calculators",
+    "otaCalculator": "Calculator voor platformcommissie",
+    "portfolioCalculator": "Calculator voor portfoliokosten",
+    "otherSoftware": "Andere software die we hebben gebouwd",
+    "direct": "Likwiid Direct",
+    "work": "Wat we hebben gebouwd",
+    "forOwners": "Voor ondernemers",
+    "forPhotographers": "Voor fotografen",
+    "forApps": "Apps en software",
+    "navLabel": "Links op de site",
+    "forHomes": "Voor woningen"
+  },
+  "home": {
+    "documentTitle": "Boekingssysteem voor kleine hotels, tours en scholen | Likwiid",
+    "proofEyebrow": "Een echte klant",
+    "proofTitle": "Gebouwd voor een vaarschool in Valencia",
+    "proofBody": "Bij Escuela Náutica de Valencia kiezen cursisten een cursusdag en betalen ze online een aanbetaling voor hun plaats, op het eigen domein van de school en via haar eigen betaalaccount. De pagina neemt sinds 15 oktober 2026 echte boekingen aan, en de school beheert er haar cursusdagen mee.",
+    "proofLive": "Open de live pagina",
+    "proofCase": "Lees hoe het is gemaakt",
+    "proofImageAlt": "De boekingspagina van Escuela Náutica de Valencia op een telefoon",
+    "changesTitle": "Wat er voor u verandert",
+    "change1": "Gasten zien uw echte beschikbaarheid en prijzen.",
+    "change2": "U bevestigt elke aanvraag zelf, of u laat gasten een aanbetaling doen met hun kaart.",
+    "change3": "Het geld gaat naar uw rekening, en het gastenbestand blijft van u.",
+    "howTitle": "Drie stappen, twee tot vier weken",
+    "how1": "U stuurt het adres van uw website.",
+    "how2": "Wij bouwen een kleine gratis proefversie met uw eigen kamers of activiteiten, zodat u het resultaat ziet voordat er een prijs is.",
+    "how3": "Bevalt het, dan krijgt u een vaste prijs voor de volledige bouw. Daarna zetten wij de pagina live en laten we zien hoe u ermee werkt.",
+    "howAfter": "Na de lancering schrijft u naar dezelfde persoon die de pagina heeft gebouwd.",
+    "faqTitle": "Voordat u schrijft",
+    "appsTitle": "Wij bouwen ook mobiele apps",
+    "appsBody": "Twee apps die wij hebben ontworpen en gebouwd. Dit zijn echte schermen uit de iPhone-versies.",
+    "appsBasemileLine": "Een gratis hardloopcoach voor rustige lopen op hartslag. In de App Store.",
+    "appsPlateclimbLine": "Een gratis trainingslogboek dat werkt zonder internet. In de App Store.",
+    "appsCase": "Lees meer",
+    "appsAll": "Bekijk de andere software die we hebben gebouwd",
+    "pieHomeEyebrow": "Een ander product, voor woningen",
+    "pieHomeTitle": "Likwiid Home: een huis dat werkt zonder internet",
+    "pieHomeBody": "Wij maken ook Likwiid Home, lokale domotica. Een kleine computer in huis bedient de verlichting, gordijnen, airco en tv's via een wandscherm en een app op de telefoon, en blijft dat doen als het internet uitvalt.",
+    "pieHomePoint1": "Alles draait binnen de woning",
+    "pieHomePoint2": "Stroomverbruik per groep, en zonnepanelen en batterijen als de woning die heeft",
+    "pieHomePoint3": "Gepland voor uw woning, met een offerte voordat het werk begint",
+    "pieHomeLink": "Bekijk Likwiid Home"
+  },
+  "hero": {
+    "title": "Een boekingspagina op uw <em>eigen</em> website. Gasten boeken en betalen rechtstreeks bij u.",
+    "description": "Online boeken voor kleine hotels, pensions, landelijke vakantiehuizen, touroperators, scholen en studio's. Zonder commissie.",
+    "ctaPrimary": "Bekijk een live voorbeeld",
+    "ctaWhatsapp": "Stuur een bericht via WhatsApp"
+  },
+  "whatWeBuild": {
+    "title": "Wat wij bouwen",
+    "appsTitle": "Web-apps en mobiele apps",
+    "appsBody": "Apps die uw klanten en uw team echt gebruiken, van ontwerp en bouw tot lancering.",
+    "bookingTitle": "Boekingswebsites",
+    "bookingBody": "Een snelle website waar gasten en klanten rechtstreeks bij u boeken en betalen, zonder platformcommissie.",
+    "aiTitle": "AI-integratie en hulp bij vastgelopen code",
+    "aiBody": "AI-functies die uw team echt tijd besparen, of een duidelijke oplossing voor code die niet meer vooruitkomt.",
+    "linkServices": "Bekijk de diensten",
+    "linkDirect": "Bekijk hoe het werkt"
+  },
+  "featuredWork": {
+    "title": "Uitgelicht werk",
+    "subtitle": "Recente projecten voor klanten en voor onze eigen studio.",
+    "viewAll": "Bekijk al het werk"
+  },
+  "productsStrip": {
+    "title": "Producten",
+    "subtitle": "Twee eigen systemen, elk met een live demo waar u doorheen kunt klikken.",
+    "directBody": "Een systeem voor rechtstreekse boekingen voor kleine verblijven en belevenissen. Gasten boeken en doen een aanbetaling op uw eigen website, zonder commissie.",
+    "frameBody": "Een portfoliosysteem voor fotografen, met fotoselectie door klanten, een printshop en boekingen. De afgewerkte site is van u, als bestanden.",
+    "seeProduct": "Bekijk {{name}}",
+    "tryDemo": "Probeer de live demo"
+  },
+  "founder": {
+    "photoAlt": "Gabriel Ghoussoub, oprichter van Likwiid",
+    "role": "Oprichter. Bouwt alles.",
+    "bio1": "Gabriel is een engineer die al meer dan vijf jaar software bouwt. Hij bouwt elke pagina zelf en beantwoordt elk bericht zelf.",
+    "bio3": "Hij werkt vanuit Beiroet.",
+    "promise": "Elk bericht wordt beantwoord door Gabriel, niet door een verkoopteam.",
+    "cta": "Schrijf naar Gabriel",
+    "cofounderRole": "Medeoprichter",
+    "cofounderPhotoAlt": "Emile Bechaalany, medeoprichter van Likwiid",
+    "cofounderLine1": "Emile is medeoprichter van Likwiid. Hij sluit aan zodra er een project op tafel ligt en houdt het op koers van de start tot de lancering.",
+    "cofounderLine2": "Hij woont in Frankrijk en werkt met klanten in heel Europa en rond de Middellandse Zee, in het Engels en het Frans.",
+    "title": "Twee mensen, geen verkoopteam",
+    "languages": "Schrijf ons in het Engels, Spaans, Portugees, Italiaans of Frans. Wij antwoorden in een van deze talen."
+  },
+  "contactBlock": {
+    "title": "Stuur het adres van uw website. Wij zeggen u eerlijk of het de moeite waard is.",
+    "body": "Eén regel is genoeg. Gabriel antwoordt binnen 24 uur.",
+    "cta": "Schrijf naar Gabriel",
+    "whatsapp": "Stuur een bericht via WhatsApp",
+    "emailPrefix": "Of mail naar",
+    "whatsappNote": "WhatsApp werkt vanuit elk land en kost niets."
+  },
+  "contact": {
+    "documentTitle": "Stel een vraag over uw boekingspagina of website | Likwiid",
+    "heading": "Vraag ons wat u wilt",
+    "subheading": "Eén regel is genoeg.",
+    "introTitle": "U schrijft naar Gabriel, niet naar een bedrijfsinbox.",
+    "introBody": "Vertel ons wat voor bedrijf u heeft en wat u wilt veranderen. Gabriel leest uw bericht en antwoordt binnen 24 uur.",
+    "locationNote": "Schrijf in het Engels, Spaans, Portugees, Italiaans of Frans. Wij antwoorden in een van deze talen.",
+    "founderNote": "Gabriel antwoordt u zelf. Er is geen ticketsysteem en geen verkoopteam.",
+    "founderPhotoAlt": "Gabriel Ghoussoub, oprichter van Likwiid",
+    "cofounderPhotoAlt": "Emile Bechaalany, medeoprichter van Likwiid",
+    "stepsTitle": "Nadat u op verzenden drukt",
+    "step1": "Gabriel beantwoordt uw bericht binnen 24 uur.",
+    "step2": "Wij stellen een paar vragen, per bericht of in een kort gesprek. U hoeft niets voor te bereiden.",
+    "step3": "U ziet een kleine gratis proefversie met uw eigen inhoud, en daarna een vaste prijs voor de volledige bouw. U mag altijd nee zeggen.",
+    "fastestReply": "snelste antwoord",
+    "successTitle": "Bericht ontvangen.",
+    "successBody": "Gabriel antwoordt binnen 24 uur vanaf een adres van likwiid.com.",
+    "successHurry": "Haast? <whatsapp>Stuur ons een bericht via WhatsApp</whatsapp>.",
+    "successBrowseWork": "Bekijk wat we hebben gebouwd terwijl u wacht",
+    "sendAnother": "Nog een bericht sturen",
+    "labelName": "Naam",
+    "placeholderName": "Uw naam",
+    "labelEmail": "E-mail",
+    "placeholderEmail": "naam@example.com",
+    "labelCompany": "Uw website",
+    "placeholderCompany": "Het adres van uw website, als u er een heeft",
+    "labelProjectType": "Waar gaat het over?",
+    "labelMessage": "Bericht",
+    "placeholderMessage": "Bijvoorbeeld: ik heb een pension met 4 kamers en neem boekingen aan via WhatsApp.",
+    "selectPlaceholder": "Kies...",
+    "projectTypeBookingWebsite": "Een boekingspagina of een website",
+    "projectTypePortfolio": "Een portfolio voor een fotograaf",
+    "projectTypeCall": "Ik wil graag bellen",
+    "projectTypeOther": "Iets anders",
+    "errorSubmit": "Er ging iets mis. Probeer het opnieuw.",
+    "errorFallback": "Of mail rechtstreeks naar gabriel@likwiid.com.",
+    "privacyNote": "Uw gegevens blijven bij Likwiid en gaan nergens anders heen.",
+    "submitSending": "Bezig met verzenden...",
+    "submitSend": "Bericht verzenden",
+    "errorNameRequired": "Naam is verplicht",
+    "errorEmailRequired": "E-mail is verplicht",
+    "errorEmailInvalid": "Ongeldig e-mailadres",
+    "errorMessageRequired": "Bericht is verplicht",
+    "callNote": "Belt u liever? Zeg wanneer, dan bellen wij u.",
+    "whatsappNote": "WhatsApp werkt vanuit elk land."
+  },
+  "services": {
+    "documentTitle": "Boekingssystemen en websites voor kleine bedrijven | Likwiid",
+    "title": "Boekingssystemen en websites voor kleine hotels, tours en scholen",
+    "subtitle": "Twee soorten werk. Elk wordt gebouwd door de persoon met wie u praat.",
+    "bookingLink": "Bekijk hoe de boekingspagina werkt",
+    "howTitle": "Hoe wij werken",
+    "step1": "U stuurt een bericht, en Gabriel antwoordt binnen 24 uur.",
+    "step2": "We bellen kort, of we blijven schrijven als u dat liever heeft.",
+    "step3": "Wij laten u een kleine gratis proefversie met uw eigen inhoud zien, en daarna een vaste prijs voor de volledige bouw.",
+    "founderLine": "Geen verkoopteam. U praat rechtstreeks met Gabriel, die uw pagina bouwt.",
+    "kind1Title": "Een boekingspagina op de website die u al heeft",
+    "kind1Body": "Uw website blijft zoals hij is. Wij voegen een pagina toe waar gasten hun data kiezen, de prijs zien en boeken of een aanvraag sturen. Wij installeren de pagina voor u.",
+    "kind1Item1": "Gasten boeken en doen een aanbetaling met hun kaart, of sturen een aanvraag die u zelf bevestigt",
+    "kind1Item2": "Het geld gaat naar een betaalaccount op uw eigen naam",
+    "kind1Item3": "Uw kalender op de boekingsplatforms sluit dezelfde data",
+    "kind2Title": "Een complete nieuwe website met ingebouwd boekingssysteem",
+    "kind2Body": "Voor een bedrijf zonder website, of met een website die niet meer goed werkt op een telefoon. Wij schrijven de site in de talen die uw gasten spreken en bouwen het boeken erin.",
+    "kind2Item1": "Uw foto's, uw prijzen en uw voorwaarden, goed leesbaar op een telefoon",
+    "kind2Item2": "Boeken met een aanbetaling per kaart, of op aanvraag",
+    "kind2Item3": "Uw domein en uw website blijven op uw naam staan",
+    "kindTime": "De meeste opdrachten duren 2 tot 4 weken.",
+    "exampleLink": "Bekijk de pagina die live staat voor een vaarschool",
+    "afterTitle": "Na de lancering",
+    "afterBody1": "De persoon die uw pagina heeft gebouwd, blijft ervoor zorgen. U schrijft Gabriel via WhatsApp of e-mail en krijgt binnen 24 uur antwoord.",
+    "afterBody2": "Als iets wat wij hebben gebouwd niet meer werkt, repareren wij het. Wilt u later iets nieuws, dan krijgt u de prijs schriftelijk voordat het werk begint.",
+    "afterBody3": "De pagina, de boekingen en het gastenbestand zijn van u. Stopt u met ons, dan blijven ze bij u.",
+    "afterBody4": "Draait de pagina op uw eigen hosting, dan betaalt u Likwiid niets per jaar. U betaalt alleen uw domein en uw hosting, rechtstreeks aan de aanbieders.",
+    "softwareTitle": "Apps en andere software",
+    "softwareBody": "Wij bouwen ook mobiele apps en andere software. Dat werk heeft een eigen pagina.",
+    "softwareLink": "Andere software die we hebben gebouwd"
+  },
+  "carousel": {
+    "previous": "Vorige schermafbeelding",
+    "next": "Volgende schermafbeelding",
+    "regionLabel": "Schermafbeeldingen van {{title}}",
+    "slideAlt": "{{title}}, schermafbeelding {{index}}",
+    "goToSlide": "Ga naar schermafbeelding {{index}}",
+    "enlarge": "Schermafbeelding vergroten",
+    "close": "Sluiten"
+  },
+  "hospitality": {
+    "heading": "Boekingssystemen voor kleine hotels, pensions en touroperators",
+    "body": "Wij bouwen eenvoudige, snelle websites waar uw gasten rechtstreeks bij u boeken en betalen, zonder commissie voor boekingsplatforms. Echte beschikbaarheid, aanbetalingen en automatische herinneringen, in de talen die uw gasten spreken. De site, de boekingen en uw gastenbestand zijn van u.",
+    "cta": "Vertel ons over uw accommodatie",
+    "directLink": "Bekijk Likwiid Direct, ons boekingssysteem, live in gebruik",
+    "csTitle": "Casestudy volgt binnenkort",
+    "csBody": "Een recent project voor een klein horecabedrijf. De details verschijnen hier zodra de klant heeft goedgekeurd dat we ze delen.",
+    "csBeforeLabel": "Voor",
+    "csAfterLabel": "Na",
+    "csBeforeAlt": "De website voor het nieuwe ontwerp",
+    "csAfterAlt": "De website na het nieuwe ontwerp",
+    "csLinkLabel": "Bezoek de live site"
+  },
+  "products": {
+    "docTitle": "Domotica, boekingssysteem, fotoportfolio's | Likwiid",
+    "title": "Producten",
+    "intro": "Drie producten die wij zelf hebben gebouwd en voor elke klant inrichten. Likwiid Home ziet u in echte schermafbeeldingen. Likwiid Direct en Likwiid Frame hebben elk een live demo die u kunt proberen.",
+    "demoNote": "De merken in de demo's zijn verzonnen en elke betaalstap is gesimuleerd.",
+    "directDesc": "Een boekingspagina voor kleine verblijven en activiteiten, zonder commissie.",
+    "directBody": "Likwiid Direct neemt boekingen aan op uw eigen website: uw domein, uw betaalaccount, uw gastenbestand. Geen commissie en geen tussenpersoon. Wij richten het in voor uw accommodatie.",
+    "directPoint1": "Staat in de website die u al heeft",
+    "directPoint2": "Aanbetalingen per kaart, opties die de prijs veranderen, en de taal van de gast goed verzorgd",
+    "directPoint3": "Uw kalender op de boekingsplatforms sluit dezelfde data",
+    "directPageLink": "Bekijk Likwiid Direct",
+    "directDemoLink": "Start de live demo",
+    "directImageAlt": "Voorbeeld van de demo-boekingspagina van Likwiid Direct",
+    "frameDesc": "Een portfoliowebsite voor fotografen die een site willen die van henzelf is.",
+    "frameBody": "U stuurt ons uw foto's, wij leveren een afgewerkt portfolio dat van u is. Er kunnen besloten galerijen bij waar klanten hun foto's kiezen, een printshop en boekingen. U houdt uw eigen domein.",
+    "framePoint1": "Besloten klantgalerijen, een printshop en een beheerpaneel",
+    "framePoint2": "Uw foto's blijven scherp en laden snel",
+    "framePoint3": "U betaalt één keer, zonder abonnement, en de afgewerkte site is van u",
+    "framePageLink": "Bekijk Likwiid Frame",
+    "frameDemoLink": "Start de live demo",
+    "frameImageAlt": "Voorbeeld van het demo-portfolio van Likwiid Frame",
+    "directPrice": "€ 300 tot € 600 eenmalig op de website die u al heeft. € 900 tot € 1.700 eenmalig voor een complete nieuwe website met boekingssysteem.",
+    "framePrice": "Ongeveer € 400 eenmalig, of ongeveer € 900 eenmalig met klantgalerijen, printshop en boekingen.",
+    "pieHomeDesc": "Lokale domotica die blijft werken als het internet uitvalt.",
+    "pieHomeBody": "Likwiid Home zet een kleine computer in uw huis. Die bedient de verlichting, gordijnen, airco en tv's via een wandscherm en een app op de telefoon. Alles gebeurt binnen de woning, dus het blijft werken zonder internet. Wij kiezen de apparaten en richten het in voor uw woning.",
+    "pieHomePoint1": "Verlichting, gordijnen, airco en tv's reageren zonder internet",
+    "pieHomePoint2": "Stroomverbruik per groep, en zonnepanelen en batterijen als de woning die heeft",
+    "pieHomePoint3": "Een wandscherm van 7 inch en een Android-app die hetzelfde tonen",
+    "pieHomePrice": "De kosten hangen af van de kamers, de apparaten en wat er al is. Vraag een offerte aan.",
+    "pieHomePageLink": "Bekijk Likwiid Home",
+    "pieHomeQuoteLink": "Vraag een offerte aan",
+    "pieHomeImageAlt": "Wandscherm van Likwiid Home met de startpagina van een demowoning"
+  },
+  "portfolio": {
+    "documentTitle": "Ons werk: software voor klanten, producten en apps | Likwiid",
+    "title": "Wat we hebben gebouwd",
+    "subtitle": "Begin met de boekingspagina die wij bouwden voor een vaarschool in Valencia. Probeer daarna zelf twee demo's.",
+    "hospitalityBody": "Boekingswebsites waar gasten rechtstreeks bij u boeken en betalen, zonder commissie. De site, de boekingen en uw gastenbestand zijn van u.",
+    "previewAlt": "Voorbeeld van het project {{title}}",
+    "viewCaseStudyAria": "Bekijk de casestudy van {{title}}",
+    "appStore": "App Store",
+    "playStore": "Play Store",
+    "viewCaseStudy": "Bekijk de casestudy",
+    "clientWorkHeading": "Werk voor klanten",
+    "clientWorkLabel": "Werk voor klanten",
+    "studioHeading": "Producten van de studio",
+    "studioProductLabel": "Product van de studio",
+    "studioIntro": "Producten die wij ontwerpen, bouwen en uitbrengen onder de naam Likwiid. Dezelfde normen, onze eigen planning.",
+    "statusLive": "Live",
+    "statusShipped": "Opgeleverd",
+    "statusPilot": "Pilot",
+    "statusInDevelopment": "In ontwikkeling",
+    "filterAll": "Alles",
+    "filterLabel": "Projecten filteren",
+    "demosTitle": "Twee demo's die u kunt proberen",
+    "demoLabel": "Demo",
+    "otherTitle": "Andere software die we hebben gebouwd",
+    "otherBody": "Mobiele apps voor klanten en voor onszelf, en het technische werk erachter.",
+    "otherLink": "Bekijk de andere software"
+  },
+  "direct": {
+    "docTitle": "Commissievrij boekingssysteem voor kleine verblijven | Likwiid",
+    "eyebrow": "Boekingssysteem zonder commissie",
+    "heroTitle": "Boekingen die rechtstreeks naar u stromen.",
+    "heroSubtitle": "Likwiid Direct is een systeem voor rechtstreekse boekingen zonder commissie, voor kleine verblijven en belevenissen. Geen tussenpersoon en u zit nergens aan vast. U houdt uw domein, uw betaalaccount en uw gastenbestand.",
+    "audience": "Gebouwd voor kleine hotels, pensions, touroperators, salons en klinieken.",
+    "ctaDemo": "Probeer de live demo",
+    "ctaTalk": "Stel een vraag over uw accommodatie",
+    "demoTitle": "Probeer het zelf",
+    "demoNote": "Quinta Likwiid en Atelier Likwiid zijn verzonnen. Ze bestaan zodat u kunt doorklikken in precies het systeem dat wij voor u zouden bouwen. Het afrekenen is gesimuleerd en er wordt niets betaald.",
+    "feature1Title": "Opties die de prijs veranderen",
+    "feature1Desc": "Een proeverij voor twee, een luchthaventransfer, een extra nacht. Gasten vinken aan wat ze willen en zien het totaal en de aanbetaling direct meeveranderen.",
+    "feature2Title": "Een aanbetaling, niet het volledige bedrag",
+    "feature2Desc": "De meeste kleine accommodaties vragen al 20 of 30 procent per bankoverschrijving. Likwiid Direct neemt dezelfde aanbetaling per kaart aan, precies op het moment dat de gast beslist, en het restbedrag blijft te betalen bij aankomst.",
+    "feature3Title": "Het staat in de site die u al heeft",
+    "feature3Desc": "Het komt op de website die u al heeft, of die nu met WordPress, Wix of met de hand is gebouwd, en wij installeren het voor u. Geen herbouw, geen verhuizing. Uw website blijft van u en de boekingen komen rechtstreeks bij u binnen.",
+    "feature4Title": "De taal van uw gast, goed verzorgd",
+    "feature4Desc": "Elke stap, elk label en elke prijs in de taal die de gast kiest. Niets half vertaald en geen interne labels die zichtbaar worden.",
+    "feature5Title": "Plaatsen over, en een wachtlijst als een tijdslot vol is",
+    "feature5Desc": "Lessen, tours en sessies hebben een capaciteit per tijdstip. Gasten zien hoeveel plaatsen er nog zijn, en als een tijdslot vol is, kunnen ze op de wachtlijst in plaats van af te haken.",
+    "feature6Title": "Uw regels, toegepast voordat iemand iets vraagt",
+    "feature6Desc": "Minimaal en maximaal verblijf, de termijn die u vooraf nodig heeft, vrije dagen tussen boekingen, seizoensprijzen en gesloten periodes. De kalender biedt alleen aan wat u zou accepteren.",
+    "feature7Title": "Uw voorwaarden, akkoord voordat er iets wordt verstuurd",
+    "feature7Desc": "Uw annulerings- en betalingsvoorwaarden staan bij de laatste stap, en niemand kan boeken of een aanvraag sturen zonder aan te vinken dat hij ze heeft gelezen.",
+    "feature8Title": "Een beheerpaneel in uw huisstijl",
+    "feature8Desc": "Aanvragen om goed te keuren of af te wijzen, een reserveringslijst met zoekfunctie en export, een kalender die u met één klik blokkeert, uw gasten en hun tegoeden, en uw teksten en prijzen. U past het allemaal zelf aan.",
+    "segmentsTitle": "Voor wie het is",
+    "segmentsIntro": "Onafhankelijke bedrijven die liever zelf boekingen aannemen dan een platform commissie te betalen over elke boeking.",
+    "segments": [
+      {
+        "title": "Pensions en B&B's",
+        "desc": "Gasten kiezen hun data, voegen ontbijt of een transfer toe, en doen een aanbetaling of sturen u een aanvraag."
+      },
+      {
+        "title": "Kleine hotels",
+        "desc": "Elke kamer op één kalender, met minimaal verblijf, seizoensprijzen en uw eigen annuleringsvoorwaarden."
+      },
+      {
+        "title": "Vakantiewoningen",
+        "desc": "De termijn die u vooraf nodig heeft, vrije dagen tussen boekingen, en bezette data geïmporteerd van de andere sites waarop u staat."
+      },
+      {
+        "title": "Belevenissen zoals padelbanen of duiktrips",
+        "desc": "Tijdsloten met elk een capaciteit, zichtbaar hoeveel plaatsen er nog zijn, en een wachtlijst als een tijdslot vol is."
+      },
+      {
+        "title": "Scholen en lessen",
+        "desc": "Cursussen en lessen op vaste dagen, een aantal plaatsen per dag, en een aanbetaling om een plaats vast te houden."
+      }
+    ],
+    "marketLinksTitle": "Pagina's voor uw soort bedrijf",
+    "marketLinks": {
+      "schools": "Scholen en lessen",
+      "guesthouses": "Pensions en B&B's",
+      "padel-clubs": "Padelclubs",
+      "dive-centres": "Duikcentra"
+    },
+    "scarcity": "Onze eerste live boekingspagina is de pagina die wij bouwden voor Escuela Náutica de Valencia. Likwiid Direct is hetzelfde idee, verpakt voor verblijven, en heeft nog geen betalende accommodatie. Daarom krijgt de eerste de onderkant van de prijs, in ruil voor toestemming om het resultaat te laten zien. Als een platform u al goed bedient en de commissie u niet stoort, is dit product niet voor u.",
+    "demoLaunch": "Start de volledige demo",
+    "demoPreviewAlt": "Voorbeeld van het boekingsproces van Likwiid Direct",
+    "demoCard1Title": "Een verblijf in een pension",
+    "demoCard1Property": "Quinta Likwiid",
+    "demoCard2Title": "Lessen en workshops",
+    "demoCard2Property": "Atelier Likwiid",
+    "syncTitle": "Geen dubbele boekingen",
+    "syncBody": "Likwiid Direct importeert de bezette data uit de kalenders die u al gebruikt. Elk platform dat een iCal-feed kan exporteren werkt, en die data sluiten hier automatisch. Het exporteert ook een feed per eenheid, zodat een rechtstreekse boeking de datum sluit op alle andere plekken waar u staat. In de live demo bevat de gesynchroniseerde kalender voorbeeldgegevens. Synchroniseren gaat niet direct: feeds verversen volgens een schema, en de kalender toont wanneer hij voor het laatst is gesynchroniseerd. Zo weet u altijd hoe actueel de bezette data zijn.",
+    "requestTitle": "Niets wordt bevestigd zonder u",
+    "requestBody": "Likwiid Direct werkt in aanvraagmodus voor eigenaren die elke boeking zelf bevestigen. Een bezoeker kiest data, aantal personen en extra's, ziet een geschat totaal en stuurt het naar u. Er wordt niets geboekt en niets betaald. De aanvraag komt binnen met alles wat u anders zou moeten navragen, en u bevestigt, stelt een ander moment voor of wijst af, precies zoals u dat nu doet.",
+    "requestNote": "Wilt u dat boekingen zichzelf bevestigen, schakel dan in uw beheerpaneel over op direct boeken met een aanbetaling per kaart. Dezelfde pagina, dezelfde kalender.",
+    "ownerTitle": "Wat u ontvangt",
+    "ownerBadge": "Illustratie",
+    "ownerNotifTitle": "De boekingsmelding",
+    "ownerCalTitle": "De beschikbaarheidseditor",
+    "ownerMockSubject": "Nieuwe boeking bevestigd",
+    "ownerMockGuestLabel": "Gast",
+    "ownerMockGuestName": "Maria Guedes",
+    "ownerMockRoomLabel": "Kamer",
+    "ownerMockRoomName": "Kamer Vinha",
+    "ownerMockDatesLabel": "Data",
+    "ownerMockDatesValue": "20 aug tot 23 aug 2026",
+    "ownerMockGuestsLabel": "Gasten",
+    "ownerMockExtra1": "Wijnproeverij",
+    "ownerMockExtra2": "Ontbijtmand",
+    "ownerMockTotalLabel": "Totaal",
+    "ownerMockDepositLabel": "Aanbetaling voldaan",
+    "ownerMockBalanceLabel": "Restbedrag bij aankomst",
+    "ownerMockMonth": "Augustus 2026",
+    "ownerMockWeekdays": "M D W D V Z Z",
+    "ownerMockBlockLabel": "Data blokkeren",
+    "ownerMockLegendBooked": "Geboekt",
+    "ownerMockLegendBlocked": "Geblokkeerd",
+    "ownerCaption": "Een illustratie van de weergave voor de eigenaar.",
+    "siteTitle": "Heeft u de hele website nodig?",
+    "siteBody": "Wij ontwerpen en bouwen ook de volledige website eromheen, gemaakt om goed te lezen op een telefoon, in 2 tot 4 weken.",
+    "siteItem1": "Ontwerp en bouw die goed leesbaar zijn op een telefoon",
+    "siteItem2": "Online boeken of bestellen",
+    "siteItem3": "WhatsApp-chat met één klik ingebouwd",
+    "siteItem4": "Hosting en domein ingericht",
+    "siteItem5": "Uitleg zodat uw team ermee kan werken",
+    "siteItem6": "Een echt persoon die binnen 24 uur antwoordt",
+    "proofBody": "Onze eerste live boekingspagina is de pagina die wij bouwden voor Escuela Náutica de Valencia, een vaarschool. Cursisten kiezen een cursusdag en doen een aanbetaling voor hun plaats op het eigen domein van de school.",
+    "proofLink": "Bekijk de casestudy van de vaarschool",
+    "faqTitle": "Vragen die eigenaren stellen"
+  },
+  "frame": {
+    "docTitle": "Likwiid Frame: een eigen portfoliowebsite voor fotografen",
+    "eyebrow": "Product van Likwiid",
+    "heroTitle": "Een portfolio dat van u is, tot en met de bestanden.",
+    "heroSubtitle": "Likwiid Frame is een portfoliosysteem voor fotografen, met fotoselectie door klanten, een printshop en boekingen ingebouwd. U betaalt één keer, houdt uw eigen domein en de site is van u als bestanden, zonder abonnement.",
+    "ctaDemo": "Probeer de live demo's",
+    "ctaTalk": "Stel een vraag",
+    "demoTitle": "Probeer het zelf",
+    "demoNote": "Ana Likwiid Photography en Studio Likwiid zijn verzonnen: één systeem, twee merken die eruitzien als verschillende studio's. De fotoselectie en het afrekenen zijn gesimuleerd en er wordt niets betaald.",
+    "demoLaunch": "Start de volledige demo",
+    "demoCard1Title": "Een trouwfotograaf",
+    "demoCard1Brand": "Ana Likwiid Photography",
+    "demoCard1PreviewAlt": "Voorbeeld van Ana Likwiid Photography, een trouwportfolio gebouwd met Likwiid Frame",
+    "demoCard2Title": "Een studio voor kunst en commercieel werk",
+    "demoCard2Brand": "Studio Likwiid",
+    "demoCard2PreviewAlt": "Voorbeeld van Studio Likwiid, een portfolio voor kunst en commercieel werk gebouwd met Likwiid Frame",
+    "adminTitle": "En het deel dat alleen u ziet",
+    "adminBody": "Elke Frame-site wordt geleverd met een beheerpaneel in uw huisstijl: galerijen herschikken, foto's publiceren, teksten en prijzen aanpassen, de fotoselectie volgen en printbestellingen bekijken.",
+    "adminLink": "Open de demo van het beheerpaneel",
+    "painTitle": "Waarom niet gewoon een platform?",
+    "painBody": "Portfolioplatforms verhuren u uw eigen werk. Het abonnement wordt elk jaar duurder, en vertrekken betekent opnieuw beginnen, omdat uw galerijen, de selecties van klanten en uw positie in zoekmachines op hun servers blijven. Frame wordt geleverd als bestanden die van u zijn, op uw eigen domein, zonder iets om te verlengen.",
+    "pipelineNote": "Elke foto wordt in de juiste maat en in moderne formaten geleverd, met behoud van uw copyrightgegevens. Zo laden pagina's snel en vermelden zoekmachines voor afbeeldingen uw naam.",
+    "feature3Title": "Fotoselectie door klanten ingebouwd",
+    "feature3Desc": "Elke klant krijgt een besloten galerij om favorieten te kiezen, notities bij foto's te zetten en een selectie in te sturen die past bij het aantal foto's in het pakket.",
+    "feature4Title": "Een printshop, klaar om aan te sluiten",
+    "feature4Desc": "Markeer beelden als te koop met maten en prijzen. Klanten bestellen afdrukken via een winkelwagen die aansluit op uw eigen betaalaccount.",
+    "feature5Title": "Boekingen, door ons andere product",
+    "feature5Desc": "Op de contactpagina van Ana is de boekingskalender Likwiid Direct, ons boekingssysteem, live ingebouwd. De twee producten werken samen, en geen van beide is afhankelijk van het andere.",
+    "synergyLink": "Bekijk Likwiid Direct",
+    "feature6Title": "Talen en SEO goed verzorgd",
+    "feature6Desc": "Meertalige sites, ook in Europees Portugees, met paginatitels en gestructureerde gegevens zo ingericht dat zoekmachines uw naam, uw stad en uw beelden begrijpen.",
+    "priceTitle": "Wat het kost",
+    "priceIntro": "U betaalt één keer, zonder abonnement, zonder commissie en zonder kosten per boeking. Het precieze bedrag hangt af van hoeveel galerijen en talen u nodig heeft. De hosting is van u en is meestal gratis of bijna gratis.",
+    "tier1Name": "Portfolio",
+    "tier1Price": "ongeveer € 400",
+    "tier1Desc": "Het openbare portfolio: galerijen en pagina's over u, uw diensten en contact, op uw eigen domein, geleverd als bestanden die van u zijn.",
+    "tier2Name": "Volledige bouw",
+    "tier2Price": "ongeveer € 900",
+    "tier2Desc": "Alles uit Portfolio, plus fotoselectie door klanten, de printshop en de ingebouwde boekingskalender.",
+    "scarcity": "Dit systeem draait nog voor geen enkel fotografenportfolio. Daarom krijgt het eerste echte portfolio de onderkant van die prijsklasse, in ruil voor toestemming om het afgewerkte werk te laten zien. Als een platformabonnement u al goed bedient, is dat een prima manier om een studio te runnen, en is dit product niet voor u."
+  },
+  "lhome": {
+    "docTitle": "Likwiid Home: domotica en energiemeting | Likwiid",
+    "eyebrow": "Domotica en energie",
+    "heroTitle": "Bedien uw huis. Zie uw stroom. Verbruik minder.",
+    "heroSub": "Likwiid Home is een systeem voor domotica en energie dat wij voor uw huis ontwerpen en installeren. Eén scherm bedient de kamers en toont waar de stroom vandaan komt en waar die heen gaat. Het draait in uw huis, met of zonder internet.",
+    "ctaPlan": "Plan mijn huis",
+    "ctaSee": "Bekijk hoe het werkt",
+    "wallHeroAlt": "Wandscherm van Likwiid Home in een demowoning: tijd, weer, een tekening van het huis met zonnepanelen, het huidige stroomverbruik en kamerkaarten",
+    "phoneHeroAlt": "Startscherm van de telefoon-app van Likwiid Home voor dezelfde demowoning op een zonnige ochtend",
+    "demoNote": "Deze beelden tonen de echte software met een demowoning. De cijfers en namen zijn verzonnen, en sommige getoonde apparaten zijn voorbeelden.",
+    "nums": [
+      {
+        "value": "70",
+        "unit": "ms",
+        "label": "Of minder voordat een pagina van het wandscherm verschijnt na een tik"
+      },
+      {
+        "value": "400",
+        "unit": "dagen",
+        "label": "Geschiedenis per uur, hooguit, bewaard in de woning"
+      },
+      {
+        "value": "16",
+        "unit": "dagen",
+        "label": "Weersverwachting"
+      },
+      {
+        "value": "0",
+        "unit": "accounts",
+        "label": "Nodig bij ons om de app te openen"
+      }
+    ],
+    "srcEyebrow": "Stroombronnen",
+    "srcTitle": "Weet altijd waar het huis op draait.",
+    "srcBody": "Zon, generator, net, batterij. In een huis met meer dan één stroombron is de eerste vraag altijd dezelfde: waar draaien we nu op? Likwiid Home beantwoordt die vraag aan de wand en op uw telefoon, en houdt de telling bij.",
+    "srcGrid": "Net",
+    "srcGenerator": "Generator",
+    "srcSolar": "Zon",
+    "srcBattery": "Batterij",
+    "srcHome": "Uw huis",
+    "srcDrawingAlt": "Tekening: net, generator, zon en batterij, die om de beurt het huis van stroom voorzien",
+    "srcPoints": [
+      "Het aandeel van zon, generator en net, per dag en per uur, in kWh en in procenten",
+      "Gratis van de zon, op de rekening van de generator of op de rekening van het net: elke bron heeft een label",
+      "Een melding als de stroom uitvalt of de bron wisselt"
+    ],
+    "overviewCaption": "Het energieoverzicht op het wandscherm: waar de stroom van vandaag vandaan kwam, per woning en dag voor dag.",
+    "overviewAlt": "Wandscherm van Likwiid Home, energieoverzicht van een demowoning: 80% van de stroom van de dag van de zon, 12% van de generator en 8% van het net, met daaronder elke woning en de laatste zeven dagen",
+    "solarEyebrow": "Zonnepanelen en batterijen",
+    "solarTitle": "De zon, de batterijen, en wat er overblijft voor vanavond.",
+    "solarBody": "Voor woningen met zonnepanelen: wat de panelen opwekken, wat de woning verbruikt, en wat er in en uit de batterijen gaat. Live, voor vandaag, en per week, maand en jaar.",
+    "solarAlt": "Wandscherm van Likwiid Home met een demowoning die op zonnestroom draait: 2,1 kW van de zon en twee batterijen op ongeveer 100%",
+    "aheadTitle": "Wat u kunt verwachten",
+    "aheadDesc": "Een schatting van de zon die vandaag nog komt, op basis van de afgelopen dagen, en van die van morgen, op basis van de weersverwachting en de laatste 31 dagen van de woning zelf.",
+    "aheadAlt": "Wandscherm van Likwiid Home: de baan van de zon vandaag, het batterijniveau en het verbruik van de woning vergeleken met het gebruikelijke",
+    "todayTitle": "Waar de zonnestroom heen ging",
+    "todayDesc": "Hoeveel van de zon van de dag de woning liet draaien, hoeveel er in de batterijen ging, en hoeveel er weer uit kwam.",
+    "todayAlt": "Wandscherm van Likwiid Home: een wijzerplaat van 24 uur met zonnestroom en verbruik van de woning, en een schema van waar de zonnestroom van de dag heen ging",
+    "tipTitle": "Het zegt u wanneer stroom gratis is",
+    "tipQuote": "De batterijen zijn vol en de zon schijnt. Een goed moment voor de wasmachine of de boiler.",
+    "tipNote": "Een regel van het wandscherm.",
+    "costEyebrow": "Uw rekening",
+    "costTitle": "Zie waar de stroom heen gaat voordat de rekening komt.",
+    "costBody": "Elke bemeterde groep wordt apart geteld: de boiler, de keuken, de airco. U ziet wat elke groep vandaag, deze week en deze maand verbruikte, zodat u weet wat de moeite waard is om te veranderen.",
+    "costPoints": [
+      "Watt, volt, ampère en kWh voor elke groep, met grafieken over 24 uur en 7 dagen",
+      "Schakel een groep in of uit vanaf het scherm, na een bevestiging",
+      "In een gebouw met meerdere woningen, het gemeten verbruik van elke woning"
+    ],
+    "homesAlt": "Telefoon-app van Likwiid Home, wie wat verbruikt in een demowoning: 30 dagen kWh per groep, met het aandeel van elke groep",
+    "circuitsTitle": "Elke groep op één pagina",
+    "circuitsDesc": "De laatste meting van elke automaat, en een schakelaar voor elke automaat.",
+    "circuitsAlt": "Wandscherm van Likwiid Home: één kaart per automaat in een demowoning, met de laatste vermogensmeting en een aan-uitschakelaar",
+    "circuitTitle": "Eén groep van dichtbij",
+    "circuitDesc": "Vermogen, spanning en kWh per dag voor één groep.",
+    "circuitAlt": "Wandscherm van Likwiid Home: de groep van de boiler in een demowoning, met vermogen, spanning en kWh per dag",
+    "moneyTitle": "Daarna rekenen wij het om in geld",
+    "moneyBody": "Nu tellen de schermen in kWh, niet in geld. Op bestelling bouwen wij een kostenoverzicht op basis van uw tarief voor netstroom en uw generatortarief: per dag, per woning en per bemeterde groep, met een schatting van de rekening van de maand.",
+    "costSaving": "Studies naar energiefeedback in huis vinden doorgaans een besparing van een paar procent, soms rond de 10%. Uw besparing hangt af van uw woning. Zodra het systeem wat geschiedenis heeft, kunt u de ene maand met de andere vergelijken.",
+    "roomsEyebrow": "Comfort",
+    "roomsTitle": "Elke kamer op één kaart.",
+    "roomsBody": "Elke kamer bevat wat erin staat: gordijnen, airco met modus, ventilator en temperatuur, de afstandsbediening van de tv en muziek op de speakers in huis. Verlichting en kamersensoren komen op dezelfde kaart wanneer de woning die heeft. Kamers voegt u toe, hernoemt u en zet u in een andere volgorde vanaf uw telefoon.",
+    "roomsAlt": "Wandscherm van Likwiid Home met de slaapkamer van een demowoning, met bediening voor de gordijnen en de airco",
+    "roomPhoneTitle": "Op één tik afstand",
+    "roomPhoneDesc": "Dezelfde kamer op de telefoon: gordijnen, de afstandsbediening van de tv en de metingen van de kamer.",
+    "roomPhoneAlt": "Telefoon-app van Likwiid Home, de woonkamer van een demowoning: gordijnen, de afstandsbediening van de tv en de metingen van de kamer",
+    "eveningTitle": "Het volgt de dag",
+    "eveningDesc": "Van zonsondergang tot zonsopgang wordt het wandscherm vanzelf warm en gedimd.",
+    "eveningAlt": "Wandscherm van Likwiid Home overdag, en daarna 's avonds met warmere en gedimde kleuren",
+    "alertsEyebrow": "Meldingen",
+    "alertsTitle": "U krijgt bericht als er iets mis is.",
+    "alertsBody": "Eén lijst op het wandscherm en op de telefoon, en een pushmelding op uw telefoon als het internet werkt. Meldingen over waterlekken en gas hebben hun sensor nodig, die wij op bestelling toevoegen.",
+    "alertsList": [
+      "Stroomstoring",
+      "Wissel van generator of net",
+      "Waterlek",
+      "Gas",
+      "Een apparaat gaat offline",
+      "Internet uitgevallen"
+    ],
+    "leakAlt": "Wandscherm van Likwiid Home in een demowoning met een rode balk: waterlek in de slaapkamer",
+    "screensTitle": "Ook op de schermen",
+    "internetTitle": "Internet thuis",
+    "internetDesc": "Actuele snelheid voor het hele huis, verbruik per apparaat en per soort app, en advertenties, trackers en onveilige sites geblokkeerd voor elk apparaat. Een melding voordat uw data op is.",
+    "internetAlt": "Wandscherm van Likwiid Home met de pagina over internet thuis: actuele snelheid, de drukste apparaten en de geblokkeerde trackers",
+    "weatherTitle": "Weer",
+    "weatherDesc": "Per uur voor 7 dagen en per dag voor 16, met wind, regen, uv, luchtkwaliteit en stof.",
+    "weatherAlt": "Wandscherm van Likwiid Home met de weersverwachting per uur",
+    "tourEyebrow": "Het wandscherm",
+    "tourTitle": "Twintig seconden door het huis.",
+    "tourBody": "Startpagina, kamers, energie, zonnepanelen en internet: de software van het wandscherm met een demowoning.",
+    "tourAlt": "Schermopname van het wandscherm van Likwiid Home in een demowoning: startpagina, kamers, energie, zonnepanelen en internet",
+    "phonesEyebrow": "Op uw telefoon",
+    "phonesTitle": "Hetzelfde huis in uw zak.",
+    "phonesBody": "Elke telefoon wordt gekoppeld door een QR-code te scannen, zonder wachtwoorden, en elke telefoon kan later worden verwijderd. Thuis praat de telefoon rechtstreeks met de hub. Buitenshuis loopt het via een versleutelde verbinding, en niets in huis wordt opengezet naar het internet.",
+    "phonesNote": "De app draait nu op Android en wij installeren die op uw telefoons. De app staat niet in een appwinkel. Gebruikt uw huishouden iPhones, dan bouwen wij de iPhone-app als onderdeel van uw project.",
+    "phoneTourAlt": "Schermopname van de telefoon-app van Likwiid Home in een demowoning",
+    "phoneSunAlt": "Telefoon-app van Likwiid Home 's nachts in een demowoning: batterijen, woningen en generator, met de stroom die ertussen loopt",
+    "moreEyebrow": "Meer dan schakelaars",
+    "moreTitle": "De hub doet meer dan schakelen.",
+    "more": [
+      {
+        "title": "Uw foto's, thuis",
+        "desc": "Een besloten bibliotheek voor foto's en video's op de eigen schijf van de hub, met back-up vanaf uw telefoon via de wifi thuis en zoeken op gezicht of voorwerp, dat in huis draait."
+      },
+      {
+        "title": "Elke nacht een back-up",
+        "desc": "De hub kopieert zichzelf elke nacht naar een aparte schijf, en het terugzetten van die kopie is getest."
+      },
+      {
+        "title": "Zorgt voor zichzelf",
+        "desc": "De hub herstelt zijn eigen wifiverbinding, vertraagt zwaar werk als hij warm wordt, en toont zijn toestand op het scherm en de telefoon."
+      }
+    ],
+    "localEyebrow": "Lokaal eerst",
+    "localTitle": "Lokaal betekent dat het in uw huis draait",
+    "local1Title": "Werkt als het internet uitvalt",
+    "local1Desc": "Het wandscherm en de telefoons praten rechtstreeks met de hub via het thuisnetwerk. Thuis heeft u geen internet nodig om een gordijn te sluiten of de afstandsbediening van de tv te gebruiken.",
+    "local2Title": "Uw geschiedenis blijft thuis",
+    "local2Desc": "De hub bewaart de geschiedenis in de woning, zoals wat de zonnepanelen deze week opwekten. U heeft geen account bij ons nodig om de app te openen.",
+    "local3Title": "Apparaten die werken zonder de cloud van hun fabrikant",
+    "local3Desc": "Voor elke woning kiezen wij apparaten die de hub binnen de woning kan bedienen, en zo stellen wij ze ook in. Kan een apparaat dat u al heeft dat niet, dan zeggen wij het u.",
+    "needsTitle": "Wat nog wel internet nodig heeft",
+    "needsBody": "De woning of uw foto's van buitenaf bereiken, updates van het weer, meldingen die naar uw telefoon worden gestuurd, en de verbruiksmeter van uw internetprovider. Meters per groep die via de cloud van hun fabrikant melden hebben het ook nodig, en wij zeggen u welke dat zijn voordat u bestelt. Thuis verschijnen waarschuwingen nog steeds op het wandscherm.",
+    "aiEyebrow": "Op bestelling gebouwd",
+    "aiTitle": "Stel uw huis een vraag.",
+    "aiBody": "Elke Likwiid Home wordt voor één huis gebouwd, dus wij voegen toe wat uw huis nodig heeft. Het huis bewaart nu al zijn eigen geschiedenis, uur voor uur. Daarbovenop kunnen wij een assistent bouwen die in gewone woorden antwoordt op basis van de gegevens van uw huis en de handleidingen van uw apparaten, en die het zegt als een cijfer een schatting is.",
+    "aiTag": "Voorbeeld van wat wij kunnen bouwen, met verzonnen cijfers",
+    "aiQ": "Waarom was het verbruik van de generator vorige maand hoger?",
+    "aiA": "De boiler draaide op 11 avonden op de generatorlijn, tegen 3 de maand ervoor.",
+    "aiMore": [
+      "Wanneer moet ik morgen de boiler aanzetten?",
+      "Hoe start ik de omvormer opnieuw na een stroomstoring?"
+    ],
+    "aiAdds": [
+      {
+        "title": "De rekening, in geld",
+        "desc": "De kosten per dag, per woning en per bemeterde groep, en een bandbreedte voor de maand, op basis van uw tarief en uw generatortarief."
+      },
+      {
+        "title": "Meldingen bij ongewoon verbruik",
+        "desc": "Een bericht als een groep veel meer verbruikt dan normaal."
+      },
+      {
+        "title": "Spraak die in huis blijft",
+        "desc": "Gesproken opdrachten die binnen de woning worden begrepen, zonder dat er iets naar een cloud gaat. Getest in de pilotwoning, daar niet dagelijks in gebruik."
+      },
+      {
+        "title": "Een iPhone-app",
+        "desc": "De app is er nu voor Android. Voor een huishouden met iPhones bouwen wij de iPhone-app bij het project."
+      },
+      {
+        "title": "Meer sensoren",
+        "desc": "Niveaus van water- en brandstoftanks, deuren en beweging, camera's, een weerstation op het dak."
+      },
+      {
+        "title": "Meting in real time",
+        "desc": "Een meetmodule met stroomklemmen in de groepenkast, voor vermogen van seconde tot seconde en een gemeten netlijn."
+      }
+    ],
+    "aiNote": "Alles in dit onderdeel wordt op bestelling gebouwd, en niets ervan is nu dagelijks in gebruik in de pilotwoning. Een gehoste assistent heeft een internetverbinding nodig. Wij bouwen hem zo dat hij alleen antwoordt: hij schakelt niet tussen stroombronnen en verandert geen batterijlimieten.",
+    "howTitle": "Zo bouwen wij die van u",
+    "how1Title": "Vertel ons over de woning",
+    "how1Desc": "Vertel ons waar de woning staat, hoeveel kamers er zijn en welke apparaten er al zijn.",
+    "how2Title": "Wij plannen het en sturen een offerte",
+    "how2Desc": "Wij controleren welke van uw apparaten binnen de woning te bedienen zijn, kiezen wat erbij moet, en sturen u een offerte.",
+    "how3Title": "Wij installeren en stellen het in",
+    "how3Desc": "Wij plaatsen de hub en het wandscherm, stellen de apparaten in en voegen elke telefoon toe.",
+    "how4Title": "Wij dragen het over",
+    "how4Desc": "Wij lopen met iedereen in huis de schermen door. Komt er later een kamer of een apparaat bij, vraag het ons en wij stellen het in.",
+    "kitTitle": "Wat er in huis komt",
+    "kit": [
+      {
+        "title": "De hub",
+        "desc": "Een kleine computer in een kast, aan een netwerkkabel, met een schijf voor foto's en back-ups. Optioneel: noodstroom voor de hub en de router."
+      },
+      {
+        "title": "Een wandscherm",
+        "desc": "Een aanraakscherm van 7 inch, altijd aan."
+      },
+      {
+        "title": "Kamermodules",
+        "desc": "Een klein kastje per kamer of zone, op bestelling gebouwd. Het kan temperatuur, luchtvochtigheid en lichtniveau meten, er kunnen sensoren voor lekken, gas, beweging of deuren op worden aangesloten, en het kan gemotoriseerde gordijnen, een airco of een tv aansturen."
+      },
+      {
+        "title": "Slimme automaten",
+        "desc": "In de groepenkast, bemeterd per groep."
+      },
+      {
+        "title": "Wat u al heeft",
+        "desc": "Omvormers en batterijen van zonnepanelen, uitgelezen binnen de woning. Airco's met wifi, tv's en tv-boxen, een speaker."
+      },
+      {
+        "title": "Uw telefoons",
+        "desc": "Nu Android, iPhone op bestelling."
+      }
+    ],
+    "pilotTitle": "Waar het nu draait",
+    "pilotBody": "Eén pilotwoning in Libanon gebruikt Likwiid Home sinds eind oktober 2026. De installatie omvat 7 bemeterde groepen, 3 gemotoriseerde gordijnen, een airco, 2 tv's, en zonnepanelen met batterijen die live worden uitgelezen. In die woning melden de bemeterde automaten via de cloud van hun fabrikant, van een paar tot ongeveer 20 keer per dag, dus de metingen per groep zijn daar niet live. Voor woningen van klanten zoeken wij eerst naar meters die binnen de woning melden. De teksten van de app en het wandscherm zijn nu in het Engels.",
+    "pilotLink": "Bekijk de pilotwoning",
+    "faqTitle": "Voordat u een offerte aanvraagt",
+    "faq": {
+      "internetQ": "Wat gebeurt er als het internet uitvalt?",
+      "internetA": "De woning blijft werken. Het wandscherm en de telefoons thuis praten met de hub via het thuisnetwerk, dus gordijnen, airco en tv's blijven reageren. Tot het internet terug is kunt u de woning niet van buitenaf bereiken, wordt de weersverwachting niet bijgewerkt, gaan er geen meldingen naar telefoons, en worden meters per groep die via de cloud van hun fabrikant melden niet meer bijgewerkt.",
+      "switchQ": "Schakelt het zelf tussen net, generator en zonnepanelen?",
+      "switchA": "Nee. Likwiid Home toont welke bron de woning van stroom voorziet en wat elke groep verbruikt. Het schakelen tussen bronnen blijft bij uw omvormer en uw omschakelapparatuur.",
+      "billQ": "Kan het mijn rekening verlagen, en met hoeveel?",
+      "billA": "Het toont waar de stroom heen gaat, en daardoor kunt u er iets aan veranderen. Studies naar energiefeedback in huis vinden doorgaans een besparing van een paar procent, soms rond de 10%. Uw besparing hangt af van uw woning. Zodra het systeem wat geschiedenis heeft, kunt u de ene maand met de andere vergelijken. Wij beloven geen cijfer.",
+      "solarQ": "Heb ik zonnepanelen nodig?",
+      "solarA": "Nee. De pagina over zonnepanelen en batterijen is voor woningen die zonnepanelen hebben. Zonder zonnepanelen geeft Likwiid Home u nog steeds de kamers, stroomverbruik per groep, het weer, internet thuis en meldingen.",
+      "brandQ": "Met welke merken omvormers en batterijen werkt het?",
+      "brandA": "Dat hangt ervan af of de omvormer binnen de woning kan melden, zonder de cloud van zijn fabrikant. Geef ons het model door en wij controleren het voordat wij een offerte maken.",
+      "existingQ": "Kan het de apparaten gebruiken die ik al heb?",
+      "existingA": "Ja, als het apparaat binnen de woning te bedienen is, zonder de cloud van zijn fabrikant. Wij controleren ze eerst een voor een en zeggen u welke werken en welke niet.",
+      "iphoneQ": "Is er een iPhone-app?",
+      "iphoneA": "De app draait nu op Android, en wij installeren die op uw telefoons. Gebruikt uw huishouden iPhones, dan bouwen wij de iPhone-app als onderdeel van uw project. Het wandscherm is er voor iedereen in huis, welke telefoon ze ook hebben.",
+      "dataQ": "Wie kan de gegevens van mijn woning zien?",
+      "dataA": "De hub bewaart de geschiedenis in uw woning, en u heeft geen account bij ons nodig om de app te openen. Buitenshuis bereikt de app de hub via een versleutelde verbinding, en niets in huis wordt opengezet naar het internet. Sommige apparaten sturen ook hun eigen metingen naar hun fabrikant, en wij zeggen u welke dat zijn voordat u bestelt.",
+      "priceQ": "Wat kost het?",
+      "priceA": "Wij publiceren geen prijs, omdat die afhangt van de woning: hoeveel kamers, welke apparaten, en wat er al is. Vertel ons over de woning en waar die staat, en wij sturen u een offerte."
+    },
+    "ctaTitle": "Plan uw huis",
+    "ctaBody": "Vertel ons waar de woning staat, hoeveel kamers er zijn en wat er al is geïnstalleerd. Wij komen terug met een offerte, of eerst met vragen.",
+    "videoPause": "Opname pauzeren",
+    "videoPlay": "Opname afspelen"
+  },
+  "guides": {
+    "docTitle": "Gidsen voor kleine verblijven en fotografen | Likwiid",
+    "crumb": "Gidsen",
+    "title": "Gidsen voor kleine verblijven, activiteitenbedrijven en fotografen",
+    "intro": "Duidelijke antwoorden op de vragen die kleine hotels, pensions, activiteitenbedrijven en fotografen stellen voordat ze rechtstreeks boekingen of klanten aannemen. Geschreven door de mensen die Likwiid Direct en Likwiid Frame bouwen.",
+    "eyebrow": "Gids",
+    "byline": "Door {{name}}",
+    "published": "Gepubliceerd op {{date}}",
+    "updated": "Bijgewerkt op {{date}}",
+    "summaryTitle": "In het kort",
+    "sourcesTitle": "Bronnen",
+    "readGuide": "Lees de gids",
+    "allGuides": "Alle gidsen",
+    "ctaTitle": "Wilt u een tweede mening over uw aanpak?",
+    "ctaBody": "Vertel ons hoe u nu boekingen of klanten aanneemt. Wij antwoorden binnen 24 uur, en wij zeggen het als wat u al heeft goed werkt.",
+    "ctaButton": "Stel een vraag",
+    "readMoreTitle": "Gidsen om eerst te lezen"
+  },
+  "privacy": {
+    "documentTitle": "Privacybeleid | Likwiid",
+    "title": "Privacybeleid",
+    "lastUpdated": "Laatst bijgewerkt: {{date}}",
+    "emailTitle": "Als u een e-mail van ons heeft ontvangen",
+    "emailBody1": "Wij schrijven soms kleine toeristische bedrijven aan over hun website. Het e-mailadres halen wij van de eigen openbare website van het bedrijf of uit een openbare bedrijfsvermelding. Wij kopen geen adreslijsten.",
+    "emailBody2": "Wij schrijven omdat wij denken dat ons werk nuttig kan zijn voor het bedrijf. Dat is ons gerechtvaardigd belang volgens de privacywetgeving. Wilt u dat wij stoppen, antwoord dan met het woord stop of schrijf naar gabriel@likwiid.com. Wij verwijderen dan uw adres en bewaren alleen een notitie dat wij u niet meer mogen schrijven.",
+    "emailBody3": "Wij sturen één bericht over uw eigen website, en hooguit één vervolgbericht. Zodra u ons vraagt te stoppen, schrijven wij niet meer. Wij verkopen of delen uw adres nooit.",
+    "collectTitle": "Gegevens die wij verzamelen",
+    "collectBody": "Als u ons contactformulier gebruikt, verzamelen wij de gegevens die u invult: uw naam, e-mailadres, websiteadres (als u dat opgeeft) en de inhoud van uw bericht. Wij verzamelen niets automatisch, behalve wat strikt nodig is om de website te laten werken.",
+    "useTitle": "Hoe wij uw gegevens gebruiken",
+    "useBody": "Wij gebruiken de gegevens die u via ons contactformulier verstuurt alleen om uw vraag te beantwoorden en mogelijke projecten te bespreken. Wij sturen u geen marketingberichten, tenzij u daar uitdrukkelijk voor heeft gekozen.",
+    "sharingTitle": "Delen van gegevens",
+    "sharingBody": "Wij verkopen, verhandelen of delen uw persoonsgegevens niet met derden. Uw gegevens blijven bij ons en worden alleen gebruikt voor het doel waarvoor u ze heeft gegeven.",
+    "cookiesTitle": "Cookies en lokale opslag",
+    "cookiesBody": "Wij gebruiken alleen noodzakelijke browseropslag. Wij bewaren uw themavoorkeur, licht of donker, en uw taalkeuze in localStorage. Tijdens één bezoek bewaren wij eventuele campagnetags uit de link die u heeft gevolgd in sessionStorage. Wij gebruiken geen trackingcookies en geen cookies van derden.",
+    "analyticsTitle": "Statistieken",
+    "analyticsBody": "Wij gebruiken privacyvriendelijke statistieken, Umami, op onze eigen server, zonder cookies en zonder persoonsgegevens te volgen. Wij tellen paginaweergaven en klikken op knoppen zoals de contactknop of het starten van een demo, en wij respecteren de instelling Do Not Track van uw browser. Komt u binnen via een link met campagnetags, dan bewaren wij die tags en de pagina waarop u binnenkwam voor de duur van uw bezoek in de sessionStorage van uw browser. Wij sturen ze mee met het contactformulier, zodat wij weten hoe u ons heeft gevonden. Niets hiervan identificeert u, en uw surfgedrag wordt niet gevolgd over websites heen.",
+    "appsTitle": "Onze apps: BaseMile, PlateClimb en WOOP",
+    "appsBody": "Onze gratis open source apps BaseMile, PlateClimb en WOOP hebben geen account, geen server, geen statistieken en geen advertenties. Alles wat u vastlegt, zoals trainingen, sets, hardloopsessies, hartslag, routes, WOOP's, check-ins en instellingen, wordt alleen op uw telefoon opgeslagen. Wij ontvangen het nooit, en als u de app verwijdert, is het weg. De cloudback-up van Android staat uit voor alle drie de apps, en geen ervan gebruikt Apple Health.",
+    "appsBasemile": "BaseMile gebruikt tijdens een loop uw locatie om afstand, tempo en route te meten, Bluetooth om uw hartslagband uit te lezen, en bewegingsgegevens om uw pasfrequentie te meten. Om weer en hoogte te tonen stuurt de app de locatie van uw loop bij benadering naar Open-Meteo. Dat kunt u uitzetten in de instellingen. Kaarttegels worden geladen van OpenFreeMap, dat ziet welk kaartgebied wordt getoond. Exporteert u een loop als GPX-bestand, dan gaat dat alleen naar de plek waar u het zelf deelt.",
+    "appsPlateclimb": "PlateClimb laadt oefeningsfoto's van GitHub, en de links naar video's over de uitvoering openen YouTube als u erop tikt. Zoals elke website zien deze diensten uw IP-adres wanneer het verzoek wordt gedaan. Verder verlaat niets uw telefoon.",
+    "appsWoop": "WOOP, voor Android, heeft geen internettoestemming en kan dus nergens iets naartoe sturen. De app gebruikt meldingen en exacte alarmen alleen voor de herinneringen en check-ins die u instelt. Gebruikt u spraakinvoer, dan zet de spraakherkenning van uw telefoon wat u zegt om in tekst, onder de voorwaarden van die dienst, en WOOP ontvangt alleen de tekst.",
+    "appsSource": "De broncode van alle drie de apps is openbaar, dus u kunt dit allemaal zelf controleren:",
+    "retentionTitle": "Bewaartermijn",
+    "retentionBody": "Inzendingen via het contactformulier worden bewaard voor legitieme zakelijke doeleinden, zoals het bijhouden van communicatie met klanten en gesprekken over projecten. Wij bewaren deze gegevens niet langer dan voor die doeleinden nodig is.",
+    "rightsTitle": "Uw rechten",
+    "rightsBody": "U heeft het recht om inzage, correctie of verwijdering te vragen van alle persoonsgegevens die wij over u bewaren. Wilt u een van deze rechten uitoefenen, neem dan contact met ons op via",
+    "updatesTitle": "Wijzigingen in dit beleid",
+    "updatesBody": "Wij kunnen dit privacybeleid af en toe aanpassen. Wijzigingen verschijnen op deze pagina, met een nieuwe datum van herziening. Wij raden u aan dit beleid regelmatig te bekijken.",
+    "contactTitle": "Contact",
+    "contactBody": "Heeft u vragen over dit privacybeleid of over hoe wij met uw gegevens omgaan, neem dan contact op via"
+  },
+  "notFound": {
+    "documentTitle": "Pagina niet gevonden | Likwiid",
+    "description": "Deze pagina bestaat niet. Misschien is de pagina verplaatst, of klopt het adres niet.",
+    "backHome": "Terug naar de startpagina"
+  },
+  "tools": {
+    "common": {
+      "eyebrow": "Gratis tool",
+      "formTitle": "Uw cijfers",
+      "resultsTitle": "Uw uitkomsten",
+      "optional": "optioneel",
+      "currencyLegend": "Valuta in de uitkomsten",
+      "currencyNone": "Geen symbool",
+      "currencyEur": "Euro (€)",
+      "currencyGbp": "Pond (£)",
+      "currencyUsd": "Dollar ($)",
+      "percent": "{{value}}%",
+      "errorNumber": "Vul een getal in, bijvoorbeeld 12 of 12,5.",
+      "errorPercent": "Vul een percentage in van 0 tot 100.",
+      "emptyResult": "Vul de velden in om uw uitkomsten te zien. Ze veranderen mee terwijl u typt.",
+      "fixErrors": "Controleer het gemarkeerde veld om uw uitkomsten te zien.",
+      "privacyNote": "De berekening gebeurt in uw browser. De cijfers die u invult worden nergens naartoe gestuurd of opgeslagen.",
+      "howTitle": "Hoe het wordt berekend",
+      "ctaContact": "Stel een vraag"
+    },
+    "ota": {
+      "name": "Calculator voor OTA-commissie",
+      "docTitle": "OTA-commissiecalculator voor hotels | Likwiid",
+      "heroTitle": "Wat kosten boekingsplatforms u echt?",
+      "heroSubtitle": "Vul uw eigen cijfers in en zie hoeveel commissie u elk jaar betaalt aan online reisbureaus (OTA's), en wat u zou overhouden als een deel van die gasten rechtstreeks boekt.",
+      "bookingsLabel": "Boekingen per jaar",
+      "bookingsHint": "Alle kanalen samen. Rekent u in nachten, vul dan hier het aantal nachten per jaar in en hieronder de gemiddelde prijs per nacht.",
+      "valueLabel": "Gemiddelde waarde per boeking",
+      "valueHint": "Wat een gast betaalt voor één boeking, vóór commissie.",
+      "shareLabel": "Aandeel boekingen via OTA's",
+      "shareHint": "Boekingsplatforms die u commissie rekenen over elke reservering.",
+      "commissionLabel": "Commissiepercentage van de OTA",
+      "commissionHint": "Het percentage in uw contract. Bij meerdere platforms vult u een gemiddelde in.",
+      "visibilityLabel": "Toeslag voor zichtbaarheidsprogramma's",
+      "visibilityHint": "Procentpunten die sommige platforms erbij rekenen voor een betere plaatsing. Laat leeg als u er geen gebruikt.",
+      "processingLabel": "Betaalkosten op rechtstreekse boekingen",
+      "processingHint": "De kaartkosten die u zou betalen op een rechtstreekse boeking, zodat de besparing niet te hoog wordt ingeschat.",
+      "shiftLabel": "Aandeel OTA-boekingen dat rechtstreeks gaat",
+      "commissionResult": "Commissie die u per jaar aan OTA's betaalt",
+      "commissionNote": "{{rate}} van {{revenue}} geboekt via OTA's.",
+      "keepResult": "Per jaar behouden als {{shift}} rechtstreeks gaat",
+      "keepNote": "De commissie die u over die boekingen niet meer zou betalen.",
+      "keepNoteFees": "{{saved}} commissie die u niet meer betaalt, min {{fees}} betaalkosten.",
+      "rangeTitle": "Per jaar behouden bij andere aandelen",
+      "rangeItem": "{{shift}} verplaatst",
+      "howBody1": "Commissie per jaar = boekingen per jaar × gemiddelde waarde per boeking × aandeel via OTA's × (commissiepercentage + toeslag voor zichtbaarheid).",
+      "howBody2": "Per jaar behouden = de OTA-omzet die u naar rechtstreeks verplaatst × (commissiepercentage + toeslag voor zichtbaarheid, min betaalkosten).",
+      "howBody3": "In de uitkomst zit niet wat het kost om die rechtstreekse boekingen binnen te halen, zoals uw website, een boekingssysteem of marketing. Weeg die kosten ertegen af.",
+      "ratesNote": "In oktober 2026 ligt de OTA-commissie meestal op 15% tot 18%, en hoger met zichtbaarheidsprogramma's. Het percentage in uw eigen contract is het percentage dat telt.",
+      "ctaTitle": "Neem meer boekingen rechtstreeks aan",
+      "ctaBody": "Likwiid Direct is een boekingssysteem zonder commissie in uw eigen website, voor pensions, kleine hotels en belevenissen, met aanbetalingen, opties en wachtlijsten.",
+      "ctaDirect": "Bekijk Likwiid Direct",
+      "crossLink": "Bereken met de gratis calculator wat OTA-commissie u kost"
+    },
+    "portfolio": {
+      "name": "Calculator voor portfoliokosten",
+      "docTitle": "Calculator portfoliokosten: abonnement of bouw | Likwiid",
+      "heroTitle": "Abonnement of eenmalige bouw?",
+      "heroSubtitle": "Vergelijk wat een abonnement op een websitebouwer over de jaren kost met een portfolio dat één keer wordt gebouwd en als bestanden van u is. Vul de bedragen in die u betaalt of die u zijn geoffreerd.",
+      "builderTitle": "Websitebouwer",
+      "feeLabel": "Kosten van de websitebouwer",
+      "feeHint": "Het abonnement dat u betaalt of zou kiezen, met eventuele extra's.",
+      "periodLegend": "Betaling",
+      "periodMonth": "Per maand",
+      "periodYear": "Per jaar",
+      "buildTitle": "Eenmalige bouw",
+      "buildLabel": "Bouwkosten die u zijn geoffreerd",
+      "buildHint": "De eenmalige prijs voor het ontwerpen en bouwen van de site.",
+      "hostingLabel": "Hosting en domein per jaar",
+      "hostingHint": "Wat u verwacht elk jaar te betalen om de site online te houden. Laat leeg als dat niets is.",
+      "yearsLabel": "Aantal jaren om te vergelijken",
+      "yearsValue_one": "{{count}} jaar",
+      "yearsValue_other": "{{count}} jaar",
+      "subscriptionTotal": "Abonnement over {{years}}",
+      "buildTotal": "Eenmalige bouw over {{years}}",
+      "breakEvenLabel": "Omslagpunt",
+      "breakEvenYear": "Jaar {{year}}",
+      "breakEvenNote_one": "De eenmalige bouw wordt na ongeveer {{count}} maand de goedkopere optie.",
+      "breakEvenNote_other": "De eenmalige bouw wordt na ongeveer {{count}} maanden de goedkopere optie.",
+      "breakEvenLater": "Dat valt buiten de periode van {{years}} die u vergelijkt.",
+      "breakEvenNow": "Met deze cijfers is de eenmalige bouw vanaf het begin de goedkopere optie.",
+      "noBreakEven": "Niet bereikt",
+      "noBreakEvenNote": "Met deze cijfers blijft het abonnement goedkoper, omdat de jaarlijkse kosten voor hosting en domein even hoog zijn als het abonnement of hoger.",
+      "tableCaption": "Totaal betaald, jaar na jaar",
+      "colYear": "Jaar",
+      "colSubscription": "Abonnement",
+      "colBuild": "Eenmalige bouw",
+      "howBody1": "Totaal abonnement = kosten van de websitebouwer per jaar × aantal jaren. Een maandbedrag telt 12 keer per jaar.",
+      "howBody2": "Totaal eenmalig = bouwkosten + hosting en domein per jaar × aantal jaren.",
+      "howBody3": "Het omslagpunt is de eerste maand waarin het totaal van het abonnement hoger wordt dan het eenmalige totaal. Elk bedrag blijft gelijk in de tijd. Verwacht u dat de websitebouwer duurder wordt, vul dan een gemiddelde in.",
+      "ctaTitle": "Een portfolio waarvoor u één keer betaalt",
+      "ctaBody": "Likwiid Frame is een fotografenportfolio dat als bestanden van u is, met fotoselectie door klanten, een printshop en boekingen. Zonder abonnement.",
+      "ctaFrame": "Bekijk Likwiid Frame",
+      "crossLink": "Vergelijk in de gratis calculator een abonnement op een websitebouwer met een eenmalige bouw"
+    }
+  },
+  "caseStudy": {
+    "docTitle": "{{title}}: casestudy | Likwiid",
+    "stepChallenge": "Uitdaging",
+    "stepApproach": "Aanpak",
+    "stepOutcome": "Resultaat",
+    "factRole": "Rol",
+    "factYear": "Jaar",
+    "factClient": "Klant",
+    "factType": "Type",
+    "factPlatform": "Platform",
+    "platformMobile": "Mobiele app",
+    "platformWeb": "Web-app",
+    "backToWork": "Terug naar het werk",
+    "appStore": "App Store",
+    "playStore": "Play Store",
+    "recordingLabel": "Schermopname van de app, {{seconds}} seconden",
+    "recordingAria": "Schermopname van de app {{title}}",
+    "recordingSimulated": "Opgenomen in de iOS-simulator, met gesimuleerde hartslag en route",
+    "recordingDemoData": "Opgenomen in de iOS-simulator, met demogegevens",
+    "recordingSimulator": "Opgenomen in de iOS-simulator",
+    "recordingShortened": "Ingekort: een korte overgang naar zwart markeert elke knip",
+    "recordingReplay": "Speelt de hartslag en route van een echte loop af, met de kaart vervaagd",
+    "recordingHardCuts": "Ingekort: elke sprong in de klok van de loop is een knip",
+    "overview": "Overzicht",
+    "keyFeatures": "Belangrijkste functies",
+    "businessImpact": "Effect voor het bedrijf",
+    "technicalDetails": "Technische details",
+    "technicalDetailsSub": "Stack, architectuur en technische notities",
+    "techStack": "Techstack",
+    "underTheHood": "Onder de motorkap",
+    "notableEngineering": "Opvallend technisch werk",
+    "similarProject": "Wilt u iets vergelijkbaars?",
+    "similarProjectBody": "Vertel ons wat voor bedrijf u heeft. Eén regel is genoeg, en wij antwoorden binnen 24 uur.",
+    "startProject": "Schrijf naar Gabriel",
+    "whatsapp": "Stuur ons een bericht via WhatsApp",
+    "nextProject": "Volgend project",
+    "openSourceLabel": "Open source",
+    "openSourceBody": "{{name}} is gratis en open source, met licentie GPL-3.0 of later.",
+    "openSourceLink": "Bekijk {{name}} op de open source pagina",
+    "quoteTranslatedEs": "Vertaald uit het Spaans.",
+    "nextDirectLabel": "Volgende",
+    "nextDirect": "Hetzelfde idee voor verblijven: Likwiid Direct"
+  },
+  "openSource": {
+    "docTitle": "Open source apps: BaseMile, PlateClimb en WOOP | Likwiid",
+    "crumb": "Open source",
+    "eyebrow": "Open source",
+    "title": "Gratis apps die u kunt lezen, aanpassen en houden",
+    "intro": "Wij vinden dat software vrij hoort te zijn: vrij om te gebruiken, te lezen, aan te passen en te delen. Veel betaalde apps en pakketten zijn te vervangen door open hulpmiddelen die hetzelfde doen zonder abonnement. Deze apps begonnen als hulpmiddelen voor onze eigen training en planning. Nu zijn ze open source onder de GPL, voor iedereen te gebruiken.",
+    "principle1Title": "Vrij te gebruiken en aan te passen",
+    "principle1Body": "Met GPL-licentie. Lees de code, maak een fork en breng uw eigen versie uit, zolang die open blijft.",
+    "principle2Title": "Eerst lokaal",
+    "principle2Body": "Uw gegevens blijven op uw telefoon, en elke app werkt offline.",
+    "principle3Title": "Geen accounts, geen tracking",
+    "principle3Body": "Geen aanmelding, geen statistieken, geen advertenties.",
+    "freeLabel": "Gratis en open source",
+    "licenseAria": "Licentie: {{license}}",
+    "githubLink": "Bekijk op GitHub",
+    "appStoreLink": "Download in de App Store",
+    "screenshotAlt": "{{name}}, schermafbeelding {{n}}",
+    "appsHeading": "De apps",
+    "basemile": {
+      "pitch": "Een hardloopcoach voor Zone 2 die uw aerobe basis opbouwt, één rustige loop per keer.",
+      "body": "BaseMile dekt de cardiodagen van de Foundational Fitness-week: lange, middellange en korte lopen, gecoacht op hartslag zodat rustige dagen rustig blijven, en daarna omgezet in trends die laten zien hoe uw aerobe basis week na week groeit.",
+      "feature1": "Lange, middellange en korte lopen, met doelen op basis van uw eigen hartslag en een MAF-plafond op rustige dagen",
+      "feature2": "Live hartslag van elke standaard Bluetooth-band, getest met de Garmin HRM-Dual",
+      "feature3": "Een stemcoach die op de telefoon draait en iets zegt als u uit uw zone raakt",
+      "feature4": "Routekaarten, tempo, MAF-trends en trainingsbelasting na elke loop, zonder account en met uw gegevens op de telefoon",
+      "note": "BaseMile is een onafhankelijk project. Het is niet verbonden aan en wordt niet onderschreven door Andrew Huberman of Huberman Lab."
+    },
+    "plateclimb": {
+      "pitch": "De Foundational Fitness-week uit Protocols van Huberman, als gratis trainingsapp die offline werkt.",
+      "body": "PlateClimb volgt één plan van 12 weken, gebouwd op de weekstructuur die Andrew Huberman beschrijft in Protocols: dagen voor benen, voor romp, en voor schouders en armen, tussen lange, middellange en intensieve cardio. Leg uw sets vast en de app vult de gewichten in voor de volgende keer. Uw trainingen blijven op de telefoon.",
+      "feature1": "Twee blokken van zes en vijf weken, eerst zwaarder en daarna meer herhalingen, gevolgd door een week rust",
+      "feature2": "Doelen voor sets, herhalingen, rust en inspanning bij elke oefening, met alternatieven als een toestel bezet is",
+      "feature3": "Gewichten ingevuld vanuit uw vorige sessie, met een foto en een videolink bij elke oefening",
+      "feature4": "Geen account en geen server: uw trainingen blijven op uw telefoon",
+      "note": "PlateClimb is een onafhankelijk project. Het is niet verbonden aan en wordt niet onderschreven door Andrew Huberman of Huberman Lab."
+    },
+    "woop": {
+      "pitch": "Een rustige planner voor WOOP, de methode in vier stappen die van een wens een als-dan-plan maakt.",
+      "body": "WOOP leidt u door Wish (wens), Outcome (uitkomst), Obstacle (obstakel) en Plan, de methode van mentaal contrasteren uit het onderzoek van Gabriele Oettingen, die Andrew Huberman bespreekt in Protocols. Elk obstakel krijgt een als-dan-plan, en korte check-ins helpen u het bij te stellen als het niet werkt. De app heeft geen internettoestemming, dus uw WOOP's verlaten de telefoon nooit.",
+      "feature1": "Eén vraag per scherm, met automatisch opslaan, spraakinvoer en voorbeelden binnen handbereik",
+      "feature2": "Een als-dan-plan voor elk obstakel, met het plan waarop u zich richt in een widget op het startscherm",
+      "feature3": "Herinneringen om een WOOP te schrijven, en check-ins van één minuut die het plan bijstellen",
+      "feature4": "Een tabblad Science dat het bewijs achter elke stap beoordeelt, en geen reeksen of scores",
+      "note": "WOOP is een onafhankelijk project. Het is niet verbonden aan en wordt niet onderschreven door Gabriele Oettingen, WOOP My Life, Andrew Huberman of Huberman Lab. Het is een hulpmiddel voor zelfhulp, geen behandeling."
+    },
+    "disclaimer": "Geen medisch advies. Overleg met een professional voordat u aan een nieuw trainingsprogramma begint.",
+    "contributeTitle": "Bijdragen",
+    "contributeBody": "Alle drie de apps staan op GitHub. Bugmeldingen, vertalingen en pull requests zijn welkom, en forks ook. Gebruikt u een van de apps, vertel ons dan wat werkt en wat niet.",
+    "repoButton": "{{name}} op GitHub",
+    "contactLink": "Schrijf ons",
+    "caseStudyLink": "Lees de casestudy van {{title}}"
+  },
+  "seo": {
+    "home": {
+      "description": "Boekingssysteem op uw eigen website voor kleine hotels, pensions, touroperators en scholen. Gasten boeken en betalen rechtstreeks. € 300 tot € 1.700, eenmalig."
+    },
+    "services": {
+      "description": "Een boekingspagina op uw website voor € 300 tot € 600, of een complete website met boekingssysteem voor € 900 tot € 1.700. Eenmalig, zonder commissie."
+    },
+    "work": {
+      "description": "Klantprojecten die live en in gebruik zijn, van de boekingspagina van een vaarschool tot de website van een wetenschapsbureau, plus onze producten en apps."
+    },
+    "products": {
+      "description": "Drie producten van Likwiid: Likwiid Home, lokale domotica. Likwiid Direct, een boekingssysteem zonder commissie. Likwiid Frame, portfolio's voor fotografen."
+    },
+    "otaCalculator": {
+      "description": "Gratis OTA-commissiecalculator voor hotels, pensions en vakantiewoningen: zie wat boekingsplatforms u per jaar kosten en wat rechtstreeks boeken oplevert."
+    },
+    "portfolioCalculator": {
+      "description": "Gratis calculator voor fotografen: vergelijk een abonnement op een websitebouwer met een eenmalig gebouwd portfolio over de jaren en vind het omslagpunt."
+    },
+    "contact": {
+      "description": "Stel een vraag over een boekingspagina of een website. WhatsApp +961 76 160 979 of gabriel@likwiid.com. Wij antwoorden binnen 24 uur."
+    },
+    "direct": {
+      "description": "Boekingssysteem zonder commissie in uw eigen website, voor pensions, kleine hotels en belevenissen. Aanbetalingen, opties, wachtlijsten. Probeer de live demo.",
+      "serviceType": "Systeem voor rechtstreekse boekingen"
+    },
+    "frame": {
+      "description": "Een portfoliowebsite voor fotografen, van u als bestanden, met fotoselectie door klanten, printshop en boekingen. Eenmalig, geen abonnement. Probeer de demo's.",
+      "serviceType": "Portfoliowebsite voor fotografen"
+    },
+    "guides": {
+      "description": "Praktische gidsen voor kleine hotels, pensions, activiteitenbedrijven en fotografen: aanbetalingen, boekingsmodi, commissies en een eigen website."
+    },
+    "breadcrumbHome": "Home",
+    "openSource": {
+      "description": "BaseMile, PlateClimb en WOOP: gratis open source apps voor Zone 2-lopen, offline trainen en WOOP-doelplannen. Geen account of tracking, data op uw telefoon."
+    },
+    "software": {
+      "description": "Apps die wij bouwden voor klanten en voor onszelf: een ski-app, een padelboekingsplatform, hardloop- en trainingsapps. Plus diensten voor web, mobiel en AI."
+    },
+    "pieHome": {
+      "description": "Likwiid Home is een systeem voor domotica en energie, gebouwd voor uw huis: kamers, stroom per groep, net, generator, zon en batterij. Werkt zonder internet.",
+      "serviceType": "Domotica en energiemeting"
+    }
+  },
+  "founderLine": {
+    "text": "Ik ben Gabriel Ghoussoub. Ik bouw het, en ik antwoord u zelf binnen 24 uur.",
+    "photoAlt": "Gabriel Ghoussoub"
+  },
+  "ownerWork": {
+    "title": "Nog twee klanten",
+    "body": "Echte bedrijven, bij naam genoemd, met wat wij voor elk hebben gebouwd.",
+    "giteLine": "Een familiegîte voor wandelaars in de Midden-Atlas in Marokko. De wijzigingen aan de website waar de eigenaar om vroeg, live sinds 1 december 2026, en een voorbeeld van dezelfde inhoud dat eerst voor de telefoon is gemaakt.",
+    "padelLine": "Banen boeken, wedstrijden en competities voor padelspelers in Libanon. Live in de App Store en op Google Play."
+  },
+  "whatsapp": {
+    "prefill": "Hello Gabriel, I was reading {{page}}. My website is: "
+  },
+  "sticky": {
+    "whatsapp": "Gabriel op WhatsApp"
+  },
+  "price": {
+    "title": "Wat het kost",
+    "band1Name": "Een boekingspagina op de website die u al heeft",
+    "band1Price": "€ 300 tot € 600, eenmalig",
+    "band2Name": "Een complete nieuwe website met ingebouwd boekingssysteem",
+    "band2Price": "€ 900 tot € 1.700, eenmalig",
+    "band3Name": "Een portfolio voor fotografen (Likwiid Frame)",
+    "band3Price": "ongeveer € 400, of ongeveer € 900 met fotoselectie door klanten, printshop en boekingen",
+    "noFee": "Geen commissie op boekingen.",
+    "drivers": "Wat de prijs bepaalt: hoeveel kamers, huizen of sessies er moeten worden ingericht, hoeveel talen, aanbetalingen per kaart en regels zoals seizoensprijzen of minimaal verblijf, en hoeveel werk het is om de pagina in uw bestaande site te passen.",
+    "running": "De gewone kosten van elke website betaalt u rechtstreeks aan de aanbieders: uw domein, uw hosting, en kaartkosten aan uw eigen betaalaccount.",
+    "written": "U krijgt de precieze prijs schriftelijk voordat er iets begint.",
+    "terms": "U betaalt een deel wanneer wij het eens zijn, en het restbedrag pas wanneer uw pagina live staat. Gaat de pagina niet live, dan betaalt u het restbedrag niet.",
+    "firstProperty": "Likwiid Direct heeft nog geen betalende accommodatie. De eerste krijgt de onderkant van de prijs, in ruil voor toestemming om het resultaat te laten zien.",
+    "short": "Een boekingspagina op de website die u al heeft kost € 300 tot € 600, eenmalig. Een complete nieuwe website met boekingssysteem kost € 900 tot € 1.700, eenmalig."
+  },
+  "faq": {
+    "costQ": "Wat kost het?",
+    "costA": "Een boekingspagina op de website die u al heeft kost € 300 tot € 600, eenmalig. Een complete nieuwe website met ingebouwd boekingssysteem kost € 900 tot € 1.700, eenmalig. De prijs hangt af van het aantal kamers of sessies, het aantal talen, de betaalregels en de site die u heeft. Er is geen commissie. U krijgt de precieze prijs schriftelijk voordat er iets begint.",
+    "siteQ": "Heb ik een nieuwe website nodig?",
+    "siteA": "Nee. De boekingspagina komt op de website die u al heeft, en wij installeren die voor u. Heeft u geen website, of wilt u een nieuwe, dan bouwen wij die ook.",
+    "whereQ": "Waar draait de boekingspagina?",
+    "whereA": "Op uw eigen hosting, op een adres van uw eigen domein, bijvoorbeeld boekingen.uwdomein.nl. De boekingen worden daar opgeslagen en komen in uw inbox binnen.",
+    "afterQ": "Wie zorgt ervoor na de lancering?",
+    "afterA": "Dezelfde persoon die de pagina heeft gebouwd. U schrijft Gabriel via WhatsApp of e-mail en krijgt binnen 24 uur antwoord. Voor elke wijziging die u later vraagt, krijgt u de prijs schriftelijk voordat het werk begint. Draait de pagina op uw eigen hosting, dan betaalt u Likwiid niets om de pagina draaiend te houden. U betaalt alleen uw domein en uw hosting, rechtstreeks aan de aanbieders.",
+    "payQ": "Hoe en wanneer betaal ik?",
+    "payA": "U betaalt een deel wanneer wij het eens zijn, en het restbedrag pas wanneer uw pagina live staat. Gaat de pagina niet live, dan betaalt u het restbedrag niet.",
+    "timeQ": "Hoeveel van mijn tijd kost het?",
+    "timeA": "Heel weinig. U beantwoordt een paar vragen per bericht of in een kort gesprek, bekijkt de proefversie, opent een betaalaccount op uw naam en voegt twee regels toe aan uw domeininstellingen. Of u geeft ons toegang en wij doen het.",
+    "platformQ": "Een boekingsplatform werkt al goed voor mij. Heb ik dit nodig?",
+    "platformA": "Als een platform u al goed bedient en de commissie u niet stoort, is dit niet voor u. Een boekingspagina op uw eigen website is voor de gasten die u nu al rechtstreeks zoeken.",
+    "moneyQ": "Hoe komt het geld op mijn rekening?",
+    "moneyA": "Kaartbetalingen komen binnen op een betaalaccount dat op uw eigen naam is geopend, bijvoorbeeld Stripe. Het geld gaat van de gast naar u. Likwiid heeft het nooit in handen.",
+    "stopQ": "Wat gebeurt er als ik met u stop?",
+    "stopA": "De pagina, de boekingen en het gastenbestand zijn van u en blijven bij u. Uw domein en uw betaalaccount staan vanaf de eerste dag op uw naam. Draait de pagina op uw eigen hosting, dan blijft de pagina boekingen aannemen zonder ons.",
+    "noCardQ": "Wat als ik in mijn land geen account voor kaartbetalingen kan openen?",
+    "noCardA": "Dan sturen gasten een boekingsaanvraag in plaats van online te betalen. U bevestigt die zelf en ontvangt de aanbetaling zoals u dat nu doet.",
+    "termsQ": "Zien gasten mijn annuleringsvoorwaarden voordat ze boeken?",
+    "termsA": "Ja. Uw annulerings- en betalingsvoorwaarden staan bij de laatste stap, en niemand kan boeken of een aanvraag sturen zonder aan te vinken dat hij ze heeft gelezen.",
+    "languageQ": "Werkt het in de taal van mijn gasten?",
+    "languageA": "Op dit moment zijn de boekingsstappen er in het Engels, Frans, Spaans, Portugees en Pools. Elke stap, elk label en elke prijs wordt getoond in de taal die de gast kiest, zonder iets wat half vertaald is. Heeft u een andere taal nodig? Vraag het, en wij zeggen u wat ervoor nodig is."
+  },
+  "software": {
+    "certificateLine": "Gabriel Ghoussoub, de oprichter van Likwiid, heeft de certificering Claude Certified Architect, Foundations van Anthropic, geldig tot december 2027.",
+    "certificateLink": "Certificaat op Credly",
+    "documentTitle": "Andere software: apps en technisch werk | Likwiid",
+    "crumb": "Andere software",
+    "title": "Andere software die we hebben gebouwd",
+    "subtitle": "Mobiele apps en web-apps voor klanten en voor onze eigen studio, en de technische diensten erachter. Heeft u een hotel, een pension of een school, begin dan bij het boekingswerk.",
+    "backToWork": "Bekijk het boekingswerk",
+    "servicesHeading": "Technische diensten",
+    "cta": "Vraag naar een softwareproject"
+  },
+  "projectsData": {
+    "parallel": {
+      "title": "Parallel ski-app",
+      "subtitle": "Een ski- en snowboardapp voor Libanon, met sneeuwverwachtingen en een live kaart van uw vrienden",
+      "oneLiner": "Een ski- en snowboardapp voor de zes skigebieden van Libanon, met een live kaart van uw vriendengroep en sneeuwverwachtingen.",
+      "description": "Parallel brengt de zes skigebieden van Libanon samen in één app: Mzaar, Cedars, Laqlouq, Faqra, Zaarour en Qanat Bakish. Skiërs en snowboarders krijgen een verwachting per berg, 3D-kaarten van de skigebieden, een live kaart van hun vrienden en een directe lijn met instructeurs en scholen, in het Arabisch, Engels en Frans. Gabriel Ghoussoub leidt de engineering voor Parallel Inc.",
+      "previewAlt": "Kaart van Mzaar in Parallel met pistes, liften en drie vrienden getekend als skiërs",
+      "seoDescription": "Ski- en snowboardapp Parallel voor de zes Libanese skigebieden: sneeuwverwachting, 3D-kaarten en live vriendenkaart, op iOS en Android. Voor Parallel Inc.",
+      "challenge": "Een dag op de piste betekent het weer op die berg kennen, uw vrienden terugvinden in een skigebied en een instructeur bereiken. De app moet live posities tekenen op een 3D-kaart op gewone telefoons, blijven werken bij een zwak mobiel signaal en genoeg batterij overlaten voor de rit naar huis.",
+      "approach": "Wij bouwden één app voor iOS en Android, met een eigen server, een beheerdashboard en een openbare website, zodat een wijziging ze allemaal snel bereikt. De kaart tekent pistes, liften en elke vriend als skiër over het terrein. Delen blijft in handen van de gebruiker: uw vriendengroep ziet u pas nadat u incheckt, alleen in een skigebied, en elke check-in stopt vanzelf na 8 uur.",
+      "results": "Parallel ging in december 2026 live in de App Store en op Google Play, voor het skiseizoen 2026 tot 2027, en de website staat ook live. Op een Galaxy S10+ duurt het openen van de app nu 1,3 seconden in plaats van 2,4. Een telefoon in rust vraagt helemaal geen gps meer, waar die vroeger 19 minuten per uur gps gebruikte.",
+      "role": "Technisch leider, Gabriel Ghoussoub: architectuur, mobiele app, backend, infrastructuur en releases in de stores",
+      "liveLabel": "parallel-leb.com",
+      "metrics": [
+        {
+          "value": "6",
+          "label": "Libanese skigebieden, met 30 herkenningspunten op de kaart"
+        },
+        {
+          "value": "46%",
+          "label": "Sneller van tik tot startscherm op een Galaxy S10+"
+        },
+        {
+          "value": "0 s",
+          "label": "Gps per uur op een Galaxy S10+ in rust, eerder 1128 s"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Een live kaart van uw vriendengroep",
+          "description": "Vrienden verschijnen als skiërs op een 3D-kaart van het skigebied, met hun afstand en één tik om ze te vinden."
+        },
+        {
+          "title": "Delen dat u zelf regelt",
+          "description": "Uw vriendengroep ziet u pas nadat u incheckt, alleen in een skigebied, en elke check-in stopt vanzelf na 8 uur."
+        },
+        {
+          "title": "Een verwachting per berg",
+          "description": "Wind, sneeuwhoogte, vorstgrens en zicht op pistehoogte, met een teken dat aangeeft wanneer de weermodellen het eens zijn."
+        },
+        {
+          "title": "Kaarten en herkenningspunten",
+          "description": "Pistes en liften over het terrein, en 30 herkenningspunten in de zes skigebieden met hun hoogte, geschiedenis en tips."
+        },
+        {
+          "title": "Instructeurs en scholen",
+          "description": "Ski- en snowboardinstructeurs en scholen per skigebied, met hun profiel en een directe lijn via WhatsApp."
+        },
+        {
+          "title": "Arabisch, Engels en Frans",
+          "description": "De hele app in drie talen, met een volledige opmaak van rechts naar links in het Arabisch."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App",
+          "detail": "React Native en Expo vanuit één codebase voor iOS en Android, met expo-router, TanStack Query, Zustand en i18next. Wijzigingen in JavaScript worden draadloos uitgerold met EAS Update. Bij een zwak signaal in de bergen geven leesverzoeken snel op en blijft de app bruikbaar."
+        },
+        {
+          "area": "Kaart",
+          "detail": "MapLibre GL in een WebView, met tegels van OpenFreeMap, terrein van Mapterhorn en pistes van OpenSkiMap. Liften, bomen, sneeuwval en 3D-skiërs worden getekend in een three.js-laag. De gps-posities van elke skiër worden iets vertraagd afgespeeld, zoals een videobuffer, zodat ook schaarse updates vloeiend bewegen."
+        },
+        {
+          "area": "Backend",
+          "detail": "NestJS 11, Postgres 17 met PostGIS en pg_cron, en Redis. Het beheerdashboard in React en de openbare website worden vanuit dezelfde stack gebouwd en geserveerd."
+        },
+        {
+          "area": "Weer",
+          "detail": "Een zelf gehoste Open-Meteo-dienst leest open data van weermodellen, en de API ververst die op de achtergrond zodat verwachtingen snel blijven."
+        },
+        {
+          "area": "Batterij",
+          "detail": "Op Android zakt gps naar gebalanceerd vermogen zodra de telefoon stilligt of de piste verlaat, wat het in de praktijk uitschakelt. Een taak van 60 seconden houdt vriendengroepen bijgewerkt, ook als Samsung-telefoons de app bevriezen nadat het scherm uitgaat."
+        }
+      ],
+      "highlights": [
+        "Van tik tot startscherm van 2442 ms naar 1315 ms op een Galaxy S10+, over 12 starts van elke build",
+        "Gps bij stilstand met het scherm uit, van 1128 s per uur naar 0 op dezelfde telefoon, terwijl de vriendengroep nog steeds elke minuut een positie krijgt",
+        "Meer dan 1.100 geautomatiseerde tests in de app",
+        "Melden en blokkeren in vriendengroepen, en account verwijderen in de app"
+      ]
+    },
+    "padel-booking": {
+      "title": "Padelboekingsplatform",
+      "subtitle": "Banen boeken, tegenstanders vinden en competities voor padelspelers in Libanon",
+      "oneLiner": "Een app voor boekingen en competities voor padelspelers en clubs in Libanon.",
+      "description": "Met Padel Lebanon boeken spelers banen, vinden ze wedstrijden op hun niveau en spelen ze in georganiseerde competities. De app staat live in de App Store en op Google Play, met een webportaal voor competitieorganisatoren.",
+      "previewAlt": "De app Padel Lebanon met een competitie, de stand en de spelers",
+      "seoDescription": "Een app voor boekingen en competities voor padelspelers en clubs in Libanon, live in de App Store en op Google Play, met een webportaal voor organisatoren.",
+      "challenge": "Padel in Libanon draaide op WhatsApp-groepen en spreadsheets. Spelers konden niet makkelijk zien welke banen vrij waren, partners op hun niveau vinden of een competitie volgen.",
+      "approach": "Wij ontwierpen één mobiele app voor spelers en een webportaal voor organisatoren, die beide met dezelfde gegevens werken. De app blijft werken bij zwakke verbindingen, en dat is belangrijk in Libanon.",
+      "results": "De app staat live in beide stores in het Engels, Arabisch en Frans. Spelers boeken, vinden wedstrijden en spelen competitie op één plek, en organisatoren regelen elke competitieweek in een paar klikken.",
+      "businessResult": "Padel Inc haalde het boeken van banen en het competitiespel uit WhatsApp-groepen en bracht ze onder in een eigen app, gepubliceerd in beide appstores.",
+      "role": "Ontwerp, ontwikkeling en lancering in de appstores",
+      "metrics": [
+        {
+          "value": "2",
+          "label": "Appstores, live"
+        },
+        {
+          "value": "3",
+          "label": "Talen, waaronder Arabisch"
+        },
+        {
+          "value": "12",
+          "label": "Speelniveaus, D- tot A+"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Banen boeken",
+          "description": "Vind een baan, zie de prijs en boek in een paar tikken."
+        },
+        {
+          "title": "Wedstrijden op uw niveau",
+          "description": "Een indeling in 12 niveaus van D- tot A+ koppelt spelers van vergelijkbaar niveau."
+        },
+        {
+          "title": "Volledige competitieseizoenen",
+          "description": "Competities lopen van de inschrijving via wekelijkse indelingen en scores tot de finale van de play-offs."
+        },
+        {
+          "title": "Live stand",
+          "description": "De ranglijsten worden bijgewerkt zodra scores zijn ingevoerd, met eerlijke regels bij gelijke stand."
+        },
+        {
+          "title": "Hulpmiddelen voor organisatoren op het web",
+          "description": "Beheer spelers en medewerkers per rol, en open of sluit de wekelijkse check-in."
+        },
+        {
+          "title": "Drie talen",
+          "description": "Engels, Arabisch en Frans, met een volledige opmaak van rechts naar links voor het Arabisch."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Mobiele app",
+          "detail": "React Native 0.81 op Expo SDK 54 (New Architecture), Expo Router over 42 schermen, NativeWind en Reanimated."
+        },
+        {
+          "area": "Data en state",
+          "detail": "Zustand (24 stores) voor client state; TanStack Query voor server state met een offline cache van 24 uur."
+        },
+        {
+          "area": "Backend en authenticatie",
+          "detail": "NestJS 11 REST API (70+ endpoints, TypeORM, PostgreSQL) via 17 getypeerde clientmodules; Axios met single-flight JWT-refresh."
+        },
+        {
+          "area": "Beheerportaal",
+          "detail": "SPA met React 19 en Vite, met TanStack Router en Query, Zustand, Radix UI en Tailwind CSS 4, op dezelfde NestJS API."
+        },
+        {
+          "area": "Competitie-engine",
+          "detail": "Vijf indelingsmodi (willekeurig, op niveau, Zwitsers, eerlijke round robin, handmatig), tiebreaks op sets en games, play-offschema."
+        },
+        {
+          "area": "Betrouwbaarheid en oplevering",
+          "detail": "Sentry, error boundaries, Playwright E2E, EAS Build en OTA-updates; Docker, GitHub Actions en een databaseback-up voor elke deploy."
+        }
+      ],
+      "highlights": [
+        "Single-flight, proactieve JWT-refresh ongeveer 60 s voor het verlopen, om races bij rotatie te voorkomen",
+        "De round robin-indeling gebruikt een echte eerlijkheidsheuristiek op basis van de geschiedenis van teamgenoten en tegenstanders, geen willekeurige schudbeurt",
+        "Rotatie van refresh tokens aan de beheerkant, beveiligd met een Redis-lock tegen gelijktijdige refreshes",
+        "Een bug in OkHttp 4.12 + nginx omzeild met cache-busting parameters op 90+ endpoints",
+        "Eerst offline: cache van 24 uur, online manager van expo-network, synchrone hydratatie in het geheugen",
+        "Ongeveer 1.494 i18n-sleutels per taal in EN/AR/FR, met volledige RTL voor het Arabisch"
+      ],
+      "companion": {
+        "title": "Het beheerportaal",
+        "summary": "Competitieorganisatoren gebruiken een webportaal om competities aan te maken, spelers en medewerkers te beheren en de wekelijkse check-in te openen of te sluiten. Indelingen, scores en standen worden automatisch bijgewerkt, dus niemand past de database met de hand aan."
+      }
+    },
+    "escuela-nautica-valencia": {
+      "title": "Boekingssysteem voor een vaarschool",
+      "headline": "Boekingssysteem voor een vaarschool in Valencia",
+      "subtitle": "Online boeken en aanbetalen voor een plaats bij een vaarschool in Valencia",
+      "oneLiner": "Een boekingspagina waar cursisten een cursusdag kiezen en online een aanbetaling voor hun plaats doen.",
+      "description": "Escuela Náutica de Valencia geeft les voor de Licencia de Navegación, met praktijksessies op de eigen boot van de school en vijf plaatsen per dag. Cursisten kiezen nu een dag, vullen hun gegevens in en doen een aanbetaling om hun plaats vast te houden, op een pagina onder het eigen domein van de school.",
+      "previewAlt": "Boekingspagina van Escuela Náutica de Valencia voor de cursus Licencia de Navegación",
+      "seoDescription": "Een boekingspagina voor een vaarschool in Valencia: cursisten kiezen een cursusdag, vullen hun gegevens in en betalen per kaart aan. Live sinds oktober 2026.",
+      "challenge": "Elke cursusdag heeft vijf plaatsen op de boot. De school wilde dat cursisten online een dag kiezen en een plaats vastleggen, onder haar eigen domein en haar eigen Stripe-account, op de hosting die ze al had.",
+      "approach": "Wij bouwden een boekingspagina in drie stappen: kies een dag, vul uw gegevens in, doe de aanbetaling per kaart. Een plaats wordt 30 minuten vastgehouden terwijl de cursist betaalt, en vrijgegeven als de betaling niet lukt. De hoofdwebsite van de school blijft zoals hij is.",
+      "results": "De pagina ging op 15 oktober 2026 live met echte betalingen, en de school beheert er sindsdien haar echte cursusdagen in. De pagina is in het Spaans, met een schakelaar naar het Engels. Bij elke betaling krijgt de cursist een ontvangstbewijs en de school een melding, cursisten krijgen de dag ervoor een herinnering per e-mail, en de school beheert dagen en plaatsen vanuit haar eigen paneel.",
+      "businessResult": "Escuela Náutica de Valencia neemt cursusboekingen en aanbetalingen voor plaatsen nu online aan, op haar eigen domein en haar eigen Stripe-account.",
+      "liveLabel": "Live site",
+      "role": "Ontwerp, ontwikkeling en lancering",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Stappen om een plaats te boeken"
+        },
+        {
+          "value": "30 min",
+          "label": "Plaats vastgehouden tijdens het betalen"
+        },
+        {
+          "value": "15 okt 2026",
+          "label": "Live gegaan met echte betalingen"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Open dagen in één oogopslag",
+          "description": "Een kalender toont de dagen die de school heeft opengezet en hoeveel plaatsen er nog zijn."
+        },
+        {
+          "title": "Identiteitsnummer gecontroleerd voor de betaling",
+          "description": "DNI-, NIE- en paspoortnummers worden gevalideerd, zodat typefouten worden opgemerkt voordat iemand betaalt."
+        },
+        {
+          "title": "Aanbetaling per kaart",
+          "description": "Cursisten doen de aanbetaling voor hun plaats per kaart, op het eigen betaalaccount van de school."
+        },
+        {
+          "title": "Plaatsen vastgehouden tijdens het betalen",
+          "description": "Een plaats wordt tijdens de betaling 30 minuten vastgehouden en vrijgegeven als er niet wordt betaald."
+        },
+        {
+          "title": "Een e-mail voor beide kanten",
+          "description": "De cursist krijgt een ontvangstbewijs en de school een melding, beide in het Spaans. De cursist krijgt de dag ervoor ook een herinnering."
+        },
+        {
+          "title": "Boeken sluit vanzelf",
+          "description": "Een lege dag sluit 48 uur van tevoren. Een dag die al cursisten heeft, sluit de dag ervoor om 14.00 uur."
+        },
+        {
+          "title": "Telefonische boekingen in dezelfde lijst",
+          "description": "De school voegt de cursisten die telefonisch hebben geboekt met de hand toe, zodat elke dag al zijn plaatsen op één plek toont."
+        },
+        {
+          "title": "Alleen de gegevens die nodig zijn",
+          "description": "Identiteitsnummers worden 30 dagen na de cursusdatum verwijderd."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Front end",
+          "detail": "Single page app met React en Vite, in het Spaans met een schakelaar naar het Engels, en zelf gehoste lettertypen."
+        },
+        {
+          "area": "Backend",
+          "detail": "Een kleine PHP 8 API zonder framework, met SQLite, geplaatst op de bestaande gedeelde hosting van de school bij IONOS."
+        },
+        {
+          "area": "Betalingen",
+          "detail": "Stripe Checkout (kaart) op het eigen Stripe-account van de school; webhooks bevestigen betaalde boekingen, onbetaalde reserveringen verlopen na 30 minuten."
+        },
+        {
+          "area": "Paneel van de school",
+          "detail": "Beveiligd met een wachtwoord: boekingen per dag, handmatige invoer voor telefonische boekingen, afdrukken en CSV-export per dag, annulering van een hele dag met een bericht aan de cursisten, terugbetalingen, een wachtwoordherstel, het officiële licentieformulier als ingevulde pdf, en de open dagen en plaatsen die de openbare kalender aansturen."
+        },
+        {
+          "area": "Beveiliging en privacy",
+          "detail": "CSP- en HSTS-headers, rate limiting, en identiteitsnummers die 30 dagen na de cursusdatum worden gewist."
+        }
+      ],
+      "highlights": [
+        "Draait op de bestaande gedeelde hosting van de school, zonder nieuwe diensten om voor te betalen",
+        "Alles staat onder het eigen domein en het eigen Stripe-account van de school, dus de betalingen en de gegevens zijn van haar",
+        "Vastgehouden plaatsen voorkomen dat een boot met vijf plaatsen wordt overboekt terwijl cursisten op de betaalpagina zijn",
+        "Controle van het controlegetal van DNI- en NIE-nummers voor de betaling",
+        "Van statisch prototype tot een pagina met Stripe in vijf dagen"
+      ],
+      "companion": {
+        "title": "Het paneel van de school",
+        "summary": "Achter een wachtwoord ziet de school de boekingen per dag en voegt ze met de hand de cursisten toe die telefonisch hebben geboekt, zodat ook de plaatsen die buiten de website zijn verkocht meetellen. Ze drukt de lijst van één dag af of exporteert die, annuleert een hele dag en laat het de cursisten weten, en betaalt een betaling terug vanuit het paneel. Het officiële licentieformulier wordt vanuit de boeking ingevuld als pdf. Identiteitsnummers worden 30 dagen na de cursus verwijderd."
+      }
+    },
+    "gcg-website": {
+      "liveLabel": "Live site",
+      "title": "GCG-website",
+      "seoDescription": "Casestudy GCG-website: een levend labjournaal voor een bureau voor wetenschapsonderwijs en onderzoek. Live tekening op elke pagina, laadt in circa 1 seconde.",
+      "subtitle": "Een levend labjournaal voor een bureau voor wetenschapsonderwijs en onderzoek uit Beiroet",
+      "oneLiner": "Een website voor een bureau voor wetenschapsonderwijs en onderzoek, waar elke pagina opent met een bewegende wetenschappelijke tekening en toch in ongeveer een seconde laadt.",
+      "description": "Ghoussoub Consulting Group (GCG) geeft bijles aan leerlingen, brengt virtual reality naar klaslokalen, heeft een Excellency Program voor eindexamenleerlingen en zet onderzoek om in werkende oplossingen. In december 2026 bouwden wij de website helemaal opnieuw als een levend labjournaal: elke pagina opent met een geanimeerde wetenschappelijke tekening, met een band van beroemde vergelijkingen en acht ontdekkingen die verstopt zijn voor nieuwsgierige bezoekers.",
+      "challenge": "GCG wilde een site die aanvoelt als wetenschap, niet als een brochure. Bewegende tekeningen op elke pagina maken een site meestal traag en vermoeiend in gebruik, en het bureau wilde ook een contactformulier dat zijn berichten niet aan een externe dienst geeft.",
+      "approach": "Wij tekenden elke animatie in code en verplaatsten het tekenwerk naar een achtergrondthread, zodat de pagina zelf vrij blijft. Elke pagina wordt als gewone HTML klaargezet wanneer de site wordt gebouwd, zodat de inhoud zichtbaar is voordat er een script draait. Het contactformulier levert rechtstreeks af in de eigen inbox van GCG, met ingebouwde spambescherming.",
+      "results": "De site staat live op gcginnovate.com met acht pagina's en een licht en een donker thema. In onze eigen tests in Chrome toont de startpagina de inhoud in ongeveer 1,2 seconden, weegt die ongeveer 300 KB, en verspringt er niets tijdens het laden. Met de tekeningen op de achtergrond daalde het werk van de pagina in rust van 150 tot 300 ms per 3 seconden naar minder dan 10 ms.",
+      "businessResult": "GCG heeft een website die laat zien wat het doet, wetenschap zichtbaar gemaakt, en een contactformulier dat elk bericht rechtstreeks in de eigen inbox brengt.",
+      "role": "Ontwerp, ontwikkeling en lancering",
+      "metrics": [
+        {
+          "value": "8",
+          "label": "Pagina's"
+        },
+        {
+          "value": "1,2 s",
+          "label": "Tot de eerste inhoud"
+        },
+        {
+          "value": "36",
+          "label": "Controles voor elke release"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Een live tekening op elke pagina",
+          "description": "Elke kop staat op een geanimeerde wetenschappelijke tekening die in code is gemaakt: een atoom op de startpagina, een icosaëder voor VR op scholen, golffronten op de contactpagina."
+        },
+        {
+          "title": "Acht verborgen ontdekkingen",
+          "description": "Op de site zijn acht wetenschappelijke ontdekkingen verstopt. Een labjournaal houdt bij welke een bezoeker heeft gevonden."
+        },
+        {
+          "title": "Snel, met al die beweging",
+          "description": "De tekeningen draaien in een achtergrondthread, dus scrollen en tikken blijven soepel, en ze slapen als ze buiten beeld zijn."
+        },
+        {
+          "title": "Een contactformulier zonder tussenpersoon",
+          "description": "Berichten gaan rechtstreeks naar de eigen inbox van GCG, zonder externe formulierdienst en met ingebouwde spambescherming."
+        },
+        {
+          "title": "Beweging die u kunt uitzetten",
+          "description": "De site respecteert de instelling voor minder beweging en heeft een zichtbare knop Pause motion, een link om naar de inhoud te springen en toetsenbordtoegang tot elke verborgen ontdekking."
+        },
+        {
+          "title": "Licht en donker thema",
+          "description": "Beide volgen de systeeminstelling van de bezoeker."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Rendering",
+          "detail": "React 19 met TypeScript op Vite, met React Router. Elke pagina wordt bij de build vooraf gerenderd naar gewone HTML, zodat de inhoud zichtbaar is voordat er JavaScript draait."
+        },
+        {
+          "area": "Animatie",
+          "detail": "De wetenschappelijke tekeningen worden gerenderd in een Web Worker, buiten de main thread, en pauzeren als ze buiten beeld zijn."
+        },
+        {
+          "area": "Styling",
+          "detail": "Tailwind CSS 4, met een licht en een donker thema die de systeeminstelling volgen, en Framer Motion voor beweging in de interface."
+        },
+        {
+          "area": "Contactformulier",
+          "detail": "Een kleine dienst levert elk bericht af in de eigen mailbox van GCG, met spambescherming en zonder externe formulierdienst."
+        },
+        {
+          "area": "Deployment",
+          "detail": "GitHub Pages, automatisch gedeployd vanaf de main branch door GitHub Actions. Na elke deploy draait er een live controle."
+        }
+      ],
+      "highlights": [
+        "Werk op de main thread in rust teruggebracht van 150 tot 300 ms per 3 seconden naar minder dan 10 ms door de tekeningen naar een Web Worker te verplaatsen",
+        "Eerste inhoud in ongeveer 1,2 s op desktop en ongeveer 1,3 s op een gesimuleerde trage telefoon, zonder enige layoutverschuiving (onze eigen metingen in Chrome)",
+        "36 geautomatiseerde browsercontroles op desktop- en telefoonformaat voor elke release",
+        "Minder beweging gerespecteerd, een zichtbare knop Pause motion, een skiplink, en toetsenbordtoegang tot elke verborgen ontdekking",
+        "Eerste versie in april 2026, helemaal opnieuw gebouwd in december 2026"
+      ]
+    },
+    "voxflow": {
+      "title": "VoxFlow",
+      "seoDescription": "Een besloten, offline app die mensen door 10 minuten dagelijkse stemoefening leidt, met opnames die de telefoon nooit verlaten.",
+      "subtitle": "Een app voor dagelijkse stemoefening die volledig offline werkt",
+      "oneLiner": "Een besloten, offline app die mensen door 10 minuten dagelijkse stemoefening leidt.",
+      "description": "VoxFlow brengt de timer, de instructies, de recorder en het leesmateriaal voor stemherstel samen in één rustige routine van 10 minuten. Er is geen account nodig en elke opname blijft op de telefoon.",
+      "challenge": "Mensen die stemoefeningen doen, moesten schakelen tussen een timer, notities, een recorder en artikelen. De meeste apps voegen ook druk met reeksen en cloudaccounts toe, en dat wil deze doelgroep niet.",
+      "approach": "Wij bouwden één begeleide routine die de gebruiker op elk moment vertelt wat te doen. Opnames blijven privé, en gebruikers kunnen een vroege opname naast een recente afspelen om hun vooruitgang te horen.",
+      "results": "Een afgewerkte Android-app met onboarding, begeleide sessies, een bibliotheek met opnames, vergelijking naast elkaar, een voortgangskalender en een korte leerbibliotheek. De app werkt zonder internetverbinding.",
+      "role": "Ontwerp, ontwikkeling en release",
+      "metrics": [
+        {
+          "value": "10 min",
+          "label": "Dagelijkse routine"
+        },
+        {
+          "value": "6",
+          "label": "Oefenfasen"
+        },
+        {
+          "value": "3",
+          "label": "Manieren om opnames te vergelijken"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Een begeleide routine van 10 minuten",
+          "description": "Zes fasen vertellen u wat u moet doen, wanneer u ademt en op welke toon u mikt. Pauzeer, sla over of begin opnieuw wanneer u wilt."
+        },
+        {
+          "title": "Hoor uw vooruitgang",
+          "description": "Speel een vroege opname af tegenover een recente, na elkaar of om en om."
+        },
+        {
+          "title": "Live feedback tijdens het opnemen",
+          "description": "De app zegt het als u te zacht of te luid bent. Opnames verlaten de telefoon nooit."
+        },
+        {
+          "title": "Geen account, geen internet",
+          "description": "Alles wordt op het toestel opgeslagen en er wordt nergens iets naartoe gestuurd."
+        },
+        {
+          "title": "Een korte leerbibliotheek",
+          "description": "Tien artikelen met eenvoudige tekeningen komen vrij naarmate u vordert."
+        },
+        {
+          "title": "Vooruitgang zonder druk",
+          "description": "Een kalender en een weekdoel, zonder punten of ranglijsten."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Routine-engine",
+          "detail": "Een pure tijdlijn op tijdindex (zes fasen, samen 600 s) leidt fase, instructie, ademsignaal en toonhoogte af van één klok."
+        },
+        {
+          "area": "App-shell",
+          "detail": "React Native 0.81, Expo SDK 54 en Expo Router, React 19, TypeScript; expo-haptics en expo-keep-awake voor sessies."
+        },
+        {
+          "area": "Lokale datalaag",
+          "detail": "AsyncStorage met versies en namespaces, met schemavalidatie bij het lezen; de context bewaart elke wijziging."
+        },
+        {
+          "area": "Audio opnemen en afspelen",
+          "detail": "Opname met expo-audio HIGH_QUALITY en live niveaumeting; golfvormen afgeleid van de bytes van het bestand; A/B-afspelen met run-tokens."
+        },
+        {
+          "area": "Offline inhoud en export",
+          "detail": "Meegeleverde artikelen met tekeningen in react-native-svg, 35 leesteksten in EN, AR (RTL), FR, IT; JSON-export via expo-file-system."
+        }
+      ],
+      "highlights": [
+        "Drie A/B-vergelijkingsmodi, waarbij het afspelen wordt afgebroken met run-tokens",
+        "Geen enkele netwerkaanroep tijdens gebruik: elke byte blijft op het toestel",
+        "Golfvormen deterministisch getekend uit de echte bytes van het audiobestand",
+        "Tien artikelen die bij mijlpalen vrijkomen, met zeven met de hand getekende anatomische tekeningen"
+      ]
+    },
+    "basemile": {
+      "title": "BaseMile",
+      "subtitle": "Een gratis open source hardloopcoach die elke loop op hartslag begeleidt",
+      "oneLiner": "Een gratis open source hardloopcoach op hartslag die volledig op de telefoon draait.",
+      "description": "BaseMile is een hardloopcoach voor de cardiodagen van de Foundational Fitness-week uit het boek Protocols van Andrew Huberman. De app koppelt met een Bluetooth-borstband, spreekt aanwijzingen uit met de eigen stem van de telefoon en zet elke loop om in duidelijke trends. Het is een onafhankelijk project, niet verbonden aan en niet onderschreven door Andrew Huberman of Huberman Lab.",
+      "previewAlt": "Het live loopscherm van BaseMile met de hartslag in Zone 2 en de coach aan",
+      "seoDescription": "BaseMile: gratis open source hardloopcoach die elke loop begeleidt op hartslag via een Bluetooth-borstband. Geen account, geen server, data op de telefoon.",
+      "challenge": "De meeste fitnessapps willen een account, een abonnement en de cloud. Een hartslagcoach moet bovendien blijven praten met de telefoon in een zak, het scherm uit en geen signaal.",
+      "approach": "Wij bouwden drie soorten lopen: Long-lopen in Zone 2 onder een MAF-plafond, Medium-lopen op 75 tot 85% van de maximale hartslag, en Brief-lopen als 30/60-herhalingen of een 4x4. Alles draait op de telefoon, zonder account, zonder server, zonder synchronisatie en zonder AI.",
+      "results": "Uitgebracht als open source op 18 oktober 2026 onder de GPL-3.0, met een ondertekende Android-APK op GitHub. Sinds 31 oktober 2026 staat de app ook gratis in de App Store voor iPhone.",
+      "role": "Ontwerp, ontwikkeling en open source release",
+      "liveLabel": "Broncode op GitHub",
+      "androidLabel": "Android-APK",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Soorten lopen"
+        },
+        {
+          "value": "4",
+          "label": "Trends die in de tijd worden gevolgd"
+        },
+        {
+          "value": "0",
+          "label": "Accounts, servers of synchronisatie"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Drie soorten lopen",
+          "description": "Long-lopen in Zone 2 onder een MAF-plafond, Medium-lopen op 75 tot 85% van het maximum, en Brief-lopen als 30/60-herhalingen of een 4x4."
+        },
+        {
+          "title": "Live hartslag van een borstband",
+          "description": "Koppelt met elke standaard Bluetooth-hartslagband. De Garmin HRM-Dual is de band waarmee is getest."
+        },
+        {
+          "title": "Gesproken aanwijzingen die offline werken",
+          "description": "De aanwijzingen gebruiken de eigen stem van de telefoon. De coach blijft dus praten zonder signaal en, op Android, met het scherm uit."
+        },
+        {
+          "title": "Voice Mode",
+          "description": "Een handsfree scherm dat een strikte hartslagband aanhoudt en u vertelt wanneer u eruit raakt."
+        },
+        {
+          "title": "Trends, routes en tests",
+          "description": "MAF-tempo, ontkoppeling, trainingsbelasting en wekelijkse minuten in Zone 2, een heatmap van uw routes, en tests zoals rusthartslag en maximale hartslag."
+        },
+        {
+          "title": "Uw lopen blijven op de telefoon",
+          "description": "Geen account, server of synchronisatie. Het netwerk wordt alleen gebruikt voor weer, hoogte en kaarttegels, en weer en hoogte kunt u uitzetten."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App-shell",
+          "detail": "Expo SDK 55 en React Native 0.83 met Expo Router en TypeScript. Android is het platform waarop vooral is getest; de iPhone-build staat in de App Store."
+        },
+        {
+          "area": "Hartslag via BLE",
+          "detail": "react-native-ble-plx zoekt naar de dienst 0x180D en leest 0x2A37-frames uit (hartslag als uint8 of uint16, verbruikte energie, RR-intervallen), en schrijft die hooguit één keer per seconde naar een Zustand-store."
+        },
+        {
+          "area": "Scherm uit op Android",
+          "detail": "Een kleine lokale Expo-module draait een foreground service en houdt een headless JS-taak open tot de loop eindigt, zodat de aanwijzingen blijven komen met het scherm uit."
+        },
+        {
+          "area": "Stem",
+          "detail": "expo-speech met de eigen tekst-naar-spraak-engine van de telefoon, zodat elke aanwijzing offline werkt."
+        },
+        {
+          "area": "Kaarten",
+          "detail": "MapLibre met een inline, ingekorte vectorstijl van OpenFreeMap. De stijl zit in de app, dus het spoor van de loop wordt ook zonder signaal getekend."
+        },
+        {
+          "area": "Data",
+          "detail": "Lopen en metingen in SQLite op het toestel. Open-Meteo levert weer en terreinhoogte, achter een schakelaar in de instellingen."
+        }
+      ],
+      "highlights": [
+        "Volledig lokaal: geen account, geen server, geen synchronisatie, geen AI, en de cloudback-up van Android uitgeschakeld voor de app",
+        "De enige netwerkaanroepen gaan naar Open-Meteo (weer en hoogte, optioneel) en naar de kaarttegels van OpenFreeMap, zonder sleutel",
+        "Een nagebootste hartslagbron schrijft naar dezelfde store als de band, zodat het loopscherm zonder band te testen is",
+        "Meer dan 400 Vitest-tests, van de 0x2A37-parser tot de aanwijzingen van de coach",
+        "GPL-3.0-or-later, met SPDX-licentieheaders in de bronbestanden"
+      ]
+    },
+    "plateclimb": {
+      "title": "PlateClimb",
+      "subtitle": "Een gratis open source trainingsapp voor het Foundational Fitness-programma van 12 weken",
+      "oneLiner": "Een gratis open source trainingsapp met één programma van 12 weken, volledig offline.",
+      "description": "PlateClimb bevat één programma, Foundational Fitness, van 12 weken. Elke week heeft drie krachtdagen, drie cardiodagen en een dag voor rust en mobiliteit, volgens de structuur die Andrew Huberman beschrijft in Protocols. Het is een onafhankelijk project, niet verbonden aan en niet onderschreven door Andrew Huberman of Huberman Lab.",
+      "previewAlt": "De beendag in PlateClimb met de sets, herhalingen, het gewicht en de rust per oefening",
+      "seoDescription": "PlateClimb: gratis open source trainingsapp voor het Foundational Fitness-programma van 12 weken. Elke oefening voorgeschreven, volledig offline, geen account.",
+      "challenge": "De meeste fitnessapps willen een account, een abonnement en de cloud, en laten u daarna zelf het programma samenstellen. Een vast plan volgen in de sportschool hoort een paar tikken te kosten, zonder signaal.",
+      "approach": "Wij hebben het hele programma als lokale gegevens in de app gezet. Blok 1, week 1 tot 6, is zwaarder. Blok 2, week 7 tot 11, gebruikt meer herhalingen. Week 12 is rust. Elke oefening heeft sets, een bereik voor herhalingen, een RPE-doel, rust en een startgewicht.",
+      "results": "Uitgebracht als open source op 18 oktober 2026 onder de GPL-3.0, met een ondertekende Android-APK op GitHub. Sinds 2 november 2026 staat de app ook gratis in de App Store voor iPhone.",
+      "role": "Ontwerp, ontwikkeling en open source release",
+      "liveLabel": "Broncode op GitHub",
+      "androidLabel": "Android-APK",
+      "metrics": [
+        {
+          "value": "12",
+          "label": "Weken in het programma"
+        },
+        {
+          "value": "2",
+          "label": "Alternatieven per oefening"
+        },
+        {
+          "value": "0",
+          "label": "Accounts, servers of synchronisatie"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Eén programma van 12 weken",
+          "description": "Blok 1 is zwaarder, blok 2 gebruikt meer herhalingen, en week 12 is rust."
+        },
+        {
+          "title": "Een duidelijk weekritme",
+          "description": "Drie krachtdagen, drie cardiodagen, en een dag voor rust en mobiliteit."
+        },
+        {
+          "title": "Elke oefening voorgeschreven",
+          "description": "Sets, bereik voor herhalingen, RPE-doel, rust en een startgewicht voor elke oefening."
+        },
+        {
+          "title": "Sets snel vastleggen",
+          "description": "Uw laatste gewichten zijn ingevuld, met een rusttimer tussen de sets. U beslist wanneer er gewicht bij komt."
+        },
+        {
+          "title": "Alternatieven en hulp bij de uitvoering",
+          "description": "Twee alternatieven per oefening als een toestel bezet is, plus foto's van de oefening en links naar gratis video's over de uitvoering."
+        },
+        {
+          "title": "Uw trainingen blijven op de telefoon",
+          "description": "Geen account, server of synchronisatie. Het netwerk wordt alleen gebruikt om oefeningsfoto's te laden."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App-shell",
+          "detail": "Expo SDK 54 en React Native met Expo Router en TypeScript. Android is het platform waarop vooral is getest; de iPhone-build staat in de App Store."
+        },
+        {
+          "area": "Programma als data",
+          "detail": "Het Foundational Fitness-programma van 12 weken zit als lokale gegevens in de app: blokken, weken, dagen, oefeningen, voorschriften en twee vervangingen per oefening."
+        },
+        {
+          "area": "Trainingslogboek",
+          "detail": "Sets, gewichten en herhalingen worden opgeslagen in SQLite op het toestel. De volgende sessie wordt vooraf ingevuld vanuit de vorige, en geen gewicht gaat vanzelf omhoog."
+        },
+        {
+          "area": "Oefeningsfoto's",
+          "detail": "Geladen uit de openbare free-exercise-db op GitHub, met een meegeleverde vervangende afbeelding als de telefoon offline is."
+        }
+      ],
+      "highlights": [
+        "Volledig lokaal: geen account, geen server, geen synchronisatie en geen AI",
+        "Gewichten de eerste keer vooraf ingevuld vanuit het programma, daarna vanuit de vorige sessie",
+        "Een rusttimer tussen de sets, opbouwende warming-upsets, en kg of lb met stappen ter grootte van een schijf",
+        "GPL-3.0-or-later, met SPDX-licentieheaders in de bronbestanden"
+      ]
+    },
+    "woop": {
+      "title": "WOOP",
+      "subtitle": "Een rustige Android-planner om doelen te stellen met WOOP, met als-dan-plannen en korte check-ins",
+      "oneLiner": "Een gratis open source Android-planner om doelen te stellen met WOOP, die nooit online gaat.",
+      "description": "WOOP leidt u door de vier stappen van mentaal contrasteren, Wish, Outcome, Obstacle en Plan, de methode uit het onderzoek van Gabriele Oettingen die Andrew Huberman bespreekt in Protocols. De app maakt van elk obstakel een als-dan-plan en haalt u terug voor korte check-ins. Het is een onafhankelijk project, niet verbonden aan en niet onderschreven door Gabriele Oettingen, WOOP My Life, Andrew Huberman of Huberman Lab.",
+      "previewAlt": "Het scherm Today van WOOP met de wens in focus en het bijbehorende als-dan-plan",
+      "seoDescription": "Gratis open source Android-planner om doelen te stellen met WOOP: als-dan-plannen, check-ins en herinneringen. Geen internettoestemming, geen account.",
+      "challenge": "WOOP werkt het best als u het opschrijft en opnieuw leest wanneer de motivatie zakt. Papier raakt zoek, en de meeste productiviteitsapps voegen reeksen, scores en accounts toe die een zware dag erger maken. Het plan moet in beeld blijven zonder aandacht te vragen.",
+      "approach": "Wij gaven elke stap een eigen scherm, met één vraag, automatisch opslaan en voorbeelden binnen handbereik. Elk obstakel krijgt een eigen als-dan-plan, het plan waarop u zich richt staat in een widget op het startscherm, en herinneringen halen u terug voor een check-in van één minuut die het plan bijstelt als het niet werkte.",
+      "results": "Uitgebracht als open source op 25 oktober 2026 onder de GPL-3.0, met een ondertekende Android-APK op GitHub. De app heeft geen internettoestemming, dus niets van wat u schrijft kan de telefoon verlaten.",
+      "role": "Ontwerp, ontwikkeling en open source release",
+      "liveLabel": "Broncode op GitHub",
+      "androidLabel": "Android-APK",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Stappen, één vraag per scherm"
+        },
+        {
+          "value": "13",
+          "label": "Bevindingen in het tabblad Science"
+        },
+        {
+          "value": "0",
+          "label": "Internettoestemmingen, accounts of reeksen"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Eén vraag per scherm",
+          "description": "Wish, Outcome, Obstacle en Plan krijgen elk een scherm, met automatisch opslaan, spraakinvoer en voorbeelden op één tik afstand."
+        },
+        {
+          "title": "Een als-dan-plan voor elk obstakel",
+          "description": "Maximaal drie obstakels, elk met een eigen plan \"Als…, dan ga ik…\", waarbij het deel \"als\" wordt ingevuld vanuit het obstakel."
+        },
+        {
+          "title": "Check-ins van één minuut",
+          "description": "Lees de WOOP opnieuw, geef aan of het obstakel zich voordeed, en stel dan het plan bij, ga door of laat de wens los."
+        },
+        {
+          "title": "Herinneringen die u terughalen",
+          "description": "Seintjes om een nieuwe WOOP te schrijven op de dagen die u kiest, en een schema van check-ins voor elke WOOP."
+        },
+        {
+          "title": "Een widget op het startscherm",
+          "description": "Het als-dan-plan waarop u zich richt, in één oogopslag, met een knop voor de check-in als er een aan de beurt is."
+        },
+        {
+          "title": "De wetenschap, beoordeeld",
+          "description": "Elke bevinding waarop de app steunt, met het label Strong, Good, Early, Hypothesis of Practitioner."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App-shell",
+          "detail": "Kotlin en Jetpack Compose (Material 3) in één activity met Navigation Compose. Android 8 en hoger, target SDK 36."
+        },
+        {
+          "area": "Data",
+          "detail": "Room (SQLite) op het toestel voor WOOP's, obstakels, check-ins en herinneringen. Geen internettoestemming, geen account, en de back-up van Android uitgeschakeld."
+        },
+        {
+          "area": "Herinneringen",
+          "detail": "AlarmManager met exacte alarmen, opnieuw ingepland na een herstart, een tijdwijziging of een update van de app. Meldingen openen rechtstreeks de nieuwe WOOP of de juiste check-in."
+        },
+        {
+          "area": "Widget",
+          "detail": "Jetpack Glance tekent het focusplan als één zin en past de tekstgrootte aan zodat het deel \"dan\" nooit wordt afgekapt. De widget wordt opnieuw getekend als een WOOP verandert of een check-in aan de beurt is."
+        }
+      ],
+      "highlights": [
+        "Geen internettoestemming: de app kan nergens iets naartoe sturen",
+        "Lettertype Atkinson Hyperlegible, grote aanraakdoelen, donkere modus, getest op 200% lettergrootte",
+        "Geen reeksen of scores: \"Let it go\" telt als uitkomst, naast \"Achieved\"",
+        "15 unittests voor de timing van herinneringen en 11 databasetests op de emulator",
+        "GPL-3.0-or-later, met SPDX-licentieheaders in de bronbestanden"
+      ]
+    },
+    "breathebreak": {
+      "title": "BreatheBreak",
+      "seoDescription": "Een app in de menubalk van de Mac die mensen met een bureaubaan herinnert aan korte adempauzes, en stil blijft tijdens gesprekken en in de Focus-modus.",
+      "subtitle": "Ademherinneringen in de menubalk van de Mac voor lange dagen achter het scherm",
+      "oneLiner": "Een app in de menubalk van de Mac die mensen met een bureaubaan herinnert aan korte adempauzes.",
+      "description": "BreatheBreak staat in de menubalk van de Mac en stelt tijdens de werkdag korte ademoefeningen voor. De app blijft stil tijdens gesprekken, in de Focus-modus en buiten werktijd.",
+      "challenge": "Ademapps helpen alleen als u ze midden in een taak gebruikt, maar er een openen breekt uw concentratie. De herinneringen moesten er de hele dag zijn zonder in de weg te zitten.",
+      "approach": "Wij bouwden drie niveaus van herinnering, van een kleine puls van het symbool tot een oefening op het volledige scherm die maar af en toe verschijnt. Het schema past zich aan op hoe vaak de gebruiker een sessie echt afmaakt.",
+      "results": "Een afgewerkte Mac-app met een afteller, uitstellen, begeleide ademoefeningen en een eenvoudige test voor het inhouden van de adem met een trend over 7 dagen. Alle gegevens blijven op de Mac.",
+      "role": "Ontwerp, ontwikkeling en release",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Ademoefeningen"
+        },
+        {
+          "value": "3",
+          "label": "Niveaus van herinnering"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Weet wanneer het stil moet zijn",
+          "description": "Slaat herinneringen over buiten werktijd, tijdens gesprekken en in de Focus-modus."
+        },
+        {
+          "title": "Past zich aan uw gewoonten aan",
+          "description": "Stelt meer of minder herinneringen voor op basis van hoeveel sessies u per week afmaakt."
+        },
+        {
+          "title": "Standaard zacht",
+          "description": "De meeste herinneringen zijn een kleine puls van het symbool of een bericht in de hoek. Slechts enkele openen een volledige oefening."
+        },
+        {
+          "title": "Adem inhouden bijhouden",
+          "description": "Een dagelijkse meting van het inhouden van de adem, met reeksen, gemiddelden en een grafiek over 7 dagen."
+        },
+        {
+          "title": "Uw gegevens blijven op uw Mac",
+          "description": "Elke sessie wordt lokaal opgeslagen, met export naar een spreadsheet in één klik."
+        },
+        {
+          "title": "Draait op de achtergrond",
+          "description": "Geen symbool in het Dock, en de app kan automatisch starten wanneer u inlogt."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App-shell",
+          "detail": "SwiftUI MenuBarExtra window scene als LSUIElement-agent op macOS 14+; @MainActor AppState als bron van waarheid, OverlayCoordinator verbindt Combine met AppKit."
+        },
+        {
+          "area": "Planning",
+          "detail": "DispatchSourceTimer met bewaarde datum van de volgende afgang en eerst eenmalig, dan herhalend voor uitstellen; Control Pause gebruikt UNCalendarNotificationTrigger."
+        },
+        {
+          "area": "Integratie met het systeem",
+          "detail": "Focus afgeleid uit DoNotDisturb Assertions.json plus controlcenter/ncprefs; vergaderingen via polling van bundle-ID's met NSWorkspace; starten bij inloggen via SMAppService."
+        },
+        {
+          "area": "Datalaag",
+          "detail": "SwiftData @Model BreathSession met #Predicate-fetches voor reeksen, gemiddelden van Control Pause en het weekpercentage; trend met Swift Charts; CSV-export."
+        }
+      ],
+      "highlights": [
+        "Het gat rond de Focus-modus in de App Sandbox (geen openbare API) opgelost door DoNotDisturb Assertions.json te parsen, met fallbacks, begrensd en gecachet",
+        "Onderbrekingen in drie niveaus (puls van het symbool, toast aan de rand, NSPanel-overlay), afhankelijk van het aantal cycli en de trainingsfase geïnspireerd op Buteyko",
+        "De toestandsmachine TrainingPhase stelt voor een niveau omhoog te gaan bij 80%+ wekelijkse voltooiing, of rustiger aan te doen onder 50%",
+        "Declaratieve adem-engine: elke oefening is een reeks BreathPhase-waarden die de overlay en de toast op dezelfde manier animeren",
+        "Defensieve audio met een fallback in drie stappen (NSSound op naam, NSSound uit bestand, AudioServices)"
+      ]
+    },
+    "sems-energy-management": {
+      "title": "Likwiid Home",
+      "subtitle": "Stroomverbruik per groep en bediening van de woning op één kleine hub, in gebruik in een pilotwoning in Libanon",
+      "oneLiner": "Een kleine hub in huis die toont wat elke groep verbruikt en de gordijnen, airco en tv's van binnenuit bedient.",
+      "description": "Libanese woningen wisselen elke dag tussen netstroom, een generator en stroomstoringen. Likwiid Home is een kleine hub die in de woning staat, elke bemeterde groep uitleest en gordijnen, airco en tv's bedient vanuit een telefoon-app of een wandscherm.",
+      "previewAlt": "Startscherm van de telefoon-app van Likwiid Home met een demowoning",
+      "seoDescription": "Casestudy: Likwiid Home, een hub die elke dag draait in een pilotwoning in Libanon, met verbruik per groep, bediening per kamer en een wandscherm van 7 inch.",
+      "challenge": "Netstroom komt en gaat in Libanon, en het internet gaat vaak mee. De bediening moet hier offline blijven werken, het systeem moet na een storing vanzelf herstellen, en het verbruik moet per groep zichtbaar zijn, niet als één totaal voor het huis.",
+      "approach": "Wij bouwden een hub op een Raspberry Pi met Home Assistant eronder. Daarbovenop schreven wij onze eigen server, een Android-app die koppelt met een QR-code, en een aanraakscherm van 7 inch voor aan de wand. De app en het scherm praten met de hub via het thuisnetwerk, en de hub bewaakt zijn eigen temperatuur en netwerk en herstelt zichzelf.",
+      "results": "Likwiid Home draait elke dag in één pilotwoning in Libanon: 7 bemeterde groepen met dag- en weekgeschiedenis, 3 gemotoriseerde gordijnen, de airco, 2 tv-boxen en kamersensoren. De app heeft vier tabbladen, Home, Rooms, Energy en System, en dekt nu ook zonnepanelen en batterijen, het weer voor 16 dagen en een pagina over internet thuis met advertentieblokkering. De metingen van de automaten in de pilotwoning komen nog een paar keer per dag binnen via de cloud van hun fabrikant en zijn dus niet live. Voor woningen van klanten kiezen wij apparaten die lokaal werken. Hierna gepland: meting van het hele huis per seconde. De schermafbeeldingen tonen demogegevens.",
+      "role": "Hardware, architectuur, ontwerp en ontwikkeling",
+      "metrics": [
+        {
+          "value": "7",
+          "label": "Bemeterde groepen",
+          "basis": "elk met watt, volt, ampère en kWh"
+        },
+        {
+          "value": "2",
+          "label": "Schermen die gelijk lopen",
+          "basis": "telefoon-app en wandscherm"
+        },
+        {
+          "value": "1",
+          "label": "Hub in de woning",
+          "basis": "draait de server van de app, het wandscherm en de geschiedenis"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Stroomverbruik per groep",
+          "description": "Watt, volt, ampère en kWh voor elke bemeterde groep, een totaal voor het huis, en grafieken over 24 uur en 7 dagen met kWh per dag."
+        },
+        {
+          "title": "Veilig schakelen",
+          "description": "Elke groep kan worden in- of uitgeschakeld vanuit de app of aan de wand, altijd eerst met een bevestiging."
+        },
+        {
+          "title": "Kamers",
+          "description": "Gemotoriseerde gordijnen via 433 MHz, de airco via het lokale netwerk, tv-boxen met afstandsbedieningstoetsen en volume, en temperatuur en luchtvochtigheid per kamer."
+        },
+        {
+          "title": "Zonnepanelen en batterijen",
+          "description": "Wat de panelen opwekken, wat de woning verbruikt en het batterijniveau, per uur, dag en week."
+        },
+        {
+          "title": "Internet thuis",
+          "description": "Actuele snelheid, welke apparaten en apps de verbinding gebruiken, en advertenties en trackers geblokkeerd voor elk apparaat in huis."
+        },
+        {
+          "title": "Zorgt voor zichzelf",
+          "description": "De hub bewaakt zijn eigen temperatuur en netwerk, herstelt vanzelf na een storing en stuurt dan een melding."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Hub",
+          "detail": "Raspberry Pi 4 met Home Assistant in Docker, met daarbovenop onze eigen TypeScript-server (Fastify en SQLite) waarmee de app en het scherm praten."
+        },
+        {
+          "area": "Apparaten",
+          "detail": "ESP32-bordjes op ESPHome sturen de gordijnen aan via 433 MHz en lezen de kamersensoren uit. Bemeterde wifi-automaten, de airco en de tv-boxen sluiten aan via Home Assistant. De automaten in de pilotwoning melden nog via de cloud van hun fabrikant. Voor woningen van klanten kiezen wij apparaten die lokaal werken."
+        },
+        {
+          "area": "Apps",
+          "detail": "Een Android-app in React Native en Expo met vier tabbladen (Home, Rooms, Energy, System), gekoppeld met een QR-code, en een aanraakscherm aan de wand dat door de hub wordt aangestuurd. Buitenshuis verbindt de app via een relay."
+        }
+      ],
+      "highlights": [
+        "De telefoon-app en het wandscherm berekenen de stroomgeschiedenis met dezelfde regels, bijeengehouden door een gedeelde test, zodat beide dezelfde cijfers tonen",
+        "Metingen zijn eerlijk over hun grenzen: de automaten in de pilotwoning melden maar een paar keer per dag via de cloud van hun fabrikant, en de schermen zeggen dat in plaats van live gegevens te veinzen",
+        "Elke actie die stroom onderbreekt of iets herstart vraagt om een tweede tik, en de server accepteert alleen opdrachten van een vaste lijst",
+        "Gepland: meting van het hele huis per seconde"
+      ],
+      "companion": {
+        "title": "Het wandscherm",
+        "summary": "Een aanraakscherm van 7 inch aan de wand toont dezelfde woning in één oogopslag: verbruik per groep, een totaal voor het huis met grafieken over 24 uur en 7 dagen, klimaat, tv en gordijnen. Het werkt zonder internet, en elke schakelaar die stroom onderbreekt vraagt eerst om een tweede tik."
+      }
+    },
+    "rag-regulation": {
+      "title": "Q&A over EU-regelgeving",
+      "subtitle": "Antwoorden met bronvermelding uit de officiële teksten van vijf EU-wetten, in het Engels en het Duits",
+      "oneLiner": "Stel een vraag over EU-regels voor verzekeringen, financiën of gegevens en krijg een antwoord dat het precieze artikel en lid vermeldt.",
+      "description": "Een systeem dat vragen beantwoordt over vijf EU-wetten uit EUR-Lex: de Richtlijn verzekeringsdistributie, Solvency II, de AVG (GDPR), DORA en de AI Act, in het Engels en het Duits. Elke bewering in een antwoord linkt naar het artikel en het lid waar ze vandaan komt, en het systeem weigert te antwoorden als de teksten de vraag niet dekken.",
+      "previewAlt": "Q&A over EU-regelgeving beantwoordt een vraag over de AVG met verwijzingen naar artikel 33",
+      "seoDescription": "Open source Q&A-systeem over vijf EU-wetten in het Engels en Duits, met antwoorden die het precieze artikel en lid vermelden. Java, Spring AI, pgvector.",
+      "challenge": "Juridische tekst is lang, vol kruisverwijzingen en geschreven in meer dan één taal. Een algemene chatbot antwoordt stellig, ook als het fout is, en biedt geen manier om na te gaan waar een antwoord vandaan komt.",
+      "approach": "Wij splitsten elke wet in passages per artikel en lid, doorzochten ze op twee manieren tegelijk (op betekenis en op exacte woorden), lieten een tweede model de beste treffers opnieuw rangschikken, en lieten Claude alleen vanuit die passages antwoorden, met een bronvermelding bij elke passage. Embeddings en reranking draaien lokaal met open modellen.",
+      "results": "Op een set van 68 testvragen in beide talen stond het juiste artikel bij 98,3% van de beantwoordbare vragen in de eerste vijf resultaten, scoorden de antwoorden 0,996 op trouw aan hun bronnen, en werden alle 8 vragen buiten de teksten geweigerd. De code is open source onder de MIT-licentie.",
+      "role": "Ontwerp, ontwikkeling en evaluatie",
+      "liveLabel": "Broncode op GitHub",
+      "metrics": [
+        {
+          "value": "98,3%",
+          "label": "Juiste artikel in de top 5",
+          "basis": "60 beantwoordbare testvragen"
+        },
+        {
+          "value": "0,996",
+          "label": "Trouw aan de bronnen",
+          "basis": "beoordeeld door een apart model"
+        },
+        {
+          "value": "8 van 8",
+          "label": "Vragen buiten het bereik geweigerd"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Antwoorden die u kunt controleren",
+          "description": "Elke bewering linkt naar de wet, het artikel en het lid waarop ze steunt, met de bronpassage op één klik afstand."
+        },
+        {
+          "title": "Zegt het als het iets niet weet",
+          "description": "Als de gevonden teksten de vraag niet dekken, zegt het antwoord dat in plaats van te gokken."
+        },
+        {
+          "title": "Engels en Duits",
+          "description": "Stel uw vraag in een van beide talen en krijg bronnen in dezelfde taal, of kies zelf de taal van de bronnen."
+        },
+        {
+          "title": "Twee manieren van zoeken, daarna een tweede blik",
+          "description": "Zoeken op betekenis en zoeken op exacte woorden lopen samen, en een rerankingmodel zet de beste passages bovenaan."
+        },
+        {
+          "title": "Gemeten, niet aangenomen",
+          "description": "Een testset van 68 vragen vergelijkt drie zoekmodi op trefkans, rangschikking, trouw aan de bronnen en weigeringen."
+        },
+        {
+          "title": "Draait op één machine",
+          "description": "Docker Compose start de database en de app. Embeddings en reranking gebruiken lokale open modellen."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Corpus",
+          "detail": "Vijf wetten uit EUR-Lex in het Engels en het Duits, verwerkt tot 4.771 passages per artikel en lid, met hun bronverwijzingen."
+        },
+        {
+          "area": "Retrieval",
+          "detail": "PostgreSQL 17 met pgvector (HNSW) voor vectoren en BM25 over de full-text-index, samengevoegd met reciprocal rank, en daarna een meertalige cross-encoder reranker."
+        },
+        {
+          "area": "Embeddings",
+          "detail": "multilingual-e5-small via Spring AI ONNX transformers, in de JVM, zodat geen tekst de machine verlaat voor embedding."
+        },
+        {
+          "area": "Generatie",
+          "detail": "Claude via de Anthropic Java SDK met een gestructureerd antwoord: een vlag of de vraag te beantwoorden is, en het antwoord met een bronmarkering na elke bewering."
+        },
+        {
+          "area": "Front end en oplevering",
+          "detail": "React en Vite met klikbare bronverwijzingen, geserveerd door Spring Boot; Docker Compose voor de app en de database."
+        }
+      ],
+      "highlights": [
+        "Hybride zoeken plus reranking bracht het juiste artikel in de top 5 van 95,0% (alleen vectoren) naar 98,3%, en de MRR van 0,866 naar 0,947",
+        "Een eerste rangschikking op trefwoorden maakte hybride zoeken slechter dan alleen vectoren. Die is daarom vervangen door BM25, en de README zegt dat ook",
+        "Elk cijfer op deze pagina komt uit de evaluatieresultaten die in de repository zijn vastgelegd"
+      ]
+    },
+    "gite-de-la-gorge": {
+      "title": "Website voor een wandelgîte",
+      "subtitle": "De wijzigingen waar een familiegîte in de Marokkaanse Midden-Atlas om vroeg, en een voorbeeld van de eigen inhoud dat eerst voor de telefoon is gemaakt",
+      "oneLiner": "Drie wijzigingen aan de website van een wandelgîte, uitgevoerd zoals gevraagd, en een voorbeeld van dezelfde inhoud dat eerst voor de telefoon is gemaakt.",
+      "description": "Gîte de la Gorge is een wandelgîte van een familie, in een gerenoveerd traditioneel Amazigh-huis in Chaabt, in de Midden-Atlas bij Boulemane. Er kunnen tot 40 mensen slapen, en er komen wandelaars, mountainbikers, paragliders en schoolgroepen. De familie runt de gîte tussen Marokko en Frankrijk, en de website heeft ze zelf gebouwd.",
+      "previewAlt": "Het voorbeeld van de website van Gîte de la Gorge voor de telefoon, dat opent met de gîte bij zonsondergang in Chaabt",
+      "seoDescription": "Familiegîte voor wandelaars in de Marokkaanse Midden-Atlas: de drie websitewijzigingen waar de eigenaar om vroeg, en een telefoonvoorbeeld van de eigen inhoud.",
+      "challenge": "De eigenaar wilde drie dingen op de website: geen contactformulier, omdat hij per e-mail en telefoon antwoordt en het formulier in de weg zat; één telefoonnummer eraf; en het gastenboek van 2025 en 2026 erbij. Hij wilde geen online boekingen. Gasten schrijven of bellen, en de familie antwoordt hun rechtstreeks.",
+      "approach": "Wij hebben precies die drie wijzigingen gedaan op de site die de familie al had, en al het andere gelaten zoals het was. De handgeschreven pagina's van het gastenboek zijn uitgetypt en gepubliceerd als twee nieuwe pagina's met hun foto's, bereikbaar vanuit het menu. De familie heeft elke pagina gecontroleerd voordat er iets live ging. Los daarvan hebben wij hun eigen tekst en foto's opnieuw opgebouwd als een voorbeeld dat eerst voor de telefoon is gemaakt, in het Frans en het Engels, om te laten zien hoe dezelfde site er op een telefoon uit kan zien, nog steeds zonder boekingen.",
+      "results": "De drie wijzigingen gingen live op 1 december 2026. Het voorbeeld staat online en blijft buiten de zoekmachines: een zoeker voor de 30 wandelingen die de gîte aanbiedt, de prijzen in dirham met een schatting voor het verblijf, een muur van 133 berichten uit het gastenboek van 2010 tot 2024, en een routepagina met een kaart en het gedrukte kaartje van de familie, waarvan de achterkant dient als wegenkaart naar de gîte. Elke manier om iets te vragen eindigt in een e-mail of een telefoontje naar de familie, zoals de eigenaar het wil.",
+      "businessResult": "Gîte de la Gorge heeft de drie gevraagde wijzigingen live op de eigen website, en een voorbeeld van de inhoud voor de telefoon in het Frans en het Engels.",
+      "liveLabel": "Bekijk het voorbeeld",
+      "role": "Wijzigingen aan de bestaande site, pagina's van het gastenboek, en ontwerp en bouw van het voorbeeld",
+      "platformLabel": "Website, eerst voor de telefoon",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Wijzigingen waar de eigenaar om vroeg, live op 1 december 2026"
+        },
+        {
+          "value": "30",
+          "label": "Wandelingen in de zoeker van het voorbeeld"
+        },
+        {
+          "value": "133",
+          "label": "Berichten uit het gastenboek van 2010 tot 2024 in het voorbeeld"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Rechtstreeks contact, geen formulier",
+          "description": "Het contactformulier is van de site gehaald. Gasten schrijven of bellen de familie, en zo antwoordt de eigenaar het liefst."
+        },
+        {
+          "title": "Het gastenboek van 2025 en 2026",
+          "description": "8 handgeschreven berichten in het Frans, Engels en Duits, één met Arabisch, uitgetypt als twee nieuwe pagina's met 11 foto's."
+        },
+        {
+          "title": "Niets voorgoed verwijderd",
+          "description": "Elke eerdere versie van de bewerkte pagina's is bewaard, en de familie heeft elke pagina gecontroleerd voordat die live ging."
+        },
+        {
+          "title": "Een zoeker voor 30 wandelingen",
+          "description": "Filter op lengte, niveau en hoe u er komt. Vraagt u naar een wandeling, dan wordt er een bericht geschreven dat u kunt kopiëren, mailen of per telefoon kunt sturen."
+        },
+        {
+          "title": "Een schatting voor het verblijf",
+          "description": "Kies het aantal personen, de nachten en de maaltijden, en de prijs in dirham telt mee op. Er staat duidelijk bij dat de gîte de prijs bevestigt."
+        },
+        {
+          "title": "Frans en Engels",
+          "description": "Het hele voorbeeld is in beide talen te lezen, van de wandelingen tot de routepagina."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Huidige site",
+          "detail": "Aanpassingen binnen de eigen WordPress-site en het eigen thema van de familie: contactformulier en één nummer verwijderd, twee pagina's van het gastenboek met galerijen toegevoegd aan het menu, de link voor een offerte verwezen naar de contactgegevens, en het gedrukte kaartje van de familie toegevoegd aan de contactgegevens. Paginarevisies bewaren elke eerdere versie."
+        },
+        {
+          "area": "Voorbeeld",
+          "detail": "Single page app in React, gebouwd met Vite, React Router en Framer Motion, een Leaflet-kaart voor de route, gehost op GitHub Pages en gemarkeerd als noindex."
+        },
+        {
+          "area": "Inhoud",
+          "detail": "Alleen de eigen tekst, prijzen en foto's van de gîte, omgezet naar JSON en verkleind naar WebP, zonder metadata."
+        },
+        {
+          "area": "Contact",
+          "detail": "Geen formulier en geen boekingen. Aanvragen worden op de telefoon opgesteld en vertrekken per e-mail, via een telefoontje of via het klembord, dus er wordt nergens iets opgeslagen."
+        }
+      ],
+      "highlights": [
+        "De drie wijzigingen gedaan waar de eigenaar om vroeg, en niets waar hij niet om vroeg",
+        "De site die de familie heeft gebouwd behouden, in plaats van hem te vervangen",
+        "Online boeken bewust weggelaten, omdat de eigenaar rechtstreeks met zijn gasten wil praten",
+        "Handgeschreven pagina's van het gastenboek overgetypt in vier talen"
+      ]
+    }
+  },
+  "servicesData": {
+    "products": {
+      "title": "Webproducten en mobiele producten",
+      "shortDescription": "Web-apps, mobiele apps en de backends erachter, van begin tot eind gebouwd.",
+      "longDescription": "Wij ontwerpen en bouwen web-apps, apps voor iOS en Android, dashboards en de systemen erachter. U werkt met één team van de eerste schets tot de lancering, en de code is van u.",
+      "deliverables": [
+        "Webapplicaties en dashboards",
+        "Apps voor iOS en Android",
+        "API's, databases en integraties",
+        "Lancering, hosting en overdracht"
+      ]
+    },
+    "booking": {
+      "title": "Boekingswebsites voor horeca en afspraken",
+      "shortDescription": "Websites waar gasten en klanten rechtstreeks bij u boeken en betalen.",
+      "longDescription": "Voor kleine hotels, pensions, touroperators, salons en klinieken die boekingen willen zonder commissie aan een platform te betalen. Gasten zien de echte beschikbaarheid, doen een aanbetaling en krijgen herinneringen, en de site, de boekingen en het gastenbestand blijven van u.",
+      "deliverables": [
+        "Eerst ontworpen voor de telefoon",
+        "Online boeken met aanbetaling per kaart",
+        "Herinneringen per e-mail of WhatsApp",
+        "Kalender gesynchroniseerd met de platforms die u al gebruikt"
+      ]
+    },
+    "ai": {
+      "title": "AI-integratie en automatisering",
+      "shortDescription": "AI-functies en automatiseringen die echt tijd besparen.",
+      "longDescription": "Wij voegen AI toe waar het zijn plek verdient: klantvragen beantwoorden, documenten lezen, antwoorden voorbereiden of gegevens tussen hulpmiddelen verplaatsen. Elke functie wordt geleverd met een terugvaloptie en met gebruikskosten die u kunt voorspellen.",
+      "deliverables": [
+        "AI-functies in uw product",
+        "Verwerking van documenten en e-mail",
+        "Automatiseringen tussen de hulpmiddelen die u gebruikt",
+        "Assistenten die antwoorden vanuit uw eigen inhoud"
+      ]
+    },
+    "architecture": {
+      "title": "Architectuur, cloud en hulp bij vastgelopen code",
+      "shortDescription": "Een review door een senior, een schonere cloudomgeving, of hulp voor code die is vastgelopen.",
+      "longDescription": "Sommige projecten hebben eerst een duidelijke review nodig, en pas daarna meer code. Wij auditen architectuur en code, richten cloudhosting en deployment pipelines in, en ruimen codebases op, ook als ze snel met AI-hulpmiddelen zijn geschreven, zodat uw team weer kan opleveren.",
+      "deliverables": [
+        "Audits van architectuur en code",
+        "Cloudomgeving en deployment pipelines",
+        "Refactoring en testdekking",
+        "Een schriftelijk plan met duidelijke prioriteiten"
+      ]
+    }
+  },
+  "categories": {
+    "All": "Alles",
+    "Enterprise": "Enterprise",
+    "Mobile": "Mobiel",
+    "IoT": "IoT",
+    "AI": "AI"
+  }
+}

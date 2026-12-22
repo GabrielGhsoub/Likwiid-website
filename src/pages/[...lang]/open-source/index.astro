@@ -1,0 +1,145 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import { href, langPaths, tx, useT, type Lang } from '../../../i18n'
+import { track } from '../../../lib/site'
+import { breadcrumbs, sourceCodeList } from '../../../lib/seo'
+import { localProject } from '../../../lib/projects'
+import { OPEN_SOURCE_APPS, OPEN_SOURCE_FEATURE_COUNT, OPEN_SOURCE_LICENSE_URL } from '../../../data/openSource'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/open-source/'
+const description = t('seo.openSource.description')
+
+const features = Array.from({ length: OPEN_SOURCE_FEATURE_COUNT }, (_, i) => i + 1)
+const apps = OPEN_SOURCE_APPS.map((app) => ({
+  ...app,
+  // An optional extra line per app; most have none.
+  note: tx(lang, `openSource.${app.key}.note`, ''),
+  caseStudy: app.caseStudy ? localProject(lang, app.caseStudy) : undefined,
+}))
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={t('openSource.docTitle')}
+  description={description}
+  ogImage="og-open-source.png"
+  jsonLd={[
+    breadcrumbs(lang, [{ name: t('openSource.crumb'), path }]),
+    sourceCodeList(
+      lang,
+      path,
+      t('openSource.title'),
+      description,
+      OPEN_SOURCE_APPS.map((app) => ({ ...app, description: t(`openSource.${app.key}.pitch`) })),
+    ),
+  ]}
+>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('openSource.eyebrow')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('openSource.title')}</span></span>
+    </h1>
+    <p class="lead rise mt-6 !max-w-[62ch]" style="--i:3">{t('openSource.intro')}</p>
+  </header>
+
+  <section class="wrap sec">
+    <div class="facts">
+      {
+        [1, 2, 3].map((n, i) => (
+          <div class="fact" data-rv style={`--i:${i}`}>
+            <span class="fact-n">0{n}</span>
+            <h2 class="mt-3 font-display text-[1.35rem] font-semibold tracking-tight">{t(`openSource.principle${n}Title`)}</h2>
+            <p>{t(`openSource.principle${n}Body`)}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="wrap sec grid gap-6" aria-labelledby="apps-title">
+    <h2 id="apps-title" class="sr-only">{t('openSource.appsHeading')}</h2>
+    {
+      apps.map((app, i) => (
+        <article id={app.key} class:list={['proof scroll-mt-24', i % 2 === 1 && 'proof-flip']} data-rv="scale" aria-labelledby={`${app.key}-title`}>
+          <div class="proof-text">
+            <p class="flex flex-wrap items-center gap-2">
+              <span class="status status-live">{t('openSource.freeLabel')}</span>
+              <a class="chip" href={OPEN_SOURCE_LICENSE_URL} target="_blank" rel="noopener license" aria-label={t('openSource.licenseAria', { license: app.license })}>
+                {app.licenseLabel}
+              </a>
+            </p>
+            <h3 id={`${app.key}-title`} class="mt-5 font-display text-[clamp(1.9rem,3.6vw,3rem)] leading-none font-semibold tracking-[-0.04em]">{app.name}</h3>
+            <p class="mt-4 max-w-[44ch] text-[1.1rem]">{t(`openSource.${app.key}.pitch`)}</p>
+            <p class="mt-4 max-w-[52ch] text-muted">{t(`openSource.${app.key}.body`)}</p>
+            <ul class="ticks">
+              {features.map((n) => (
+                <li>
+                  <Icon name="check" />
+                  <span>{t(`openSource.${app.key}.feature${n}`)}</span>
+                </li>
+              ))}
+            </ul>
+            {app.note && <p class="mt-4 max-w-[52ch] text-sm text-muted">{app.note}</p>}
+            <ul class="chips mt-6">
+              {app.stack.map((tech) => (
+                <li class="chip">{tech}</li>
+              ))}
+            </ul>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a class="btn btn-solid" href={app.repoUrl} target="_blank" rel="noopener" {...track('open-source-repo', { app: app.key, location: 'app-section' })}>
+                {t('openSource.githubLink')}
+                <Icon name="up" class="size-4" />
+              </a>
+              {app.caseStudy?.iosUrl && (
+                <a class="btn btn-line" href={app.caseStudy.iosUrl} target="_blank" rel="noopener" {...track('store-link', { store: 'ios', project: app.caseStudy.slug, location: 'open-source' })}>
+                  {t('openSource.appStoreLink')}
+                </a>
+              )}
+            </div>
+            {app.caseStudy && (
+              <a class="ulink mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold" href={href(lang, `/work/${app.caseStudy.slug}/`)} {...track('case-study-open', { project: app.caseStudy.slug, location: 'open-source' })}>
+                {t('openSource.caseStudyLink', { title: app.caseStudy.title })}
+                <Icon name="arrow" class="arr size-4" />
+              </a>
+            )}
+          </div>
+          <div class="proof-media proof-phones">
+            {app.screenshots.slice(0, 3).map((src, n) => (
+              <div class="phone">
+                <img src={src} width="600" height="1300" alt={t('openSource.screenshotAlt', { name: app.name, n: n + 1 })} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+              </div>
+            ))}
+          </div>
+        </article>
+      ))
+    }
+    <p class="text-sm text-muted" data-rv>{t('openSource.disclaimer')}</p>
+  </section>
+
+  <section class="wrap mt-[clamp(5rem,12vw,10rem)]">
+    <div class="cta night" data-glow data-rv="scale">
+      <h2 class="lines max-w-[12ch]">
+        <span class="ln"><span>{t('openSource.contributeTitle')}<span class="stop">.</span></span></span>
+      </h2>
+      <p class="mt-6 max-w-[52ch] text-[1.05rem] text-muted">{t('openSource.contributeBody')}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        {
+          OPEN_SOURCE_APPS.map((app) => (
+            <a class="btn btn-line" href={app.repoUrl} target="_blank" rel="noopener" {...track('open-source-repo', { app: app.key, location: 'contribute' })}>
+              {t('openSource.repoButton', { name: app.name })}
+            </a>
+          ))
+        }
+        <a class="btn btn-solid" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'open-source' })}>
+          {t('openSource.contactLink')}
+          <Icon name="arrow" class="arr" />
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolios",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Studio logiciel à Beyrouth",
+    "title": [
+      "Conçu pour des clients.",
+      "Utilisé chaque jour."
+    ],
+    "sub": "Systèmes de réservation, applications et sites pour de vraies entreprises, un système d'énergie pour la maison et des applications gratuites en open source. Vous parlez à la personne qui construit votre projet.",
+    "cta": "Voir les projets"
+  },
+  "products": {
+    "tagFrame": "Portfolios photo",
+    "tagPie": "Domotique",
+    "priceDirect": "À partir de 300 €, une seule fois",
+    "priceFrame": "À partir d'environ 400 €, une seule fois",
+    "pricePie": "Prix sur devis",
+    "demo": "Démo en ligne"
+  },
+  "work": {
+    "sub": "De vrais clients, et des applications sur les stores.",
+    "all": "Voir tous les projets"
+  },
+  "team": {
+    "eyebrow": "Le studio"
+  },
+  "cta": {
+    "title": "Dites-nous ce qu'il vous faut."
+  },
+  "pie": {
+    "sub": "Un petit ordinateur chez vous pilote les lumières, les rideaux, la climatisation et les téléviseurs. Avec ou sans internet.",
+    "notes": "Bon à savoir"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Logiciels sur mesure, énergie, open source",
+    "homeDescription": "Studio logiciel de deux personnes à Beyrouth. Réservations, applications et sites, le système d'énergie Likwiid Home et des applications open source gratuites."
+  },
+  "clients": {
+    "eyebrow": "Projets clients",
+    "title": "En ligne, et utilisés",
+    "sub": "Systèmes de réservation, applications et sites construits pour de vrais clients.",
+    "all": "Voir tous les projets"
+  },
+  "home": {
+    "eyebrow": "Domotique et énergie",
+    "title": "Pilotez votre maison. Voyez votre électricité. Consommez-en moins",
+    "body": "Likwiid Home est un système de domotique et d'énergie que nous concevons et installons pour votre maison. Il pilote les pièces, mesure la consommation par circuit et suit le réseau, le groupe électrogène, le solaire et la batterie. Les commandes des pièces et l'écran mural continuent de fonctionner sans internet.",
+    "points": [
+      "Les commandes des pièces fonctionnent sans internet",
+      "Consommation par circuit, solaire et batteries",
+      "Écran mural et application mobile"
+    ],
+    "cta": "Découvrir Likwiid Home",
+    "quote": "Demander un devis"
+  },
+  "oss": {
+    "eyebrow": "Open source",
+    "title": "Des applications offertes",
+    "body": "BaseMile, PlateClimb et WOOP sont gratuites, sans compte et sans pistage. Le code est public, sous licence GPL.",
+    "cta": "Voir les applications open source"
+  },
+  "also": {
+    "eyebrow": "Autres créations du studio"
+  }
+}

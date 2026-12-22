@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const OUTPUT_FILE = process.argv[2]
-const LOCALES_DIR = resolve(process.cwd(), 'src/locales')
+const LOCALES_DIR = resolve(process.cwd(), 'src/i18n/locales')
 const LANGS = ['fr', 'es', 'pt'] // English uses source data via defaultValue; no keys needed
 
 const raw = JSON.parse(readFileSync(OUTPUT_FILE, 'utf8'))

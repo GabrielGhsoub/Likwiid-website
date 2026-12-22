@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolio's",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Softwarestudio in Beiroet",
+    "title": [
+      "Gebouwd voor klanten.",
+      "Elke dag in gebruik."
+    ],
+    "sub": "Boekingssystemen, apps en websites voor echte bedrijven, een energiesysteem voor in huis, en gratis open source apps. U praat met de persoon die het voor u bouwt.",
+    "cta": "Bekijk het werk"
+  },
+  "products": {
+    "tagFrame": "Fotoportfolio's",
+    "tagPie": "Domotica",
+    "priceDirect": "Vanaf € 300, eenmalig",
+    "priceFrame": "Vanaf ongeveer € 400, eenmalig",
+    "pricePie": "Prijs op offerte",
+    "demo": "Live demo"
+  },
+  "work": {
+    "sub": "Echte klanten, en apps in de stores.",
+    "all": "Bekijk al het werk"
+  },
+  "team": {
+    "eyebrow": "De studio"
+  },
+  "cta": {
+    "title": "Vertel ons wat u nodig heeft."
+  },
+  "pie": {
+    "sub": "Een kleine computer in uw huis bedient de verlichting, gordijnen, airco en tv's. Met of zonder internet.",
+    "notes": "Goed om te weten"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Klantsoftware, energie in huis, open source",
+    "homeDescription": "Een softwarestudio van twee mensen in Beiroet. Boekingssystemen, apps en websites voor klanten, het energiesysteem Likwiid Home, en gratis open source apps."
+  },
+  "clients": {
+    "eyebrow": "Werk voor klanten",
+    "title": "Live, en in gebruik",
+    "sub": "Boekingssystemen, apps en websites die wij voor echte klanten hebben gebouwd.",
+    "all": "Bekijk al het werk"
+  },
+  "home": {
+    "eyebrow": "Domotica en energie",
+    "title": "Bedien uw huis. Zie uw stroom. Verbruik minder",
+    "body": "Likwiid Home is een systeem voor domotica en energie dat wij voor uw huis ontwerpen en installeren. Het bedient de kamers, meet het stroomverbruik per groep en volgt net, generator, zonnepanelen en batterij. De bediening van de kamers en het wandscherm blijven werken zonder internet.",
+    "points": [
+      "Bediening van de kamers werkt zonder internet",
+      "Stroomverbruik per groep, zonnepanelen en batterijen",
+      "Wandscherm en app op de telefoon"
+    ],
+    "cta": "Bekijk Likwiid Home",
+    "quote": "Vraag een offerte aan"
+  },
+  "oss": {
+    "eyebrow": "Open source",
+    "title": "Apps die wij weggeven",
+    "body": "BaseMile, PlateClimb en WOOP zijn gratis, zonder account en zonder tracking. De code is openbaar onder de GPL.",
+    "cta": "Bekijk de open source apps"
+  },
+  "also": {
+    "eyebrow": "Ook van de studio"
+  }
+}

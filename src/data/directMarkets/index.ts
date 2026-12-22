@@ -1,4 +1,4 @@
-import type { DirectMarket } from '../../i18n/localeRoutes'
+import type { DirectMarket } from '../../lib/routes'
 import type { DirectMarketContents } from './types'
 import alojamentoLocal from './alojamento-local'
 import casaRural from './casa-rural'

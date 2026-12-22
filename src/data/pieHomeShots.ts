@@ -1,4 +1,4 @@
-// Pie Home screenshots: the real app and wall screen showing the built-in demo house.
+// Likwiid Home screenshots: the real app and wall screen showing the built-in demo house.
 // Each has a smaller copy for phones (<name>-800.webp for the wall, <name>-400.webp for the phone).
 const DIR = '/images/projects/pie-home'
 

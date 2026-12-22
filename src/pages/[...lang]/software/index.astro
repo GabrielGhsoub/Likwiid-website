@@ -1,0 +1,89 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import WorkCard from '../../../components/WorkCard.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, tx, useT, type Lang } from '../../../i18n'
+import { track } from '../../../lib/site'
+import { breadcrumbs } from '../../../lib/seo'
+import { workCard } from '../../../lib/projects'
+import { services } from '../../../data/services'
+import { founderCertificateUrl } from '../../../data/personal'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/software/'
+
+// The booking work for owners leads the Work page; this page holds the apps and the rest.
+const clients = ['padel-booking', 'parallel', 'gcg-website'].map((slug) => workCard(lang, slug))
+const own = ['sems-energy-management', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'voxflow', 'breathebreak'].map((slug) => workCard(lang, slug))
+// English copy is in src/data/services.ts; the other languages overlay it from servicesData.
+const engineering = ['products', 'ai', 'architecture'].map((id) => {
+  const s = services.find((x) => x.id === id)!
+  return { id, title: tx(lang, `servicesData.${id}.title`, s.title), body: tx(lang, `servicesData.${id}.longDescription`, s.longDescription) }
+})
+---
+
+<Base lang={lang} path={path} title={t('software.documentTitle')} description={t('seo.software.description')} jsonLd={[breadcrumbs(lang, [{ name: t('software.crumb'), path }])]}>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('software.crumb')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('software.title')}</span></span>
+    </h1>
+    <p class="lead rise mt-6" style="--i:3">{t('portfolio.otherBody')}</p>
+    <a class="ulink rise mt-6 inline-flex items-center gap-2 font-semibold" style="--i:4" href={href(lang, '/work/')}>
+      {t('software.backToWork')}
+      <Icon name="arrow" class="arr size-5" />
+    </a>
+  </header>
+
+  <section class="wrap sec" aria-labelledby="clients-title">
+    <h2 id="clients-title" class="lines h2">
+      <span class="ln"><span>{t('portfolio.clientWorkHeading')}</span></span>
+    </h2>
+    <div class="wgrid mt-10">
+      {clients.map((card, i) => <WorkCard lang={lang} card={card} location="software" i={i} />)}
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="own-title">
+    <h2 id="own-title" class="lines h2">
+      <span class="ln"><span>{t('portfolio.studioHeading')}</span></span>
+    </h2>
+    <p class="mt-4 max-w-[52ch] text-muted" data-rv>{t('portfolio.studioIntro')}</p>
+    <div class="wgrid mt-10">
+      {own.map((card, i) => <WorkCard lang={lang} card={card} location="software" i={i} />)}
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="services-title">
+    <h2 id="services-title" class="lines h2">
+      <span class="ln"><span>{t('software.servicesHeading')}</span></span>
+    </h2>
+    <div class="cards mt-10" style="--cols:3">
+      {
+        engineering.map((s, i) => (
+          <article class="card" data-glow data-rv style={`--i:${i}`}>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
+            {s.id === 'ai' && (
+              <p class="text-sm">
+                {t('software.certificateLine')}{' '}
+                <a class="ulink font-semibold text-ink" href={founderCertificateUrl} target="_blank" rel="noopener noreferrer">
+                  {t('software.certificateLink')}
+                </a>
+              </p>
+            )}
+          </article>
+        ))
+      }
+    </div>
+    <a class="ulink mt-8 inline-flex items-center gap-2 font-semibold" href={href(lang, '/contact/')} data-rv {...track('cta-start-project', { location: 'software' })}>
+      {t('software.cta')}
+      <Icon name="arrow" class="arr size-5" />
+    </a>
+  </section>
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="software-footer" />
+</Base>

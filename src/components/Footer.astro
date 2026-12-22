@@ -1,0 +1,38 @@
+---
+// The closing line of every page: who Likwiid is, and the few links that have no place in the menu.
+import { href, useT, type Lang } from '../i18n'
+import { SITE, track } from '../lib/site'
+
+interface Props {
+  lang: Lang
+}
+const { lang } = Astro.props
+const t = useT(lang)
+
+const links = [
+  { label: 'Likwiid Direct', to: '/direct/' },
+  { label: 'Likwiid Frame', to: '/frame/' },
+  { label: t('nav.services'), to: '/services/' },
+  { label: t('nav.guides'), to: '/guides/' },
+  { label: t('footer.privacy'), to: '/privacy/' },
+]
+---
+
+<footer class="wrap">
+  <div class="foot-line">
+    <p>{t('footer.copyright', { year: new Date().getFullYear() })}{' '}<span class="foot-legal">{t('footer.legal')}</span></p>
+    <nav aria-label={t('footer.navLabel')}>
+      <ul>
+        {
+          links.map((l) => (
+            <li>
+              <a href={href(lang, l.to)}>{l.label}</a>
+            </li>
+          ))
+        }
+        <li><a href={SITE.github} target="_blank" rel="noopener" {...track('outbound', { to: 'github' })}>GitHub</a></li>
+        <li><a href={SITE.linkedin} target="_blank" rel="noopener" {...track('outbound', { to: 'linkedin' })}>LinkedIn</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

@@ -1,0 +1,26 @@
+---
+// One question with a few answers, built on native radio buttons: arrow keys move between
+// the answers and the group reads as one question to screen readers.
+interface Props {
+  name: string
+  legend: string
+  options: { value: string; label: string }[]
+  /** The answer chosen when the page opens. */
+  value: string
+}
+const { name, legend, options, value } = Astro.props
+---
+
+<fieldset class="field">
+  <legend class="text-[0.9rem] font-semibold">{legend}</legend>
+  <div class="seg">
+    {
+      options.map((option) => (
+        <label>
+          <input type="radio" name={name} value={option.value} checked={option.value === value} />
+          <span>{option.label}</span>
+        </label>
+      ))
+    }
+  </div>
+</fieldset>

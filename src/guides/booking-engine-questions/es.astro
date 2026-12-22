@@ -1,0 +1,94 @@
+---
+import Guide from '../../components/guide/Guide.astro'
+import Summary from '../../components/guide/Summary.astro'
+import Table from '../../components/guide/Table.astro'
+
+const GDPR_ROLES = 'https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en'
+---
+
+<Guide slug="booking-engine-questions" lang="es" sources={[ { label: 'Comisión Europea: Application of the GDPR, funciones de responsable y encargado del tratamiento, en inglés (consultado en octubre de 2026)', href: GDPR_ROLES, }, ]}>
+  <Summary lang="es">
+    <li>Pregunte sobre qué importe se calcula la comisión, no solo el porcentaje: solo el alojamiento, o también extras, IVA, tasa turística y reservas canceladas.</li>
+    <li>Averigüe en qué cuenta entra el dinero, cuándo le llega y quién gestiona devoluciones y contracargos.</li>
+    <li>La lista de huéspedes tiene que ser suya: sin marketing del proveedor y con una exportación que pueda hacer usted mismo cuando quiera.</li>
+    <li>Lea las condiciones de salida antes que la lista de funciones: duración, preaviso, renovación automática, sus datos y su dominio.</li>
+    <li>La sincronización por iCal se actualiza cada cierto tiempo. Es útil, pero no es instantánea.</li>
+  </Summary>
+  <p>En la demo, todos los motores de reservas parecen buenos. Las diferencias de verdad aparecen después: en la primera factura, en la primera devolución, en la primera reserva duplicada o el día que quiera cambiarse. Estas son las preguntas que conviene hacer antes de firmar, y cómo suena una buena respuesta, tenga una casa rural, un hostal o pistas de pádel.</p>
+
+  <h2>Costes: cuánto paga y sobre qué</h2>
+  <p>Una comisión baja puede salir más cara que una alta si se calcula sobre una parte mayor de cada reserva. Pida las tarifas por escrito y pregunte:</p>
+  <ul>
+    <li>¿Hay una comisión (un porcentaje), una tarifa fija por reserva, o ambas?</li>
+    <li>¿Se aplica solo al precio de la habitación o de la actividad, o también al desayuno, los traslados, la limpieza, el IVA y la tasa turística que usted cobra en nombre de la administración, allí donde existe?</li>
+    <li>¿Se cobra en reservas canceladas, o sobre la señal con la que usted se queda tras una cancelación tardía?</li>
+    <li>¿Hay cuota de alta, cuota mensual, o un plan que sube de tramo cuando aumenta su volumen?</li>
+    <li>¿Las comisiones por pago con tarjeta van incluidas, o las cobra aparte el proveedor de pagos?</li>
+  </ul>
+  <p>Un ejemplo para ver por qué importa la base. Piense en una reserva de 100 en total: 80 de alojamiento, 15 de extras y 5 de tasa turística. Con una comisión ilustrativa del 10 por ciento:</p>
+  <Table caption="Mismo porcentaje, distinta base: coste por cada 100 de valor de la reserva (comisión ilustrativa del 10 por ciento)" head={['La comisión se calcula sobre', 'Importe base', 'Coste']} rows={[ ['Solo el alojamiento', '80', '8'], ['Alojamiento y extras', '95', '9,5'], ['Todo, tasa turística incluida', '100', '10'], ]} />
+  <p>La tasa turística no es un ingreso suyo: usted la cobra y la entrega. Pagar comisión por ella es pagar por un dinero que nunca fue suyo. Una buena respuesta suena así: <strong>"La comisión es este porcentaje, solo sobre el alojamiento, nunca sobre impuestos, y nada en reservas canceladas."</strong></p>
+
+  <h2>Pagos: en qué cuenta y quién tiene el dinero</h2>
+  <p>Algunos motores de reservas le obligan a usar su pasarela de pago; otros le dejan conectar una cuenta a su nombre. La diferencia se nota en tres cosas.</p>
+  <ul>
+    <li><strong>Dependencia.</strong> Si tiene que usar la pasarela del proveedor, acepta sus condiciones, y cambiarse supone montar los cobros desde cero.</li>
+    <li><strong>Quién tiene el dinero.</strong> ¿El pago del huésped entra en su cuenta, o lo cobra el proveedor y se lo transfiere más tarde? Pregunte cada cuánto se hacen las transferencias y qué pasa con el dinero pendiente si el proveedor tiene un problema.</li>
+    <li><strong>Devoluciones y contracargos.</strong> ¿Quién hace la devolución y de qué saldo sale? Cuando un huésped reclama un cargo a su banco, ¿quién responde, con qué pruebas, y quién paga la posible comisión?</li>
+  </ul>
+  <p>Una buena respuesta: <strong>"Los pagos entran directamente en su cuenta, las transferencias siguen el calendario de su proveedor, las devoluciones las hace usted, y el registro de la reserva y las condiciones aceptadas están ahí si alguien reclama un cargo."</strong></p>
+
+  <h2>Datos de los huéspedes: ¿de quién son?</h2>
+  <p>Según el RGPD, quien recibe la reserva decide normalmente para qué y cómo se usan los datos del huésped, así que es el <strong>responsable del tratamiento</strong>. Un motor de reservas que guarda las reservas por usted es un <strong>encargado del tratamiento</strong>: como explica la <a href={GDPR_ROLES} target="_blank" rel="noopener noreferrer">Comisión Europea</a>, trata los datos personales solo por cuenta del responsable, con un contrato y siguiendo únicamente sus instrucciones documentadas. La Comisión pone incluso el ejemplo de un subcontratista que usó los contactos de los clientes para su propio marketing y, con ello, pasó a ser también responsable.</p>
+  <p>Así que pregunte:</p>
+  <ul>
+    <li>¿Hay un contrato de encargo del tratamiento, y puedo leerlo antes de firmar?</li>
+    <li>¿Pueden enviar emails a mis huéspedes, enseñarles otros alojamientos o usar sus datos para fines propios?</li>
+  </ul>
+  <p>La respuesta que busca es un contrato breve y legible y un no rotundo al marketing dirigido a sus huéspedes. Esto es información general, no asesoramiento jurídico.</p>
+
+  <h2>Sincronización de calendarios y canales</h2>
+  <p>Si también vende en grandes plataformas, la sincronización decide si tendrá reservas duplicadas. <strong>iCal</strong> es un feed de calendario: un lado publica sus fechas ocupadas y el otro las lee según su propio horario. Se pueden enlazar feeds en los dos sentidos, pero cada uno solo lleva fechas bloqueadas (ni precios ni datos de huéspedes) y solo se actualiza en la siguiente lectura. Una reserva hecha ahora puede no bloquear la fecha en otro sitio hasta la próxima actualización. <strong>Una conexión con un channel manager</strong> es un enlace bidireccional pensado para intercambiar disponibilidad, tarifas y reservas entre sistemas.</p>
+  <ul>
+    <li>¿Qué método usan para cada plataforma en la que vendo?</li>
+    <li>¿Cada cuánto se actualizan los calendarios importados, y puedo ver cuándo fue la última sincronización?</li>
+    <li>Si aun así hay una reserva duplicada, ¿a quién se avisa y cuál es el procedimiento?</li>
+  </ul>
+  <p>Una buena respuesta es sincera con los tiempos. Desconfíe de quien llame "tiempo real" a un feed iCal.</p>
+
+  <h2>Irse: contrato, datos y dominio</h2>
+  <p>Puede que nunca quiera irse, pero lo fácil que sea hacerlo dice mucho del acuerdo.</p>
+  <h3>Contrato</h3>
+  <p>Pregunte la duración, el plazo de preaviso, si se renueva automáticamente, si hay penalización por salida y si los precios pueden cambiar durante el contrato. Buena respuesta: contrato mensual o anual, preaviso corto, sin penalización y cambios de precio avisados con antelación.</p>
+  <h3>Exportar sus datos</h3>
+  <p>¿Puede exportar usted mismo las reservas y la lista de huéspedes, cuando quiera, sin abrir una incidencia? ¿En qué formato? Una hoja de cálculo (CSV) es el mínimo útil. Compruebe que la exportación incluye las reservas futuras y las señales ya cobradas. Después pregunte qué pasa con sus datos cuando se vaya: cuánto tiempo se conservan y si se borran a petición suya. La Comisión recuerda que el contrato con el encargado debe indicar qué ocurre con los datos personales cuando termina.</p>
+  <h3>Dominio y web</h3>
+  <p>¿La página de reservas está en su dominio o en una dirección del proveedor? ¿Quién registró su dominio y a nombre de quién? Si el proveedor le hizo la web, ¿se la queda al irse? Las páginas y los enlaces en su dominio construyen su posicionamiento en buscadores; en el dominio de otro construyen el del otro, y se rompen cuando usted se va. Buena respuesta: el dominio está a su nombre y la página de reservas vive en su web.</p>
+
+  <h2>Lo que ve el huésped y quién le atiende</h2>
+  <ul>
+    <li><strong>Idiomas.</strong> ¿Todos los pasos están en el idioma del huésped, incluidas las condiciones y el email de confirmación?</li>
+    <li><strong>Móvil.</strong> Haga una reserva de prueba en su propio móvil, de principio a fin, antes de firmar.</li>
+    <li><strong>Accesibilidad.</strong> ¿Se puede reservar solo con teclado y con un lector de pantalla? Pregunte si prueban según las pautas WCAG.</li>
+    <li><strong>Soporte.</strong> ¿Quién contesta: una persona, un bot, un distribuidor? ¿En qué idioma, qué días y con qué rapidez en temporada alta?</li>
+  </ul>
+
+  <h2>La lista para llevar a la reunión</h2>
+  <p>Imprímala y téngala delante cuando hable con el comercial.</p>
+  <ul>
+    <li>Comisión o tarifa fija, y sobre qué: extras, IVA, tasa turística, cancelaciones</li>
+    <li>Cuota de alta, cuota mensual, costes por volumen; comisiones de tarjeta incluidas o no</li>
+    <li>Mi propia cuenta de pagos o la del proveedor; cuándo me llega el dinero</li>
+    <li>Quién gestiona devoluciones y contracargos</li>
+    <li>Contrato de encargo del tratamiento; sin marketing a mis huéspedes</li>
+    <li>Exportación por mi cuenta, formato, y mis datos cuando me vaya</li>
+    <li>Duración, preaviso, renovación automática, penalización por salida</li>
+    <li>Método de sincronización, frecuencia, procedimiento ante reservas duplicadas</li>
+    <li>Página de reservas en mi dominio; dominio y web a mi nombre</li>
+    <li>Idiomas, prueba en móvil, accesibilidad, soporte</li>
+  </ul>
+
+  <h2>Cómo responde Likwiid Direct a estas preguntas</h2>
+  <p>Estas son nuestras respuestas con <a href="/es/direct/">Likwiid Direct</a>. Direct no cobra comisión. Se integra en la web que ya tiene, en su dominio, o construimos la web a su alrededor. La señal pagada con tarjeta entra en su propia cuenta de pagos y su lista de huéspedes sigue siendo suya. Desde el panel de propietario puede buscar y exportar sus reservas. Usted elige entre el modo solicitud, en el que no se cobra nada y cada reserva se confirma a mano, y la reserva instantánea con señal por tarjeta.</p>
+  <p>La sincronización de calendarios funciona por iCal, así que no es instantánea: los feeds se actualizan cada cierto tiempo y el calendario muestra cuándo fue la última sincronización. Direct no es un channel manager y es un producto nuevo: las demos públicas usan alojamientos ficticios. Si aún está comparando la venta directa con las comisiones de las plataformas, nuestra guía sobre <a href="/es/guides/booking-com-commission-costs/">lo que cuesta de verdad la comisión de las plataformas</a> hace las cuentas. Y si quiere hacernos estas mismas preguntas, <a href="/es/contact/">escríbanos</a>.</p>
+</Guide>

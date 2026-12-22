@@ -1,0 +1,128 @@
+---
+import Base from '../../../../layouts/Base.astro'
+import Icon from '../../../../components/Icon.astro'
+import NumberField from '../../../../components/calc/NumberField.astro'
+import Currency from '../../../../components/calc/Currency.astro'
+import Range from '../../../../components/calc/Range.astro'
+import { href, langPaths, useT, type Lang } from '../../../../i18n'
+import { track } from '../../../../lib/site'
+import { breadcrumbs, webApplication } from '../../../../lib/seo'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/tools/ota-commission-calculator/'
+const description = t('seo.otaCalculator.description')
+
+const DEFAULT_SHIFT = 20
+const SHIFT_STEPS = [10, 25, 50]
+const percent = (value: number) => t('tools.common.percent', { value })
+const optional = t('tools.common.optional')
+// The sentences the calculator fills in as the visitor types.
+const strings = {
+  errorNumber: t('tools.common.errorNumber'),
+  errorPercent: t('tools.common.errorPercent'),
+  empty: t('tools.common.emptyResult'),
+  fix: t('tools.common.fixErrors'),
+  percent: t('tools.common.percent'),
+  commissionNote: t('tools.ota.commissionNote'),
+  keepResult: t('tools.ota.keepResult'),
+  keepNote: t('tools.ota.keepNote'),
+  keepNoteFees: t('tools.ota.keepNoteFees'),
+}
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={t('tools.ota.docTitle')}
+  description={description}
+  jsonLd={[breadcrumbs(lang, [{ name: t('tools.ota.name'), path }]), webApplication(lang, path, t('tools.ota.name'), description)]}
+>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('tools.common.eyebrow')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('tools.ota.heroTitle')}</span></span>
+    </h1>
+    <p class="lead rise mt-6 !max-w-[62ch]" style="--i:3">{t('tools.ota.heroSubtitle')}</p>
+  </header>
+
+  <section class="wrap mt-12">
+    <div class="calc" data-calc="ota" data-lang={lang} data-strings={JSON.stringify(strings)}>
+      <form class="calc-form" aria-labelledby="ota-form-heading" novalidate>
+        <h2 id="ota-form-heading">{t('tools.common.formTitle')}</h2>
+        <Currency lang={lang} />
+        <NumberField id="ota-bookings" label={t('tools.ota.bookingsLabel')} hint={t('tools.ota.bookingsHint')} inputmode="numeric" />
+        <NumberField id="ota-value" label={t('tools.ota.valueLabel')} hint={t('tools.ota.valueHint')} money />
+        <NumberField id="ota-share" label={t('tools.ota.shareLabel')} hint={t('tools.ota.shareHint')} suffix="%" />
+        <NumberField id="ota-commission" label={t('tools.ota.commissionLabel')} hint={t('tools.ota.commissionHint')} suffix="%" />
+        <NumberField id="ota-visibility" label={t('tools.ota.visibilityLabel')} hint={t('tools.ota.visibilityHint')} suffix="%" optional={optional} />
+        <NumberField id="ota-processing" label={t('tools.ota.processingLabel')} hint={t('tools.ota.processingHint')} suffix="%" optional={optional} />
+        <Range id="ota-shift" label={t('tools.ota.shiftLabel')} out="shift" min={0} max={100} step={5} value={DEFAULT_SHIFT} valueText={percent(DEFAULT_SHIFT)} />
+      </form>
+
+      <section class="calc-out night" aria-labelledby="ota-results-heading">
+        <h2 id="ota-results-heading">{t('tools.common.resultsTitle')}</h2>
+        <!-- Announced politely as the visitor types. -->
+        <div aria-live="polite" class="grid gap-6">
+          <p class="text-muted" data-empty>{t('tools.common.emptyResult')}</p>
+          <div class="figure" data-results hidden>
+            <small>{t('tools.ota.commissionResult')}</small>
+            <strong data-out="commission"></strong>
+            <p data-out="commissionNote"></p>
+          </div>
+          <div class="figure figure-big" data-results hidden>
+            <small data-out="keepLabel"></small>
+            <strong data-out="keep"></strong>
+            <p data-out="keepNote"></p>
+          </div>
+        </div>
+        <div class="calc-group" data-results hidden>
+          <h3 class="eyebrow">{t('tools.ota.rangeTitle')}</h3>
+          <dl class="grid grid-cols-3 gap-4">
+            {
+              SHIFT_STEPS.map((step) => (
+                <div class="min-w-0">
+                  <dt class="text-xs text-muted">{t('tools.ota.rangeItem', { shift: percent(step) })}</dt>
+                  <dd class="mt-1 font-semibold [overflow-wrap:anywhere]" data-out={`range-${step}`} />
+                </div>
+              ))
+            }
+          </dl>
+        </div>
+        <p class="text-xs leading-relaxed text-muted">{t('tools.common.privacyNote')}</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="ota-how-heading">
+    <div class="prose">
+      <h2 id="ota-how-heading" class="!mt-0">{t('tools.common.howTitle')}</h2>
+      <p>{t('tools.ota.howBody1')}</p>
+      <p>{t('tools.ota.howBody2')}</p>
+      <p>{t('tools.ota.howBody3')}</p>
+      <p class="fine">{t('tools.ota.ratesNote')}</p>
+    </div>
+  </section>
+
+  <section class="wrap mt-[clamp(5rem,12vw,10rem)]" aria-labelledby="ota-cta-heading">
+    <div class="cta night" data-glow data-rv="scale">
+      <h2 id="ota-cta-heading" class="lines max-w-[14ch]">
+        <span class="ln"><span>{t('tools.ota.ctaTitle')}<span class="stop">.</span></span></span>
+      </h2>
+      <p class="mt-6 max-w-[52ch] text-[1.05rem] text-muted">{t('tools.ota.ctaBody')}</p>
+      <p class="mt-4 max-w-[52ch] font-medium">{t('price.short')} {t('price.noFee')}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-solid" href={href(lang, '/direct/')} {...track('tool-cta', { tool: 'ota-commission-calculator', target: 'direct' })}>
+          {t('tools.ota.ctaDirect')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'ota-calculator' })}>{t('tools.common.ctaContact')}</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../../../scripts/calc-ota.ts'
+</script>

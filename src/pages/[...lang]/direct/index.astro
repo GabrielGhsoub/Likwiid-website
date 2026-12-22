@@ -1,0 +1,243 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Stage from '../../../components/Stage.astro'
+import Proof from '../../../components/Proof.astro'
+import Price from '../../../components/Price.astro'
+import DemoCard from '../../../components/DemoCard.astro'
+import Folds from '../../../components/Folds.astro'
+import OwnerMock from '../../../components/OwnerMock.astro'
+import Reads from '../../../components/Reads.astro'
+import Faq from '../../../components/Faq.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, tx, useT, type Lang } from '../../../i18n'
+import { directDemoHref, ogImageFor, track, whatsappHref } from '../../../lib/site'
+import { breadcrumbs, faqPage, service } from '../../../lib/seo'
+import { DIRECT_MARKET_SLUGS, marketLangs } from '../../../lib/routes'
+import { BOOKING_GUIDES } from '../../../guides'
+import { DIRECT_DEMO_CARDS, directDemoPhoneImage } from '../../../data/directDemos'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/direct/'
+const description = t('seo.direct.description')
+
+// The questions on the page, also given to search engines.
+const faq = ['cost', 'site', 'where', 'after', 'money', 'pay', 'time', 'stop', 'noCard', 'terms', 'language'].map((key) => ({
+  q: t(`faq.${key}Q`),
+  a: t(`faq.${key}A`),
+}))
+// Who it is for: the list length varies per language, so it comes from the locale as a list.
+const segments = tx<{ title: string; desc: string }[]>(lang, 'direct.segments', []).map((s) => ({ title: s.title, body: s.desc }))
+// Pages for one market or kind of business that exist in the reader's language.
+const markets = DIRECT_MARKET_SLUGS.filter((m) => marketLangs(m).includes(lang))
+const ogImage = ogImageFor('og-direct', lang)
+const plain = ['feature2', 'feature6', 'feature3']
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={t('direct.docTitle')}
+  description={description}
+  ogImage={ogImage}
+  jsonLd={[
+    breadcrumbs(lang, [{ name: 'Likwiid Direct', path }]),
+    service(lang, path, 'Likwiid Direct', t('seo.direct.serviceType'), description),
+    faqPage(lang, path, faq),
+  ]}
+>
+  <div class="wrap">
+    <Stage tone="direct" eyebrow={t('direct.eyebrow')} name="Likwiid Direct" transition="title-direct" title={t('direct.heroTitle')} sub={t('direct.audience')}>
+      <Fragment slot="actions">
+        <a class="btn btn-solid" href={directDemoHref(lang, path)} data-demo {...track('demo-launch', { product: 'direct', demo: 'quinta-likwiid', location: 'direct-hero' })}>
+          {t('direct.ctaDemo')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'direct-hero' })}>WhatsApp</a>
+        <a class="ulink ms-2 text-[0.95rem] font-semibold" href={href(lang, '/contact/')} {...track('cta-contact', { location: 'direct-hero' })}>{t('direct.ctaTalk')}</a>
+      </Fragment>
+      <Fragment slot="shots">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i></div>
+          <img
+            src="/direct-demo-preview.webp"
+            srcset="/direct-demo-preview-640.webp 640w, /direct-demo-preview.webp 1280w"
+            sizes="(min-width: 64rem) 62rem, 92vw"
+            width="1280"
+            height="900"
+            alt={t('direct.demoPreviewAlt')}
+            fetchpriority="high"
+          />
+        </div>
+        <div class="phone drift" style="--drift:2rem">
+          <img src={directDemoPhoneImage('quinta-likwiid', lang)} width="600" height="1298" alt="" />
+        </div>
+      </Fragment>
+    </Stage>
+  </div>
+
+  <Proof lang={lang} />
+
+  <Price lang={lang}>
+    <a class="ulink mt-8 inline-flex items-center gap-2 font-semibold" href={href(lang, '/contact/')} {...track('cta-contact', { location: 'direct-price' })}>
+      {t('direct.ctaTalk')}
+      <Icon name="arrow" class="arr size-5" />
+    </a>
+  </Price>
+
+  <section id="demo" class="wrap sec scroll-mt-24" aria-labelledby="demo-title">
+    <h2 id="demo-title" class="lines h2">
+      <span class="ln"><span>{t('direct.demoTitle')}</span></span>
+    </h2>
+    <div class="dgrid mt-10">
+      {
+        DIRECT_DEMO_CARDS.map((card, i) => (
+          <DemoCard
+            href={directDemoHref(lang, path, card.slug)}
+            image={card.image.replace('.jpg', '.webp')}
+            srcset={`${card.image.replace('.jpg', '-640.webp')} 640w, ${card.image.replace('.jpg', '.webp')} ${card.imageWidth}w`}
+            width={card.imageWidth}
+            height={card.imageHeight}
+            alt={t('direct.demoPreviewAlt')}
+            name={t(`direct.${card.propertyKey}`)}
+            description={t(`direct.${card.titleKey}`)}
+            label={t('direct.demoLaunch')}
+            product="direct"
+            demo={card.slug}
+            location="direct-demos"
+            i={i}
+          />
+        ))
+      }
+    </div>
+    <p class="mt-4 max-w-[80ch] text-sm text-muted" data-rv>{t('direct.demoNote')}</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="request-title">
+    <h2 id="request-title" class="lines h2 max-w-[16ch]">
+      <span class="ln"><span>{t('direct.requestTitle')}</span></span>
+    </h2>
+    <p class="lead mt-6" data-rv>{t('direct.requestBody')}</p>
+    <p class="mt-4 max-w-[60ch] text-muted" data-rv>{t('direct.requestNote')}</p>
+
+    <div class="bento mt-12">
+      <article class="tile tile-wide" data-glow data-rv>
+        <div class="tile-text">
+          <h3>{t('direct.feature1Title')}</h3>
+          <p>{t('direct.feature1Desc')}</p>
+        </div>
+        <div class="tile-media">
+          <div class="browser tile-shot">
+            <div class="browser-bar"><i></i><i></i><i></i></div>
+            <img src="/direct-demo-preview.webp" srcset="/direct-demo-preview-640.webp 640w, /direct-demo-preview.webp 1280w" sizes="(min-width: 48rem) 60vw, 110vw" width="1280" height="900" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </article>
+      <article class="tile tile-slim" data-glow data-rv style="--i:1">
+        <div class="tile-text">
+          <h3>{t('direct.feature5Title')}</h3>
+        </div>
+        <div class="tile-phones">
+          <div class="phone">
+            <img src={directDemoPhoneImage('atelier-likwiid', lang)} width="600" height="1298" alt="" loading="lazy" decoding="async" />
+          </div>
+          <div class="phone">
+            <img src={directDemoPhoneImage('quinta-likwiid', lang)} width="600" height="1298" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </article>
+      {
+        plain.map((f, i) => (
+          <article class="tile tile-slim tile-plain" data-glow data-rv style={`--i:${i}`}>
+            <div class="tile-text">
+              <h3>{t(`direct.${f}Title`)}</h3>
+              <p>{t(`direct.${f}Desc`)}</p>
+            </div>
+          </article>
+        ))
+      }
+      <article class="tile tile-wide" data-glow data-rv>
+        <div class="tile-text">
+          <div class="flex items-center justify-between gap-4">
+            <h3>{t('direct.ownerTitle')}</h3>
+            <span class="chip">{t('direct.ownerBadge')}</span>
+          </div>
+        </div>
+        <div class="p-[1.6rem] pt-5">
+          <OwnerMock lang={lang} />
+        </div>
+      </article>
+      <article class="tile tile-slim tile-plain" data-glow data-rv style="--i:1">
+        <div class="tile-text">
+          <h3>{t('direct.feature8Title')}</h3>
+          <p>{t('direct.feature8Desc')}</p>
+        </div>
+      </article>
+      <article class="tile tile-plain" data-glow data-rv>
+        <div class="tile-text">
+          <h3>{t('direct.syncTitle')}</h3>
+          <p>{t('direct.syncBody')}</p>
+        </div>
+      </article>
+      <article id="website" class="tile tile-plain scroll-mt-24" data-glow data-rv style="--i:1">
+        <div class="tile-text">
+          <h3>{t('direct.siteTitle')}</h3>
+          <p>{t('direct.siteBody')}</p>
+          <ul class="mt-4 grid gap-2 text-[0.95rem] text-muted sm:grid-cols-2">
+            {
+              [1, 2, 3, 4, 5, 6].map((n) => (
+                <li class="flex gap-2">
+                  <Icon name="check" class="mt-1 size-4 shrink-0 text-accent" />
+                  {t(`direct.siteItem${n}`)}
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap sec grid gap-8 lg:grid-cols-[1fr_1.6fr]" aria-labelledby="segments-title">
+    <div>
+      <h2 id="segments-title" class="lines text-[clamp(2rem,4.4vw,3.5rem)]">
+        <span class="ln"><span>{t('direct.segmentsTitle')}</span></span>
+      </h2>
+      <p class="mt-4 max-w-[36ch] text-muted" data-rv>{t('direct.segmentsIntro')}</p>
+    </div>
+    <div>
+      <Folds items={segments} name="segments" />
+      {
+        markets.length > 0 && (
+          <div class="mt-8" data-rv>
+            <p class="eyebrow">{t('direct.marketLinksTitle')}</p>
+            <ul class="pills mt-4">
+              {markets.map((m) => (
+                <li>
+                  <a class="pill" href={href(lang, `/direct/${m}/`)}>
+                    {t(`direct.marketLinks.${m}`)}
+                    <Icon name="arrow" class="arr size-4" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <div class="wrap sec">
+    <div class="note" data-rv>
+      <p class="!mt-0 max-w-[80ch]">{t('direct.scarcity')}</p>
+    </div>
+  </div>
+
+  <Reads lang={lang} slugs={BOOKING_GUIDES} tool={{ path: '/tools/ota-commission-calculator/', label: t('tools.ota.crossLink') }} />
+
+  <Faq title={t('direct.faqTitle')} items={faq} name="direct-faq" />
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="direct-footer" />
+</Base>

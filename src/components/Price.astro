@@ -1,0 +1,41 @@
+---
+// What it costs: the number is the headline, three short promises under it.
+import Icon from './Icon.astro'
+import { useT, type Lang } from '../i18n'
+
+interface Props {
+  lang: Lang
+  /** Which price bands to show: band1 page, band2 whole site, band3 Frame. */
+  bands?: ('band1' | 'band2' | 'band3')[]
+  id?: string
+}
+const { lang, bands = ['band1', 'band2'], id = 'price' } = Astro.props
+const t = useT(lang)
+---
+
+<section id={id} class="wrap sec scroll-mt-24" aria-labelledby={`${id}-title`}>
+  <h2 id={`${id}-title`} class="lines h2">
+    <span class="ln"><span>{t('price.title')}</span></span>
+  </h2>
+  <div class="bands mt-10" style={`--cols:${bands.length}`}>
+    {
+      bands.map((band, i) => (
+        <div class="band" data-rv style={`--i:${i}`}>
+          <p>{t(`price.${band}Name`)}</p>
+          <strong>{t(`price.${band}Price`)}</strong>
+        </div>
+      ))
+    }
+  </div>
+  <ul class="ticks mt-8" data-rv>
+    {
+      ['noFee', 'written', 'terms'].map((note) => (
+        <li>
+          <Icon name="check" />
+          <span>{t(`price.${note}`)}</span>
+        </li>
+      ))
+    }
+  </ul>
+  <slot />
+</section>

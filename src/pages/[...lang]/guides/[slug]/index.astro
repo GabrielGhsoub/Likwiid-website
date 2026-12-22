@@ -1,0 +1,19 @@
+---
+// One page per guide and language. The article itself is src/guides/<slug>/<lang>.astro,
+// which wraps its text in the guide shell.
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js'
+import { DEFAULT_LANG, LANGS, type Lang } from '../../../../i18n'
+
+export function getStaticPaths() {
+  const articles = import.meta.glob<{ default: AstroComponentFactory }>('../../../../guides/*/*.astro', { eager: true })
+  return Object.entries(articles).flatMap(([file, mod]) => {
+    const match = file.match(/\/guides\/([a-z0-9-]+)\/([a-z]{2})\.astro$/)
+    if (!match || !(LANGS as readonly string[]).includes(match[2])) return []
+    const [, slug, lang] = match
+    return [{ params: { lang: lang === DEFAULT_LANG ? undefined : lang, slug }, props: { Article: mod.default } }]
+  })
+}
+const { Article } = Astro.props as { Article: AstroComponentFactory; lang?: Lang }
+---
+
+<Article />

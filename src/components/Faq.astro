@@ -1,0 +1,30 @@
+---
+// Questions that open one at a time. Plain <details>, so they work with no script.
+interface Props {
+  title: string
+  items: { q: string; a: string }[]
+  name: string
+}
+const { title, items, name } = Astro.props
+---
+
+<section id="faq" class="wrap mt-[clamp(5rem,12vw,10rem)] grid scroll-mt-24 gap-8 lg:grid-cols-[1fr_1.6fr]" aria-labelledby={`${name}-title`}>
+  <h2 id={`${name}-title`} class="lines text-[clamp(2rem,4.4vw,3.5rem)]">
+    <span class="ln"><span>{title}</span></span>
+  </h2>
+  <div class="faq" data-rv>
+    {
+      items.map((item) => (
+        <details name={name}>
+          <summary>
+            <span>{item.q}</span>
+            <i aria-hidden="true" />
+          </summary>
+          <div class="faq-a">
+            <p>{item.a}</p>
+          </div>
+        </details>
+      ))
+    }
+  </div>
+</section>

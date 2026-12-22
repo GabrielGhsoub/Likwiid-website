@@ -1,0 +1,31 @@
+---
+// A small table inside a guide, such as a worked example. Scrolls sideways on a narrow screen.
+interface Props {
+  caption?: string
+  head: string[]
+  rows: string[][]
+}
+const { caption, head, rows } = Astro.props
+---
+
+<div class="table-scroll">
+  <table>
+    {caption && <caption class="fine pb-2 text-start">{caption}</caption>}
+    <thead>
+      <tr>
+        {head.map((cell) => <th scope="col">{cell}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((row) => (
+          <tr>
+            {row.map((cell) => (
+              <td>{cell}</td>
+            ))}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

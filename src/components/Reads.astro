@@ -1,0 +1,46 @@
+---
+// Further reading: the guides written in the reader's language, and a free calculator.
+import Icon from './Icon.astro'
+import { href, useT, type Lang } from '../i18n'
+import { guidesIn } from '../guides'
+
+interface Props {
+  lang: Lang
+  slugs: readonly string[]
+  /** A calculator to list first. */
+  tool?: { path: string; label: string }
+}
+const { lang, slugs, tool } = Astro.props
+const t = useT(lang)
+const guides = guidesIn(lang).filter((g) => slugs.includes(g.slug))
+---
+
+{
+  (guides.length > 0 || tool) && (
+    <section class="wrap sec grid gap-8 lg:grid-cols-[1fr_1.6fr]" aria-labelledby="reads-title">
+      <h2 id="reads-title" class="lines text-[clamp(2rem,4.4vw,3.5rem)]">
+        <span class="ln">
+          <span>{t('guides.readMoreTitle')}</span>
+        </span>
+      </h2>
+      <ul class="rows" data-rv>
+        {tool && (
+          <li>
+            <a href={href(lang, tool.path)}>
+              <span>{tool.label}</span>
+              <Icon name="arrow" class="arr size-5 shrink-0" />
+            </a>
+          </li>
+        )}
+        {guides.map((g) => (
+          <li>
+            <a href={href(lang, `/guides/${g.slug}/`)}>
+              <span>{g.title}</span>
+              <Icon name="arrow" class="arr size-5 shrink-0" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

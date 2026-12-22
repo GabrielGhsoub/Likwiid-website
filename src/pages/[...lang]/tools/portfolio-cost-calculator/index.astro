@@ -1,0 +1,165 @@
+---
+import Base from '../../../../layouts/Base.astro'
+import Icon from '../../../../components/Icon.astro'
+import NumberField from '../../../../components/calc/NumberField.astro'
+import Currency from '../../../../components/calc/Currency.astro'
+import Choice from '../../../../components/calc/Choice.astro'
+import Range from '../../../../components/calc/Range.astro'
+import { href, langPaths, tx, useT, type Lang } from '../../../../i18n'
+import { track } from '../../../../lib/site'
+import { breadcrumbs, webApplication } from '../../../../lib/seo'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/tools/portfolio-cost-calculator/'
+const description = t('seo.portfolioCalculator.description')
+
+const MAX_YEARS = 10
+const DEFAULT_YEARS = 5
+const optional = t('tools.common.optional')
+// "1 year" and "2 years" by each language's own plural rules. A form a language does not have
+// (English has no "many", only Arabic has "two" and "few") falls back to its general one.
+const forms = (key: string) => {
+  const other = t(`${key}_other`)
+  return {
+    zero: tx(lang, `${key}_zero`, other),
+    one: t(`${key}_one`),
+    two: tx(lang, `${key}_two`, other),
+    few: tx(lang, `${key}_few`, other),
+    many: tx(lang, `${key}_many`, other),
+    other,
+  }
+}
+const years = forms('tools.portfolio.yearsValue')
+const yearsText = (years[new Intl.PluralRules(lang).select(DEFAULT_YEARS)] ?? years.other).replace('{{count}}', String(DEFAULT_YEARS))
+// The sentences the calculator fills in as the visitor types.
+const strings = {
+  errorNumber: t('tools.common.errorNumber'),
+  empty: t('tools.common.emptyResult'),
+  fix: t('tools.common.fixErrors'),
+  years,
+  subscriptionTotal: t('tools.portfolio.subscriptionTotal'),
+  buildTotal: t('tools.portfolio.buildTotal'),
+  breakEvenYear: t('tools.portfolio.breakEvenYear'),
+  breakEvenNote: forms('tools.portfolio.breakEvenNote'),
+  breakEvenLater: t('tools.portfolio.breakEvenLater'),
+  breakEvenNow: t('tools.portfolio.breakEvenNow'),
+  noBreakEven: t('tools.portfolio.noBreakEven'),
+  noBreakEvenNote: t('tools.portfolio.noBreakEvenNote'),
+}
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={t('tools.portfolio.docTitle')}
+  description={description}
+  jsonLd={[breadcrumbs(lang, [{ name: t('tools.portfolio.name'), path }]), webApplication(lang, path, t('tools.portfolio.name'), description)]}
+>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('tools.common.eyebrow')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('tools.portfolio.heroTitle')}</span></span>
+    </h1>
+    <p class="lead rise mt-6 !max-w-[62ch]" style="--i:3">{t('tools.portfolio.heroSubtitle')}</p>
+  </header>
+
+  <section class="wrap mt-12">
+    <div class="calc" data-calc="portfolio" data-lang={lang} data-strings={JSON.stringify(strings)}>
+      <form class="calc-form" aria-labelledby="portfolio-form-heading" novalidate>
+        <h2 id="portfolio-form-heading">{t('tools.common.formTitle')}</h2>
+        <Currency lang={lang} />
+        <div class="calc-group">
+          <h3 class="eyebrow">{t('tools.portfolio.builderTitle')}</h3>
+          <NumberField id="portfolio-fee" label={t('tools.portfolio.feeLabel')} hint={t('tools.portfolio.feeHint')} money />
+          <Choice
+            name="portfolio-period"
+            legend={t('tools.portfolio.periodLegend')}
+            value="month"
+            options={[
+              { value: 'month', label: t('tools.portfolio.periodMonth') },
+              { value: 'year', label: t('tools.portfolio.periodYear') },
+            ]}
+          />
+        </div>
+        <div class="calc-group">
+          <h3 class="eyebrow">{t('tools.portfolio.buildTitle')}</h3>
+          <NumberField id="portfolio-build" label={t('tools.portfolio.buildLabel')} hint={t('tools.portfolio.buildHint')} money />
+          <NumberField id="portfolio-hosting" label={t('tools.portfolio.hostingLabel')} hint={t('tools.portfolio.hostingHint')} money optional={optional} />
+        </div>
+        <div class="calc-group">
+          <Range id="portfolio-years" label={t('tools.portfolio.yearsLabel')} out="years" min={1} max={MAX_YEARS} step={1} value={DEFAULT_YEARS} valueText={yearsText} />
+        </div>
+      </form>
+
+      <section class="calc-out night" aria-labelledby="portfolio-results-heading">
+        <h2 id="portfolio-results-heading">{t('tools.common.resultsTitle')}</h2>
+        <!-- Announced politely as the visitor types. -->
+        <div aria-live="polite" class="grid gap-6">
+          <p class="text-muted" data-empty>{t('tools.common.emptyResult')}</p>
+          <div class="grid gap-6 sm:grid-cols-2" data-results hidden>
+            <div class="figure">
+              <small data-out="subscriptionLabel"></small>
+              <strong data-out="subscription"></strong>
+            </div>
+            <div class="figure">
+              <small data-out="buildLabel"></small>
+              <strong data-out="build"></strong>
+            </div>
+          </div>
+          <div class="figure figure-big" data-results hidden>
+            <small>{t('tools.portfolio.breakEvenLabel')}</small>
+            <strong data-out="breakEven"></strong>
+            <p data-out="breakEvenNote"></p>
+          </div>
+        </div>
+        <div class="calc-group" data-results hidden>
+          <h3 id="portfolio-table-heading" class="eyebrow">{t('tools.portfolio.tableCaption')}</h3>
+          <table class="calc-table" aria-labelledby="portfolio-table-heading">
+            <thead>
+              <tr>
+                <th scope="col">{t('tools.portfolio.colYear')}</th>
+                <th scope="col">{t('tools.portfolio.colSubscription')}</th>
+                <th scope="col">{t('tools.portfolio.colBuild')}</th>
+              </tr>
+            </thead>
+            <tbody data-rows></tbody>
+          </table>
+        </div>
+        <p class="text-xs leading-relaxed text-muted">{t('tools.common.privacyNote')}</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="portfolio-how-heading">
+    <div class="prose">
+      <h2 id="portfolio-how-heading" class="!mt-0">{t('tools.common.howTitle')}</h2>
+      <p>{t('tools.portfolio.howBody1')}</p>
+      <p>{t('tools.portfolio.howBody2')}</p>
+      <p>{t('tools.portfolio.howBody3')}</p>
+    </div>
+  </section>
+
+  <section class="wrap mt-[clamp(5rem,12vw,10rem)]" aria-labelledby="portfolio-cta-heading">
+    <div class="cta night" data-glow data-rv="scale">
+      <h2 id="portfolio-cta-heading" class="lines max-w-[14ch]">
+        <span class="ln"><span>{t('tools.portfolio.ctaTitle')}<span class="stop">.</span></span></span>
+      </h2>
+      <p class="mt-6 max-w-[52ch] text-[1.05rem] text-muted">{t('tools.portfolio.ctaBody')}</p>
+      <!-- French sets a no-break space before the colon. -->
+      <p class="mt-4 max-w-[52ch] font-medium">{t('price.band3Name')}{lang === 'fr' ? '\u00a0:' : ':'} {t('price.band3Price')}.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-solid" href={href(lang, '/frame/')} {...track('tool-cta', { tool: 'portfolio-cost-calculator', target: 'frame' })}>
+          {t('tools.portfolio.ctaFrame')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'portfolio-calculator' })}>{t('tools.common.ctaContact')}</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../../../scripts/calc-portfolio.ts'
+</script>

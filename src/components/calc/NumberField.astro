@@ -1,0 +1,31 @@
+---
+// A number the visitor types. A text field with a numeric keyboard rather than type="number",
+// so "1 500" or "149,90" type naturally in every language.
+interface Props {
+  id: string
+  label: string
+  hint?: string
+  /** Shows the chosen currency's symbol in front of the number. */
+  money?: boolean
+  /** Shown after the number, such as "%". */
+  suffix?: string
+  /** The word "optional", when the field can stay empty. */
+  optional?: string
+  inputmode?: 'numeric' | 'decimal'
+}
+const { id, label, hint, money = false, suffix, optional, inputmode = 'decimal' } = Astro.props
+---
+
+<div class="field">
+  <label for={id}>
+    {label}
+    {optional && <span class="font-normal text-muted"> ({optional})</span>}
+  </label>
+  <div class="affix">
+    {money && <span data-prefix hidden aria-hidden="true" />}
+    <input id={id} name={id} type="text" inputmode={inputmode} autocomplete="off" aria-describedby={hint ? `${id}-hint` : undefined} />
+    {suffix && <span aria-hidden="true">{suffix}</span>}
+  </div>
+  {hint && <p id={`${id}-hint`} class="text-[0.82rem] leading-snug text-muted">{hint}</p>}
+  <p id={`${id}-error`} class="field-error" role="alert" hidden></p>
+</div>

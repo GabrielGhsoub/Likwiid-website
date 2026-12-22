@@ -1,0 +1,1134 @@
+/* Building blocks shared by the inner pages. */
+@layer components {
+  /* A long button label wraps on a narrow screen instead of pushing the page wider. */
+  .btn {
+    max-width: 100%;
+  }
+  /* The base .btn rule sits later in this layer (global.css imports this file first), so the
+     selector here needs more weight than a single class or the label never wraps. */
+  @media (max-width: 40rem) {
+    .btn:not(.btn-sm) {
+      height: auto;
+      min-height: 3.25rem;
+      padding-block: 0.6rem;
+      white-space: normal;
+      text-align: start;
+    }
+  }
+
+  /* ---------- A plain page opening: small label, big title, one line ---------- */
+  .phead {
+    padding-top: clamp(8rem, 18vh, 12rem);
+  }
+  .phead h1 {
+    font-size: clamp(2.6rem, 7.4vw, 6.25rem);
+    line-height: 0.96;
+    letter-spacing: -0.048em;
+    max-width: 16ch;
+  }
+  .lead {
+    max-width: 52ch;
+    font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .crumbs {
+    padding-block: 0.7rem;
+    margin-block: -0.7rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .crumbs a:hover {
+    color: var(--ink);
+  }
+  .crumbs span[aria-hidden] {
+    opacity: 0.5;
+  }
+
+  /* ---------- Demo cards: a real screenshot you can open ---------- */
+  .dgrid {
+    display: grid;
+    gap: 1.25rem;
+  }
+  @media (min-width: 48rem) {
+    .dgrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .dcard {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    overflow: clip;
+    border-radius: 1.75rem;
+    background: var(--tint-a);
+    transition:
+      translate 0.7s var(--ease-flow),
+      box-shadow 0.7s var(--ease-flow);
+  }
+  .dcard:nth-child(even) {
+    background: var(--tint-b);
+  }
+  [data-theme="dark"] .dcard {
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .dcard-text {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.6rem 1.6rem 0;
+  }
+  .dcard h3 {
+    font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+    letter-spacing: -0.03em;
+  }
+  .dcard p {
+    margin-top: 0.35rem;
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+  .dcard-media {
+    margin-top: 1.5rem;
+    padding-inline-start: 1.6rem;
+    aspect-ratio: 16 / 9;
+  }
+  .dcard-media .browser {
+    width: 112%;
+    transition: translate 0.9s var(--ease-flow);
+  }
+  @media (hover: hover) {
+    .dcard:hover {
+      translate: 0 -0.4rem;
+      box-shadow: 0 40px 70px -40px rgb(var(--shadow) / 0.45);
+    }
+    .dcard:hover .browser {
+      translate: -0.6rem -0.6rem;
+    }
+    [dir="rtl"] .dcard:hover .browser {
+      translate: 0.6rem -0.6rem;
+    }
+    .dcard:hover .pcard-go {
+      background: var(--accent);
+      color: var(--on-accent);
+      rotate: 0deg;
+    }
+  }
+  .dcard .pcard-go {
+    --p-ink: var(--ink);
+  }
+
+  /* ---------- Prices: the number is the headline ---------- */
+  .bands {
+    display: grid;
+    gap: 1rem;
+  }
+  @media (min-width: 48rem) {
+    .bands {
+      grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+  }
+  .band {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.5rem;
+    min-height: 13rem;
+    border-radius: 1.75rem;
+    padding: 1.6rem;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .band p {
+    max-width: 26ch;
+    color: var(--muted);
+  }
+  .band strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 3.4vw, 3rem);
+    font-weight: 640;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .ticks {
+    display: grid;
+    gap: 0.9rem;
+  }
+  @media (min-width: 48rem) {
+    .ticks {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+    }
+  }
+  .ticks li {
+    display: flex;
+    gap: 0.7rem;
+    font-size: 0.98rem;
+    color: var(--muted);
+  }
+  .ticks svg {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.2rem;
+    color: var(--accent);
+  }
+
+  /* ---------- A real client, shown plainly ---------- */
+  .proof {
+    display: grid;
+    overflow: clip;
+    border-radius: clamp(1.75rem, 4vw, 2.75rem);
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  @media (min-width: 56rem) {
+    .proof {
+      grid-template-columns: 1.15fr 1fr;
+    }
+  }
+  .proof-text {
+    padding: clamp(1.6rem, 5vw, 4rem);
+  }
+  .proof h2 {
+    margin-top: 1.25rem;
+    font-size: clamp(1.9rem, 3.6vw, 3rem);
+  }
+  .proof-media {
+    position: relative;
+    overflow: clip;
+    min-height: 22rem;
+    background: var(--tint-a);
+  }
+  /* Centred by its margins, so an animation that moves it cannot push it off centre. */
+  .proof-media .phone {
+    position: absolute;
+    inset-inline: 0;
+    margin-inline: auto;
+    top: 12%;
+    width: min(56%, 17rem);
+  }
+
+  .proof-media .browser,
+  .proof-media .wall {
+    position: absolute;
+    inset-inline-start: 9%;
+    top: 14%;
+    width: 120%;
+  }
+  .proof-media .browser + .phone,
+  .proof-media .wall + .phone {
+    inset-inline: auto 8%;
+    top: 30%;
+    width: min(30%, 11rem);
+    translate: none;
+  }
+  /* Screenshots keep their own reading direction on a right-to-left page. */
+  [dir="rtl"] .proof-media .browser,
+  [dir="rtl"] .proof-media .wall {
+    inset-inline: auto;
+    left: 9%;
+  }
+  [dir="rtl"] .proof-media .browser + .phone,
+  [dir="rtl"] .proof-media .wall + .phone {
+    inset-inline: auto;
+    right: 8%;
+  }
+  .proof-frame .proof-media {
+    background: var(--tint-b);
+  }
+  .proof.night .proof-media {
+    background: color-mix(in srgb, #06b6d4 10%, var(--night));
+  }
+  .proof.night {
+    background: var(--night);
+  }
+  @media (min-width: 56rem) {
+    .proof-flip .proof-text {
+      order: 2;
+    }
+  }
+  .proof .ticks {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+  .proof-price {
+    margin-top: 1.5rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  /* Three phone screens side by side, the middle one raised. */
+  .proof-phones {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: clamp(2rem, 5vw, 3.5rem) 1.25rem;
+    min-height: 0;
+  }
+  .proof-phones .phone {
+    position: static;
+    flex: 1 1 0;
+    max-width: 11.5rem;
+    translate: none;
+  }
+  .proof-phones .phone:nth-child(2) {
+    margin-top: 2.5rem;
+  }
+
+  /* ---------- Long-form reading ---------- */
+  .prose {
+    max-width: 68ch;
+    font-size: 1.08rem;
+    line-height: 1.7;
+  }
+  .prose > * + * {
+    margin-top: 1.25rem;
+  }
+  .prose h2 {
+    margin-top: 3.25rem;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+  }
+  .prose h3 {
+    margin-top: 2.25rem;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+  }
+  .prose p,
+  .prose li {
+    color: color-mix(in srgb, var(--ink) 82%, var(--bg));
+  }
+  .prose a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .prose a:hover {
+    text-decoration-thickness: 2px;
+  }
+  .prose ul,
+  .prose ol {
+    display: grid;
+    gap: 0.6rem;
+    padding-inline-start: 1.4rem;
+  }
+  .prose ul {
+    list-style: disc;
+  }
+  .prose ol {
+    list-style: decimal;
+  }
+  .prose li::marker {
+    color: var(--accent);
+  }
+  .prose strong {
+    font-weight: 650;
+    color: var(--ink);
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .prose th,
+  .prose td {
+    padding: 0.7rem 0.75rem;
+    border-bottom: 1px solid var(--line);
+    text-align: start;
+    vertical-align: top;
+  }
+  .prose th {
+    font-weight: 600;
+  }
+  .prose .table-scroll {
+    overflow-x: auto;
+  }
+  /* On a phone the first column, the one with words, keeps room to read; a wide table then
+     scrolls sideways inside its own box. */
+  @media (max-width: 40rem) {
+    .prose table {
+      font-size: 0.875rem;
+    }
+    .prose th,
+    .prose td {
+      padding: 0.6rem 0.5rem;
+    }
+    .prose th:first-child,
+    .prose td:first-child {
+      min-width: 8.5rem;
+      padding-inline-start: 0;
+    }
+  }
+  .prose blockquote,
+  .prose .callout {
+    border-radius: 1.25rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--tint-a);
+  }
+  [data-theme="dark"] .prose blockquote,
+  [data-theme="dark"] .prose .callout {
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .prose small,
+  .prose .fine {
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+
+  /* ---------- The opening of a page written for one market ---------- */
+  .mhero {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+    padding-top: clamp(7rem, 15vh, 10rem);
+  }
+  @media (min-width: 60rem) {
+    .mhero {
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: clamp(2rem, 5vw, 5rem);
+    }
+  }
+  .mhero h1 {
+    font-size: clamp(2rem, 4.4vw, 3.75rem);
+    line-height: 1.03;
+    letter-spacing: -0.04em;
+  }
+  .mhero-media {
+    display: block;
+    overflow: clip;
+    border-radius: clamp(1.75rem, 4vw, 2.75rem);
+    padding: clamp(2rem, 4vw, 3rem) 1.5rem 0;
+    background: var(--tint-a);
+    max-height: 34rem;
+  }
+  [data-theme="dark"] .mhero-media {
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .mhero-media .phone {
+    width: min(100%, 15rem);
+    margin-inline: auto;
+    transition: translate 0.6s var(--ease-out, ease);
+  }
+  .mhero-media:hover .phone {
+    translate: 0 -0.5rem;
+  }
+
+  /* A long title on a plain page opening. */
+  .phead-long h1 {
+    font-size: clamp(2.1rem, 5.2vw, 4.25rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    max-width: 22ch;
+  }
+
+  /* ---------- Cards of plain text in a row ---------- */
+  .cards {
+    display: grid;
+    gap: 1.25rem;
+  }
+  @media (min-width: 48rem) {
+    .cards {
+      grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+    }
+  }
+  .card {
+    border-radius: 1.75rem;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .card h2,
+  .card h3 {
+    font-size: clamp(1.35rem, 2vw, 1.7rem);
+    letter-spacing: -0.03em;
+  }
+  .card .fact-n + h2 {
+    margin-top: 1rem;
+  }
+  .card > p {
+    margin-top: 0.75rem;
+    color: var(--muted);
+  }
+  .card .ticks {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+
+  /* ---------- Small round links ---------- */
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.4rem 1.1rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition:
+      border-color 0.3s,
+      background-color 0.3s;
+  }
+  a.pill:hover {
+    border-color: var(--ink);
+  }
+
+  /* ---------- Rows of links ---------- */
+  .rows a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block: 1.15rem;
+    border-top: 1px solid var(--line);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    transition: padding 0.5s var(--ease-flow);
+  }
+  .rows li:last-child a {
+    border-bottom: 1px solid var(--line);
+  }
+  .rows a:hover {
+    padding-inline: 0.75rem;
+  }
+  .rows small {
+    display: block;
+    margin-top: 0.2rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  /* ---------- A drawn example of what the owner receives ---------- */
+  .mock {
+    border-radius: 1.25rem;
+    background: var(--bg);
+    box-shadow: inset 0 0 0 1px var(--line);
+    font-size: 0.88rem;
+  }
+  .mock-head {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .mock dl {
+    display: grid;
+    gap: 0.45rem;
+    padding: 1rem 1.25rem;
+  }
+  .mock dl + dl {
+    border-top: 1px solid var(--line);
+  }
+  .mock dl > div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .mock dd {
+    white-space: nowrap;
+  }
+  .mock dt {
+    color: var(--muted);
+  }
+  .mock .sum {
+    margin-top: 0.3rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+    font-weight: 600;
+  }
+  .mock .sum dt {
+    color: var(--ink);
+  }
+  .mock .paid,
+  .mock .paid dt {
+    color: var(--accent);
+  }
+  .cal {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.2rem;
+    text-align: center;
+    font-size: 0.78rem;
+  }
+  .cal span {
+    padding-block: 0.38rem;
+    border-radius: 0.45rem;
+    color: var(--muted);
+  }
+  .cal .wd {
+    font-family: var(--font-mono);
+    color: var(--muted);
+  }
+  .cal .booked {
+    background: var(--soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .cal .blocked {
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+    text-decoration: line-through;
+  }
+
+  /* A picture that runs off the far edge of its card shows a left-to-right screen: in Arabic
+     it still starts from the left, so its first words stay in view. */
+  [dir="rtl"] .tile-media,
+  [dir="rtl"] .dcard-media {
+    direction: ltr;
+  }
+  /* On a phone a wall screen is shown whole inside its card. */
+  @media (max-width: 47.99rem) {
+    .tile-media:has(> .wall.tile-shot) {
+      padding-inline: 1.25rem;
+    }
+    .tile-media > .wall.tile-shot {
+      width: 100%;
+    }
+  }
+
+  /* ---------- A list that becomes a row to swipe on a phone ---------- */
+  @media (max-width: 47.99rem) {
+    .swipe-sm.swipe-sm {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      margin-inline: calc(var(--gut) * -1);
+      padding-inline: var(--gut);
+      scroll-padding-inline: var(--gut);
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+    .swipe-sm::-webkit-scrollbar {
+      display: none;
+    }
+    .swipe-sm.swipe-sm > * {
+      flex: 0 0 82%;
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+  }
+
+  /* ---------- A grid of work cards ---------- */
+  .wgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
+  }
+  @media (min-width: 48rem) {
+    .wgrid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 3rem 1.25rem;
+    }
+  }
+  @media (min-width: 72rem) {
+    .wgrid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  /* Four cards sit two by two on a tablet, so none is left alone on a row. */
+  @media (min-width: 48rem) and (max-width: 71.99rem) {
+    .wgrid.wgrid-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .wgrid .wcard {
+    width: auto;
+  }
+  @media (max-width: 30rem) {
+    .wgrid .wcard .status {
+      display: none;
+    }
+  }
+
+  /* ---------- Screenshots you can slide through ---------- */
+  .shot {
+    flex: none;
+    scroll-snap-align: start;
+  }
+  .shot .phone {
+    width: clamp(11rem, 20vw, 15rem);
+  }
+  .shot .browser {
+    width: clamp(18rem, 62vw, 46rem);
+  }
+  .shot img {
+    height: auto;
+  }
+
+  /* ---------- Facts about a project, in a row ---------- */
+  .meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding-block: 1.5rem;
+    border-block: 1px solid var(--line);
+  }
+  @media (min-width: 48rem) {
+    .meta {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .meta dt {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .meta dd {
+    margin-top: 0.4rem;
+    font-weight: 500;
+  }
+  .nums {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+  }
+  @media (min-width: 48rem) {
+    .nums {
+      grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+    }
+  }
+  .nums dt {
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 3.6vw, 3rem);
+    font-weight: 640;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .nums dd {
+    margin-top: 0.5rem;
+    max-width: 24ch;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .nums small {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  /* ---------- A client's words ---------- */
+  .quote {
+    border-radius: clamp(1.75rem, 4vw, 2.75rem);
+    padding: clamp(1.75rem, 5vw, 4rem);
+    background: var(--tint-a);
+  }
+  [data-theme="dark"] .quote {
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .quote blockquote {
+    max-width: 34ch;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+  }
+  .quote-long blockquote {
+    max-width: 62ch;
+    font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+  }
+  .quote figcaption {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .quote figcaption strong {
+    color: var(--ink);
+  }
+  /* A quote kept in another language on a right-to-left page: its words and marks run in their
+     own direction, and the block stays on the side the page reads from. */
+  [dir="rtl"] blockquote[lang] {
+    unicode-bidi: plaintext;
+    text-align: right;
+  }
+
+  /* ---------- Checked points in two columns ---------- */
+  .points {
+    display: grid;
+    gap: 1.5rem 2.5rem;
+  }
+  @media (min-width: 48rem) {
+    .points {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .points li {
+    display: flex;
+    gap: 0.8rem;
+  }
+  .points svg {
+    flex: none;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-top: 0.2rem;
+    color: var(--accent);
+  }
+  .points strong {
+    display: block;
+    font-weight: 600;
+  }
+  .points span span {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+
+  /* ---------- The link to what comes next ---------- */
+  .next {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block: 2rem;
+    border-block: 1px solid var(--line);
+  }
+  .next strong {
+    display: block;
+    margin-top: 0.4rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 3.4vw, 2.75rem);
+    font-weight: 640;
+    letter-spacing: -0.035em;
+  }
+
+  /* ---------- Forms ---------- */
+  .field {
+    display: grid;
+    gap: 0.45rem;
+  }
+  .field label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .field label em {
+    font-style: normal;
+    color: var(--accent);
+  }
+  .input {
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.8rem 1rem;
+    border-radius: 0.9rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    transition:
+      border-color 0.3s,
+      box-shadow 0.3s;
+  }
+  .input::placeholder {
+    color: color-mix(in srgb, var(--muted) 75%, transparent);
+  }
+  .input:hover {
+    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+  }
+  .input:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+  }
+  .input[aria-invalid="true"] {
+    border-color: #c2410c;
+  }
+  textarea.input {
+    min-height: 9rem;
+    resize: vertical;
+  }
+  /* An email address is typed left to right in any language; it stays on the reading side. */
+  [dir="rtl"] input[type="email"].input {
+    direction: ltr;
+    text-align: right;
+  }
+  select.input {
+    appearance: none;
+    padding-inline-end: 2.75rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6274' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.9rem center;
+    background-size: 1.1rem;
+  }
+  [dir="rtl"] select.input {
+    background-position: left 0.9rem center;
+  }
+  .field-error {
+    font-size: 0.82rem;
+    color: #c2410c;
+  }
+  [data-theme="dark"] .field-error {
+    color: #fb923c;
+  }
+  [data-theme="dark"] .input[aria-invalid="true"] {
+    border-color: #fb923c;
+  }
+  /* The trap field for bots: off screen, never shown, never focusable. It leaves by the side
+     the text starts on: in a right-to-left page a box far to the left would add a sideways
+     scroll. */
+  .trap {
+    position: absolute;
+    inset-inline-start: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  /* ---------- Calculators ---------- */
+  .calc {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+  }
+  @media (min-width: 64rem) {
+    .calc {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .calc-out {
+      position: sticky;
+      top: 6.5rem;
+    }
+  }
+  .calc-form,
+  .calc-out {
+    display: grid;
+    gap: 1.5rem;
+    border-radius: 2rem;
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  }
+  .calc-form {
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .calc-out {
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .calc-form h2,
+  .calc-out h2 {
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
+  }
+  .calc-group {
+    display: grid;
+    gap: 1.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  /* A number field with a symbol before or after it: the frame draws the focus ring. */
+  .affix {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 3.25rem;
+    padding: 0 1rem;
+    border-radius: 0.9rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    transition:
+      border-color 0.3s,
+      box-shadow 0.3s;
+  }
+  .affix input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.8rem 0;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    outline: none;
+  }
+  .affix:hover {
+    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+  }
+  .affix:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+  }
+  .affix:has([aria-invalid="true"]) {
+    border-color: #c2410c;
+  }
+  [data-theme="dark"] .affix:has([aria-invalid="true"]) {
+    border-color: #fb923c;
+  }
+  /* A row of answers to pick one from. */
+  .seg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .seg label {
+    position: relative;
+    cursor: pointer;
+  }
+  .seg input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .seg span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--muted);
+    transition:
+      border-color 0.25s,
+      background 0.25s,
+      color 0.25s;
+  }
+  .seg label:hover span {
+    color: var(--ink);
+    border-color: color-mix(in srgb, var(--ink) 30%, transparent);
+  }
+  .seg input:checked + span {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .seg input:focus-visible + span {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent);
+  }
+  .range {
+    width: 100%;
+    height: 2.75rem;
+    cursor: pointer;
+    accent-color: var(--accent);
+  }
+  /* One figure of the result. */
+  .figure small {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .figure strong {
+    display: block;
+    margin-top: 0.25rem;
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+  }
+  .figure-big strong {
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    line-height: 1.02;
+    color: var(--accent);
+  }
+  .figure p {
+    margin-top: 0.4rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .calc-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .calc-table thead th {
+    padding-bottom: 0.5rem;
+    text-align: start;
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .calc-table th:first-child {
+    width: 3.25rem;
+  }
+  .calc-table tbody th {
+    text-align: start;
+    font-family: var(--font-mono);
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .calc-table tbody tr {
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .calc-table tbody th,
+  .calc-table td {
+    padding-block: 0.65rem;
+    padding-inline: 0 0.75rem;
+  }
+  .calc-amount {
+    display: block;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  .calc-amount.is-low {
+    font-weight: 650;
+    color: var(--ink);
+  }
+  .calc-bar {
+    display: block;
+    height: 0.35rem;
+    margin-top: 0.4rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 10%, transparent);
+  }
+  .calc-bar span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--muted);
+    transition: width 0.5s var(--ease-out, ease);
+  }
+  .calc-bar-own span {
+    background: var(--accent);
+  }
+
+  /* ---------- Small tags ---------- */
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .chip {
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 6%, transparent);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+    color: var(--muted);
+  }
+}

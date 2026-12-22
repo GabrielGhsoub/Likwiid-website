@@ -4,7 +4,7 @@ Project cards (Home, /software, /work) show a screenshot about 120 px wide for p
 and about 350 px wide for web screens, but the originals are 540 to 1440 px wide. This writes
 <name>-card.webp next to each card preview (a project's previewImage, else its first image):
 720 px wide for web screens, and for phone screens 360 px plus a 240 px <name>-card-sm.webp, since
-a 120 px phone card on a 2x screen needs only 240. It also writes src/data/cardImages.ts, which ProjectPreview uses to build a srcset.
+a 120 px phone card on a 2x screen needs only 240. It also writes src/data/cardImages.ts, which cardSrcset in src/lib/projects.ts reads to build a srcset.
 
 Run after adding or replacing a project screenshot:  python3 scripts/make-card-images.py
 """

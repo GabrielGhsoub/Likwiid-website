@@ -1,0 +1,12 @@
+---
+// A highlighted aside inside a guide: a caveat, an example, a tip.
+interface Props {
+  title?: string
+}
+const { title } = Astro.props
+---
+
+<div class="callout">
+  {title && <p class="!text-ink font-display text-[1.05rem] font-semibold tracking-tight">{title}</p>}
+  <slot />
+</div>

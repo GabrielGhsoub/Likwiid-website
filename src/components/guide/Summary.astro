@@ -1,0 +1,16 @@
+---
+// The short summary that opens a guide: a list of <li> points.
+import { useT, type Lang } from '../../i18n'
+
+interface Props {
+  lang: Lang
+}
+const t = useT(Astro.props.lang)
+---
+
+<aside class="callout">
+  <p class="eyebrow">{t('guides.summaryTitle')}</p>
+  <ul>
+    <slot />
+  </ul>
+</aside>

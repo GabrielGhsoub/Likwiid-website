@@ -167,32 +167,32 @@ const projectCatalog: Project[] = [
     status: 'live',
     slug: 'gcg-website',
     title: 'GCG Website',
-    subtitle: 'Website for a science consulting firm with a clear path for each audience',
+    subtitle: 'A living lab notebook for a science education and research firm from Beirut',
     client: 'GCG',
     category: 'Enterprise',
     year: '2026',
-    oneLiner: 'Website for a science consulting firm, with a clear path for every audience.',
+    oneLiner: 'A website for a science education and research firm, where every page opens on a moving science drawing and still loads in about a second.',
     description:
-      'Ghoussoub Consulting Group offers research support, tutoring and investment advice to very different clients. The new website gives each audience its own clear starting point and an easy way to get in touch.',
+      'Ghoussoub Consulting Group (GCG) tutors students, brings virtual reality into classrooms, runs an Excellency Program for final-year students and turns research into working solutions. In December 2026 we rebuilt its website from scratch as a living lab notebook: every page opens on an animated science drawing, with a band of famous equations and eight discoveries hidden for curious visitors.',
     challenge:
-      'GCG serves companies, research teams, students, families and investors. Its offer was broad and technical, and needed to feel clear and credible to all of them.',
+      'GCG wanted a site that feels like science, not like a brochure. Moving drawings on every page usually make a site slow and tiring to use, and the firm also wanted a contact form that does not hand its messages to an outside service.',
     approach:
-      'We grouped the services into four paths, one per audience, each with its own page and plain explanations. Every page ends with a simple way to request a consultation.',
+      "We drew each animation in code and moved the drawing work to a background thread, so the page itself stays free. Every page is prepared as plain HTML when the site is built, so the content shows before any script runs. The contact form delivers straight to GCG's own inbox, with spam protection built in.",
     results:
-      'The site is live with nine pages, light and dark modes, and a contact route on every path. It is fast, accessible and cheap to run.',
+      'The site is live at gcginnovate.com with eight pages and light and dark themes. In our own tests in Chrome, the home page shows its content in about 1.2 seconds, weighs about 300 KB, and nothing jumps while it loads. With the drawings in the background, the idle work of the page dropped from 150 to 300 ms every 3 seconds to under 10 ms.',
     businessResult:
-      "GCG now has one site that sends each visitor, from a company to a student's parents, to the right service and a consultation request.",
-    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'React Router', 'Framer Motion', 'Umami', 'GitHub Actions', 'GitHub Pages'],
+      'GCG has a website that shows what it does, science made visible, and a contact form that brings every message straight to its own inbox.',
+    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'React Router', 'Framer Motion', 'Web Workers', 'GitHub Actions', 'GitHub Pages'],
     images: [
       '/images/projects/gcg/home.webp',
-      '/images/projects/gcg/pathways.webp',
-      '/images/projects/gcg/services.webp',
+      '/images/projects/gcg/vr.webp',
+      '/images/projects/gcg/contact-form.webp',
       '/images/projects/gcg/dark-home.webp',
     ],
-    previewAlt: 'GCG website home page',
+    previewAlt: 'GCG website home page, with an animated atom beside the headline',
     featured: true,
     platform: 'web',
-    liveUrl: 'https://gabrielghsoub.github.io/gcg-website/',
+    liveUrl: 'https://gcginnovate.com/',
     liveLabel: 'Live Site',
   },
   {
@@ -415,27 +415,27 @@ const projectCatalog: Project[] = [
     id: 'sems',
     status: 'pilot',
     slug: 'sems-energy-management',
-    title: 'Pie Home',
+    title: 'Likwiid Home',
     subtitle: 'Per circuit power and home control on one small hub, running in a pilot home in Lebanon',
     client: 'Likwiid',
     category: 'IoT',
     year: '2026',
     oneLiner: 'A small home hub that shows what each circuit draws and runs the curtains, air conditioning and TVs from inside the home.',
     description:
-      'Lebanese homes move between grid power, a generator and power cuts every day. Pie Home is a small hub that sits in the home, reads every metered circuit, and controls curtains, air conditioning and TVs from a phone app or a wall screen.',
+      'Lebanese homes move between grid power, a generator and power cuts every day. Likwiid Home is a small hub that sits in the home, reads every metered circuit, and controls curtains, air conditioning and TVs from a phone app or a wall screen.',
     challenge:
       'Grid power in Lebanon comes and goes, and the internet often goes with it. Control here has to keep working offline, the system has to recover on its own after a cut, and power has to show per circuit, not as one total for the house.',
     approach:
       'We built a hub on a Raspberry Pi with Home Assistant underneath. On top we wrote our own server, an Android app paired by QR code, and a 7 inch touch wall screen. The app and the screen talk to the hub over the home network, and the hub watches its own temperature and network and fixes itself.',
     results:
-      'Pie Home runs every day in one pilot home in Lebanon: 7 metered circuits with daily and weekly history, 3 motorized curtains, the air conditioner, 2 TV boxes and room sensors. The app has four tabs, Home, Rooms, Energy and System, and now covers solar and batteries, weather for 16 days and a home internet page with ad blocking. Readings from the pilot\'s breakers still arrive a few times a day through their maker\'s cloud, so they are not live. For client homes we choose devices that work locally. Planned next: one second whole house metering. The screenshots show demo data.',
+      'Likwiid Home runs every day in one pilot home in Lebanon: 7 metered circuits with daily and weekly history, 3 motorized curtains, the air conditioner, 2 TV boxes and room sensors. The app has four tabs, Home, Rooms, Energy and System, and now covers solar and batteries, weather for 16 days and a home internet page with ad blocking. Readings from the pilot\'s breakers still arrive a few times a day through their maker\'s cloud, so they are not live. For client homes we choose devices that work locally. Planned next: one second whole house metering. The screenshots show demo data.',
     techStack: ['Raspberry Pi', 'Home Assistant', 'ESPHome', 'ESP32', 'TypeScript', 'Fastify', 'SQLite', 'React Native', 'Expo', 'Python', 'Docker'],
     images: [
       '/images/projects/pie-home/phone-home.webp',
       '/images/projects/pie-home/phone-rooms.webp',
       '/images/projects/pie-home/phone-weather.webp',
     ],
-    previewAlt: 'Pie Home phone app home screen showing a demo house',
+    previewAlt: 'Likwiid Home phone app home screen showing a demo house',
     companion: {
       title: 'The wall screen',
       summary:
@@ -448,7 +448,7 @@ const projectCatalog: Project[] = [
       ],
     },
     featured: false,
-    productPage: { name: 'Pie Home', path: '/pie-home' },
+    productPage: { name: 'Likwiid Home', path: '/likwiid-home' },
     platform: 'mobile',
   },
   {

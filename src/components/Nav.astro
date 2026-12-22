@@ -1,0 +1,114 @@
+---
+import Logo from './Logo.astro'
+import Icon from './Icon.astro'
+import { LANGS, LANG_NAMES, href, useT, type Lang } from '../i18n'
+import { SITE, track, whatsappHref } from '../lib/site'
+
+interface Props {
+  lang: Lang
+  path: string
+  /** Where each language opens when this page is not in every language. */
+  switcher?: Record<Lang, string>
+}
+const { lang, path, switcher } = Astro.props
+const langLinks = LANGS.map((l) => ({ l, to: href(l, switcher?.[l] ?? path) }))
+const t = useT(lang)
+
+const links = [
+  { key: 'work', label: t('nav.work'), to: '/work/' },
+  { key: 'likwiid-home', label: t('nav.pieHome'), to: '/likwiid-home/' },
+  { key: 'open-source', label: t('openSource.crumb'), to: '/open-source/' },
+]
+const isCurrent = (to: string) => path.startsWith(to)
+---
+
+<header class="nav" data-nav>
+  <div class="wrap">
+    <nav class="nav-bar" aria-label={t('nav.mainNav')}>
+      <a href={href(lang, '/')} aria-label="Likwiid" class="me-2 py-2" {...track('nav-logo')}>
+        <Logo class="h-[1.45rem]" />
+      </a>
+
+      <div class="nav-links" data-nav-links>
+        <span class="nav-pill" data-nav-pill></span>
+        {
+          links.map((l) => (
+            <a
+              class="nav-link"
+              href={href(lang, l.to)}
+              aria-current={isCurrent(l.to) ? 'page' : undefined}
+              {...track('nav-click', { link: l.key })}
+            >
+              {l.label}
+            </a>
+          ))
+        }
+      </div>
+
+      <div class="ms-auto flex items-center lg:ms-0">
+        {
+          (
+            <details class="lang" data-lang>
+              <summary class="icon-btn !inline-flex w-auto items-center gap-1.5 px-3 text-sm font-medium" aria-label={`${t('language.change')} (${LANG_NAMES[lang]})`}>
+                <Icon name="globe" class="size-[1.05rem]" />
+                <span class="uppercase">{lang}</span>
+              </summary>
+              <div class="lang-menu">
+                {langLinks.map(({ l, to }) => (
+                  <a
+                    href={to}
+                    hreflang={l}
+                    lang={l}
+                    aria-current={l === lang ? 'true' : undefined}
+                    data-set-lang={l}
+                    {...track('language-change', { to: l })}
+                  >
+                    {LANG_NAMES[l]}
+                    {l === lang && <Icon name="check" class="size-4 text-accent" />}
+                  </a>
+                ))}
+              </div>
+            </details>
+          )
+        }
+        <button type="button" class="icon-btn" data-theme-toggle aria-label={t('theme.toDark')} data-label-light={t('theme.toLight')} data-label-dark={t('theme.toDark')}>
+          <Icon name="moon" class="size-[1.15rem] dark:hidden" />
+          <Icon name="sun" class="hidden size-[1.15rem] dark:block" />
+        </button>
+        <a href={href(lang, '/contact/')} aria-current={isCurrent('/contact/') ? 'page' : undefined} class="btn btn-solid btn-sm ms-1.5 hidden sm:inline-flex" {...track('cta-start-project', { location: 'nav' })}>
+          {t('nav.contact')}
+        </a>
+        <button
+          type="button"
+          class="icon-btn nav-burger ms-0.5"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="menu-sheet"
+          aria-label={t('nav.openMenu')}
+          data-label-open={t('nav.openMenu')}
+          data-label-close={t('nav.closeMenu')}
+        >
+          <Icon name="menu" class="size-5 [[aria-expanded=true]>&]:hidden" />
+          <Icon name="close" class="hidden size-5 [[aria-expanded=true]>&]:block" />
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="sheet" id="menu-sheet" data-menu-sheet inert>
+  <nav class="flex flex-col" aria-label={t('nav.menuLabel')}>
+    {
+      [...links, { key: 'contact', label: t('nav.contact'), to: '/contact/' }].map((l, i) => (
+        <a class="big" style={`--i:${i}`} href={href(lang, l.to)} aria-current={isCurrent(l.to) ? 'page' : undefined} {...track('nav-click', { link: l.key, location: 'menu' })}>
+          {l.label}
+          <Icon name="up" class="size-6 text-muted" />
+        </a>
+      ))
+    }
+  </nav>
+  <div class="mt-auto flex flex-wrap gap-x-6 pt-10 text-sm text-muted">
+    <a class="py-3" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'menu' })}>WhatsApp</a>
+    <a class="py-3" href={`mailto:${SITE.email}`} {...track('cta-email', { location: 'menu' })}>{SITE.email}</a>
+  </div>
+</div>

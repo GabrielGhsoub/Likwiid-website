@@ -1,4 +1,4 @@
-import type { Lang } from '../i18n/detectLanguage'
+import type { Lang } from '../i18n'
 
 export interface Service {
   id: string

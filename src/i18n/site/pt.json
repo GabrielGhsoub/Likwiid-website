@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfólios",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Estúdio de software em Beirute",
+    "title": [
+      "Feito para clientes.",
+      "Usado todos os dias."
+    ],
+    "sub": "Sistemas de reservas, apps e sites para negócios reais, um sistema de energia para a casa e apps gratuitas de código aberto. Fala com quem constrói o seu.",
+    "cta": "Ver o trabalho"
+  },
+  "products": {
+    "tagFrame": "Portfólios de fotografia",
+    "tagPie": "Domótica",
+    "priceDirect": "Desde 300 €, uma única vez",
+    "priceFrame": "Desde cerca de 400 €, uma única vez",
+    "pricePie": "Preço por orçamento",
+    "demo": "Demo ao vivo"
+  },
+  "work": {
+    "sub": "Clientes reais e aplicações nas lojas.",
+    "all": "Ver todos os projetos"
+  },
+  "team": {
+    "eyebrow": "O estúdio"
+  },
+  "cta": {
+    "title": "Diga-nos o que precisa."
+  },
+  "pie": {
+    "sub": "Um pequeno computador em sua casa controla as luzes, as cortinas, o ar condicionado e as televisões. Com ou sem internet.",
+    "notes": "Convém saber"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Software à medida, energia da casa, código aberto",
+    "homeDescription": "Estúdio de software de duas pessoas em Beirute. Reservas, apps e sites para clientes, o sistema de energia Likwiid Home e apps gratuitas de código aberto."
+  },
+  "clients": {
+    "eyebrow": "Trabalho para clientes",
+    "title": "Online e em uso",
+    "sub": "Sistemas de reservas, apps e sites que construímos para clientes reais.",
+    "all": "Ver todos os projetos"
+  },
+  "home": {
+    "eyebrow": "Domótica e energia",
+    "title": "Controle a sua casa. Veja a sua energia. Consuma menos",
+    "body": "O Likwiid Home é um sistema de domótica e de energia que projetamos e instalamos para a sua casa. Comanda as divisões, mede a energia por circuito e acompanha a rede, o gerador, o solar e a bateria. Os comandos das divisões e o ecrã de parede continuam a funcionar sem internet.",
+    "points": [
+      "Os comandos das divisões funcionam sem internet",
+      "Energia por circuito, solar e baterias",
+      "Ecrã de parede e app no telemóvel"
+    ],
+    "cta": "Ver o Likwiid Home",
+    "quote": "Pedir um orçamento"
+  },
+  "oss": {
+    "eyebrow": "Código aberto",
+    "title": "Apps que oferecemos",
+    "body": "BaseMile, PlateClimb e WOOP são gratuitas, sem conta e sem rastreio. O código é público, sob a licença GPL.",
+    "cta": "Ver as apps de código aberto"
+  },
+  "also": {
+    "eyebrow": "Também do estúdio"
+  }
+}

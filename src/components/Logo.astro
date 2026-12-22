@@ -1,0 +1,32 @@
+---
+import { WORDMARK_LETTERS, WORDMARK_DOTS } from './logo'
+interface Props {
+  class?: string
+}
+const { class: cls = 'h-6' } = Astro.props
+
+// The three dots come out of the one path as separate circles, so each can move on its own
+// (styles/motion.css, scripts/motion.ts). Each sub-path is "M x y a r r ...": a circle of
+// radius r whose left edge is at x. If the path ever changes shape, the single path is drawn.
+const dots = [...WORDMARK_DOTS.matchAll(/M([\d.]+) ([\d.]+)a([\d.]+) /g)].map(([, x, y, r]) => ({
+  cx: Number(x) + Number(r),
+  cy: Number(y),
+  r: Number(r),
+}))
+const split = dots.length === WORDMARK_DOTS.split('M').length - 1
+---
+
+<svg viewBox="0 0 561 158" role="img" aria-label="Likwiid" class:list={['logo block w-auto shrink-0 overflow-visible', cls]} data-logo>
+  <path d={WORDMARK_LETTERS} fill="currentColor"></path>
+  {
+    split ? (
+      <g class="dots" fill="var(--accent)">
+        {dots.map((d, i) => (
+          <circle class="logo-dot" cx={d.cx} cy={d.cy} r={d.r} style={`--d:${i}`} />
+        ))}
+      </g>
+    ) : (
+      <path class="dots" d={WORDMARK_DOTS} fill="var(--accent)" />
+    )
+  }
+</svg>

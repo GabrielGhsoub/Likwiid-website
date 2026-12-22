@@ -1,0 +1,89 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Proof from '../../../components/Proof.astro'
+import WorkCard from '../../../components/WorkCard.astro'
+import DemoCard from '../../../components/DemoCard.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { directDemoHref } from '../../../lib/site'
+import { breadcrumbs } from '../../../lib/seo'
+import { workCard } from '../../../lib/projects'
+import { DIRECT_DEMO_CARDS } from '../../../data/directDemos'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/work/'
+
+// The live client booking page opens the page; these follow it. Client work first.
+const CLIENTS = ['padel-booking', 'parallel', 'gite-de-la-gorge', 'gcg-website']
+const OWN = ['sems-energy-management', 'basemile', 'plateclimb', 'woop', 'rag-regulation', 'voxflow', 'breathebreak']
+const clients = CLIENTS.map((slug) => workCard(lang, slug))
+const own = OWN.map((slug) => workCard(lang, slug))
+---
+
+<Base lang={lang} path={path} title={t('portfolio.documentTitle')} description={t('seo.work.description')} jsonLd={[breadcrumbs(lang, [{ name: t('nav.work'), path }])]}>
+  <header class="wrap phead">
+    <p class="eyebrow rise">{t('nav.work')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('portfolio.title')}<span class="stop">.</span></span></span>
+    </h1>
+    <p class="lead rise mt-6" style="--i:3">{t('site.work.sub')}</p>
+  </header>
+
+  <Proof lang={lang} />
+
+  <section class="wrap sec" aria-labelledby="clients-title">
+    <h2 id="clients-title" class="lines h2">
+      <span class="ln"><span>{t('portfolio.clientWorkHeading')}</span></span>
+    </h2>
+    <div class={`wgrid mt-10 ${clients.length === 4 ? 'wgrid-4' : ''}`}>
+      {clients.map((card, i) => <WorkCard lang={lang} card={card} location="work" i={i} />)}
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="own-title">
+    <h2 id="own-title" class="lines h2">
+      <span class="ln"><span>{t('portfolio.studioHeading')}</span></span>
+    </h2>
+    <p class="mt-4 max-w-[52ch] text-muted" data-rv>{t('portfolio.studioIntro')}</p>
+    <div class="wgrid mt-10">
+      {own.map((card, i) => <WorkCard lang={lang} card={card} location="work" i={i} />)}
+    </div>
+    <a class="ulink mt-10 inline-flex items-center gap-2 font-semibold" href={href(lang, '/software/')} data-rv>
+      {t('portfolio.otherLink')}
+      <Icon name="arrow" class="arr size-5" />
+    </a>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="demos-title">
+    <h2 id="demos-title" class="lines h2">
+      <span class="ln"><span>{t('portfolio.demosTitle')}</span></span>
+    </h2>
+    <div class="dgrid mt-10">
+      {
+        DIRECT_DEMO_CARDS.map((card, i) => (
+          <DemoCard
+            href={directDemoHref(lang, path, card.slug)}
+            image={card.image.replace('.jpg', '.webp')}
+            srcset={`${card.image.replace('.jpg', '-640.webp')} 640w, ${card.image.replace('.jpg', '.webp')} ${card.imageWidth}w`}
+            width={card.imageWidth}
+            height={card.imageHeight}
+            alt={t('direct.demoPreviewAlt')}
+            name={`${t('portfolio.demoLabel')}: ${t(`direct.${card.propertyKey}`)}`}
+            description={t(`direct.${card.titleKey}`)}
+            label={t('direct.demoLaunch')}
+            product="direct"
+            demo={card.slug}
+            location="work"
+            i={i}
+          />
+        ))
+      }
+    </div>
+    <p class="mt-4 max-w-[80ch] text-sm text-muted" data-rv>{t('direct.demoNote')}</p>
+  </section>
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="work-footer" />
+</Base>

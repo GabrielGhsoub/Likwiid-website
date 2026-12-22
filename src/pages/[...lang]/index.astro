@@ -1,0 +1,298 @@
+---
+import Base from '../../layouts/Base.astro'
+import Icon from '../../components/Icon.astro'
+import Mark from '../../components/Mark.astro'
+import Cta from '../../components/Cta.astro'
+import WorkCard from '../../components/WorkCard.astro'
+import { href, langPaths, tx, useT, type Lang } from '../../i18n'
+import { directDemoHref, frameDemoHref, track } from '../../lib/site'
+import { localProject, workCard } from '../../lib/projects'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+// Arabic has its own comma.
+const comma = lang === 'ar' ? '،' : ','
+
+const title = tx<string[]>(lang, 'site.hero.title', [])
+const points = tx<string[]>(lang, 'site.home.points', [])
+
+// Client work, shown large: each with the pictures that say most about it.
+type Shot = { src: string; w: number; h: number; srcset?: string }
+type Feature = { slug: string; size: 'lg' | 'md' | 'sm'; layout: 'm-web' | 'm-phones' | 'm-site'; browser?: Shot; phones?: Shot[] }
+const P = '/images/projects'
+const FEATURED: Feature[] = [
+  {
+    slug: 'escuela-nautica-valencia',
+    size: 'lg',
+    layout: 'm-web',
+    browser: { src: `${P}/escuela-nautica/booking.webp`, w: 1440, h: 900, srcset: `${P}/escuela-nautica/booking-card.webp 720w, ${P}/escuela-nautica/booking.webp 1440w` },
+    phones: [{ src: `${P}/escuela-nautica/phone-top.webp`, w: 600, h: 1299, srcset: `${P}/escuela-nautica/phone-top-card.webp 360w, ${P}/escuela-nautica/phone-top.webp 600w` }],
+  },
+  {
+    slug: 'padel-booking',
+    size: 'md',
+    layout: 'm-phones',
+    phones: [
+      { src: `${P}/padel/league.webp`, w: 600, h: 1299, srcset: `${P}/padel/league-card.webp 360w, ${P}/padel/league.webp 600w` },
+      { src: `${P}/padel/play.webp`, w: 600, h: 1299 },
+    ],
+  },
+  {
+    slug: 'gcg-website',
+    size: 'sm',
+    layout: 'm-web',
+    browser: { src: `${P}/gcg/home.webp`, w: 1440, h: 900, srcset: `${P}/gcg/home-card.webp 720w, ${P}/gcg/home.webp 1440w` },
+    phones: [{ src: `${P}/gcg/phone-home.webp`, w: 600, h: 1022, srcset: `${P}/gcg/phone-home-card.webp 360w, ${P}/gcg/phone-home.webp 600w` }],
+  },
+  {
+    slug: 'gite-de-la-gorge',
+    size: 'sm',
+    layout: 'm-web',
+    browser: { src: `${P}/gite-de-la-gorge/desktop-home.webp`, w: 960, h: 480 },
+    phones: [{ src: `${P}/gite-de-la-gorge/phone-home.webp`, w: 540, h: 1170, srcset: `${P}/gite-de-la-gorge/phone-home-card.webp 360w, ${P}/gite-de-la-gorge/phone-home.webp 540w` }],
+  },
+  {
+    slug: 'parallel',
+    size: 'sm',
+    layout: 'm-phones',
+    phones: [
+      { src: `${P}/parallel/map.webp`, w: 600, h: 1304, srcset: `${P}/parallel/map-card.webp 360w, ${P}/parallel/map.webp 600w` },
+      { src: `${P}/parallel/home.webp`, w: 600, h: 1304, srcset: `${P}/parallel/home-card.webp 360w, ${P}/parallel/home.webp 600w` },
+    ],
+  },
+]
+const featured = FEATURED.map((f) => ({ ...f, project: localProject(lang, f.slug), card: workCard(lang, f.slug) }))
+
+const OPEN = ['basemile', 'plateclimb', 'woop'].map((slug) => workCard(lang, slug))
+const statement = t('founder.title').split(' ')
+---
+
+<Base lang={lang} path="/" title={t('site.seo.homeTitle')} description={t('site.seo.homeDescription')}>
+  <section class="hero">
+    <div class="wrap grid items-end gap-8 lg:grid-cols-[1fr_auto]">
+      <div>
+        <p class="eyebrow rise">{t('site.hero.eyebrow')}</p>
+        <h1 class="lines now mt-6">
+          {
+            title.map((line, i) => (
+              <span class="ln">
+                <span style={`--i:${i}`}>
+                  {i === title.length - 1 ? (
+                    <>
+                      {line.slice(0, -1)}
+                      <span class="stop">{line.slice(-1)}</span>
+                    </>
+                  ) : (
+                    line
+                  )}
+                </span>
+              </span>
+            ))
+          }
+        </h1>
+        <div class="rise mt-8 flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8" style="--i:4">
+          <a href="#work" class="btn btn-solid" data-magnet {...track('hero-cta', { to: 'work' })}>
+            {t('site.hero.cta')}
+            <Icon name="arrow" class="arr rotate-90" />
+          </a>
+          <p class="max-w-[44ch] text-muted">{t('site.hero.sub')}</p>
+        </div>
+      </div>
+      <Mark class="hidden h-[clamp(13rem,26vw,21rem)] w-auto lg:block" />
+    </div>
+  </section>
+
+  <section id="work" class="wrap scroll-mt-24" aria-labelledby="work-title">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <p class="eyebrow" data-rv>{t('site.clients.eyebrow')}</p>
+        <h2 id="work-title" class="lines mt-5 text-[clamp(2.2rem,5.4vw,4.25rem)]">
+          <span class="ln"><span>{t('site.clients.title')}<span class="stop">.</span></span></span>
+        </h2>
+        <p class="mt-3 max-w-[52ch] text-muted" data-rv>{t('site.clients.sub')}</p>
+      </div>
+      <a class="btn btn-line" href={href(lang, '/work/')} data-rv {...track('work-all', { location: 'home' })}>
+        {t('site.clients.all')}
+        <Icon name="arrow" class="arr" />
+      </a>
+    </div>
+
+    <div class="feat-grid mt-10" data-stagger>
+      {
+        featured.map((f, i) => (
+          <a
+            class:list={['feat', f.size === 'lg' && 'feat-lg', f.size === 'md' && 'feat-md']}
+            href={href(lang, `/work/${f.slug}/`)}
+            data-rv
+            data-tilt
+            style={`--i:${Math.min(i, 4)}`}
+            {...track('case-study-open', { project: f.slug, location: 'home-featured' })}
+          >
+            <div class="feat-body">
+              <div class="feat-top">
+                <div class="feat-who">
+                  <span class="eyebrow">{f.project.client}</span>
+                  <span class:list={['status', f.card.live && 'status-live']}>{f.card.status}</span>
+                </div>
+                <span class="feat-go" aria-hidden="true">
+                  <Icon name="arrow" class="size-5" />
+                </span>
+              </div>
+              <h3>{f.project.title}</h3>
+              <p class="feat-sub">{f.project.subtitle}</p>
+            </div>
+            <div class:list={['feat-media', f.layout]}>
+              {f.browser && (
+                <div class="browser" data-tilt-layer="1">
+                  <div class="browser-bar">
+                    <i />
+                    <i />
+                    <i />
+                  </div>
+                  <img
+                    src={f.browser.src}
+                    srcset={f.browser.srcset}
+                    sizes={f.size === 'lg' ? '(min-width: 64rem) 60vw, 115vw' : '(min-width: 64rem) 38vw, 115vw'}
+                    width={f.browser.w}
+                    height={f.browser.h}
+                    alt=""
+                    loading={i < 2 ? 'eager' : 'lazy'}
+                    decoding="async"
+                  />
+                </div>
+              )}
+              {f.phones?.map((shot, n) => (
+                <div class="phone" data-tilt-layer={String(2 + n)}>
+                  <img src={shot.src} srcset={shot.srcset} sizes="(min-width: 64rem) 12rem, 36vw" width={shot.w} height={shot.h} alt="" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
+                </div>
+              ))}
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="home-system-title">
+    <div class="hband night" data-rv="scale">
+      <div>
+        <p class="eyebrow">{t('site.home.eyebrow')}</p>
+        <p class="mt-6 font-display text-xl font-semibold tracking-tight">Likwiid Home</p>
+        <h2 id="home-system-title" class="mt-3">{t('site.home.title')}<span class="stop">.</span></h2>
+        <p class="mt-5 max-w-[50ch] text-muted">{t('site.home.body')}</p>
+        <ul class="ticks mt-6">
+          {
+            points.map((point) => (
+              <li>
+                <Icon name="check" />
+                <span>{point}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="btn btn-solid" href={href(lang, '/likwiid-home/')} data-magnet {...track('product-open', { product: 'likwiid-home', location: 'home' })}>
+            {t('site.home.cta')}
+            <Icon name="arrow" class="arr" />
+          </a>
+          <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'home-likwiid-home' })}>{t('site.home.quote')}</a>
+        </div>
+      </div>
+      <div class="hband-media">
+        <div class="hband-wall">
+          <img
+            src="/images/projects/pie-home/wall-home.webp"
+            srcset="/images/projects/pie-home/wall-home-800.webp 800w, /images/projects/pie-home/wall-home.webp 1600w"
+            sizes="(min-width: 64rem) 46vw, 90vw"
+            width="1600"
+            height="938"
+            alt={t('lhome.wallHeroAlt')}
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="hband-phone phone float-a">
+          <img src="/images/projects/pie-home/phone-home-400.webp" width="400" height="889" alt={t('lhome.phoneHeroAlt')} loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="oss-title">
+    <div class="oss">
+      <div class="oss-text">
+        <p class="eyebrow" data-rv>{t('site.oss.eyebrow')}</p>
+        <h2 id="oss-title" class="lines h2 mt-5">
+          <span class="ln"><span>{t('site.oss.title')}<span class="stop">.</span></span></span>
+        </h2>
+        <p class="mt-5 max-w-[44ch] text-muted" data-rv>{t('site.oss.body')}</p>
+        <a class="btn btn-line mt-7" href={href(lang, '/open-source/')} data-rv {...track('open-source-open', { location: 'home' })}>
+          {t('site.oss.cta')}
+          <Icon name="arrow" class="arr" />
+        </a>
+      </div>
+      <div class="oss-apps" data-stagger>
+        {OPEN.map((card, i) => <WorkCard lang={lang} card={card} location="home-open-source" i={i} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- #founder is where the old About page sends readers; each person has a link of their own. -->
+  <section id="founder" class="wrap sec scroll-mt-24" aria-labelledby="team-title">
+    <p class="eyebrow" data-rv>{t('site.team.eyebrow')}</p>
+    <h2 id="team-title" class="scrub mt-6 max-w-[16ch]">
+      {
+        statement.map((w, i) => (
+          <>
+            <span class="w" style={`--i:${i}`}>
+              {w}
+            </span>{' '}
+          </>
+        ))
+      }
+    </h2>
+    <div class="mt-10 flex flex-wrap items-center gap-x-10 gap-y-6" data-rv>
+      <div id="gabriel" class="flex scroll-mt-28 items-center gap-4">
+        <img class="avatar" src="/gabriel-112.webp" width="112" height="119" alt={t('founder.photoAlt')} loading="lazy" />
+        <div>
+          <p class="font-semibold">Gabriel Ghoussoub</p>
+          <p class="text-sm text-muted">{t('founder.role')}</p>
+        </div>
+      </div>
+      <div id="emile" class="flex scroll-mt-28 items-center gap-4">
+        <img class="avatar" src="/emile-112.webp" width="112" height="112" alt={t('founder.cofounderPhotoAlt')} loading="lazy" />
+        <div>
+          <p class="font-semibold">Emile Bechaalany</p>
+          <p class="text-sm text-muted">{t('founder.cofounderRole')}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="also-title">
+    <p id="also-title" class="eyebrow mb-6" data-rv>{t('site.also.eyebrow')}</p>
+    <div class="also" data-rv>
+      <a class="also-row" href={href(lang, '/direct/')} {...track('product-open', { product: 'direct', location: 'home' })}>
+        <h3>Likwiid Direct</h3>
+        <p>{t('products.directDesc')}</p>
+        <span class="feat-go" aria-hidden="true"><Icon name="arrow" class="size-5" /></span>
+      </a>
+      <a class="also-row" href={href(lang, '/frame/')} {...track('product-open', { product: 'frame', location: 'home' })}>
+        <h3>Likwiid Frame</h3>
+        <p>{t('products.frameDesc')}</p>
+        <span class="feat-go" aria-hidden="true"><Icon name="arrow" class="size-5" /></span>
+      </a>
+    </div>
+    <p class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm" data-rv>
+      <a class="ulink" href={directDemoHref(lang, '/')} target="_blank" rel="noopener" data-demo {...track('demo-open', { product: 'direct', location: 'home' })}>
+        Likwiid Direct{comma} {t('site.products.demo')}
+      </a>
+      <a class="ulink" href={frameDemoHref(lang, '/')} target="_blank" rel="noopener" data-demo {...track('demo-open', { product: 'frame', location: 'home' })}>
+        Likwiid Frame{comma} {t('site.products.demo')}
+      </a>
+    </p>
+  </section>
+
+  <Cta lang={lang} path="/" title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="home-footer" />
+</Base>

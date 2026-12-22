@@ -1,0 +1,46 @@
+---
+// The named client: Escuela Náutica de Valencia, live with real payments.
+import Icon from './Icon.astro'
+import { href, useT, type Lang } from '../i18n'
+import { track } from '../lib/site'
+import { projects } from '../data/projects'
+import { cardSrcset } from '../lib/projects'
+
+interface Props {
+  lang: Lang
+}
+const { lang } = Astro.props
+const t = useT(lang)
+const SLUG = 'escuela-nautica-valencia'
+const escuela = projects.find((p) => p.slug === SLUG)!
+const image = '/images/projects/escuela-nautica/phone-top.webp'
+---
+
+<section class="wrap sec" aria-labelledby="proof-title">
+  <div class="proof" data-rv="scale">
+    <div class="proof-text">
+      <p class="eyebrow">{t('home.proofEyebrow')}</p>
+      <h2 id="proof-title">{t('home.proofTitle')}</h2>
+      <p class="mt-5 max-w-[48ch] text-muted">{t('home.proofBody')}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-solid" href={href(lang, `/work/${SLUG}/`)} {...track('case-study-open', { project: SLUG, location: 'proof' })}>
+          {t('home.proofCase')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        {
+          escuela.liveUrl && (
+            <a class="btn btn-line" href={escuela.liveUrl} target="_blank" rel="noopener" {...track('proof-live', { project: SLUG })}>
+              {t('home.proofLive')}
+              <Icon name="up" class="size-4" />
+            </a>
+          )
+        }
+      </div>
+    </div>
+    <div class="proof-media">
+      <div class="phone drift" style="--drift:1.5rem">
+        <img src={image} srcset={cardSrcset(image)} sizes="17rem" width="600" height="1298" alt={t('home.proofImageAlt')} loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>

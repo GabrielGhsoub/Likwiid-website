@@ -1,0 +1,2086 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "work": "Proyectos",
+    "products": "Productos",
+    "contact": "Contacto",
+    "skipToContent": "Saltar al contenido",
+    "mainNav": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menuLabel": "Menú de navegación",
+    "guides": "Guías",
+    "direct": "Páginas de reservas",
+    "prices": "Precios",
+    "pieHome": "Likwiid Home"
+  },
+  "theme": {
+    "light": "Modo claro",
+    "dark": "Modo oscuro",
+    "toLight": "Cambiar a modo claro",
+    "toDark": "Cambiar a modo oscuro"
+  },
+  "language": {
+    "change": "Cambiar idioma",
+    "label": "Idioma"
+  },
+  "footer": {
+    "copyright": "© {{year}} Likwiid. Fundado por Gabriel Ghoussoub.",
+    "legal": "Likwiid es el nombre comercial de Gabriel Ghoussoub, desarrollador de software independiente con sede en el Líbano.",
+    "privacy": "Política de privacidad",
+    "tagline": "Gabriel responde a cada mensaje en menos de 24 horas. Emile se incorpora cuando hay un proyecto sobre la mesa.",
+    "byTrade": "Por tipo de negocio",
+    "calculators": "Calculadoras",
+    "otaCalculator": "Calculadora de comisiones de plataformas",
+    "portfolioCalculator": "Calculadora de costes de portfolio",
+    "otherSoftware": "Otro software que hemos hecho",
+    "direct": "Likwiid Direct",
+    "work": "Lo que hemos hecho",
+    "forOwners": "Para propietarios",
+    "forPhotographers": "Para fotógrafos",
+    "forApps": "Apps y software",
+    "navLabel": "Enlaces del sitio",
+    "forHomes": "Para casas"
+  },
+  "home": {
+    "documentTitle": "Motor de reservas para alojamientos y escuelas | Likwiid",
+    "proofEyebrow": "Un cliente real",
+    "proofTitle": "Hecho para una escuela náutica de Valencia",
+    "proofBody": "En la Escuela Náutica de Valencia, los alumnos eligen un día de curso y pagan online la señal de su plaza, en el dominio de la escuela y en su propia cuenta de pagos. La página recibe reservas reales desde el 15 de octubre de 2026, y la escuela organiza desde ella sus días de curso.",
+    "proofLive": "Abrir la página real",
+    "proofCase": "Leer cómo se hizo",
+    "proofImageAlt": "La página de reservas de la Escuela Náutica de Valencia en un móvil",
+    "changesTitle": "Qué cambia para usted",
+    "change1": "Sus huéspedes ven su disponibilidad y sus precios reales.",
+    "change2": "Usted confirma cada solicitud, o deja que el huésped pague una señal con tarjeta.",
+    "change3": "El dinero va a su cuenta, y la lista de huéspedes sigue siendo suya.",
+    "howTitle": "Tres pasos, de dos a cuatro semanas",
+    "how1": "Nos envía la dirección de su web.",
+    "how2": "Le preparamos un pequeño borrador gratuito con sus propias habitaciones o actividades, para que lo vea antes de hablar de precio.",
+    "how3": "Si le gusta, recibe un presupuesto cerrado para el proyecto completo. Después lo ponemos en marcha y le enseñamos a manejarlo.",
+    "howAfter": "Después del lanzamiento, usted escribe a la misma persona que lo hizo.",
+    "faqTitle": "Antes de escribirnos",
+    "appsTitle": "También hacemos apps móviles",
+    "appsBody": "Dos apps que diseñamos y desarrollamos. Son pantallas reales de las versiones para iPhone.",
+    "appsBasemileLine": "Un entrenador gratuito para carreras suaves guiadas por la frecuencia cardíaca. En el App Store.",
+    "appsPlateclimbLine": "Un diario de entrenamiento gratuito que funciona sin internet. En el App Store.",
+    "appsCase": "Leer más",
+    "appsAll": "Ver el otro software que hemos hecho",
+    "pieHomeEyebrow": "Un producto distinto, para casas",
+    "pieHomeTitle": "Likwiid Home: una casa que funciona sin internet",
+    "pieHomeBody": "También hacemos Likwiid Home, una domótica local. Un pequeño ordenador en la casa controla las luces, las cortinas, el aire acondicionado y los televisores desde una pantalla de pared y una app en el móvil, y lo sigue haciendo cuando se cae internet.",
+    "pieHomePoint1": "Todo funciona dentro de la casa",
+    "pieHomePoint2": "Consumo por circuito, y solar y baterías si la casa las tiene",
+    "pieHomePoint3": "Planificado para su casa, con presupuesto antes de cualquier trabajo",
+    "pieHomeLink": "Ver Likwiid Home"
+  },
+  "hero": {
+    "title": "Una página de reservas en su <em>propia</em> web. Sus huéspedes reservan y le pagan directamente.",
+    "description": "Para pequeños hoteles, hostales, casas rurales, operadores turísticos, escuelas y estudios de yoga o baile. Sin comisiones.",
+    "ctaPrimary": "Ver un ejemplo en vivo",
+    "ctaWhatsapp": "Escribir por WhatsApp"
+  },
+  "whatWeBuild": {
+    "title": "Lo que construimos",
+    "appsTitle": "Apps web y móviles",
+    "appsBody": "Apps que sus clientes y su equipo usan de verdad, diseñadas, desarrolladas y lanzadas de principio a fin.",
+    "bookingTitle": "Webs de reservas",
+    "bookingBody": "Una web rápida donde sus huéspedes y clientes reservan y le pagan directamente, sin comisión de plataforma.",
+    "aiTitle": "Integración de IA y rescate de código",
+    "aiBody": "Funciones de IA que ahorran tiempo real a su equipo, o una solución clara para un código que ya no avanza.",
+    "linkServices": "Ver servicios",
+    "linkDirect": "Ver cómo funciona"
+  },
+  "featuredWork": {
+    "title": "Proyectos destacados",
+    "subtitle": "Proyectos recientes para clientes y para nuestro propio estudio.",
+    "viewAll": "Ver todos los proyectos"
+  },
+  "productsStrip": {
+    "title": "Productos",
+    "subtitle": "Dos motores propios, cada uno con una demo en vivo que puede recorrer.",
+    "directBody": "Un motor de reserva directa para pequeños alojamientos y experiencias. Sus huéspedes reservan y pagan una señal en su propia web, sin comisiones.",
+    "frameBody": "Un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas. La web terminada es suya, en archivos.",
+    "seeProduct": "Ver {{name}}",
+    "tryDemo": "Pruebe la demo en vivo"
+  },
+  "founder": {
+    "photoAlt": "Gabriel Ghoussoub, fundador de Likwiid",
+    "role": "Fundador. Lo hace todo él.",
+    "bio1": "Gabriel es ingeniero y lleva más de cinco años haciendo software. Hace cada página él mismo y responde él mismo cada mensaje.",
+    "bio3": "Vive en Beirut.",
+    "promise": "Cada mensaje lo responde Gabriel, no un equipo de ventas.",
+    "cta": "Escriba a Gabriel",
+    "cofounderRole": "Cofundador",
+    "cofounderPhotoAlt": "Emile Bechaalany, cofundador de Likwiid",
+    "cofounderLine1": "Emile es cofundador de Likwiid. Se incorpora cuando hay un proyecto sobre la mesa y se ocupa de que avance según lo previsto desde el arranque hasta el lanzamiento.",
+    "cofounderLine2": "Vive en Francia y trabaja con clientes de Europa y el Mediterráneo, en inglés y en francés.",
+    "title": "Dos personas, sin equipo de ventas",
+    "languages": "Escríbanos en inglés, español, portugués, italiano o francés. Le respondemos en su idioma."
+  },
+  "contactBlock": {
+    "title": "Envíenos la dirección de su web. Le diremos con sinceridad si merece la pena.",
+    "body": "Con una línea basta. Gabriel le responderá en menos de 24 horas.",
+    "cta": "Escriba a Gabriel",
+    "whatsapp": "Escribir por WhatsApp",
+    "emailPrefix": "O escriba a",
+    "whatsappNote": "WhatsApp funciona desde cualquier país y sin coste."
+  },
+  "contact": {
+    "documentTitle": "Pregunte por su página de reservas o su web | Likwiid",
+    "heading": "Pregúntenos lo que quiera",
+    "subheading": "Con una línea basta.",
+    "introTitle": "Usted escribe a Gabriel, no al buzón de una empresa.",
+    "introBody": "Cuéntenos qué negocio lleva y qué le gustaría cambiar. Gabriel lee su mensaje y responde en menos de 24 horas.",
+    "locationNote": "Escriba en inglés, español, portugués, italiano o francés. Le respondemos en su idioma.",
+    "founderNote": "Le responde Gabriel en persona. No hay cola de espera ni equipo de ventas.",
+    "founderPhotoAlt": "Gabriel Ghoussoub, fundador de Likwiid",
+    "cofounderPhotoAlt": "Emile Bechaalany, cofundador de Likwiid",
+    "stepsTitle": "Después de enviar",
+    "step1": "Gabriel responde a su mensaje en menos de 24 horas.",
+    "step2": "Le hacemos unas pocas preguntas, por mensaje o en una llamada corta. No necesita preparar nada.",
+    "step3": "Usted ve un pequeño borrador gratuito con su propio contenido y después recibe un presupuesto cerrado para el proyecto completo. Es libre de decir que no.",
+    "fastestReply": "respuesta más rápida",
+    "successTitle": "Mensaje recibido.",
+    "successBody": "Gabriel le responderá desde una dirección likwiid.com en menos de 24 horas.",
+    "successHurry": "¿Tiene prisa? <whatsapp>Escríbanos por WhatsApp</whatsapp>.",
+    "successBrowseWork": "Vea lo que hemos hecho mientras espera",
+    "sendAnother": "Enviar otro mensaje",
+    "labelName": "Nombre",
+    "placeholderName": "Su nombre",
+    "labelEmail": "Correo electrónico",
+    "placeholderEmail": "nombre@ejemplo.com",
+    "labelCompany": "Su web",
+    "placeholderCompany": "La dirección de su web, si tiene una",
+    "labelProjectType": "¿De qué se trata?",
+    "labelMessage": "Mensaje",
+    "placeholderMessage": "Por ejemplo: tengo una casa rural de 4 habitaciones y recibo las reservas por WhatsApp.",
+    "selectPlaceholder": "Seleccionar...",
+    "projectTypeBookingWebsite": "Una página de reservas o una web",
+    "projectTypePortfolio": "Un portfolio para un fotógrafo",
+    "projectTypeCall": "Quiero que me llamen",
+    "projectTypeOther": "Otra cosa",
+    "errorSubmit": "Algo ha salido mal. Inténtelo de nuevo.",
+    "errorFallback": "O escriba directamente a gabriel@likwiid.com.",
+    "privacyNote": "Sus datos se quedan en Likwiid y no van a ningún otro sitio.",
+    "submitSending": "Enviando...",
+    "submitSend": "Enviar mensaje",
+    "errorNameRequired": "El nombre es obligatorio",
+    "errorEmailRequired": "El correo electrónico es obligatorio",
+    "errorEmailInvalid": "Dirección de correo electrónico no válida",
+    "errorMessageRequired": "El mensaje es obligatorio",
+    "callNote": "¿Prefiere una llamada? Díganos cuándo y le llamamos.",
+    "whatsappNote": "WhatsApp funciona desde cualquier país."
+  },
+  "services": {
+    "documentTitle": "Motor de reservas y webs para pequeños negocios | Likwiid",
+    "title": "Qué hacemos",
+    "subtitle": "Dos tipos de trabajo para pequeños hoteles, hostales, casas rurales, operadores turísticos y escuelas. Cada uno lo hace la persona con la que usted habla.",
+    "bookingLink": "Ver cómo funciona la página de reservas",
+    "howTitle": "Cómo trabajamos",
+    "step1": "Usted nos envía un mensaje y Gabriel responde en menos de 24 horas.",
+    "step2": "Hacemos una llamada corta, o seguimos por escrito si lo prefiere.",
+    "step3": "Le enseñamos un pequeño borrador gratuito con su propio contenido y después un presupuesto cerrado para el proyecto completo.",
+    "founderLine": "Sin equipo de ventas. Usted habla directamente con Gabriel, que es quien hace su página.",
+    "kind1Title": "Una página de reservas en la web que ya tiene",
+    "kind1Body": "Su web se queda como está. Añadimos una página donde sus huéspedes eligen las fechas, ven el precio y reservan o envían una solicitud. Se la instalamos nosotros.",
+    "kind1Item1": "Sus huéspedes reservan y pagan una señal con tarjeta, o envían una solicitud que usted confirma",
+    "kind1Item2": "El dinero va a una cuenta de pagos a su nombre",
+    "kind1Item3": "Su calendario en las plataformas de reservas cierra las mismas fechas",
+    "kind2Title": "Una web nueva completa con reservas incluidas",
+    "kind2Body": "Para un negocio que no tiene web, o que tiene una que ya no funciona bien en el móvil. La escribimos en los idiomas que hablan sus huéspedes y le incorporamos las reservas.",
+    "kind2Item1": "Sus fotos, sus precios y sus condiciones, fáciles de leer en el móvil",
+    "kind2Item2": "Reservas con señal por tarjeta, o por solicitud",
+    "kind2Item3": "Su dominio y su web siguen a su nombre",
+    "kindTime": "La mayoría de los trabajos tardan de 2 a 4 semanas.",
+    "exampleLink": "Ver la que ya funciona para una escuela náutica",
+    "afterTitle": "Después del lanzamiento",
+    "afterBody1": "La persona que hizo su página sigue ocupándose de ella. Usted escribe a Gabriel por WhatsApp o por correo y recibe respuesta en menos de 24 horas.",
+    "afterBody2": "Si algo que hicimos deja de funcionar, lo arreglamos. Si más adelante quiere algo nuevo, recibe el precio por escrito antes de que empiece el trabajo.",
+    "afterBody3": "La página, las reservas y la lista de huéspedes son suyas. Si deja de trabajar con nosotros, se quedan con usted.",
+    "afterBody4": "Si la página funciona en su propio hosting, cada año no paga nada a Likwiid, solo su dominio y su hosting, directamente a los proveedores.",
+    "softwareTitle": "Apps y otro software",
+    "softwareBody": "También hacemos apps móviles y otro software. Ese trabajo tiene su propia página.",
+    "softwareLink": "Otro software que hemos hecho"
+  },
+  "carousel": {
+    "previous": "Captura anterior",
+    "next": "Captura siguiente",
+    "regionLabel": "Capturas de pantalla de {{title}}",
+    "slideAlt": "Captura de pantalla {{index}} de {{title}}",
+    "goToSlide": "Ir a la captura {{index}}",
+    "enlarge": "Ampliar la captura",
+    "close": "Cerrar"
+  },
+  "hospitality": {
+    "heading": "Pequeños hoteles, hostales, casas rurales y operadores turísticos",
+    "body": "Creamos webs sencillas y rápidas donde sus huéspedes reservan y le pagan directamente, sin comisiones para las plataformas de reservas. Disponibilidad real, pago de señal y recordatorios automáticos, en los idiomas que hablan sus huéspedes. La web, las reservas y su lista de huéspedes son suyas.",
+    "cta": "Háblenos de su alojamiento",
+    "directLink": "Ver Likwiid Direct, nuestro motor de reservas, en funcionamiento",
+    "csTitle": "Caso de estudio, próximamente",
+    "csBody": "Un proyecto reciente para un pequeño negocio de hostelería. Los detalles aparecerán aquí cuando el cliente apruebe compartirlos.",
+    "csBeforeLabel": "Antes",
+    "csAfterLabel": "Después",
+    "csBeforeAlt": "La web antes del rediseño",
+    "csAfterAlt": "La web después del rediseño",
+    "csLinkLabel": "Visitar la web"
+  },
+  "products": {
+    "docTitle": "Domótica, motor de reservas y portfolios de foto | Likwiid",
+    "title": "Productos",
+    "intro": "Tres productos que hicimos nosotros mismos y preparamos para cada cliente. Likwiid Home se muestra con capturas reales. Likwiid Direct y Likwiid Frame tienen cada uno una demo en vivo que puede probar.",
+    "demoNote": "Las marcas de las demos son ficticias y cualquier paso de pago es simulado.",
+    "directDesc": "Una página de reservas para pequeños alojamientos y actividades, sin comisiones.",
+    "directBody": "Likwiid Direct recibe reservas en su propia web: su dominio, su cuenta de pagos, su lista de huéspedes. Sin comisiones y sin intermediarios. Lo preparamos para su alojamiento.",
+    "directPoint1": "Vive dentro de la web que ya tiene",
+    "directPoint2": "Señales con tarjeta, opciones que cambian el precio y el idioma del huésped bien resuelto",
+    "directPoint3": "Su calendario en las plataformas de reservas cierra las mismas fechas",
+    "directPageLink": "Ver Likwiid Direct",
+    "directDemoLink": "Abrir la demo en vivo",
+    "directImageAlt": "Vista previa de la demo de reservas de Likwiid Direct",
+    "frameDesc": "Una web de portfolio para fotógrafos que quieren una web propia.",
+    "frameBody": "Nos envía sus fotos y le entregamos un portfolio terminado que es suyo. Puede incluir galerías privadas donde sus clientes eligen las fotos, una tienda de copias y reservas. Conserva su propio dominio.",
+    "framePoint1": "Galerías privadas para clientes, tienda de copias y panel de propietario",
+    "framePoint2": "Sus fotos se ven nítidas y cargan rápido",
+    "framePoint3": "Paga una vez, sin suscripción, y la web terminada es suya",
+    "framePageLink": "Ver Likwiid Frame",
+    "frameDemoLink": "Abrir la demo en vivo",
+    "frameImageAlt": "Vista previa de un portfolio de demo de Likwiid Frame",
+    "directPrice": "De 300 a 600 €, una sola vez, en la web que ya tiene. De 900 a 1.700 €, una sola vez, por una web nueva completa con reservas.",
+    "framePrice": "Unos 400 €, una sola vez, o unos 900 €, una sola vez, con galerías para clientes, tienda de copias y reservas.",
+    "pieHomeDesc": "Una domótica local que sigue funcionando cuando se cae internet.",
+    "pieHomeBody": "Likwiid Home pone un pequeño ordenador en su casa. Controla las luces, las cortinas, el aire acondicionado y los televisores desde una pantalla de pared y una app en el móvil. Todo ocurre dentro de la casa, así que sigue funcionando sin internet. Elegimos los dispositivos y lo preparamos para su casa.",
+    "pieHomePoint1": "Luces, cortinas, aire acondicionado y televisores responden sin internet",
+    "pieHomePoint2": "Consumo por circuito, y solar y baterías si la casa las tiene",
+    "pieHomePoint3": "Una pantalla de pared de 7 pulgadas y una app Android que muestran lo mismo",
+    "pieHomePrice": "El coste depende de las habitaciones, de los dispositivos y de lo que ya haya. Pida presupuesto.",
+    "pieHomePageLink": "Ver Likwiid Home",
+    "pieHomeQuoteLink": "Pida presupuesto",
+    "pieHomeImageAlt": "Pantalla de pared de Likwiid Home con la página de inicio de una casa de demostración"
+  },
+  "portfolio": {
+    "documentTitle": "Nuestro trabajo: software para clientes y apps | Likwiid",
+    "title": "Lo que hemos hecho",
+    "subtitle": "Empiece por la página de reservas que hicimos para una escuela náutica de Valencia. Después pruebe dos demos por su cuenta.",
+    "hospitalityBody": "Webs de reservas donde sus huéspedes reservan y le pagan directamente, sin comisiones. La web, las reservas y su lista de huéspedes son suyas.",
+    "previewAlt": "Vista previa del proyecto {{title}}",
+    "viewCaseStudyAria": "Ver el caso de estudio de {{title}}",
+    "appStore": "App Store",
+    "playStore": "Play Store",
+    "viewCaseStudy": "Ver caso de estudio",
+    "clientWorkHeading": "Trabajo para clientes",
+    "clientWorkLabel": "Trabajo para cliente",
+    "studioHeading": "Productos del estudio",
+    "studioProductLabel": "Producto del estudio",
+    "studioIntro": "Productos que diseñamos, desarrollamos y lanzamos con el nombre Likwiid. Los mismos estándares, nuestra propia hoja de ruta.",
+    "statusLive": "En funcionamiento",
+    "statusShipped": "Disponible",
+    "statusPilot": "Piloto",
+    "statusInDevelopment": "En desarrollo",
+    "filterAll": "Todos",
+    "filterLabel": "Filtrar proyectos",
+    "demosTitle": "Dos demos que puede probar",
+    "demoLabel": "Demo",
+    "otherTitle": "Otro software que hemos hecho",
+    "otherBody": "Apps móviles para clientes y para nosotros, y el trabajo de ingeniería que hay detrás.",
+    "otherLink": "Ver el otro software"
+  },
+  "direct": {
+    "docTitle": "Likwiid Direct: motor de reservas para casas rurales",
+    "eyebrow": "Producto Likwiid",
+    "heroTitle": "Reservas que llegan directamente a usted.",
+    "heroSubtitle": "Likwiid Direct es un motor de reserva directa para casas rurales y experiencias. Sin comisiones, sin intermediarios, sin ataduras. Usted conserva su dominio, su cuenta de pagos y su lista de huéspedes.",
+    "audience": "Pensado para pequeños hoteles, hostales, operadores turísticos, salones de belleza y clínicas.",
+    "ctaDemo": "Pruebe la demo en vivo",
+    "ctaTalk": "Pregunte por su alojamiento",
+    "demoTitle": "Pruébelo por su cuenta",
+    "demoNote": "Quinta Likwiid y Atelier Likwiid son ficticios. Existen para que pueda recorrer el motor exacto que construiríamos para usted. El pago es simulado y no se cobra nada.",
+    "feature1Title": "Opciones que cambian el precio",
+    "feature1Desc": "Una cata para dos, un traslado al aeropuerto, una noche extra. Sus huéspedes marcan lo que quieren y ven cómo el total y la señal se actualizan delante de ellos.",
+    "feature2Title": "Una señal, no el importe total",
+    "feature2Desc": "La mayoría de los alojamientos pequeños ya piden un 20 o un 30 por ciento por transferencia bancaria. Likwiid Direct cobra esa misma señal con tarjeta, en el momento exacto en que el huésped se decide, y el resto queda pendiente para pagar a la llegada.",
+    "feature3Title": "Vive dentro de la web que ya tiene",
+    "feature3Desc": "Va en la web que ya tiene, sea de WordPress, de Wix o hecha a mano, y se lo instalamos nosotros. Sin rehacer nada y sin trasladar su web. Su web sigue siendo suya y las reservas llegan directamente a usted.",
+    "feature4Title": "El idioma de su huésped, bien cuidado",
+    "feature4Desc": "Cada paso, cada etiqueta y cada precio en el idioma que elige el huésped. Nada a medio traducir y ninguna etiqueta interna a la vista.",
+    "feature5Title": "Plazas libres, y lista de espera cuando se llena",
+    "feature5Desc": "Clases, visitas y sesiones tienen un aforo por horario. Los clientes ven cuántas plazas quedan, y cuando un horario se llena pueden apuntarse a la lista de espera en vez de marcharse.",
+    "feature6Title": "Sus reglas, aplicadas antes de que nadie pregunte",
+    "feature6Desc": "Estancia mínima y máxima, la antelación que necesita, días libres entre reservas, precios por temporada y periodos cerrados. El calendario solo ofrece lo que usted aceptaría.",
+    "feature7Title": "Sus condiciones, aceptadas antes de enviar nada",
+    "feature7Desc": "Sus condiciones de cancelación y de pago aparecen en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
+    "feature8Title": "Un panel de propietario con su marca",
+    "feature8Desc": "Solicitudes para aprobar o rechazar, una lista de reservas con búsqueda y exportación, un calendario que usted bloquea con un clic, sus huéspedes y los créditos de cada uno, y sus textos y precios. Lo edita todo usted.",
+    "segmentsTitle": "Para quién es",
+    "segmentsIntro": "Para negocios independientes que prefieren recibir sus reservas directamente en lugar de pagar una comisión a una plataforma por cada una.",
+    "segments": [
+      {
+        "title": "Casas rurales",
+        "desc": "Los huéspedes eligen sus fechas, añaden extras como el desayuno o una cata y pagan una señal o le envían una solicitud."
+      },
+      {
+        "title": "Hostales",
+        "desc": "Todas las habitaciones en un solo calendario, con estancias mínimas, precios por temporada y sus condiciones de cancelación."
+      },
+      {
+        "title": "Apartamentos turísticos",
+        "desc": "La antelación que necesita, días libres entre reservas y las fechas ocupadas importadas de las otras plataformas donde se anuncia."
+      },
+      {
+        "title": "Pequeños hoteles",
+        "desc": "Un panel de propietario con su marca para aprobar solicitudes, buscar y exportar reservas y bloquear fechas con un clic."
+      },
+      {
+        "title": "Experiencias, como pádel o buceo",
+        "desc": "Horarios con plazas limitadas, las plazas libres a la vista y lista de espera cuando un horario se llena."
+      },
+      {
+        "title": "Escuelas y clases",
+        "desc": "Cursos y clases en días fijos, un número de plazas en cada uno y una señal para reservar plaza."
+      }
+    ],
+    "marketLinksTitle": "Para su tipo de negocio",
+    "marketLinks": {
+      "schools": "Escuelas y cursos",
+      "casa-rural": "Casas rurales",
+      "padel-clubs": "Clubes de pádel",
+      "dive-centres": "Centros de buceo"
+    },
+    "scarcity": "Nuestra primera página de reservas en funcionamiento es la que hicimos para la Escuela Náutica de Valencia. Likwiid Direct es la misma idea preparada para alojamientos, y todavía no tiene ningún alojamiento como cliente de pago. Por eso el primero paga la parte baja del precio, a cambio de dejarnos mostrar el resultado. Si una plataforma ya le funciona bien y la comisión no le molesta, este producto no es para usted.",
+    "demoLaunch": "Abrir la demo completa",
+    "demoPreviewAlt": "Vista previa del flujo de reservas de Likwiid Direct",
+    "demoCard1Title": "Una estancia en una casa rural",
+    "demoCard1Property": "Quinta Likwiid",
+    "demoCard2Title": "Clases y talleres",
+    "demoCard2Property": "Atelier Likwiid",
+    "syncTitle": "Sin dobles reservas",
+    "syncBody": "Likwiid Direct recoge las fechas ocupadas de los calendarios que ya usa. Sirve cualquier plataforma que deje compartir su calendario, y esas fechas se cierran aquí automáticamente. También comparte un calendario por cada unidad, así que una reserva directa cierra la fecha en todos los demás sitios donde se anuncia. En la demo en vivo, el calendario sincronizado contiene datos de ejemplo. La sincronización no es instantánea: los calendarios se actualizan cada cierto tiempo, y el calendario muestra cuándo se sincronizó por última vez, así que siempre sabe lo actualizadas que están las fechas ocupadas.",
+    "requestTitle": "Nada se confirma sin usted",
+    "requestBody": "Likwiid Direct funciona en modo solicitud para los propietarios que confirman cada reserva ellos mismos. El visitante elige fechas, número de personas y extras, ve un total estimado y se lo envía. No se reserva nada y no se cobra nada. La solicitud llega con todo lo que de otro modo tendría que preguntar, y usted confirma, propone otra fecha o la rechaza, igual que hoy.",
+    "requestNote": "Cuando quiera que las reservas se confirmen solas, pase a reserva instantánea con señal por tarjeta desde su panel de propietario. La misma página, el mismo calendario.",
+    "ownerTitle": "Lo que recibe",
+    "ownerBadge": "Ilustración",
+    "ownerNotifTitle": "La notificación de reserva",
+    "ownerCalTitle": "El editor de disponibilidad",
+    "ownerMockSubject": "Nueva reserva confirmada",
+    "ownerMockGuestLabel": "Huésped",
+    "ownerMockGuestName": "Maria Guedes",
+    "ownerMockRoomLabel": "Habitación",
+    "ownerMockRoomName": "Habitación Vinha",
+    "ownerMockDatesLabel": "Fechas",
+    "ownerMockDatesValue": "Del 20 al 23 de agosto de 2026",
+    "ownerMockGuestsLabel": "Huéspedes",
+    "ownerMockExtra1": "Cata de vinos",
+    "ownerMockExtra2": "Cesta de desayuno",
+    "ownerMockTotalLabel": "Total",
+    "ownerMockDepositLabel": "Señal pagada",
+    "ownerMockBalanceLabel": "Resto a la llegada",
+    "ownerMockMonth": "Agosto de 2026",
+    "ownerMockWeekdays": "L M X J V S D",
+    "ownerMockBlockLabel": "Bloquear fechas",
+    "ownerMockLegendBooked": "Reservado",
+    "ownerMockLegendBlocked": "Bloqueado",
+    "ownerCaption": "Una ilustración de la vista del propietario.",
+    "siteTitle": "¿Necesita la web completa?",
+    "siteBody": "También diseñamos y desarrollamos la web completa alrededor, pensada para leerse bien en el móvil, en 2 a 4 semanas.",
+    "siteItem1": "Diseño y desarrollo que se lee bien en el móvil",
+    "siteItem2": "Reservas o pedidos online",
+    "siteItem3": "Enlace directo a WhatsApp integrado",
+    "siteItem4": "Alojamiento y configuración del dominio",
+    "siteItem5": "Formación para que su equipo pueda gestionarlo",
+    "siteItem6": "Una persona real que responde en menos de 24 horas",
+    "proofBody": "Nuestra primera página de reservas en funcionamiento es la que hicimos para la Escuela Náutica de Valencia. Los alumnos eligen un día de curso y pagan la señal de su plaza en el dominio de la propia escuela.",
+    "proofLink": "Ver el caso de la escuela náutica",
+    "faqTitle": "Preguntas que hacen los propietarios"
+  },
+  "frame": {
+    "docTitle": "Likwiid Frame: web de portfolio para fotógrafos sin cuotas",
+    "eyebrow": "Producto Likwiid",
+    "heroTitle": "Un portfolio que es suyo hasta el último archivo.",
+    "heroSubtitle": "Likwiid Frame es un motor de portfolios para fotógrafos, con selección de fotos para clientes, tienda de copias y reservas integradas. Paga una vez, conserva su propio dominio y la web es suya en archivos, sin suscripción.",
+    "ctaDemo": "Pruebe las demos en vivo",
+    "ctaTalk": "Haga una pregunta",
+    "demoTitle": "Pruébelo por su cuenta",
+    "demoNote": "Ana Likwiid Photography y Studio Likwiid son ficticios: un solo motor, dos marcas que parecen estudios distintos. La selección de fotos y el pago son simulados y no se cobra nada.",
+    "demoLaunch": "Abrir la demo completa",
+    "demoCard1Title": "Una fotógrafa de bodas",
+    "demoCard1Brand": "Ana Likwiid Photography",
+    "demoCard1PreviewAlt": "Vista previa de Ana Likwiid Photography, un portfolio de bodas creado con Likwiid Frame",
+    "demoCard2Title": "Un estudio de fotografía artística y comercial",
+    "demoCard2Brand": "Studio Likwiid",
+    "demoCard2PreviewAlt": "Vista previa de Studio Likwiid, un portfolio artístico y comercial creado con Likwiid Frame",
+    "adminTitle": "Y la parte que solo usted ve",
+    "adminBody": "Cada web Frame incluye un panel de propietario con su marca: reordene galerías, publique fotos, edite textos y precios, siga la selección de fotos de sus clientes y revise los pedidos de copias.",
+    "adminLink": "Abrir la demo del panel de propietario",
+    "painTitle": "¿Por qué no simplemente una plataforma?",
+    "painBody": "Las plataformas de portfolio le alquilan su propio trabajo. La suscripción sube cada año, e irse significa empezar de cero, porque sus galerías, las selecciones de sus clientes y su posicionamiento en buscadores se quedan en los servidores de la plataforma. Frame se entrega como archivos que son suyos, en su propio dominio, sin nada que renovar.",
+    "pipelineNote": "Cada foto se sirve al tamaño adecuado en formatos modernos, con sus datos de copyright conservados, para que las páginas carguen rápido y la búsqueda de imágenes le atribuya la autoría.",
+    "feature3Title": "Selección de fotos para clientes incluida",
+    "feature3Desc": "Cada cliente tiene una galería privada para elegir sus favoritas, dejar notas en las fotos y enviar una selección que respeta el número incluido en su paquete.",
+    "feature4Title": "Una tienda de copias lista para conectar",
+    "feature4Desc": "Ponga imágenes a la venta con tamaños y precios, y sus clientes encargan copias a través de un carrito conectado a su propia cuenta de pagos.",
+    "feature5Title": "Reservas, con nuestro otro producto",
+    "feature5Desc": "En la página de contacto de Ana, el calendario de reservas es Likwiid Direct, nuestro motor de reservas, integrado en vivo. Los dos productos funcionan juntos y ninguno depende del otro.",
+    "synergyLink": "Ver Likwiid Direct",
+    "feature6Title": "Idiomas y SEO, bien hechos",
+    "feature6Desc": "Webs multilingües, portugués europeo incluido, con títulos de página y datos estructurados configurados para que los buscadores entiendan su nombre, su ciudad y sus imágenes.",
+    "priceTitle": "Lo que cuesta",
+    "priceIntro": "Paga una vez, sin suscripción, sin comisión y sin cuota por reserva. La cifra exacta depende de cuántas galerías e idiomas necesite. El alojamiento es suyo y suele ser gratuito o casi.",
+    "tier1Name": "Portfolio",
+    "tier1Price": "unos 400 €",
+    "tier1Desc": "El portfolio público: galerías, sobre mí, servicios y contacto, en su propio dominio, entregado como archivos que son suyos.",
+    "tier2Name": "Versión completa",
+    "tier2Price": "unos 900 €",
+    "tier2Desc": "Todo lo de Portfolio, más la selección de fotos para clientes, la tienda de copias y la reserva integrada.",
+    "scarcity": "Este motor todavía no gestiona el portfolio de ningún fotógrafo, así que el primer portfolio real obtiene la parte baja de esa franja a cambio de dejarnos mostrar el resultado. Si una suscripción a una plataforma ya le funciona bien, es una forma perfectamente válida de llevar un estudio, y este producto no es para usted."
+  },
+  "lhome": {
+    "docTitle": "Likwiid Home: domótica y medición de energía | Likwiid",
+    "eyebrow": "Domótica y energía",
+    "heroTitle": "Controle su casa. Vea su energía. Consuma menos.",
+    "heroSub": "Likwiid Home es un sistema de domótica y energía que diseñamos e instalamos para su casa. Una sola pantalla controla las habitaciones y muestra de dónde viene la electricidad y adónde va. Funciona dentro de su casa, con o sin internet.",
+    "ctaPlan": "Planificar mi casa",
+    "ctaSee": "Ver cómo funciona",
+    "wallHeroAlt": "Pantalla de pared de Likwiid Home en una casa de demostración: hora, tiempo, un dibujo de la casa con paneles solares, potencia en uso y tarjetas de habitaciones",
+    "phoneHeroAlt": "Pantalla de inicio de la app de Likwiid Home en el móvil, con la misma casa de demostración en una mañana soleada",
+    "demoNote": "Estas imágenes muestran el software real funcionando con una casa de demostración. Los números y los nombres son inventados, y algunos de los dispositivos que aparecen son ejemplos.",
+    "nums": [
+      {
+        "value": "70",
+        "unit": "ms",
+        "label": "O menos para que aparezca una página de la pantalla de pared tras un toque"
+      },
+      {
+        "value": "400",
+        "unit": "días",
+        "label": "De historial hora a hora, como máximo, guardado en la casa"
+      },
+      {
+        "value": "16",
+        "unit": "días",
+        "label": "De previsión del tiempo"
+      },
+      {
+        "value": "0",
+        "unit": "cuentas",
+        "label": "Necesarias con nosotros para abrir la app"
+      }
+    ],
+    "srcEyebrow": "Fuentes de energía",
+    "srcTitle": "Sepa siempre qué alimenta la casa.",
+    "srcBody": "Sol, generador, red, batería. En una casa con más de una fuente de energía, la primera pregunta es siempre la misma: ¿con qué estamos funcionando ahora mismo? Likwiid Home la responde en la pared y en su móvil, y lleva la cuenta.",
+    "srcGrid": "Red",
+    "srcGenerator": "Generador",
+    "srcSolar": "Solar",
+    "srcBattery": "Batería",
+    "srcHome": "Su casa",
+    "srcDrawingAlt": "Dibujo: red, generador, solar y batería se turnan para alimentar la casa",
+    "srcPoints": [
+      "La parte de la energía solar, del generador y de la red, por día y por hora, en kWh y en porcentaje",
+      "Gratis del sol, en la factura del generador o en la factura de la red: cada una lleva su etiqueta",
+      "Una alerta cuando se corta la luz o cambia la fuente"
+    ],
+    "overviewCaption": "El resumen de energía en la pantalla de pared: de dónde vino la electricidad de hoy, por vivienda y día a día.",
+    "overviewAlt": "Pantalla de pared de Likwiid Home, resumen de energía de una casa de demostración: el 80 % de la electricidad del día viene de la energía solar, el 12 % del generador y el 8 % de la red, con cada vivienda y los últimos siete días debajo",
+    "solarEyebrow": "Solar y baterías",
+    "solarTitle": "El sol, las baterías y lo que queda para esta noche.",
+    "solarBody": "Para casas con solar: lo que producen los paneles, lo que consume la casa y lo que entra y sale de las baterías. En directo, de hoy, y por semana, mes y año.",
+    "solarAlt": "Pantalla de pared de Likwiid Home con una casa de demostración que funciona con solar: 2,1 kW del sol y dos baterías a cerca del 100 %",
+    "aheadTitle": "Qué esperar",
+    "aheadDesc": "Una estimación del sol que queda todavía para hoy, a partir de los últimos días, y del de mañana, a partir de la previsión del tiempo y de los últimos 31 días de la propia casa.",
+    "aheadAlt": "Pantalla de pared de Likwiid Home: el recorrido del sol hoy, el nivel de la batería y el consumo de la casa comparado con el habitual",
+    "todayTitle": "Adónde fue la energía solar",
+    "todayDesc": "Qué parte del sol del día alimentó la casa, cuánto entró en las baterías y cuánto volvió a salir.",
+    "todayAlt": "Pantalla de pared de Likwiid Home: una esfera de 24 horas con la energía solar y el consumo de la casa, y un diagrama de adónde fue la energía solar del día",
+    "tipTitle": "Le avisa cuando la electricidad es gratis",
+    "tipQuote": "Las baterías están llenas y hace sol. Buen momento para la lavadora o el calentador de agua.",
+    "tipNote": "Una frase de la pantalla de pared.",
+    "costEyebrow": "Su factura",
+    "costTitle": "Vea adónde va la electricidad antes de que llegue la factura.",
+    "costBody": "Cada circuito con medidor se cuenta por separado: el calentador de agua, la cocina, el aire acondicionado. Usted ve lo que consumió cada uno hoy, esta semana y este mes, y así sabe qué merece la pena cambiar.",
+    "costPoints": [
+      "Vatios, voltios, amperios y kWh de cada circuito, con gráficas de 24 horas y 7 días",
+      "Encienda o apague un circuito desde la pantalla, tras un paso de confirmación",
+      "En un edificio con varias viviendas, el consumo medido de cada vivienda"
+    ],
+    "homesAlt": "App de Likwiid Home en el móvil, quién consume qué en una casa de demostración: 30 días de kWh por circuito, con la parte de cada uno",
+    "circuitsTitle": "Todos los circuitos en una página",
+    "circuitsDesc": "La última lectura de cada magnetotérmico, y un interruptor para cada uno.",
+    "circuitsAlt": "Pantalla de pared de Likwiid Home: una tarjeta por magnetotérmico en una casa de demostración, con su última lectura de potencia y un interruptor de encendido y apagado",
+    "circuitTitle": "Un circuito, de cerca",
+    "circuitDesc": "Potencia, tensión y kWh por día de un solo circuito.",
+    "circuitAlt": "Pantalla de pared de Likwiid Home: el circuito del calentador de agua en una casa de demostración, con su potencia, su tensión y sus kWh por día",
+    "moneyTitle": "Después le ponemos precio",
+    "moneyBody": "Hoy las pantallas cuentan en kWh, no en dinero. Por encargo, hacemos una vista de costes a partir de su tarifa de red y de la tarifa de su generador: por día, por vivienda y por circuito con medidor, con una estimación de la factura del mes.",
+    "costSaving": "Los estudios sobre mostrar a los hogares su consumo de energía suelen encontrar ahorros de un pequeño porcentaje, a veces en torno al 10 %. El suyo depende de su casa. Cuando el sistema tiene algo de historial, puede comparar un mes con otro.",
+    "roomsEyebrow": "Confort",
+    "roomsTitle": "Cada habitación en una tarjeta.",
+    "roomsBody": "Cada habitación reúne lo que hay en ella: cortinas, aire acondicionado con modo, ventilador y temperatura, el mando del televisor y música en los altavoces de la casa. Las luces y los sensores de la habitación se suman a la misma tarjeta cuando la casa los tiene. Añada, renombre y reordene habitaciones desde su móvil.",
+    "roomsAlt": "Pantalla de pared de Likwiid Home con el dormitorio de una casa de demostración, con controles para las cortinas y el aire acondicionado",
+    "roomPhoneTitle": "A un toque",
+    "roomPhoneDesc": "La misma habitación en el móvil: cortinas, el mando del televisor y las lecturas de la habitación.",
+    "roomPhoneAlt": "App de Likwiid Home en el móvil, el salón de una casa de demostración: cortinas, el mando del televisor y las lecturas de la habitación",
+    "eveningTitle": "Se adapta a la hora del día",
+    "eveningDesc": "Desde la puesta de sol hasta el amanecer, la pantalla de pared se vuelve cálida y tenue por sí sola.",
+    "eveningAlt": "Pantalla de pared de Likwiid Home de día y luego al atardecer, con colores más cálidos y más tenues",
+    "alertsEyebrow": "Alertas",
+    "alertsTitle": "Le avisa cuando algo va mal.",
+    "alertsBody": "Una sola lista en la pantalla de pared y en el móvil, y una notificación en su móvil cuando hay internet. Las alertas de fuga de agua y de gas necesitan su sensor, que añadimos por encargo.",
+    "alertsList": [
+      "Corte de luz",
+      "Cambio a generador o a red",
+      "Fuga de agua",
+      "Gas",
+      "Un dispositivo se desconecta",
+      "Internet caído"
+    ],
+    "leakAlt": "Pantalla de pared de Likwiid Home en una casa de demostración con un aviso rojo: fuga de agua en el dormitorio",
+    "screensTitle": "También en las pantallas",
+    "internetTitle": "Internet de casa",
+    "internetDesc": "Velocidad en directo de toda la casa, uso por dispositivo y por tipo de app, y anuncios, rastreadores y sitios no seguros bloqueados para todos los dispositivos. Una alerta antes de que se le acaben los datos.",
+    "internetAlt": "Pantalla de pared de Likwiid Home con la página de internet de casa: velocidad en directo, los dispositivos que más usan la conexión y los rastreadores bloqueados",
+    "weatherTitle": "El tiempo",
+    "weatherDesc": "Hora a hora para 7 días y día a día para 16, con viento, lluvia, UV, calidad del aire y polvo.",
+    "weatherAlt": "Pantalla de pared de Likwiid Home con la previsión del tiempo hora a hora",
+    "tourEyebrow": "La pantalla de pared",
+    "tourTitle": "Veinte segundos por la casa.",
+    "tourBody": "Inicio, habitaciones, energía, solar e internet: el software de la pantalla de pared funcionando con una casa de demostración.",
+    "tourAlt": "Grabación de la pantalla de pared de Likwiid Home en una casa de demostración: inicio, habitaciones, energía, solar e internet",
+    "phonesEyebrow": "En su móvil",
+    "phonesTitle": "La misma casa en el bolsillo.",
+    "phonesBody": "Cada móvil se une escaneando un código QR, sin contraseñas, y cualquier móvil se puede quitar más adelante. En casa habla directamente con el hub. Fuera de casa pasa por una conexión cifrada, y nada de la casa queda abierto a internet.",
+    "phonesNote": "Hoy la app funciona en Android y la instalamos en sus móviles. No está en ninguna tienda de aplicaciones. Si en su casa usan iPhone, hacemos la app para iPhone como parte de su proyecto.",
+    "phoneTourAlt": "Grabación de pantalla de la app de Likwiid Home en el móvil, en una casa de demostración",
+    "phoneSunAlt": "App de Likwiid Home en el móvil, de noche, en una casa de demostración: baterías, viviendas y generador, con la electricidad circulando entre ellos",
+    "moreEyebrow": "Más que interruptores",
+    "moreTitle": "El hub hace más que encender y apagar.",
+    "more": [
+      {
+        "title": "Sus fotos, en casa",
+        "desc": "Una biblioteca privada de fotos y vídeos en el disco del propio hub, con copia desde su móvil por el Wi-Fi de casa y una búsqueda por cara u objeto que se hace dentro de la casa."
+      },
+      {
+        "title": "Una copia de seguridad cada noche",
+        "desc": "El hub se copia a sí mismo en un disco aparte cada noche, y la restauración a partir de esa copia está probada."
+      },
+      {
+        "title": "Se cuida solo",
+        "desc": "El hub repara su propia conexión Wi-Fi, frena el trabajo pesado cuando se calienta y muestra su estado en la pantalla y en el móvil."
+      }
+    ],
+    "localEyebrow": "Lo local, primero",
+    "localTitle": "Local significa que funciona dentro de su casa",
+    "local1Title": "Funciona cuando se cae internet",
+    "local1Desc": "La pantalla de pared y los móviles hablan directamente con el hub por la red de la casa. En casa, no necesita internet para cerrar una cortina o usar el mando del televisor.",
+    "local2Title": "Su historial se guarda en casa",
+    "local2Desc": "El hub guarda el historial en la casa, por ejemplo lo que produjeron los paneles solares esta semana. No necesita una cuenta con nosotros para abrir la app.",
+    "local3Title": "Dispositivos que funcionan sin la nube de su fabricante",
+    "local3Desc": "Para cada casa elegimos dispositivos que el hub puede controlar dentro de la casa, y los configuramos así. Si un dispositivo suyo no puede hacerlo, se lo decimos.",
+    "needsTitle": "Lo que todavía necesita internet",
+    "needsBody": "Acceder a la casa o a sus fotos desde fuera, las actualizaciones del tiempo, las alertas enviadas a su móvil y el contador de consumo de su proveedor de internet. Los medidores de circuito que informan a través de la nube de su fabricante también lo necesitan, y le decimos cuáles antes de que haga el pedido. En casa, los avisos se siguen viendo en la pantalla de pared.",
+    "aiEyebrow": "Por encargo",
+    "aiTitle": "Hágale una pregunta a su casa.",
+    "aiBody": "Cada Likwiid Home se hace para una sola casa, así que añadimos lo que la suya necesita. La casa ya guarda su propio historial, hora a hora. Sobre él podemos construir un asistente que responde con palabras sencillas a partir de los registros de su casa y de los manuales de sus dispositivos, y que indica cuándo una cifra es una estimación.",
+    "aiTag": "Ejemplo de lo que podemos construir, con cifras inventadas",
+    "aiQ": "¿Por qué fue más alto el uso del generador el mes pasado?",
+    "aiA": "El calentador de agua funcionó con la línea del generador 11 noches, frente a 3 el mes anterior.",
+    "aiMore": [
+      "¿Cuándo debería poner el calentador de agua mañana?",
+      "¿Cómo reinicio el inversor después de un corte de luz?"
+    ],
+    "aiAdds": [
+      {
+        "title": "La factura, en dinero",
+        "desc": "Un coste por día, por vivienda y por circuito con medidor, y un rango para el mes, a partir de su tarifa de red y de la tarifa de su generador."
+      },
+      {
+        "title": "Alertas de consumo inusual",
+        "desc": "Un mensaje cuando un circuito consume mucho más de lo normal."
+      },
+      {
+        "title": "Voz que se queda en casa",
+        "desc": "Órdenes habladas que se entienden dentro de la casa, sin enviar nada a una nube. Probadas en la casa piloto, donde no se usan a diario."
+      },
+      {
+        "title": "Una app para iPhone",
+        "desc": "Hoy la app está en Android. Para una casa que usa iPhone hacemos la app para iPhone con el proyecto."
+      },
+      {
+        "title": "Más sensores",
+        "desc": "Niveles de los depósitos de agua y de combustible, puertas y movimiento, cámaras, una estación meteorológica en el tejado."
+      },
+      {
+        "title": "Medición en tiempo real",
+        "desc": "Un módulo de medida con pinzas en el cuadro eléctrico, para la potencia segundo a segundo y una línea de red medida."
+      }
+    ],
+    "aiNote": "Todo lo de esta sección se hace por encargo, y hoy nada de ello se usa a diario en la casa piloto. Un asistente alojado en la nube necesita conexión a internet. Lo hacemos solo para responder: no cambia de fuente de energía ni modifica los límites de las baterías.",
+    "howTitle": "Cómo hacemos el suyo",
+    "how1Title": "Háblenos de la casa",
+    "how1Desc": "Díganos dónde está la casa, cuántas habitaciones tiene y qué dispositivos hay ya.",
+    "how2Title": "Lo planificamos y enviamos un presupuesto",
+    "how2Desc": "Comprobamos cuáles de sus dispositivos se pueden controlar dentro de la casa, elegimos los que hay que añadir y le enviamos un presupuesto.",
+    "how3Title": "Lo instalamos y lo configuramos",
+    "how3Desc": "Colocamos el hub y la pantalla de pared, configuramos los dispositivos y añadimos cada móvil.",
+    "how4Title": "Se lo entregamos",
+    "how4Desc": "Enseñamos las pantallas a todos los de la casa. Cuando más adelante añada una habitación o un dispositivo, pídanoslo y lo configuramos.",
+    "kitTitle": "Lo que va en la casa",
+    "kit": [
+      {
+        "title": "El hub",
+        "desc": "Un pequeño ordenador en un armario, conectado por cable de red, con un disco para fotos y copias de seguridad. Opcional: alimentación de respaldo para el hub y el router."
+      },
+      {
+        "title": "Una pantalla de pared",
+        "desc": "Una pantalla táctil de 7 pulgadas, siempre encendida."
+      },
+      {
+        "title": "Módulos de habitación",
+        "desc": "Una cajita por habitación o zona, hecha por encargo. Puede leer temperatura, humedad y nivel de luz, admitir sensores de fuga, gas, movimiento o puerta, y manejar cortinas motorizadas, un aire acondicionado o un televisor."
+      },
+      {
+        "title": "Magnetotérmicos inteligentes",
+        "desc": "En el cuadro eléctrico, con medidor por circuito."
+      },
+      {
+        "title": "Lo que ya tiene",
+        "desc": "Inversores solares y baterías, leídos dentro de la casa. Aires acondicionados con Wi-Fi, televisores y cajas de TV, un altavoz."
+      },
+      {
+        "title": "Sus móviles",
+        "desc": "Android hoy, iPhone por encargo."
+      }
+    ],
+    "pilotTitle": "Dónde funciona hoy",
+    "pilotBody": "Una casa piloto en Líbano usa Likwiid Home desde finales de octubre de 2026. Su instalación incluye 7 circuitos con medidor, 3 cortinas motorizadas, un aire acondicionado, 2 televisores, y solar con baterías leídas en directo. En esa casa, los magnetotérmicos con medidor informan a través de la nube de su fabricante, entre unas pocas y unas 20 veces al día, así que sus lecturas por circuito no son en directo. Para las casas de clientes buscamos primero medidores que informen dentro de la casa. Los textos de la app y de la pantalla de pared están hoy en inglés.",
+    "pilotLink": "Ver la casa piloto",
+    "faqTitle": "Antes de pedir presupuesto",
+    "faq": {
+      "internetQ": "¿Qué pasa cuando se cae internet?",
+      "internetA": "La casa sigue funcionando. La pantalla de pared y los móviles que están en casa hablan con el hub por la red de la casa, así que las cortinas, el aire acondicionado y los televisores siguen respondiendo. Hasta que vuelva internet no puede acceder a la casa desde fuera, la previsión no se actualiza, no se envían alertas a los móviles y los medidores de circuito que informan a través de la nube de su fabricante dejan de actualizarse.",
+      "switchQ": "¿Cambia solo entre red, generador y solar?",
+      "switchA": "No. Likwiid Home muestra qué fuente alimenta la casa y lo que consume cada circuito. El cambio entre fuentes sigue en manos de su inversor y de su equipo de conmutación.",
+      "billQ": "¿Puede bajar mi factura, y cuánto?",
+      "billA": "Muestra adónde va la electricidad, y eso es lo que le permite cambiarlo. Los estudios sobre mostrar a los hogares su consumo de energía suelen encontrar ahorros de un pequeño porcentaje, a veces en torno al 10 %. El suyo depende de su casa. Cuando el sistema tiene algo de historial, puede comparar un mes con otro. No prometemos una cifra.",
+      "solarQ": "¿Necesito paneles solares?",
+      "solarA": "No. La página de solar y baterías es para casas que tienen solar. Sin energía solar, Likwiid Home le sigue dando las habitaciones, el consumo por circuito, el tiempo, el internet de casa y las alertas.",
+      "brandQ": "¿Con qué marcas de inversores y baterías funciona?",
+      "brandA": "Depende de si el inversor puede informar dentro de la casa, sin la nube de su fabricante. Díganos el modelo y lo comprobamos antes de hacer el presupuesto.",
+      "existingQ": "¿Puede usar los dispositivos que ya tengo?",
+      "existingA": "Sí, si el dispositivo se puede controlar dentro de la casa, sin la nube de su fabricante. Primero comprobamos cada uno y le decimos cuáles funcionarán y cuáles no.",
+      "iphoneQ": "¿Hay app para iPhone?",
+      "iphoneA": "Hoy la app funciona en Android, y la instalamos en sus móviles. Si en su casa usan iPhone, hacemos la app para iPhone como parte de su proyecto. La pantalla de pared está ahí para todos los de la casa, tengan el móvil que tengan.",
+      "dataQ": "¿Quién puede ver los datos de mi casa?",
+      "dataA": "El hub guarda el historial en su casa, y no necesita una cuenta con nosotros para abrir la app. Fuera de casa, la app llega al hub por una conexión cifrada, y nada de la casa queda abierto a internet. Algunos dispositivos también envían sus propias lecturas a su fabricante, y le decimos cuáles antes de que haga el pedido.",
+      "priceQ": "¿Cuánto cuesta?",
+      "priceA": "No publicamos un precio, porque depende de la casa: cuántas habitaciones, qué dispositivos y lo que ya haya. Háblenos de la casa y de dónde está, y le enviamos un presupuesto."
+    },
+    "ctaTitle": "Planifique su casa",
+    "ctaBody": "Díganos dónde está la casa, cuántas habitaciones tiene y qué hay ya instalado. Le respondemos con un presupuesto, o antes con preguntas.",
+    "videoPause": "Pausar la grabación",
+    "videoPlay": "Reproducir la grabación"
+  },
+  "guides": {
+    "docTitle": "Guías para alojamientos y fotógrafos | Likwiid",
+    "crumb": "Guías",
+    "title": "Guías",
+    "intro": "Respuestas claras a las preguntas que se hacen los pequeños hoteles, casas rurales, empresas de actividades y fotógrafos antes de recibir reservas o clientes directamente. Escritas por quienes construyen Likwiid Direct y Likwiid Frame.",
+    "eyebrow": "Guía",
+    "byline": "Por {{name}}",
+    "published": "Publicado el {{date}}",
+    "updated": "Actualizado el {{date}}",
+    "summaryTitle": "En resumen",
+    "sourcesTitle": "Fuentes",
+    "readGuide": "Leer la guía",
+    "allGuides": "Todas las guías",
+    "ctaTitle": "¿Quiere una segunda opinión sobre su caso?",
+    "ctaBody": "Cuéntenos cómo recibe hoy las reservas o los clientes. Respondemos en 24 horas y le diremos con franqueza si lo que ya tiene funciona.",
+    "ctaButton": "Haga una pregunta",
+    "readMoreTitle": "Guías que conviene leer primero"
+  },
+  "privacy": {
+    "documentTitle": "Política de privacidad | Likwiid",
+    "title": "Política de privacidad",
+    "lastUpdated": "Última actualización: {{date}}",
+    "collectTitle": "Información que recopilamos",
+    "collectBody": "Cuando utiliza nuestro formulario de contacto, recopilamos la información que nos proporciona: su nombre, dirección de correo electrónico, dirección de su web (si la indica) y el contenido del mensaje. No recopilamos ninguna información de forma automática más allá de lo estrictamente necesario para el funcionamiento del sitio web.",
+    "useTitle": "Cómo usamos su información",
+    "useBody": "Usamos la información que nos envía a través de nuestro formulario de contacto únicamente para responder a su consulta y conversar sobre posibles proyectos. No le enviaremos comunicaciones de marketing a menos que haya dado su consentimiento expreso para recibirlas.",
+    "sharingTitle": "Cesión de datos",
+    "sharingBody": "No vendemos, intercambiamos ni compartimos su información personal con terceros. Sus datos permanecen con nosotros y se utilizan exclusivamente para el fin con el que fueron proporcionados.",
+    "cookiesTitle": "Cookies y almacenamiento local",
+    "cookiesBody": "Solo usamos almacenamiento esencial del navegador. Guardamos su preferencia de tema, claro u oscuro, y su elección de idioma en localStorage y, durante una sola visita, las etiquetas de campaña del enlace que siguió en sessionStorage. No utilizamos cookies de seguimiento ni cookies de terceros.",
+    "analyticsTitle": "Analítica",
+    "analyticsBody": "Usamos una herramienta de analítica respetuosa con la privacidad, Umami, alojada en nuestro propio servidor, que no utiliza cookies ni rastrea datos personales. Contamos páginas vistas y clics en botones como el de contacto o el de lanzar una demo, y respetamos el ajuste Do Not Track de su navegador. Si llega a través de un enlace con etiquetas de campaña, las guardamos junto con la página de llegada en el sessionStorage de su navegador durante su visita y las enviamos con el formulario de contacto para saber cómo nos encontró. Nada de esto le identifica, y su navegación no se rastrea entre sitios web.",
+    "appsTitle": "Nuestras apps: BaseMile, PlateClimb y WOOP",
+    "appsBody": "Nuestras apps gratuitas y de código abierto BaseMile, PlateClimb y WOOP no tienen cuenta, ni servidor, ni analítica, ni anuncios. Todo lo que registra, como entrenamientos, series, carreras, frecuencia cardiaca, rutas, WOOPs, revisiones y ajustes, se guarda solo en su teléfono. Nunca lo recibimos, y al borrar la app se borra. La copia de seguridad en la nube de Android está desactivada en las tres apps, y ninguna usa Apple Salud.",
+    "appsBasemile": "BaseMile usa su ubicación durante una carrera para medir la distancia, el ritmo y su ruta, el Bluetooth para leer su banda de frecuencia cardiaca y los sensores de movimiento para medir la cadencia. Para mostrar el tiempo y la altitud envía la ubicación aproximada de su carrera a Open-Meteo, algo que puede desactivar en Ajustes. Los mapas se cargan desde OpenFreeMap, que ve qué zona del mapa se muestra. Si exporta una carrera como archivo GPX, va solo a donde usted decida compartirla.",
+    "appsPlateclimb": "PlateClimb carga las fotos de los ejercicios desde GitHub, y los enlaces a los vídeos de técnica abren YouTube cuando los toca. Como cualquier web, estos servicios ven su dirección IP al hacer la petición. Nada más sale de su teléfono.",
+    "appsWoop": "WOOP, para Android, no tiene permiso de acceso a internet, así que no puede enviar nada a ninguna parte. Usa notificaciones y alarmas exactas solo para los recordatorios y revisiones que usted programa. Si usa la entrada por voz, el servicio de reconocimiento de voz de su propio teléfono convierte lo que dice en texto según las condiciones de ese servicio, y WOOP solo recibe el texto.",
+    "appsSource": "El código fuente de las tres apps es público, así que puede comprobarlo todo por su cuenta:",
+    "retentionTitle": "Conservación de datos",
+    "retentionBody": "Los envíos del formulario de contacto se conservan con fines comerciales legítimos, como mantener un registro de las comunicaciones con clientes y de las conversaciones sobre proyectos. Conservamos estos datos solo durante el tiempo necesario para dichos fines.",
+    "rightsTitle": "Sus derechos",
+    "rightsBody": "Tiene derecho a solicitar el acceso, la rectificación o la supresión de cualquier dato personal que tengamos sobre usted. Para ejercer cualquiera de estos derechos, escríbanos a",
+    "updatesTitle": "Actualizaciones de esta política",
+    "updatesBody": "Podemos actualizar esta política de privacidad de vez en cuando. Cualquier cambio se reflejará en esta página con una fecha de revisión actualizada. Le animamos a revisar esta política periódicamente.",
+    "contactTitle": "Contacto",
+    "contactBody": "Si tiene alguna pregunta sobre esta política de privacidad o sobre cómo gestionamos sus datos, escríbanos a",
+    "emailTitle": "Si ha recibido un correo nuestro",
+    "emailBody1": "A veces escribimos a pequeños negocios turísticos sobre su web. Tomamos la dirección de correo de la propia web pública del negocio o de un directorio público de empresas. No compramos listas.",
+    "emailBody2": "Escribimos porque creemos que nuestro trabajo puede ser útil para el negocio. Este es nuestro interés legítimo según la normativa de protección de datos. Para que dejemos de escribirle, responda con la palabra stop o escriba a gabriel@likwiid.com. Entonces borramos su dirección y guardamos solo una nota para no volver a escribirle.",
+    "emailBody3": "Enviamos un solo mensaje sobre su propia web y, como mucho, un recordatorio. Si nos pide que paremos, no volvemos a escribirle. Nunca vendemos ni compartimos su dirección."
+  },
+  "notFound": {
+    "documentTitle": "Página no encontrada | Likwiid",
+    "description": "Esta página no existe. Es posible que se haya movido o que la URL sea incorrecta.",
+    "backHome": "Volver al inicio"
+  },
+  "tools": {
+    "common": {
+      "eyebrow": "Herramienta gratuita",
+      "formTitle": "Sus números",
+      "resultsTitle": "Sus resultados",
+      "optional": "opcional",
+      "currencyLegend": "Moneda en los resultados",
+      "currencyNone": "Sin símbolo",
+      "currencyEur": "Euro (€)",
+      "currencyGbp": "Libra (£)",
+      "currencyUsd": "Dólar ($)",
+      "percent": "{{value}} %",
+      "errorNumber": "Escriba un número, por ejemplo 12 o 12,5.",
+      "errorPercent": "Escriba un porcentaje entre 0 y 100.",
+      "emptyResult": "Rellene los campos para ver sus resultados. Se actualizan mientras escribe.",
+      "fixErrors": "Revise el campo marcado para ver sus resultados.",
+      "privacyNote": "El cálculo se hace en su navegador. Los números que escribe no se envían ni se guardan.",
+      "howTitle": "Cómo se calcula",
+      "ctaContact": "Haga una pregunta"
+    },
+    "ota": {
+      "name": "Calculadora de comisiones de OTA",
+      "docTitle": "Calculadora de comisiones de OTA para alojamientos | Likwiid",
+      "heroTitle": "¿Cuánto le cuestan de verdad las plataformas de reservas?",
+      "heroSubtitle": "Introduzca sus propios números para ver la comisión que paga cada año a las agencias de viajes online (OTA) y lo que conservaría al pasar parte de esos huéspedes a reserva directa.",
+      "bookingsLabel": "Reservas al año",
+      "bookingsHint": "Todos los canales juntos. Si piensa en noches, ponga aquí las noches al año y abajo el precio medio por noche.",
+      "valueLabel": "Importe medio por reserva",
+      "valueHint": "Lo que paga un huésped por una reserva, antes de cualquier comisión.",
+      "shareLabel": "Parte de las reservas que llega por OTA",
+      "shareHint": "Plataformas de reservas que le cobran una comisión por cada reserva.",
+      "commissionLabel": "Comisión de la OTA",
+      "commissionHint": "La de su contrato. Si usa varias plataformas, ponga una media.",
+      "visibilityLabel": "Extra por programas de visibilidad",
+      "visibilityHint": "Puntos porcentuales que algunas plataformas añaden por mejor posición. Déjelo vacío si no usa ninguno.",
+      "processingLabel": "Procesamiento de pagos en reservas directas",
+      "processingHint": "La comisión de tarjeta que pagaría en una reserva directa, para no inflar el ahorro.",
+      "shiftLabel": "Parte de las reservas de OTA que pasa a directa",
+      "commissionResult": "Comisión pagada a las OTA cada año",
+      "commissionNote": "{{rate}} de {{revenue}} reservados por OTA.",
+      "keepResult": "Conserva cada año al pasar {{shift}} a directa",
+      "keepNote": "La comisión que dejaría de pagar en esas reservas.",
+      "keepNoteFees": "{{saved}} de comisión que deja de pagar, menos {{fees}} de procesamiento de pagos.",
+      "rangeTitle": "Conserva cada año con otras partes",
+      "rangeItem": "{{shift}} a directa",
+      "howBody1": "Comisión al año = reservas al año × importe medio por reserva × parte que llega por OTA × (comisión + extra de visibilidad).",
+      "howBody2": "Conserva al año = los ingresos de OTA que pasa a directa × (comisión + extra de visibilidad, menos el procesamiento de pagos).",
+      "howBody3": "El resultado no incluye lo que cuesta conseguir esas reservas directas, como su web, un motor de reservas o el marketing. Compárelo con el resultado.",
+      "ratesNote": "A octubre de 2026, la comisión de las OTA suele estar entre el 15 % y el 18 %, y es más alta con programas de visibilidad. La que cuenta es la de su propio contrato.",
+      "ctaTitle": "Más reservas directas",
+      "ctaBody": "Likwiid Direct es un motor de reservas sin comisiones dentro de su propia web, para casas rurales, pequeños hoteles y experiencias, con señal, opciones y lista de espera.",
+      "ctaDirect": "Ver Likwiid Direct",
+      "crossLink": "Calcule lo que le cuesta la comisión de las OTA con la calculadora gratuita"
+    },
+    "portfolio": {
+      "name": "Calculadora de coste de portfolio",
+      "docTitle": "Calculadora de coste de portfolio para fotógrafos | Likwiid",
+      "heroTitle": "¿Suscripción o web pagada una vez?",
+      "heroSubtitle": "Compare cuánto suma con los años la suscripción a un creador de webs frente a un portfolio hecho una vez y suyo en archivos. Introduzca lo que paga o lo que le han presupuestado.",
+      "builderTitle": "Creador de webs",
+      "feeLabel": "Cuota de la suscripción",
+      "feeHint": "El plan que paga o elegiría, con los extras que use.",
+      "periodLegend": "Facturación",
+      "periodMonth": "Al mes",
+      "periodYear": "Al año",
+      "buildTitle": "Web pagada una vez",
+      "buildLabel": "Presupuesto de la web",
+      "buildHint": "El precio único por diseñar y construir la web.",
+      "hostingLabel": "Alojamiento y dominio al año",
+      "hostingHint": "Lo que espera pagar cada año para mantener la web en línea. Déjelo vacío si no es nada.",
+      "yearsLabel": "Años a comparar",
+      "yearsValue_one": "{{count}} año",
+      "yearsValue_many": "{{count}} años",
+      "yearsValue_other": "{{count}} años",
+      "subscriptionTotal": "Suscripción en {{years}}",
+      "buildTotal": "Web pagada una vez en {{years}}",
+      "breakEvenLabel": "Punto de equilibrio",
+      "breakEvenYear": "Año {{year}}",
+      "breakEvenNote_one": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} mes.",
+      "breakEvenNote_many": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} meses.",
+      "breakEvenNote_other": "La web pagada una vez pasa a ser la opción más barata tras unos {{count}} meses.",
+      "breakEvenLater": "Eso queda más allá de los {{years}} que compara.",
+      "breakEvenNow": "Con estos números, la web pagada una vez es la opción más barata desde el principio.",
+      "noBreakEven": "No se alcanza",
+      "noBreakEvenNote": "Con estos números la suscripción sigue siendo más barata, porque el coste anual de alojamiento y dominio es igual o mayor que la suscripción.",
+      "tableCaption": "Total pagado, año a año",
+      "colYear": "Año",
+      "colSubscription": "Suscripción",
+      "colBuild": "Pago único",
+      "howBody1": "Total de la suscripción = cuota anual × años. Una cuota mensual cuenta 12 veces al año.",
+      "howBody2": "Total del pago único = presupuesto de la web + alojamiento y dominio al año × años.",
+      "howBody3": "El punto de equilibrio es el primer mes en que el total de la suscripción supera al del pago único. Todas las cifras se mantienen fijas en el tiempo; si espera que la cuota suba, ponga una media.",
+      "ctaTitle": "Un portfolio que paga una vez",
+      "ctaBody": "Likwiid Frame es un portfolio para fotógrafos que es suyo en archivos, con selección de fotos para clientes, tienda de copias y reservas. Sin cuotas.",
+      "ctaFrame": "Ver Likwiid Frame",
+      "crossLink": "Compare una suscripción con una web pagada una vez en la calculadora gratuita"
+    }
+  },
+  "caseStudy": {
+    "docTitle": "{{title}}: caso de estudio | Likwiid",
+    "stepChallenge": "Reto",
+    "stepApproach": "Enfoque",
+    "stepOutcome": "Resultado",
+    "factRole": "Rol",
+    "factYear": "Año",
+    "factClient": "Cliente",
+    "factType": "Tipo",
+    "factPlatform": "Plataforma",
+    "platformMobile": "App móvil",
+    "platformWeb": "App web",
+    "backToWork": "Volver a los proyectos",
+    "appStore": "App Store",
+    "playStore": "Play Store",
+    "recordingLabel": "Grabación de pantalla de la app, {{seconds}} segundos",
+    "recordingAria": "Grabación de pantalla de la app {{title}}",
+    "recordingSimulated": "Grabado en el simulador de iOS, con pulso y ruta simulados",
+    "recordingDemoData": "Grabado en el simulador de iOS, con datos de demostración",
+    "recordingSimulator": "Grabado en el simulador de iOS",
+    "recordingShortened": "Acortado: un breve fundido a negro marca cada corte",
+    "recordingReplay": "Reproduce el pulso y el recorrido de una carrera real, con el mapa difuminado",
+    "recordingHardCuts": "Acortado: cada salto del cronómetro de la carrera es un corte",
+    "overview": "Resumen",
+    "keyFeatures": "Funcionalidades clave",
+    "businessImpact": "Impacto en el negocio",
+    "technicalDetails": "Detalles técnicos",
+    "technicalDetailsSub": "Stack, arquitectura y notas de ingeniería",
+    "techStack": "Stack tecnológico",
+    "underTheHood": "Bajo el capó",
+    "notableEngineering": "Ingeniería destacada",
+    "similarProject": "¿Quiere algo así?",
+    "similarProjectBody": "Cuéntenos qué negocio lleva. Con una línea basta, y respondemos en menos de 24 horas.",
+    "startProject": "Escriba a Gabriel",
+    "whatsapp": "Escríbanos por WhatsApp",
+    "nextProject": "Siguiente proyecto",
+    "openSourceLabel": "Código abierto",
+    "openSourceBody": "{{name}} es libre y de código abierto, con licencia GPL-3.0 o posterior.",
+    "openSourceLink": "Ver {{name}} en la página de código abierto",
+    "quoteTranslatedEs": "Traducido del español.",
+    "nextDirectLabel": "Siguiente",
+    "nextDirect": "La misma idea para alojamientos: Likwiid Direct"
+  },
+  "openSource": {
+    "docTitle": "Apps de código abierto: BaseMile, PlateClimb y WOOP | Likwiid",
+    "crumb": "Código abierto",
+    "eyebrow": "Código abierto",
+    "title": "Apps libres que puede leer, cambiar y conservar",
+    "intro": "Creemos que el software debe ser libre: libre para usarlo, leerlo, cambiarlo y compartirlo. Muchas apps y suites de pago se pueden sustituir por herramientas abiertas que hacen el mismo trabajo sin suscripción. Estas apps nacieron como herramientas para nuestro propio entrenamiento y nuestra planificación. Ahora son de código abierto, con licencia GPL, para quien quiera usarlas.",
+    "principle1Title": "Libres para usar y cambiar",
+    "principle1Body": "Licencia GPL. Lea el código, haga un fork y publique su propia versión, siempre que siga siendo abierta.",
+    "principle2Title": "Sus datos, en su móvil",
+    "principle2Body": "Sus datos se quedan en el móvil y todas las apps funcionan sin conexión.",
+    "principle3Title": "Sin cuentas ni rastreo",
+    "principle3Body": "Sin registro, sin analítica, sin anuncios.",
+    "freeLabel": "Libre y de código abierto",
+    "licenseAria": "Licencia: {{license}}",
+    "githubLink": "Ver en GitHub",
+    "appStoreLink": "Descargar en el App Store",
+    "screenshotAlt": "Captura {{n}} de {{name}}",
+    "appsHeading": "Las apps",
+    "basemile": {
+      "pitch": "Un entrenador de carrera en Zona 2 que construye su base aeróbica, una carrera suave cada vez.",
+      "body": "BaseMile cubre los días de cardio de la semana Foundational Fitness: carreras Long, Medium y Brief guiadas por frecuencia cardíaca, para que los días suaves sean de verdad suaves, y convierte sus carreras en tendencias que muestran cómo crece su base aeróbica semana a semana.",
+      "feature1": "Carreras Long, Medium y Brief, con objetivos según su propia frecuencia cardíaca y un techo MAF en los días suaves",
+      "feature2": "Frecuencia cardíaca en directo desde cualquier banda Bluetooth estándar, probada con la Garmin HRM-Dual",
+      "feature3": "Un entrenador por voz que funciona en el móvil y le avisa cuando se sale de la zona",
+      "feature4": "Mapas del recorrido, ritmo, tendencias MAF y carga de entrenamiento después de cada carrera, sin cuenta y con sus datos en el móvil",
+      "note": "BaseMile es un proyecto independiente. No tiene relación con Andrew Huberman ni con Huberman Lab, ni cuenta con su respaldo."
+    },
+    "plateclimb": {
+      "pitch": "La semana Foundational Fitness de Protocols de Huberman, como una app de entrenamiento gratuita que funciona sin conexión.",
+      "body": "PlateClimb sigue un plan de 12 semanas basado en la estructura semanal que Andrew Huberman describe en Protocols: días de piernas, torso y hombros y brazos entre cardio largo, medio e intenso. Registra sus series y le prepara los pesos para la próxima vez. Sus entrenamientos se quedan en el móvil.",
+      "feature1": "Dos bloques de seis y cinco semanas, primero más peso y luego más repeticiones, y una semana de descanso al final",
+      "feature2": "Series, repeticiones, descanso y esfuerzo objetivo para cada ejercicio, con alternativas cuando una máquina está ocupada",
+      "feature3": "Pesos rellenados a partir de su última sesión, con foto y enlace a vídeo para cada ejercicio",
+      "feature4": "Sin cuenta y sin servidor: sus entrenamientos se quedan en su móvil",
+      "note": "PlateClimb es un proyecto independiente. No tiene relación con Andrew Huberman ni con Huberman Lab, ni cuenta con su respaldo."
+    },
+    "woop": {
+      "pitch": "Un planificador tranquilo para WOOP, el método de cuatro pasos que convierte un deseo en un plan si-entonces.",
+      "body": "WOOP le guía por Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de contraste mental de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Cada obstáculo tiene un plan si-entonces, y unas revisiones breves le ayudan a ajustarlo cuando no funciona. La app no tiene permiso de internet, así que sus WOOP nunca salen del móvil.",
+      "feature1": "Una pregunta por pantalla, con guardado automático, entrada por voz y ejemplos a un toque",
+      "feature2": "Un plan si-entonces para cada obstáculo, y el que tiene como foco en un widget de la pantalla de inicio",
+      "feature3": "Recordatorios para escribir un WOOP y revisiones de un minuto que ajustan el plan",
+      "feature4": "Una pestaña Science que valora la evidencia de cada paso, sin rachas ni puntuaciones",
+      "note": "WOOP es un proyecto independiente. No tiene relación con Gabriele Oettingen, WOOP My Life, Andrew Huberman ni Huberman Lab, ni cuenta con su respaldo. Es una herramienta de autoayuda, no un tratamiento."
+    },
+    "disclaimer": "Esto no es consejo médico. Consulte a un profesional antes de empezar un nuevo programa de entrenamiento.",
+    "contributeTitle": "Contribuir",
+    "contributeBody": "Las tres apps están en GitHub. Los informes de errores, las traducciones y los pull requests son bienvenidos, y los forks también. Si usa alguna, cuéntenos qué funciona y qué no.",
+    "repoButton": "{{name}} en GitHub",
+    "contactLink": "Escríbanos",
+    "caseStudyLink": "Leer el caso de estudio de {{title}}"
+  },
+  "seo": {
+    "home": {
+      "description": "Un motor de reservas en su propia web para casas rurales, operadores turísticos y escuelas. Reservan y le pagan directamente. De 300 a 1.700 €, una sola vez."
+    },
+    "services": {
+      "description": "Una página de reservas añadida a su web por 300 a 600 €, o una web completa con reservas por 900 a 1.700 €. Se paga una sola vez, sin comisiones."
+    },
+    "work": {
+      "description": "Proyectos de clientes publicados y en uso, de la página de reservas de una escuela náutica a la web de una firma científica, y nuestros productos y apps."
+    },
+    "products": {
+      "description": "Tres productos de Likwiid: Likwiid Home, una domótica local. Likwiid Direct, un motor de reservas sin comisiones. Likwiid Frame, portfolios para fotógrafos."
+    },
+    "otaCalculator": {
+      "description": "Calculadora gratuita de comisiones de OTA para casas rurales y pequeños hoteles: lo que le cuestan las plataformas cada año y lo que conservaría en directo."
+    },
+    "portfolioCalculator": {
+      "description": "Calculadora gratuita para fotógrafos: compara la suscripción a un creador de webs con un portfolio pagado una vez y encuentra el punto de equilibrio."
+    },
+    "contact": {
+      "description": "Pregunte por una página de reservas o una web. WhatsApp +961 76 160 979 o gabriel@likwiid.com. Respondemos en menos de 24 horas, en su idioma."
+    },
+    "direct": {
+      "description": "Motor de reservas sin comisiones en su propia web, para casas rurales, pequeños hoteles y experiencias. Señal, opciones y lista de espera. Pruebe la demo.",
+      "serviceType": "Motor de reservas directas"
+    },
+    "frame": {
+      "description": "Una web de portfolio para fotógrafos que es suya en archivos, con selección de fotos para clientes, tienda de copias y reservas. Paga una vez, sin cuotas.",
+      "serviceType": "Web de portfolio para fotógrafos"
+    },
+    "guides": {
+      "description": "Guías prácticas para alojamientos pequeños, actividades y fotógrafos: señales, modos de reserva, comisiones y ser dueño de su web."
+    },
+    "breadcrumbHome": "Inicio",
+    "openSource": {
+      "description": "BaseMile, PlateClimb y WOOP: apps libres para correr en Zona 2, entrenar sin conexión y planificar objetivos con WOOP. Sin cuenta ni rastreo, datos en su móvil."
+    },
+    "software": {
+      "description": "Apps hechas para clientes y para nosotros: esquí, reservas de pádel, running y entrenamiento. Y servicios de ingeniería web, móvil y de IA."
+    },
+    "pieHome": {
+      "description": "Likwiid Home, un sistema de domótica y energía hecho para su casa: habitaciones, consumo por circuito, red, generador, solar y batería. Funciona sin internet.",
+      "serviceType": "Domótica y medición de energía"
+    }
+  },
+  "founderLine": {
+    "text": "Soy Gabriel Ghoussoub. Lo hago yo, y le respondo yo mismo en menos de 24 horas.",
+    "photoAlt": "Gabriel Ghoussoub"
+  },
+  "ownerWork": {
+    "title": "Otros dos clientes",
+    "body": "Negocios reales, con nombre, y lo que hicimos para cada uno.",
+    "giteLine": "Un albergue familiar de senderismo en el Atlas Medio de Marruecos. Los cambios que pidió el propietario en su web, publicados el 1 de diciembre de 2026, y una vista previa del mismo contenido pensada para el móvil.",
+    "padelLine": "Reserva de pistas, partidos y ligas para jugadores de pádel en el Líbano. Disponible en el App Store y Google Play."
+  },
+  "whatsapp": {
+    "prefill": "Hola Gabriel, estaba leyendo {{page}}. Mi web es: "
+  },
+  "sticky": {
+    "whatsapp": "WhatsApp con Gabriel"
+  },
+  "price": {
+    "title": "Cuánto cuesta",
+    "band1Name": "Una página de reservas añadida a la web que ya tiene",
+    "band1Price": "De 300 a 600 €, una sola vez",
+    "band2Name": "Una web nueva completa con reservas incluidas",
+    "band2Price": "De 900 a 1.700 €, una sola vez",
+    "band3Name": "Un portfolio para fotógrafos (Likwiid Frame)",
+    "band3Price": "unos 400 €, o unos 900 € con selección de fotos para clientes, tienda de copias y reservas",
+    "noFee": "Sin comisión por las reservas.",
+    "drivers": "Lo que hace variar el precio: cuántas habitaciones, casas o sesiones hay que configurar, cuántos idiomas, las señales con tarjeta y reglas como precios por temporada o estancias mínimas, y cuánto trabajo lleva integrar la página en la web que ya tiene.",
+    "running": "Los costes habituales de cualquier web los paga directamente a los proveedores: su dominio, el hosting de su web y las comisiones de tarjeta de su propia cuenta de pagos.",
+    "written": "Usted recibe un presupuesto cerrado por escrito antes de empezar.",
+    "terms": "Usted paga una parte cuando nos ponemos de acuerdo, y el resto solo cuando su página está en marcha. Si no llega a ponerse en marcha, no paga el resto.",
+    "firstProperty": "Likwiid Direct todavía no tiene ningún alojamiento como cliente de pago. El primero paga la parte baja del precio, a cambio de dejarnos mostrar el resultado.",
+    "short": "Una página de reservas en la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas cuesta de 900 a 1.700 €, una sola vez."
+  },
+  "faq": {
+    "costQ": "¿Cuánto cuesta?",
+    "costA": "Una página de reservas añadida a la web que ya tiene cuesta de 300 a 600 €, una sola vez. Una web nueva completa con reservas incluidas cuesta de 900 a 1.700 €, una sola vez. El precio depende de cuántas habitaciones o sesiones haya, de cuántos idiomas, de las reglas de pago y de la web que ya tenga. No hay comisión. Usted recibe el precio exacto por escrito antes de empezar.",
+    "siteQ": "¿Necesito una web nueva?",
+    "siteA": "No. La página de reservas va en la web que ya tiene, y se la instalamos nosotros. Si no tiene web, o quiere una nueva, también la hacemos.",
+    "whereQ": "¿Dónde funciona la página de reservas?",
+    "whereA": "En su propio hosting, en una dirección de su propio dominio, como reservas.sudominio.com. Las reservas se guardan allí y le llegan a su bandeja de entrada.",
+    "timeQ": "¿Cuánto tiempo me va a llevar a mí?",
+    "timeA": "Muy poco. Usted responde a unas cuantas preguntas por mensaje o en una llamada corta, mira el borrador, abre una cuenta de pagos a su nombre y añade dos líneas en la configuración de su dominio, o nos da acceso y lo hacemos nosotros.",
+    "afterQ": "¿Quién se ocupa de ella después del lanzamiento?",
+    "afterA": "La misma persona que la hizo. Usted escribe a Gabriel por WhatsApp o por correo y recibe respuesta en menos de 24 horas. Cualquier cambio que pida más adelante tiene su precio por escrito antes de que empiece el trabajo. Si la página funciona en su propio hosting, no paga nada a Likwiid por mantenerla en marcha, solo su dominio y su hosting, directamente a los proveedores.",
+    "payQ": "¿Cómo y cuándo pago?",
+    "payA": "Usted paga una parte cuando nos ponemos de acuerdo, y el resto solo cuando su página está en marcha. Si no llega a ponerse en marcha, no paga el resto.",
+    "platformQ": "Una plataforma de reservas ya me funciona. ¿Necesito esto?",
+    "platformA": "Si una plataforma ya le funciona bien y la comisión no le molesta, esto no es para usted. Una página de reservas en su propia web es para los huéspedes que ya le buscan directamente.",
+    "moneyQ": "¿Cómo llega el dinero a mi cuenta?",
+    "moneyA": "Los pagos con tarjeta entran en una cuenta de pagos abierta a su nombre, por ejemplo Stripe. El dinero va del huésped a usted. Likwiid nunca lo tiene en sus manos.",
+    "noCardQ": "¿Y si en mi país no puedo abrir una cuenta para cobrar con tarjeta?",
+    "noCardA": "Entonces los huéspedes envían una solicitud de reserva en lugar de pagar en línea. Usted la confirma personalmente y cobra la señal como lo hace hoy.",
+    "stopQ": "¿Qué pasa si dejo de trabajar con ustedes?",
+    "stopA": "La página, las reservas y la lista de huéspedes son suyas y se quedan con usted. Su dominio y su cuenta de pagos están a su nombre desde el primer día. Si la página funciona en su propio hosting, sigue recibiendo reservas sin nosotros.",
+    "termsQ": "¿Ven los huéspedes mis condiciones de cancelación antes de reservar?",
+    "termsA": "Sí. Sus condiciones de cancelación y de pago están en el último paso, y nadie puede reservar ni enviar una solicitud sin marcar que las ha leído.",
+    "languageQ": "¿Funciona en el idioma de mis huéspedes?",
+    "languageA": "Hoy los pasos de la reserva están en inglés, francés, español, portugués y polaco. Cada paso, cada texto y cada precio se muestran en el idioma que elige el huésped, sin nada a medio traducir. ¿Necesita otro idioma? Pregunte y le decimos qué hace falta."
+  },
+  "software": {
+    "certificateLine": "Gabriel Ghoussoub, fundador de Likwiid, tiene la certificación Claude Certified Architect, Foundations de Anthropic, válida hasta diciembre de 2027.",
+    "certificateLink": "Certificado en Credly",
+    "documentTitle": "Otro software que hemos hecho: apps e ingeniería | Likwiid",
+    "crumb": "Otro software",
+    "title": "Otro software que hemos hecho",
+    "subtitle": "Apps móviles y web para clientes y para nuestro propio estudio, y los servicios de ingeniería que hay detrás. Si lleva un hotel, una casa rural o una escuela, empiece por el trabajo de reservas.",
+    "backToWork": "Ver el trabajo de reservas",
+    "servicesHeading": "Servicios de ingeniería",
+    "cta": "Pregunte por un proyecto de software"
+  },
+  "projectsData": {
+    "parallel": {
+      "title": "Parallel Ski App",
+      "subtitle": "Una app de esquí y snowboard para el Líbano, con previsiones de nieve y un mapa de amigos en directo",
+      "oneLiner": "Una app de esquí y snowboard para las seis estaciones del Líbano, con un mapa de grupo en directo y previsiones de nieve.",
+      "description": "Parallel reúne las seis estaciones de esquí del Líbano en una sola app: Mzaar, Cedars, Laqlouq, Faqra, Zaarour y Qanat Bakish. Los esquiadores tienen una previsión para cada montaña, mapas 3D de las estaciones, un mapa en directo de sus amigos y contacto directo con instructores y escuelas, en árabe, inglés y francés. Gabriel Ghoussoub dirige la ingeniería para Parallel Inc.",
+      "previewAlt": "Mapa de Mzaar en Parallel, con pistas, remontes y tres amigos dibujados como esquiadores",
+      "seoDescription": "Parallel es una app de esquí y snowboard para las seis estaciones del Líbano: previsión de nieve, mapas 3D y un mapa de grupo en directo, en iOS y Android.",
+      "challenge": "Un día en la nieve significa saber qué tiempo hace en esa montaña, encontrar a los amigos en la estación y contactar con un instructor. La app tiene que mostrar posiciones en directo en un mapa 3D con teléfonos normales, seguir funcionando con poca cobertura y dejar batería para el viaje de vuelta.",
+      "approach": "Creamos una sola app para iOS y Android, con su servidor, su panel de administración y su web pública, para que un cambio llegue a todos rápidamente. El mapa dibuja las pistas, los remontes y a cada amigo como un esquiador sobre el relieve. Compartir depende del esquiador: su grupo lo ve solo después de que haga check-in, solo en una estación, y cada check-in termina solo a las 8 horas.",
+      "results": "Parallel se publicó en el App Store y en Google Play en diciembre de 2026, para la temporada de esquí 2026 a 2027, y su web también está activa. En un Galaxy S10+, la app ahora se abre en 1,3 segundos en lugar de 2,4, y un teléfono en reposo no pide nada de GPS, cuando antes lo usaba 19 minutos por hora.",
+      "role": "Responsable técnico, Gabriel Ghoussoub: arquitectura, app móvil, backend, infraestructura y publicación en las tiendas",
+      "liveLabel": "parallel-leb.com",
+      "metrics": [
+        {
+          "value": "6",
+          "label": "Estaciones libanesas, con 30 puntos de referencia en el mapa"
+        },
+        {
+          "value": "46%",
+          "label": "Más rápida del toque a la pantalla de inicio en un Galaxy S10+"
+        },
+        {
+          "value": "0 s",
+          "label": "De GPS por hora en un Galaxy S10+ en reposo, antes 1128 s"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Un mapa del grupo en directo",
+          "description": "Los amigos aparecen como esquiadores en un mapa 3D de la estación, con la distancia a la que están y un toque para encontrarlos."
+        },
+        {
+          "title": "Compartir bajo el control del esquiador",
+          "description": "El grupo ve a cada esquiador solo después de su check-in, solo en una estación de esquí, y cada check-in termina solo a las 8 horas."
+        },
+        {
+          "title": "Una previsión para cada montaña",
+          "description": "Viento, espesor de nieve, isoterma cero y visibilidad a la altura de las pistas, con un aviso que indica cuándo coinciden los modelos meteorológicos."
+        },
+        {
+          "title": "Mapas de estaciones y puntos de referencia",
+          "description": "Pistas y remontes sobre el relieve, y 30 puntos de referencia en las seis estaciones con su altitud, su historia y consejos."
+        },
+        {
+          "title": "Instructores y escuelas",
+          "description": "Instructores y escuelas de esquí y snowboard por estación, con su perfil y contacto directo por WhatsApp."
+        },
+        {
+          "title": "Árabe, inglés y francés",
+          "description": "Toda la app en tres idiomas, con diseño completo de derecha a izquierda en árabe."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App",
+          "detail": "React Native y Expo con un solo código para iOS y Android, expo-router, TanStack Query, Zustand e i18next. Los cambios de JavaScript se publican de forma remota con EAS Update. Con poca cobertura en la montaña, las lecturas se abandonan pronto y la app sigue siendo usable."
+        },
+        {
+          "area": "Mapa",
+          "detail": "MapLibre GL en una WebView, con teselas de OpenFreeMap, relieve de Mapterhorn y pistas de OpenSkiMap. Los remontes, los árboles, la nieve y los esquiadores 3D se dibujan en una capa three.js, y las posiciones GPS de cada esquiador se reproducen con un ligero retraso, como el búfer de un vídeo, para que las actualizaciones espaciadas se vean fluidas."
+        },
+        {
+          "area": "Backend",
+          "detail": "NestJS 11, Postgres 17 con PostGIS y pg_cron, y Redis. El panel de administración en React y la web pública se construyen y sirven desde la misma base."
+        },
+        {
+          "area": "Meteorología",
+          "detail": "Un servicio Open-Meteo autoalojado lee los datos abiertos de los modelos meteorológicos, y la API los actualiza en segundo plano para que las previsiones sigan siendo rápidas."
+        },
+        {
+          "area": "Batería",
+          "detail": "En Android, el GPS pasa a potencia equilibrada cuando el teléfono descansa o sale de las pistas, lo que en la práctica lo apaga. Una tarea de 60 segundos mantiene al grupo actualizado incluso cuando los teléfonos Samsung congelan la app al apagar la pantalla."
+        }
+      ],
+      "highlights": [
+        "Del toque a la pantalla de inicio: de 2442 ms a 1315 ms en un Galaxy S10+, en 12 aperturas de cada versión",
+        "GPS en reposo con la pantalla apagada: de 1128 s por hora a 0 en el mismo teléfono, y el grupo sigue recibiendo una posición por minuto",
+        "Más de 1.100 pruebas automáticas en la app",
+        "Denuncia y bloqueo en los grupos, y eliminación de la cuenta dentro de la app"
+      ]
+    },
+    "padel-booking": {
+      "title": "Plataforma de reservas de pádel",
+      "subtitle": "Reserva de pistas, partidos y ligas para jugadores de pádel en el Líbano",
+      "oneLiner": "Una app de reservas y ligas para jugadores y clubes de pádel en el Líbano.",
+      "description": "Padel Lebanon permite a los jugadores reservar pistas, encontrar partidos de su nivel y jugar en ligas organizadas. Está disponible en el App Store y en Google Play, con un portal web para los organizadores de ligas.",
+      "previewAlt": "App de Padel Lebanon con una liga, su clasificación y sus jugadores",
+      "seoDescription": "Una app de reservas y ligas para jugadores y clubes de pádel en el Líbano, en el App Store y Google Play, con un portal web para los organizadores de ligas.",
+      "challenge": "En el Líbano, el pádel funcionaba con grupos de WhatsApp y hojas de cálculo. Los jugadores no tenían una forma fácil de ver pistas libres, encontrar compañeros de su nivel o seguir una liga.",
+      "approach": "Diseñamos una app móvil para los jugadores y un portal web para los organizadores, ambos con los mismos datos. La app sigue funcionando con conexiones débiles, algo importante en el Líbano.",
+      "results": "La app está publicada en las dos tiendas, en inglés, árabe y francés. Los jugadores reservan, encuentran partido y compiten en un solo lugar, y los organizadores gestionan cada semana de liga en pocos clics.",
+      "businessResult": "Padel Inc sacó la reserva de pistas y las ligas de los grupos de WhatsApp y las llevó a su propia app, publicada en las dos tiendas.",
+      "role": "Diseño, desarrollo y lanzamiento en las tiendas de apps",
+      "metrics": [
+        {
+          "value": "2",
+          "label": "Tiendas de apps en las que está publicada"
+        },
+        {
+          "value": "3",
+          "label": "Idiomas, incluido el árabe"
+        },
+        {
+          "value": "12",
+          "label": "Niveles de juego, de D- a A+"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Reserva de pistas",
+          "description": "Los jugadores encuentran una pista, consultan el precio y reservan en unos pocos toques."
+        },
+        {
+          "title": "Partidos de nivel parecido",
+          "description": "Una clasificación de 12 niveles, de D- a A+, empareja a jugadores de nivel parecido."
+        },
+        {
+          "title": "Temporadas de liga completas",
+          "description": "Las ligas van desde la inscripción, pasando por los emparejamientos y resultados semanales, hasta la final de los playoffs."
+        },
+        {
+          "title": "Clasificaciones en vivo",
+          "description": "Las tablas se actualizan en cuanto se introducen los resultados, con criterios de desempate justos."
+        },
+        {
+          "title": "Herramientas web para organizadores",
+          "description": "Los organizadores gestionan jugadores y personal por roles, y abren o cierran el check-in semanal."
+        },
+        {
+          "title": "Tres idiomas",
+          "description": "Inglés, árabe y francés, con un diseño completo de derecha a izquierda para el árabe."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "App móvil",
+          "detail": "React Native 0.81 sobre Expo SDK 54 (New Architecture), Expo Router en 42 pantallas, NativeWind y Reanimated."
+        },
+        {
+          "area": "Datos y estado",
+          "detail": "Zustand (24 stores) para el estado del cliente; TanStack Query para el estado del servidor con una caché offline de 24 h."
+        },
+        {
+          "area": "Backend y autenticación",
+          "detail": "API REST NestJS 11 (70+ endpoints, TypeORM, PostgreSQL) mediante 17 módulos cliente tipados; Axios con refresco de JWT single-flight."
+        },
+        {
+          "area": "Portal de administración",
+          "detail": "SPA en React 19 y Vite con TanStack Router y Query, Zustand, Radix UI y Tailwind CSS 4, sobre la misma API NestJS."
+        },
+        {
+          "area": "Motor de ligas",
+          "detail": "Cinco modos de emparejamiento (aleatorio, por nivel, suizo, round robin equitativo, manual), desempates por sets y juegos, cuadro de playoffs."
+        },
+        {
+          "area": "Fiabilidad y entrega",
+          "detail": "Sentry, error boundaries, pruebas de extremo a extremo con Playwright, EAS Build y actualizaciones OTA; Docker, GitHub Actions y una copia de seguridad de la base de datos antes de cada despliegue."
+        }
+      ],
+      "highlights": [
+        "Refresco proactivo de JWT single-flight unos 60 s antes de la expiración para evitar conflictos de rotación",
+        "El emparejamiento round robin usa una heurística de equidad real basada en el historial de compañeros y rivales, no un simple sorteo",
+        "La rotación de refresh tokens en el lado de administración está protegida por un bloqueo de Redis frente a refrescos concurrentes",
+        "Solución a un bug de OkHttp 4.12 + nginx mediante parámetros anti-caché en más de 90 endpoints",
+        "Offline first: caché de 24 h, gestor de conexión expo-network, hidratación síncrona en memoria",
+        "Unas 1494 claves i18n por idioma en EN/AR/FR, con RTL completo para el árabe"
+      ],
+      "companion": {
+        "title": "El portal de administración",
+        "summary": "Los organizadores de ligas usan un portal web para crear ligas, gestionar jugadores y personal, y abrir o cerrar el check-in semanal. Los emparejamientos, resultados y clasificaciones se actualizan solos, así que nadie edita la base de datos a mano."
+      }
+    },
+    "escuela-nautica-valencia": {
+      "title": "Reservas para una escuela náutica",
+      "headline": "Página de reservas para una escuela náutica de Valencia",
+      "subtitle": "Reservas online y señal de plaza para una escuela náutica de Valencia",
+      "oneLiner": "Una página de reservas donde el alumno elige el día del curso y paga online la señal de su plaza.",
+      "description": "La Escuela Náutica de Valencia imparte la Licencia de Navegación, con prácticas en su propio barco y cinco plazas por día. Ahora el alumno elige un día, rellena sus datos y paga una señal para reservar su plaza, en una página dentro del dominio de la escuela.",
+      "previewAlt": "Página de reservas de la Escuela Náutica de Valencia para el curso de Licencia de Navegación",
+      "seoDescription": "Página de reservas para una escuela náutica de Valencia: el alumno elige el día del curso, rellena sus datos y paga la señal de su plaza con tarjeta.",
+      "challenge": "Cada día de curso tiene cinco plazas en el barco. La escuela quería que los alumnos pudieran elegir día y asegurar su plaza online, con su propio dominio y su propia cuenta de Stripe, en el alojamiento que ya tenía.",
+      "approach": "Creamos una página de reservas en tres pasos: elegir el día, rellenar los datos y pagar la señal con tarjeta. La plaza queda retenida 30 minutos mientras el alumno paga y se libera si el pago no se completa. La web principal de la escuela sigue como estaba.",
+      "results": "La página se puso en marcha con pagos reales el 15 de octubre de 2026, y desde entonces la escuela lleva en ella sus días de curso reales. Está en español, con opción de inglés. Cada pago envía al alumno un justificante y a la escuela un aviso, los alumnos reciben un correo de recordatorio el día anterior, y la escuela gestiona días y plazas desde su propio panel.",
+      "businessResult": "La Escuela Náutica de Valencia ya acepta reservas y señales de plaza online, en su propio dominio y con su propia cuenta de Stripe.",
+      "liveLabel": "Ver la web",
+      "role": "Diseño, desarrollo y puesta en marcha",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Pasos para reservar una plaza"
+        },
+        {
+          "value": "30 min",
+          "label": "Plaza retenida mientras se paga"
+        },
+        {
+          "value": "15 oct. 2026",
+          "label": "Puesta en marcha, con pagos reales"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Días abiertos de un vistazo",
+          "description": "Un calendario muestra los días que la escuela ha abierto y cuántas plazas quedan."
+        },
+        {
+          "title": "Documento comprobado antes de pagar",
+          "description": "Se validan DNI, NIE y pasaporte, así que los errores se detectan antes de que nadie pague."
+        },
+        {
+          "title": "Señal con tarjeta",
+          "description": "El alumno paga la señal de su plaza con tarjeta, en la cuenta de pagos de la propia escuela."
+        },
+        {
+          "title": "Plaza retenida durante el pago",
+          "description": "La plaza se reserva 30 minutos durante el pago y se libera si no se paga."
+        },
+        {
+          "title": "Un correo para cada parte",
+          "description": "El alumno recibe un justificante y la escuela un aviso, los dos en español. El alumno recibe además un recordatorio el día anterior."
+        },
+        {
+          "title": "La reserva se cierra sola",
+          "description": "Un día sin alumnos se cierra 48 horas antes. Un día que ya tiene alumnos se cierra a las 14:00 del día anterior."
+        },
+        {
+          "title": "Las reservas por teléfono en la misma lista",
+          "description": "La escuela añade a mano a los alumnos que reservaron por teléfono, así cada día muestra todas sus plazas en un solo lugar."
+        },
+        {
+          "title": "Solo los datos necesarios",
+          "description": "Los números de documento se borran 30 días después de la fecha del curso."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Front end",
+          "detail": "Aplicación de una sola página con React y Vite, en español con opción de inglés, y fuentes alojadas en el propio servidor."
+        },
+        {
+          "area": "Backend",
+          "detail": "Una pequeña API en PHP 8 sin framework y con SQLite, desplegada en el alojamiento compartido de IONOS que la escuela ya tenía."
+        },
+        {
+          "area": "Pagos",
+          "detail": "Stripe Checkout (tarjeta) en la cuenta de Stripe de la propia escuela; los webhooks confirman las reservas pagadas y las retenciones sin pagar caducan a los 30 minutos."
+        },
+        {
+          "area": "Panel de la escuela",
+          "detail": "Protegido con contraseña: reservas por día, altas a mano de las reservas por teléfono, impresión y exportación a CSV por día, cancelación de un día entero con aviso a los alumnos, devoluciones, cambio de contraseña, el formulario oficial de la licencia rellenado en PDF, y los días abiertos y plazas que alimentan el calendario público."
+        },
+        {
+          "area": "Seguridad y privacidad",
+          "detail": "Cabeceras CSP y HSTS, límite de peticiones, y números de documento borrados 30 días después del curso."
+        }
+      ],
+      "highlights": [
+        "Funciona en el alojamiento compartido que la escuela ya tenía, sin servicios nuevos que pagar",
+        "Todo está en el dominio y la cuenta de Stripe de la escuela, así que los pagos y los datos son suyos",
+        "La retención de plazas evita vender de más en un barco de cinco plazas mientras los alumnos están en la página de pago",
+        "Validación de la letra de control del DNI y el NIE antes del pago",
+        "Del prototipo estático a una página conectada con Stripe en cinco días"
+      ],
+      "companion": {
+        "title": "El panel de la escuela",
+        "summary": "Con una contraseña, la escuela ve las reservas de cada día y añade a mano a los alumnos que reservaron por teléfono, para que las plazas vendidas fuera de la web también cuenten. Imprime o exporta la lista de un día, cancela un día entero y avisa a los alumnos, y devuelve un pago desde el panel. El formulario oficial de la licencia se rellena con los datos de la reserva y sale en PDF. Los números de documento se borran 30 días después del curso."
+      }
+    },
+    "gcg-website": {
+      "liveLabel": "Ver la web",
+      "title": "Web de GCG",
+      "seoDescription": "Caso de estudio: web de GCG, empresa de educación científica e investigación. Cuaderno de laboratorio vivo, un dibujo vivo por página y carga en torno a 1 s.",
+      "subtitle": "Un cuaderno de laboratorio vivo para una empresa de educación científica e investigación de Beirut",
+      "oneLiner": "Una web para una empresa de educación científica e investigación, donde cada página se abre con un dibujo científico en movimiento y aun así carga en cerca de un segundo.",
+      "description": "Ghoussoub Consulting Group (GCG) da clases particulares a estudiantes, lleva la realidad virtual a las aulas, dirige un Excellency Program para estudiantes de último curso y convierte la investigación en soluciones que funcionan. En diciembre de 2026 rehicimos su web desde cero como un cuaderno de laboratorio vivo: cada página se abre con un dibujo científico animado, con una franja de ecuaciones famosas y ocho descubrimientos escondidos para los visitantes curiosos.",
+      "challenge": "GCG quería una web que transmitiera ciencia, no que pareciera un folleto. Los dibujos en movimiento en cada página suelen hacer que una web sea lenta y pesada de usar, y la empresa quería además un formulario de contacto que no entregara sus mensajes a un servicio externo.",
+      "approach": "Dibujamos cada animación con código y pasamos el trabajo de dibujo a un hilo en segundo plano, para que la página quede libre. Cada página se prepara como HTML simple cuando se construye la web, así que el contenido aparece antes de que se ejecute ningún script. El formulario de contacto entrega los mensajes directamente en la bandeja de entrada de GCG, con protección contra el spam incluida.",
+      "results": "La web está publicada en gcginnovate.com con ocho páginas y temas claro y oscuro. En nuestras propias pruebas en Chrome, la página de inicio muestra su contenido en unos 1,2 segundos, pesa unos 300 KB y nada salta mientras carga. Con los dibujos en segundo plano, el trabajo en reposo de la página bajó de entre 150 y 300 ms cada 3 segundos a menos de 10 ms.",
+      "businessResult": "GCG tiene una web que muestra lo que hace, ciencia hecha visible, y un formulario de contacto que lleva cada mensaje directamente a su propia bandeja de entrada.",
+      "role": "Diseño, desarrollo y lanzamiento",
+      "metrics": [
+        {
+          "value": "8",
+          "label": "Páginas"
+        },
+        {
+          "value": "1,2 s",
+          "label": "Hasta el primer contenido"
+        },
+        {
+          "value": "36",
+          "label": "Comprobaciones antes de cada publicación"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Un dibujo vivo en cada página",
+          "description": "Cada titular va sobre un dibujo científico animado hecho con código: un átomo en la página de inicio, un icosaedro para la realidad virtual en los colegios, frentes de onda en la página de contacto."
+        },
+        {
+          "title": "Ocho descubrimientos escondidos",
+          "description": "Hay ocho descubrimientos científicos escondidos por la web. Un cuaderno de laboratorio lleva la cuenta de los que ha encontrado cada visitante."
+        },
+        {
+          "title": "Rápida, a pesar de todo ese movimiento",
+          "description": "Los dibujos se ejecutan en un hilo en segundo plano, así que desplazarse y tocar sigue siendo fluido, y se duermen cuando quedan fuera de la pantalla."
+        },
+        {
+          "title": "Un formulario de contacto sin intermediarios",
+          "description": "Los mensajes van directamente a la bandeja de entrada de GCG, sin ningún servicio de formularios externo y con protección contra el spam incluida."
+        },
+        {
+          "title": "Movimiento que se puede apagar",
+          "description": "La web respeta el ajuste de reducir movimiento y tiene un botón visible para pausar el movimiento, un enlace para saltar al contenido y acceso por teclado a cada descubrimiento escondido."
+        },
+        {
+          "title": "Temas claro y oscuro",
+          "description": "Los dos siguen la configuración del sistema del visitante."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Renderizado",
+          "detail": "React 19 con TypeScript sobre Vite, con React Router. Cada página se prerrenderiza a HTML simple en la compilación, así que el contenido aparece antes de que se ejecute JavaScript."
+        },
+        {
+          "area": "Animación",
+          "detail": "Los dibujos científicos se renderizan en un Web Worker, fuera del hilo principal, y se pausan cuando quedan fuera de la pantalla."
+        },
+        {
+          "area": "Estilos",
+          "detail": "Tailwind CSS 4, con temas claro y oscuro que siguen la configuración del sistema, y Framer Motion para el movimiento de la interfaz."
+        },
+        {
+          "area": "Formulario de contacto",
+          "detail": "Un pequeño servicio entrega cada mensaje en el buzón de GCG, con protección contra el spam y sin proveedor de formularios externo."
+        },
+        {
+          "area": "Despliegue",
+          "detail": "GitHub Pages, desplegado automáticamente desde la rama principal con GitHub Actions. Después de cada despliegue se ejecuta una comprobación en vivo."
+        }
+      ],
+      "highlights": [
+        "El trabajo en reposo del hilo principal bajó de entre 150 y 300 ms por cada 3 segundos a menos de 10 ms al pasar los dibujos a un Web Worker",
+        "Primer contenido en unos 1,2 s en escritorio y unos 1,3 s en un móvil lento simulado, con cero saltos de diseño (mediciones propias en Chrome)",
+        "36 comprobaciones automáticas en el navegador, en tamaños de escritorio y de móvil, antes de cada publicación",
+        "Se respeta el ajuste de reducir movimiento, con un botón visible para pausar el movimiento, un enlace de salto y acceso por teclado a cada descubrimiento escondido",
+        "Primera versión en abril de 2026, rehecha desde cero en diciembre de 2026"
+      ]
+    },
+    "voxflow": {
+      "title": "VoxFlow",
+      "seoDescription": "Una app privada y sin conexión que guía 10 minutos diarios de práctica vocal, con grabaciones que nunca salen del móvil.",
+      "subtitle": "Una app de práctica vocal diaria que funciona totalmente sin conexión",
+      "oneLiner": "Una app privada y sin conexión que guía 10 minutos diarios de práctica vocal.",
+      "description": "VoxFlow reúne el temporizador, las instrucciones, la grabadora y las lecturas para la recuperación de la voz en una rutina tranquila de 10 minutos. No necesita cuenta y guarda todas las grabaciones en el móvil.",
+      "challenge": "Quienes hacen ejercicios de voz tenían que combinar un temporizador, notas, una grabadora y artículos. La mayoría de las apps además añaden presión por rachas y cuentas en la nube, algo que este público no quiere.",
+      "approach": "Creamos una única rutina guiada que le dice al usuario qué hacer en cada momento. Las grabaciones son privadas, y se puede escuchar una grabación antigua junto a una reciente para oír el progreso.",
+      "results": "Una app Android terminada con bienvenida, sesiones guiadas, biblioteca de grabaciones, comparación en paralelo, calendario de progreso y una pequeña biblioteca de aprendizaje. Funciona sin conexión a internet.",
+      "role": "Diseño, desarrollo y lanzamiento",
+      "metrics": [
+        {
+          "value": "10 min",
+          "label": "Rutina diaria"
+        },
+        {
+          "value": "6",
+          "label": "Fases de práctica"
+        },
+        {
+          "value": "3",
+          "label": "Formas de comparar grabaciones"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Una rutina guiada de 10 minutos",
+          "description": "Seis fases indican qué hacer, cuándo respirar y a qué nota apuntar. Se puede pausar, saltar o reiniciar en cualquier momento."
+        },
+        {
+          "title": "Escuche su progreso",
+          "description": "Reproduzca una grabación antigua frente a una reciente, una tras otra o intercaladas."
+        },
+        {
+          "title": "Indicaciones en vivo mientras graba",
+          "description": "La app le avisa si habla demasiado bajo o demasiado alto. Las grabaciones nunca salen del móvil."
+        },
+        {
+          "title": "Sin cuenta, sin internet",
+          "description": "Todo se guarda en el dispositivo y no se envía nada a ninguna parte."
+        },
+        {
+          "title": "Una pequeña biblioteca de aprendizaje",
+          "description": "Diez artículos con diagramas sencillos que se desbloquean a medida que avanza."
+        },
+        {
+          "title": "Progreso sin presión",
+          "description": "Un calendario y un objetivo semanal, sin puntos ni clasificaciones."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Motor de rutina",
+          "detail": "Línea de tiempo pura indexada por tiempo (seis fases que suman 600s) que deriva fase, instrucción, señal de respiración y tono de un único reloj."
+        },
+        {
+          "area": "Base de la app",
+          "detail": "React Native 0.81, Expo SDK 54 y Expo Router, React 19, TypeScript; expo-haptics y expo-keep-awake para las sesiones."
+        },
+        {
+          "area": "Capa de datos local",
+          "detail": "AsyncStorage versionado y con espacios de nombres, con validación del esquema al leer; el contexto persiste cada cambio."
+        },
+        {
+          "area": "Captura y reproducción de audio",
+          "detail": "Grabación expo-audio HIGH_QUALITY con medición en vivo; formas de onda derivadas de los bytes del archivo; reproducción A/B con token de ejecución."
+        },
+        {
+          "area": "Contenido offline y exportación",
+          "detail": "Artículos incluidos con diagramas react-native-svg, 35 textos en EN, AR (RTL), FR, IT; exportación JSON con expo-file-system."
+        }
+      ],
+      "highlights": [
+        "Tres modos de comparación A/B con cancelación de la reproducción mediante token de ejecución",
+        "Cero llamadas de red en ejecución, cada byte se queda en el dispositivo",
+        "Formas de onda renderizadas de forma determinista a partir de los bytes reales del archivo de audio",
+        "Diez artículos desbloqueados por hitos, con siete diagramas de anatomía dibujados a mano"
+      ]
+    },
+    "basemile": {
+      "title": "BaseMile",
+      "subtitle": "Un entrenador de running libre y de código abierto que guía cada salida según la frecuencia cardíaca",
+      "oneLiner": "Un entrenador de running por frecuencia cardíaca, libre y de código abierto, que funciona por completo en el teléfono.",
+      "description": "BaseMile es un entrenador de running para los días de cardio de la semana Foundational Fitness del libro Protocols de Andrew Huberman. Se conecta a una banda pectoral Bluetooth, da indicaciones con la propia voz del teléfono y convierte cada salida en tendencias claras. Es un proyecto independiente, sin relación con Andrew Huberman ni con Huberman Lab y sin su respaldo.",
+      "previewAlt": "Pantalla de carrera en directo de BaseMile con la frecuencia cardíaca en zona 2 y el entrenador activado",
+      "seoDescription": "BaseMile es un entrenador de running libre y de código abierto que guía cada salida según la frecuencia cardíaca. Sin cuenta ni servidor, datos en el teléfono.",
+      "challenge": "La mayoría de las apps de fitness piden una cuenta, una suscripción y la nube. Un entrenador por frecuencia cardíaca, además, tiene que seguir hablando con el teléfono en el bolsillo, la pantalla apagada y sin cobertura.",
+      "approach": "Creamos tres tipos de salida: Long, en zona 2 por debajo de un techo MAF; Medium, entre el 75 y el 85 % de la frecuencia cardíaca máxima; y Brief, con repeticiones 30/60 o un 4x4. Todo funciona en el teléfono, sin cuenta, sin servidor, sin sincronización y sin IA.",
+      "results": "Publicado como código abierto el 18 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. Desde el 31 de octubre de 2026 también está gratis en el App Store para iPhone.",
+      "role": "Diseño, desarrollo y publicación como código abierto",
+      "liveLabel": "Código en GitHub",
+      "androidLabel": "APK de Android",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Tipos de salida"
+        },
+        {
+          "value": "4",
+          "label": "Tendencias a lo largo del tiempo"
+        },
+        {
+          "value": "0",
+          "label": "Cuentas, servidores o sincronización"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Tres tipos de salida",
+          "description": "Long en zona 2 por debajo de un techo MAF, Medium entre el 75 y el 85 % del máximo, y Brief con repeticiones 30/60 o un 4x4."
+        },
+        {
+          "title": "Frecuencia cardíaca en directo desde una banda",
+          "description": "Se conecta a cualquier banda de frecuencia cardíaca Bluetooth estándar. La Garmin HRM-Dual es la que se ha probado."
+        },
+        {
+          "title": "Indicaciones habladas sin conexión",
+          "description": "Las indicaciones usan la voz del teléfono, así que el entrenador sigue hablando sin cobertura y, en Android, con la pantalla apagada."
+        },
+        {
+          "title": "Voice Mode",
+          "description": "Una pantalla manos libres que mantiene una banda de frecuencia cardíaca estricta y avisa cuando se sale de ella."
+        },
+        {
+          "title": "Tendencias, rutas y pruebas",
+          "description": "Ritmo MAF, desacoplamiento, carga de entrenamiento y minutos semanales en zona 2, un mapa de calor de sus rutas, y pruebas como la frecuencia cardíaca en reposo y la máxima."
+        },
+        {
+          "title": "Sus salidas se quedan en el teléfono",
+          "description": "Sin cuenta, servidor ni sincronización. La red solo se usa para el tiempo, la altitud y las teselas del mapa, y el tiempo y la altitud se pueden desactivar."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Base de la app",
+          "detail": "Expo SDK 55 y React Native 0.83 con Expo Router y TypeScript. Android es la plataforma principal de pruebas; la versión para iPhone está en el App Store."
+        },
+        {
+          "area": "Frecuencia cardíaca por BLE",
+          "detail": "react-native-ble-plx busca el servicio 0x180D y analiza las tramas 0x2A37 (frecuencia en uint8 o uint16, energía gastada, intervalos RR), limitadas a una actualización por segundo en un store de Zustand."
+        },
+        {
+          "area": "Pantalla apagada en Android",
+          "detail": "Un pequeño módulo local de Expo ejecuta un servicio en primer plano y mantiene pendiente una tarea JS headless hasta que acaba la salida, para que las indicaciones sigan con la pantalla apagada."
+        },
+        {
+          "area": "Voz",
+          "detail": "expo-speech con el motor de texto a voz del propio teléfono, para que cada indicación funcione sin conexión."
+        },
+        {
+          "area": "Mapas",
+          "detail": "MapLibre con un estilo vectorial de OpenFreeMap reducido e integrado. El estilo va dentro de la app, así que el recorrido se dibuja aunque no haya cobertura."
+        },
+        {
+          "area": "Datos",
+          "detail": "Salidas y muestras en SQLite en el dispositivo. Open-Meteo aporta el tiempo y la altitud del terreno, con un interruptor en Ajustes."
+        }
+      ],
+      "highlights": [
+        "Totalmente local: sin cuenta, sin servidor, sin sincronización, sin IA, y con la copia de seguridad en la nube de Android desactivada para la app",
+        "Las únicas llamadas de red son Open-Meteo (tiempo y altitud, opcionales) y las teselas de OpenFreeMap, sin clave",
+        "Una fuente simulada de frecuencia cardíaca escribe en el mismo store que la banda, así que la pantalla de carrera se puede probar sin ella",
+        "Más de 400 pruebas automáticas con Vitest, desde el parser de 0x2A37 hasta las indicaciones del entrenador",
+        "GPL-3.0 o posterior, con cabeceras de licencia SPDX en los archivos fuente"
+      ]
+    },
+    "plateclimb": {
+      "title": "PlateClimb",
+      "subtitle": "Una app de entrenamiento libre y de código abierto para el programa Foundational Fitness de 12 semanas",
+      "oneLiner": "Una app de entrenamiento libre y de código abierto que sigue un único programa de 12 semanas, sin conexión.",
+      "description": "PlateClimb incluye un solo programa, Foundational Fitness, de 12 semanas. Cada semana tiene tres días de fuerza, tres días de cardio y un día de descanso y movilidad, según la estructura que Andrew Huberman describe en Protocols. Es un proyecto independiente, sin relación con Andrew Huberman ni con Huberman Lab y sin su respaldo.",
+      "previewAlt": "Día de piernas en PlateClimb con las series, repeticiones, peso y descanso de cada ejercicio",
+      "seoDescription": "PlateClimb es una app de entrenamiento libre y de código abierto para el programa Foundational Fitness de 12 semanas. Sin conexión y sin cuenta.",
+      "challenge": "La mayoría de las apps de fitness piden una cuenta, una suscripción y la nube, y luego dejan que el usuario monte el programa. Seguir un plan fijo en el gimnasio debería llevar unos pocos toques y ninguna cobertura.",
+      "approach": "Metimos todo el programa en la app como datos locales. El bloque 1, semanas 1 a 6, es más pesado. El bloque 2, semanas 7 a 11, usa más repeticiones. La semana 12 es de descanso. Cada ejercicio indica series, un rango de repeticiones, un objetivo de RPE, el descanso y un peso inicial.",
+      "results": "Publicado como código abierto el 18 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. Desde el 2 de noviembre de 2026 también está gratis en el App Store para iPhone.",
+      "role": "Diseño, desarrollo y publicación como código abierto",
+      "liveLabel": "Código en GitHub",
+      "androidLabel": "APK de Android",
+      "metrics": [
+        {
+          "value": "12",
+          "label": "Semanas de programa"
+        },
+        {
+          "value": "2",
+          "label": "Alternativas para cada ejercicio"
+        },
+        {
+          "value": "0",
+          "label": "Cuentas, servidores o sincronización"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Un programa de 12 semanas",
+          "description": "El bloque 1 es más pesado, el bloque 2 usa más repeticiones y la semana 12 es de descanso."
+        },
+        {
+          "title": "Un ritmo semanal claro",
+          "description": "Tres días de fuerza, tres días de cardio y un día de descanso y movilidad."
+        },
+        {
+          "title": "Cada ejercicio prescrito",
+          "description": "Series, rango de repeticiones, objetivo de RPE, descanso y peso inicial para cada ejercicio."
+        },
+        {
+          "title": "Registro rápido de series",
+          "description": "Sus últimos pesos aparecen ya rellenados, con un temporizador de descanso entre series. Usted decide cuándo subir el peso."
+        },
+        {
+          "title": "Alternativas y ayuda con la técnica",
+          "description": "Dos alternativas por ejercicio cuando una máquina está ocupada, además de fotos de los ejercicios y enlaces a vídeos gratuitos de técnica."
+        },
+        {
+          "title": "Sus entrenamientos se quedan en el teléfono",
+          "description": "Sin cuenta, servidor ni sincronización. La red solo se usa para cargar las fotos de los ejercicios."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Base de la app",
+          "detail": "Expo SDK 54 y React Native con Expo Router y TypeScript. Android es la plataforma principal de pruebas; la versión para iPhone está en el App Store."
+        },
+        {
+          "area": "El programa como datos",
+          "detail": "El programa Foundational Fitness de 12 semanas va dentro de la app como datos locales: bloques, semanas, días, ejercicios, prescripciones y dos alternativas por ejercicio."
+        },
+        {
+          "area": "Registro de entrenamientos",
+          "detail": "Series, pesos y repeticiones se guardan en SQLite en el dispositivo. La siguiente sesión se rellena con la última, y ningún peso sube por sí solo."
+        },
+        {
+          "area": "Fotos de ejercicios",
+          "detail": "Se cargan desde la base pública free-exercise-db en GitHub, con una imagen de reserva integrada cuando el teléfono no tiene conexión."
+        }
+      ],
+      "highlights": [
+        "Totalmente local: sin cuenta, sin servidor, sin sincronización y sin IA",
+        "Pesos rellenados desde el programa la primera vez y después desde la última sesión",
+        "Un temporizador de descanso entre series, series de calentamiento progresivas, y kg o lb con saltos del tamaño de los discos",
+        "GPL-3.0 o posterior, con cabeceras de licencia SPDX en los archivos fuente"
+      ]
+    },
+    "woop": {
+      "title": "WOOP",
+      "subtitle": "Un planificador Android tranquilo para el método WOOP, con planes si-entonces y revisiones breves",
+      "oneLiner": "Un planificador Android libre y de código abierto para el método WOOP que nunca se conecta a internet.",
+      "description": "WOOP le guía por los cuatro pasos del contraste mental, Wish (deseo), Outcome (resultado), Obstacle (obstáculo) y Plan, el método de las investigaciones de Gabriele Oettingen que Andrew Huberman explica en Protocols. Convierte cada obstáculo en un plan si-entonces y le hace volver para revisiones breves. Es un proyecto independiente, sin relación con Gabriele Oettingen, WOOP My Life, Andrew Huberman ni Huberman Lab y sin su respaldo.",
+      "previewAlt": "Pantalla Today de WOOP con el deseo como foco y su plan si-entonces",
+      "seoDescription": "WOOP es un planificador Android libre y de código abierto para el método WOOP: planes si-entonces, revisiones y recordatorios. Sin acceso a internet ni cuenta.",
+      "challenge": "WOOP funciona mejor cuando se escribe y se relee cuando baja la motivación. El papel se pierde, y la mayoría de las apps de productividad añaden rachas, puntuaciones y cuentas que empeoran un mal día. El plan tiene que estar a la vista sin pedir atención.",
+      "approach": "Dimos a cada paso su propia pantalla, con una pregunta, guardado automático y ejemplos a un toque. Cada obstáculo tiene su propio plan si-entonces, el plan en foco está en un widget de la pantalla de inicio, y los recordatorios hacen volver al usuario para una revisión de un minuto que ajusta el plan cuando no ha funcionado.",
+      "results": "Publicado como código abierto el 25 de octubre de 2026 con licencia GPL-3.0, con un APK de Android firmado en GitHub. La app no tiene permiso de internet, así que nada de lo que se escribe puede salir del móvil.",
+      "role": "Diseño, desarrollo y publicación como código abierto",
+      "liveLabel": "Código en GitHub",
+      "androidLabel": "APK de Android",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Pasos, una pregunta por pantalla"
+        },
+        {
+          "value": "13",
+          "label": "Hallazgos en la pestaña Science"
+        },
+        {
+          "value": "0",
+          "label": "Permisos de internet, cuentas o rachas"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Una pregunta por pantalla",
+          "description": "Deseo, resultado, obstáculo y plan tienen cada uno su pantalla, con guardado automático, entrada por voz y ejemplos a un toque."
+        },
+        {
+          "title": "Un plan si-entonces para cada obstáculo",
+          "description": "Hasta tres obstáculos, cada uno con su propio plan \"Si…, entonces…\", con el \"si\" ya rellenado a partir del obstáculo."
+        },
+        {
+          "title": "Revisiones de un minuto",
+          "description": "Relea el WOOP, indique si apareció el obstáculo y luego ajuste el plan, siga adelante o deje ir el deseo."
+        },
+        {
+          "title": "Recordatorios que le traen de vuelta",
+          "description": "Avisos para escribir un WOOP nuevo los días que elija, y un calendario de revisiones para cada WOOP."
+        },
+        {
+          "title": "Un widget en la pantalla de inicio",
+          "description": "El plan si-entonces que tiene como foco, de un vistazo, con un botón de revisión cuando toca una."
+        },
+        {
+          "title": "La ciencia, valorada",
+          "description": "Cada hallazgo en el que se basa la app, etiquetado como Strong, Good, Early, Hypothesis o Practitioner."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Base de la app",
+          "detail": "Kotlin y Jetpack Compose (Material 3) en una sola actividad con Navigation Compose. Android 8 o superior, SDK de destino 36."
+        },
+        {
+          "area": "Datos",
+          "detail": "Room (SQLite) en el dispositivo para los WOOP, los obstáculos, las revisiones y los recordatorios. Sin permiso de internet, sin cuenta y con la copia de seguridad de Android desactivada."
+        },
+        {
+          "area": "Recordatorios",
+          "detail": "AlarmManager con alarmas exactas, reprogramadas tras un reinicio, un cambio de hora o una actualización de la app. Las notificaciones abren directamente el WOOP nuevo o la revisión que corresponde."
+        },
+        {
+          "area": "Widget",
+          "detail": "Jetpack Glance muestra el plan en foco como una sola frase y ajusta el tamaño del texto para que la parte del \"entonces\" nunca se corte. Se vuelve a dibujar cuando cambia un WOOP o toca una revisión."
+        }
+      ],
+      "highlights": [
+        "Sin permiso de internet: la app no puede enviar nada a ningún sitio",
+        "Tipografía Atkinson Hyperlegible, zonas táctiles grandes, modo oscuro, probada con la letra al 200 %",
+        "Sin rachas ni puntuaciones: \"Let it go\" cuenta como resultado, junto a \"Achieved\"",
+        "15 pruebas unitarias para la programación de recordatorios y 11 pruebas de base de datos en el emulador",
+        "GPL-3.0 o posterior, con cabeceras de licencia SPDX en los archivos fuente"
+      ]
+    },
+    "breathebreak": {
+      "title": "BreatheBreak",
+      "seoDescription": "Una app para la barra de menús del Mac que recuerda hacer pausas cortas para respirar, y se mantiene en silencio durante las llamadas.",
+      "subtitle": "Recordatorios de respiración en la barra de menús del Mac para los días largos frente a la pantalla",
+      "oneLiner": "Una app para la barra de menús del Mac que recuerda a quien trabaja frente a la pantalla hacer pausas cortas para respirar.",
+      "description": "BreatheBreak vive en la barra de menús del Mac y propone ejercicios de respiración cortos durante la jornada. Se mantiene en silencio durante las llamadas, en modo Concentración y fuera del horario laboral.",
+      "challenge": "Las apps de respiración solo ayudan si se usan en mitad de una tarea, pero abrir una rompe la concentración. Los recordatorios tenían que estar presentes todo el día sin estorbar.",
+      "approach": "Creamos tres niveles de recordatorio, desde un pequeño pulso del icono hasta un ejercicio a pantalla completa que aparece solo de vez en cuando. La frecuencia se adapta a la cantidad de sesiones que el usuario completa de verdad.",
+      "results": "Una app de Mac terminada con cuenta atrás, posponer, ejercicios de respiración guiados y una prueba sencilla de apnea con una tendencia de 7 días. Todos los datos se quedan en el Mac.",
+      "role": "Diseño, desarrollo y lanzamiento",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "Ejercicios de respiración"
+        },
+        {
+          "value": "3",
+          "label": "Niveles de recordatorio"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Sabe cuándo guardar silencio",
+          "description": "No muestra recordatorios fuera del horario laboral, durante las llamadas ni en modo Concentración."
+        },
+        {
+          "title": "Se adapta a sus hábitos",
+          "description": "Sugiere más o menos recordatorios según cuántas sesiones completa cada semana."
+        },
+        {
+          "title": "Discreta por defecto",
+          "description": "La mayoría de los recordatorios son un pequeño pulso del icono o una nota en una esquina. Solo algunos abren un ejercicio completo."
+        },
+        {
+          "title": "Seguimiento de la apnea",
+          "description": "Una prueba diaria de apnea con rachas, medias y un gráfico de 7 días."
+        },
+        {
+          "title": "Sus datos se quedan en su Mac",
+          "description": "Cada sesión se guarda localmente, con exportación a una hoja de cálculo en un clic."
+        },
+        {
+          "title": "Funciona en segundo plano",
+          "description": "Sin icono en el Dock, y puede abrirse automáticamente al iniciar sesión."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Base de la app",
+          "detail": "Escena de ventana SwiftUI MenuBarExtra como agente LSUIElement en macOS 14+; AppState con @MainActor como fuente de verdad, OverlayCoordinator conecta Combine con AppKit."
+        },
+        {
+          "area": "Planificación",
+          "detail": "DispatchSourceTimer con la próxima fecha de disparo persistida y un disparo único y luego repetido para posponer; Control Pause usa UNCalendarNotificationTrigger."
+        },
+        {
+          "area": "Integración con el sistema",
+          "detail": "Modo Concentración deducido de DoNotDisturb Assertions.json y controlcenter/ncprefs; reuniones detectadas sondeando bundle-ID con NSWorkspace; inicio al arrancar sesión con SMAppService."
+        },
+        {
+          "area": "Capa de datos",
+          "detail": "SwiftData @Model BreathSession con consultas #Predicate para rachas, medias de Control Pause y tasa semanal; tendencia con Swift Charts; exportación CSV."
+        }
+      ],
+      "highlights": [
+        "Resolvió la falta de API pública para el modo Concentración en el App Sandbox analizando DoNotDisturb Assertions.json con alternativas, limitación y caché",
+        "Diseño de interrupciones en tres niveles (pulso del icono, aviso en el borde, overlay NSPanel) según el número de ciclos y una fase de entrenamiento inspirada en Buteyko",
+        "La máquina de estados TrainingPhase propone subir de nivel con un 80 % o más de cumplimiento semanal, o aflojar por debajo del 50 %",
+        "Motor de respiración declarativo: cada ejercicio es un array de valores BreathPhase que el overlay y el aviso animan de forma idéntica",
+        "Audio defensivo con tres alternativas de respaldo (NSSound por nombre, NSSound desde archivo, AudioServices)"
+      ]
+    },
+    "sems-energy-management": {
+      "title": "Likwiid Home",
+      "subtitle": "Consumo por circuito y control de la casa en un único hub pequeño, en marcha en una casa piloto en Líbano",
+      "oneLiner": "Un pequeño hub doméstico que muestra lo que consume cada circuito y controla las cortinas, el aire acondicionado y los televisores desde dentro de casa.",
+      "description": "Los hogares libaneses alternan cada día entre la red eléctrica, el generador y los cortes de luz. Likwiid Home es un pequeño hub que se instala en casa, lee cada circuito con medidor y controla cortinas, aire acondicionado y televisores desde una app del móvil o una pantalla de pared.",
+      "previewAlt": "Pantalla de inicio de la app de Likwiid Home en el móvil con una casa de demostración",
+      "seoDescription": "Caso de estudio: Likwiid Home, un hub doméstico en uso diario en una casa piloto en Líbano. Consumo por circuito, salas y pantalla de pared de 7 pulgadas.",
+      "challenge": "La red eléctrica en Líbano va y viene, y muchas veces se lleva consigo internet. Aquí el control tiene que seguir funcionando sin conexión, el sistema tiene que recuperarse solo tras un corte y el consumo debe mostrarse por circuito, no como un único total de la casa.",
+      "approach": "Construimos un hub sobre una Raspberry Pi con Home Assistant por debajo. Encima escribimos nuestro propio servidor, una app Android que se empareja con un código QR y una pantalla táctil de pared de 7 pulgadas. La app y la pantalla hablan con el hub por la red de la casa, y el hub vigila su propia temperatura y su red y se repara solo.",
+      "results": "Likwiid Home funciona cada día en una casa piloto en Líbano: 7 circuitos con medidor y su historial diario y semanal, 3 cortinas motorizadas, el aire acondicionado, 2 cajas de TV y sensores de ambiente. La app tiene cuatro pestañas, Home, Rooms, Energy y System, y ahora incluye solar y baterías, el tiempo para 16 días y una página de internet de casa con bloqueo de anuncios. Las lecturas de los magnetotérmicos de la casa piloto todavía llegan unas pocas veces al día a través de la nube de su fabricante, así que no son en directo. Para las casas de clientes elegimos dispositivos que funcionan en local. Previsto a continuación: medición de toda la casa cada segundo. Las capturas muestran datos de demostración.",
+      "role": "Hardware, arquitectura, diseño y desarrollo",
+      "metrics": [
+        {
+          "value": "7",
+          "label": "Circuitos con medidor",
+          "basis": "vatios, voltios, amperios y kWh de cada uno"
+        },
+        {
+          "value": "2",
+          "label": "Pantallas siempre sincronizadas",
+          "basis": "app del móvil y pantalla de pared"
+        },
+        {
+          "value": "1",
+          "label": "Hub en la casa",
+          "basis": "ejecuta el servidor de la app, la pantalla de pared y el historial"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Consumo por circuito",
+          "description": "Vatios, voltios, amperios y kWh de cada circuito con medidor, un total de la casa y gráficas de 24 horas y 7 días con los kWh por día."
+        },
+        {
+          "title": "Conmutación segura",
+          "description": "Cada circuito se puede encender o apagar desde la app o la pared, siempre con un paso de confirmación antes."
+        },
+        {
+          "title": "Habitaciones",
+          "description": "Cortinas motorizadas por 433 MHz, el aire acondicionado por la red local, cajas de TV con teclas de mando y volumen, y temperatura y humedad de cada habitación."
+        },
+        {
+          "title": "Solar y baterías",
+          "description": "Lo que producen las placas, lo que consume la casa y el nivel de la batería, por hora, día y semana."
+        },
+        {
+          "title": "Internet de casa",
+          "description": "Velocidad en directo, qué dispositivos y apps usan la conexión, y anuncios y rastreadores bloqueados para todos los dispositivos de la casa."
+        },
+        {
+          "title": "Se cuida solo",
+          "description": "El hub vigila su propia temperatura y su red, se recupera solo tras una caída y envía una alerta cuando lo hace."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Hub",
+          "detail": "Una Raspberry Pi 4 con Home Assistant en Docker y, encima, nuestro propio servidor TypeScript (Fastify y SQLite) con el que hablan la app y la pantalla."
+        },
+        {
+          "area": "Dispositivos",
+          "detail": "Placas ESP32 con ESPHome mueven las cortinas por 433 MHz y leen los sensores de ambiente. Los magnetotérmicos con Wi-Fi y medidor, el aire acondicionado y las cajas de TV se integran a través de Home Assistant. Los magnetotérmicos de la casa piloto todavía informan a través de la nube de su fabricante. Para las casas de clientes elegimos dispositivos que funcionan en local."
+        },
+        {
+          "area": "Apps",
+          "detail": "Una app Android en React Native y Expo con cuatro pestañas (Home, Rooms, Energy, System), que se empareja con un código QR, y una pantalla táctil de pared servida por el hub. Fuera de casa, la app se conecta a través de un servidor intermedio."
+        }
+      ],
+      "highlights": [
+        "La app del móvil y la pantalla de pared calculan el historial de consumo con las mismas reglas, unidas por una prueba compartida, así que muestran los mismos números",
+        "Las lecturas son honestas con sus límites: los magnetotérmicos de la casa piloto informan a través de la nube de su fabricante solo unas pocas veces al día, y las pantallas lo dicen en lugar de simular datos en directo",
+        "Toda acción que corta la corriente o reinicia algo necesita un segundo toque, y el servidor solo acepta órdenes de una lista cerrada",
+        "Previsto: medición de toda la casa cada segundo"
+      ],
+      "companion": {
+        "title": "La pantalla de pared",
+        "summary": "Una pantalla táctil de 7 pulgadas en la pared muestra la misma casa de un vistazo: el consumo de cada circuito, un total de la casa con gráficas de 24 horas y 7 días, clima, TV y cortinas. Funciona sin internet, y cada interruptor que corta la corriente pide antes un segundo toque."
+      }
+    },
+    "rag-regulation": {
+      "title": "Preguntas sobre normativa UE",
+      "subtitle": "Respuestas citadas a partir de los textos oficiales de cinco normas de la UE, en inglés y alemán",
+      "oneLiner": "Haga una pregunta sobre las normas de la UE en seguros, finanzas o datos y reciba una respuesta que cita el artículo y el apartado exactos.",
+      "description": "Un sistema de preguntas y respuestas sobre cinco normas de la UE tomadas de EUR-Lex: la Directiva de Distribución de Seguros, Solvencia II, el RGPD, DORA y la Ley de IA, en inglés y alemán. Cada afirmación de una respuesta enlaza con el artículo y el apartado de donde sale, y el sistema no responde cuando los textos no cubren la pregunta.",
+      "previewAlt": "EU Regulation Q&A respondiendo a una pregunta sobre el RGPD con citas al artículo 33",
+      "seoDescription": "Preguntas y respuestas de código abierto sobre cinco normas de la UE en inglés y alemán, con citas al artículo y apartado exactos. Java, Spring AI, pgvector.",
+      "challenge": "El texto legal es largo, está lleno de referencias cruzadas y existe en más de un idioma. Un chatbot genérico responde con seguridad incluso cuando se equivoca, y no ofrece forma de comprobar de dónde sale la respuesta.",
+      "approach": "Dividimos cada norma en fragmentos por artículo y apartado, los buscamos de dos formas a la vez (por significado y por palabras exactas), reordenamos los mejores resultados con un segundo modelo y dejamos que Claude respondiera solo a partir de esos fragmentos, citando cada uno. Los embeddings y la reordenación se ejecutan en local con modelos abiertos.",
+      "results": "En un conjunto de 68 preguntas de prueba en los dos idiomas, el artículo correcto estaba entre los cinco primeros resultados en el 98,3 % de las preguntas con respuesta, las respuestas obtuvieron 0,996 en fidelidad a sus fuentes y las 8 preguntas ajenas a los textos se rechazaron. El código es abierto, con licencia MIT.",
+      "role": "Diseño, desarrollo y evaluación",
+      "liveLabel": "Código en GitHub",
+      "metrics": [
+        {
+          "value": "98,3 %",
+          "label": "Artículo correcto entre los 5 primeros",
+          "basis": "60 preguntas de prueba con respuesta"
+        },
+        {
+          "value": "0,996",
+          "label": "Fidelidad a las fuentes",
+          "basis": "puntuada por un modelo distinto"
+        },
+        {
+          "value": "8 de 8",
+          "label": "Preguntas fuera de alcance rechazadas"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Respuestas que puede comprobar",
+          "description": "Cada afirmación enlaza con la norma, el artículo y el apartado en los que se basa, con el fragmento original a un clic."
+        },
+        {
+          "title": "Dice cuando no lo sabe",
+          "description": "Si los textos recuperados no cubren la pregunta, la respuesta lo dice en lugar de adivinar."
+        },
+        {
+          "title": "Inglés y alemán",
+          "description": "Pregunte en cualquiera de los dos idiomas y reciba las fuentes en ese mismo idioma, o elija usted el idioma de las fuentes."
+        },
+        {
+          "title": "Dos búsquedas y una segunda revisión",
+          "description": "La búsqueda por significado y la búsqueda por palabras exactas funcionan juntas, y un modelo de reordenación pone primero los mejores fragmentos."
+        },
+        {
+          "title": "Medido, no supuesto",
+          "description": "Un conjunto de 68 preguntas compara tres modos de búsqueda en tasa de acierto, orden, fidelidad y rechazos."
+        },
+        {
+          "title": "Funciona en una sola máquina",
+          "description": "Docker Compose arranca la base de datos y la app. Los embeddings y la reordenación usan modelos abiertos en local."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Corpus",
+          "detail": "Cinco normas de EUR-Lex en inglés y alemán, divididas en 4.771 fragmentos por artículo y apartado con sus citas."
+        },
+        {
+          "area": "Búsqueda",
+          "detail": "PostgreSQL 17 con pgvector (HNSW) para los vectores y BM25 sobre el índice de texto completo, combinados por rango recíproco, y después un reordenador cross encoder multilingüe."
+        },
+        {
+          "area": "Embeddings",
+          "detail": "multilingual-e5-small mediante los transformers ONNX de Spring AI, dentro de la JVM, así que ningún texto sale de la máquina para calcular los embeddings."
+        },
+        {
+          "area": "Generación",
+          "detail": "Claude mediante el SDK de Anthropic para Java con una respuesta estructurada: un indicador de si se puede responder y la respuesta con una marca de fuente tras cada afirmación."
+        },
+        {
+          "area": "Front end y despliegue",
+          "detail": "React y Vite con citas en las que se puede hacer clic, servido por Spring Boot; Docker Compose para la app y la base de datos."
+        }
+      ],
+      "highlights": [
+        "La búsqueda híbrida con reordenación subió el artículo correcto entre los 5 primeros del 95,0 % (solo vectores) al 98,3 %, y el MRR de 0,866 a 0,947",
+        "Una primera clasificación por palabras clave hizo que la búsqueda híbrida fuera peor que la de solo vectores, así que se sustituyó por BM25 y el README lo explica",
+        "Cada cifra de esta página sale de los resultados de evaluación publicados en el repositorio"
+      ]
+    },
+    "gite-de-la-gorge": {
+      "title": "Web de un albergue de senderismo",
+      "subtitle": "Los cambios que pidió un albergue familiar del Atlas Medio marroquí, y una vista previa de su propio contenido pensada para el móvil",
+      "oneLiner": "Tres cambios en la web de un albergue de senderismo, hechos como se pidieron, y una vista previa del mismo contenido pensada para el móvil.",
+      "description": "Gîte de la Gorge es un albergue familiar de senderismo en una casa amazigh tradicional restaurada en Chaabt, en el Atlas Medio, cerca de Boulemane. Tiene sitio para hasta 40 personas y recibe a senderistas, ciclistas de montaña, parapentistas y grupos escolares. La familia lo lleva entre Marruecos y Francia, y su web la hicieron ellos mismos.",
+      "previewAlt": "La vista previa de la web de Gîte de la Gorge en un móvil, que se abre con el albergue al atardecer en Chaabt",
+      "seoDescription": "Para un albergue familiar del Atlas Medio: los tres cambios que el dueño pidió en su web y una vista previa de su contenido pensada para el móvil.",
+      "challenge": "El dueño quería tres cosas en su web: quitar el formulario de contacto, porque responde por correo y por teléfono y el formulario le estorbaba; quitar un número de teléfono; y añadir el libro de visitas de 2025 y 2026. No quería reservas online. Los huéspedes escriben o llaman, y la familia les responde directamente.",
+      "approach": "Hicimos exactamente esos tres cambios en la web que la familia ya tenía, y dejamos todo lo demás como estaba. Las páginas manuscritas del libro de visitas se transcribieron y se publicaron en dos páginas nuevas con sus fotos, enlazadas desde el menú. La familia revisó cada página antes de que nada se publicara. Aparte, rehicimos sus propios textos y fotos como una vista previa pensada para el móvil, en francés e inglés, para enseñar cómo podría verse la misma web en un móvil, también sin reservas.",
+      "results": "Los tres cambios están publicados desde el 1 de diciembre de 2026. La vista previa está en línea y fuera de los buscadores: un buscador para las 30 rutas que ofrece el albergue, los precios en dírhams con una estimación de la estancia, un muro con 133 mensajes del libro de visitas de 2010 a 2024 y una página para llegar con un mapa y la tarjeta impresa de la familia, cuyo reverso sirve de mapa de carreteras hasta el albergue. Cada consulta termina en un correo o una llamada a la familia, como quiere el dueño.",
+      "businessResult": "Gîte de la Gorge tiene publicados en su propia web los tres cambios que pidió, y una vista previa de su contenido pensada para el móvil, en francés e inglés.",
+      "liveLabel": "Ver la vista previa",
+      "role": "Cambios en la web existente, páginas del libro de visitas, diseño y desarrollo de la vista previa",
+      "platformLabel": "Web, pensada para el móvil",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Cambios que pidió el dueño, publicados el 1 de diciembre de 2026"
+        },
+        {
+          "value": "30",
+          "label": "Rutas en el buscador de la vista previa"
+        },
+        {
+          "value": "133",
+          "label": "Mensajes del libro de visitas de 2010 a 2024 en la vista previa"
+        }
+      ],
+      "keyFeatures": [
+        {
+          "title": "Contacto directo, sin formulario",
+          "description": "El formulario de contacto ya no está en la web. Los huéspedes escriben o llaman a la familia, que es como el dueño prefiere responder."
+        },
+        {
+          "title": "El libro de visitas de 2025 y 2026",
+          "description": "8 mensajes manuscritos en francés, inglés y alemán, uno con árabe, transcritos en dos páginas nuevas con 11 fotos."
+        },
+        {
+          "title": "Nada borrado del todo",
+          "description": "Se conserva cada versión anterior de las páginas editadas, y la familia revisó cada página antes de publicarla."
+        },
+        {
+          "title": "Un buscador para 30 rutas",
+          "description": "Filtrar por duración, nivel y forma de llegar. Pedir una ruta redacta un mensaje para copiar, enviar por correo o por teléfono."
+        },
+        {
+          "title": "Una estimación de la estancia",
+          "description": "Se eligen personas, noches y régimen, y el precio en dírhams se va sumando. Dice claramente que el albergue confirma el precio."
+        },
+        {
+          "title": "Francés e inglés",
+          "description": "Toda la vista previa se lee en los dos idiomas, desde las rutas hasta la página de cómo llegar."
+        }
+      ],
+      "architecture": [
+        {
+          "area": "Web actual",
+          "detail": "Cambios dentro de la web WordPress de la familia y de su tema: formulario de contacto y un número retirados, dos páginas del libro de visitas con galerías añadidas al menú, el enlace de presupuesto apuntando a los contactos, y la tarjeta impresa de la familia añadida a los contactos. Las revisiones de las páginas guardan cada versión anterior."
+        },
+        {
+          "area": "Vista previa",
+          "detail": "Aplicación React de una sola página hecha con Vite, React Router y Framer Motion, un mapa Leaflet para llegar, alojada en GitHub Pages y marcada como noindex."
+        },
+        {
+          "area": "Contenido",
+          "detail": "Solo los textos, precios y fotos del propio albergue, pasados a JSON y redimensionados a WebP sin metadatos."
+        },
+        {
+          "area": "Contacto",
+          "detail": "Sin formulario ni reservas. Las consultas se redactan en el móvil y salen por correo, por una llamada o por el portapapeles, así que no se guarda nada en ningún sitio."
+        }
+      ],
+      "highlights": [
+        "Hechos los tres cambios que pidió el dueño y nada que no pidiera",
+        "Se mantuvo la web que hizo la familia en lugar de sustituirla",
+        "Sin reservas online a propósito, porque el dueño quiere hablar directamente con sus huéspedes",
+        "Páginas manuscritas del libro de visitas transcritas en cuatro idiomas"
+      ]
+    }
+  },
+  "servicesData": {
+    "products": {
+      "title": "Productos web y móviles",
+      "shortDescription": "Apps web, apps móviles y los backends que las sostienen, desarrollados de principio a fin.",
+      "longDescription": "Diseñamos y desarrollamos apps web, apps para iOS y Android, paneles y los sistemas que hay detrás. Usted trabaja con un solo equipo desde el primer boceto hasta el lanzamiento, y el código es suyo.",
+      "deliverables": [
+        "Aplicaciones web y paneles",
+        "Apps para iOS y Android",
+        "APIs, bases de datos e integraciones",
+        "Lanzamiento, alojamiento y traspaso"
+      ]
+    },
+    "booking": {
+      "title": "Webs de reservas para alojamientos y negocios con cita previa",
+      "shortDescription": "Webs donde sus huéspedes y clientes reservan y le pagan directamente.",
+      "longDescription": "Para pequeños hoteles, hostales, casas rurales, operadores turísticos, salones de belleza y clínicas que quieren reservas sin pagar comisión a una plataforma. Los huéspedes ven la disponibilidad real, pagan una señal y reciben recordatorios, y usted conserva la web, las reservas y la lista de huéspedes.",
+      "deliverables": [
+        "Diseñada primero para el móvil",
+        "Reservas en línea con señal por tarjeta",
+        "Recordatorios por email o WhatsApp",
+        "Sincronización de calendario con las plataformas que ya usa"
+      ]
+    },
+    "ai": {
+      "title": "Integración de IA y automatización",
+      "shortDescription": "Funciones de IA y automatizaciones que ahorran tiempo real.",
+      "longDescription": "Añadimos IA donde aporta valor: responder preguntas de clientes, leer documentos, redactar respuestas o mover datos entre herramientas. Cada función se entrega con una alternativa de respaldo y unos costes de uso que puede prever.",
+      "deliverables": [
+        "Funciones de IA dentro de su producto",
+        "Procesamiento de documentos y correos",
+        "Automatizaciones entre las herramientas que usa",
+        "Asistentes que responden a partir de su propio contenido"
+      ]
+    },
+    "architecture": {
+      "title": "Arquitectura, nube y rescate de código",
+      "shortDescription": "Una revisión sénior, una configuración de nube más limpia o el rescate de un código atascado.",
+      "longDescription": "Algunos proyectos necesitan una revisión clara antes que más código. Auditamos la arquitectura y el código, configuramos el alojamiento en la nube y el despliegue automático, y saneamos bases de código, incluidas las escritas deprisa con herramientas de IA, para que su equipo vuelva a avanzar.",
+      "deliverables": [
+        "Auditorías de arquitectura y código",
+        "Configuración de nube y despliegue automático",
+        "Refactorización y pruebas automáticas",
+        "Un plan escrito con prioridades claras"
+      ]
+    }
+  },
+  "categories": {
+    "All": "Todos",
+    "Enterprise": "Empresa",
+    "Mobile": "Móvil",
+    "IoT": "IoT",
+    "AI": "IA"
+  }
+}

@@ -1,0 +1,24 @@
+---
+// A slider with its current value shown beside the label.
+interface Props {
+  id: string
+  label: string
+  /** The marker the script writes the current value into (data-out). */
+  out: string
+  min: number
+  max: number
+  step: number
+  value: number
+  /** The value as words when the page opens, e.g. "20%". */
+  valueText: string
+}
+const { id, label, out, min, max, step, value, valueText } = Astro.props
+---
+
+<div class="field">
+  <div class="flex items-baseline justify-between gap-4">
+    <label for={id}>{label}</label>
+    <span class="shrink-0 font-mono text-sm font-medium whitespace-nowrap" data-out={out} aria-hidden="true">{valueText}</span>
+  </div>
+  <input class="range" id={id} name={id} type="range" min={min} max={max} step={step} value={value} aria-valuetext={valueText} />
+</div>

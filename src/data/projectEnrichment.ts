@@ -270,64 +270,64 @@ export const projectEnrichment: Record<string, ProjectEnrichment> = {
   'gcg-website': {
     role: 'Design, development and launch',
     metrics: [
-      { value: '9', label: 'Pages' },
-      { value: '4', label: 'Audience paths' },
-      { value: '2', label: 'Color themes' },
+      { value: '8', label: 'Pages' },
+      { value: '1.2 s', label: 'To first content' },
+      { value: '36', label: 'Checks before each release' },
     ],
     keyFeatures: [
       {
-        title: 'A path for each audience',
-        description: 'A "Choose your path" section sends four audiences to pages written for them.',
+        title: 'A live drawing on every page',
+        description: 'Each headline sits on an animated science drawing made in code: an atom on the home page, an icosahedron for VR in schools, wavefronts on the contact page.',
       },
       {
-        title: 'Clear service pages',
-        description: 'Research and tutoring pages explain the method, what clients get and what happens next.',
+        title: 'Eight hidden discoveries',
+        description: 'Eight science discoveries are hidden around the site. A lab notebook keeps track of the ones a visitor has found.',
       },
       {
-        title: 'Custom science illustrations',
-        description: 'Hand drawn, animated molecules, DNA and waveforms instead of stock images.',
+        title: 'Fast with all that motion',
+        description: 'The drawings run in a background thread, so scrolling and tapping stay smooth, and they sleep when they are off screen.',
       },
       {
-        title: 'Privacy friendly visitor stats',
-        description: 'Analytics that respect Do Not Track and collect no personal data.',
+        title: 'A contact form with no middleman',
+        description: "Messages go straight to GCG's own inbox, with no outside form service and with spam protection built in.",
       },
       {
-        title: 'Light and dark modes',
-        description: "Follows the visitor's system setting, with no flash when the page loads.",
+        title: 'Motion you can switch off',
+        description: 'The site respects the reduce motion setting and has a visible Pause motion button, a skip to content link and keyboard access to every hidden discovery.',
       },
       {
-        title: 'A contact route on every path',
-        description: 'Each page ends with a ready to send consultation request.',
+        title: 'Light and dark themes',
+        description: "Both follow the visitor's system setting.",
       },
     ],
     architecture: [
       {
-        area: 'Rendering & routing',
-        detail: 'React 19 SPA on Vite 8 with React Router 7; routes lazy loaded and split into vendor-react and vendor-motion chunks.',
+        area: 'Rendering',
+        detail: 'React 19 with TypeScript on Vite, with React Router. Every page is prerendered to plain HTML at build time, so content shows before any JavaScript runs.',
       },
       {
-        area: 'Theming',
-        detail: 'Tailwind CSS 4 with one CSS token set; ThemeContext persists to localStorage, an inline script sets data-theme before paint.',
+        area: 'Animation',
+        detail: 'The science drawings are rendered in a Web Worker, off the main thread, and pause when they are off screen.',
       },
       {
-        area: 'SEO & structured data',
-        detail: 'useSEO hook upserts title, canonical, OG, Twitter and JSON-LD per route; Organization and WebSite schemas, sitemap, robots.',
+        area: 'Styling',
+        detail: 'Tailwind CSS 4, with light and dark themes that follow the system setting, and Framer Motion for interface motion.',
       },
       {
-        area: 'Analytics',
-        detail: 'Umami, feature flagged until VITE_UMAMI_WEBSITE_ID is set; respects Do Not Track; data-umami-event across flows.',
+        area: 'Contact form',
+        detail: "A small service delivers each message to GCG's own mailbox, with spam protection and no outside form provider.",
       },
       {
         area: 'Deployment',
-        detail: 'GitHub Actions gates on lint, typecheck and build; GitHub Pages deep links survive via 404.html capture and index.html restore.',
+        detail: 'GitHub Pages, deployed automatically from the main branch by GitHub Actions. A live check runs after each deploy.',
       },
     ],
     highlights: [
-      'Generative SVG art: molecular graph bonds atoms within 220px, sinusoidal DNA helix, all memoized and reduced-motion aware',
-      'Accessibility wired in: focus-visible outlines, reduced-motion query, mobile menu focus trapping, 44px touch targets',
-      'Honesty as a constraint: representative examples kept separate from real outcomes; mailto drafts instead of fake lead capture',
-      'Strict hygiene: TypeScript 6 strict with noUnusedLocals/Parameters, Husky, lint-staged, Prettier, CI fails on any error',
-      'Framer Motion 12 contact UX: floating labels, valid and invalid indicators, idle, loading and success states',
+      'Idle main-thread work cut from 150 to 300 ms per 3 seconds to under 10 ms by moving the drawings to a Web Worker',
+      'First content in about 1.2 s on desktop and about 1.3 s on a simulated slow phone, with zero layout shift (our own Chrome measurements)',
+      '36 automated browser checks on desktop and phone sizes before every release',
+      'Reduce motion respected, a visible Pause motion button, a skip link, and keyboard access to every hidden discovery',
+      'First version in April 2026, rebuilt from scratch in December 2026',
     ],
   },
   'rag-regulation': {

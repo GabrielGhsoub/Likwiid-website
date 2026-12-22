@@ -1,0 +1,174 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { SITE, track, whatsappHref } from '../../../lib/site'
+import { breadcrumbs } from '../../../lib/seo'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/contact/'
+const whatsapp = whatsappHref(t, href(lang, path))
+
+// Values are sent to the inbox in English; labels are translated.
+const PROJECT_TYPES = [
+  { value: 'Booking website', label: t('contact.projectTypeBookingWebsite') },
+  { value: 'Portfolio (photographers)', label: t('contact.projectTypePortfolio') },
+  { value: 'Call request', label: t('contact.projectTypeCall') },
+  { value: 'Other', label: t('contact.projectTypeOther') },
+]
+// "In a hurry? <whatsapp>Message us on WhatsApp</whatsapp>." The tag marks the link.
+const hurry = t('contact.successHurry').split(/<\/?whatsapp>/)
+---
+
+<Base lang={lang} path={path} title={t('contact.documentTitle')} description={t('seo.contact.description')} jsonLd={[breadcrumbs(lang, [{ name: t('nav.contact'), path }])]}>
+  <div class="wrap phead grid gap-x-16 gap-y-10 lg:grid-cols-[1fr_1.1fr]">
+    <div>
+      <p class="eyebrow rise">{t('nav.contact')}</p>
+      <h1 class="lines now mt-6 !text-[clamp(2.6rem,6vw,5rem)]">
+        <span class="ln"><span style="--i:1">{t('contact.heading')}<span class="stop">.</span></span></span>
+      </h1>
+      <p class="lead rise mt-6" style="--i:3">{t('contact.introBody')}</p>
+      <div class="rise mt-8 flex flex-wrap gap-3" style="--i:4">
+        <a class="btn btn-solid" href={whatsapp} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'contact-top' })}>
+          {t('hero.ctaWhatsapp')}
+          <Icon name="up" class="size-4" />
+        </a>
+        <a class="btn btn-line" href={`mailto:${SITE.email}`} {...track('cta-email', { location: 'contact' })}>{SITE.email}</a>
+      </div>
+      <p class="rise mt-3 text-sm text-muted" style="--i:5">{t('contact.whatsappNote')} {t('contact.callNote')}</p>
+
+      <div class="mt-12 hidden lg:block" data-rv>
+        <div class="flex items-center gap-4">
+          <div class="flex -space-x-3">
+            <img class="avatar" src="/gabriel-112.webp" width="112" height="119" alt={t('contact.founderPhotoAlt')} />
+            <img class="avatar" src="/emile-112.webp" width="112" height="112" alt={t('contact.cofounderPhotoAlt')} />
+          </div>
+          <p class="max-w-[34ch] text-[0.95rem] text-muted">{t('contact.founderNote')}</p>
+        </div>
+        <p class="eyebrow mt-12">{t('contact.stepsTitle')}</p>
+        <ol class="mt-5 grid gap-4">
+          {
+            ['step1', 'step2', 'step3'].map((step, i) => (
+              <li class="flex gap-4">
+                <span class="fact-n mt-1">0{i + 1}</span>
+                <span class="max-w-[46ch]">{t(`contact.${step}`)}</span>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="mt-8 max-w-[46ch] text-sm text-muted">{t('contact.locationNote')}</p>
+        <div class="mt-8 flex gap-5 text-sm font-semibold">
+          <a class="ulink" href={SITE.github} target="_blank" rel="noopener" {...track('social-click', { network: 'github', location: 'contact' })}>GitHub</a>
+          <a class="ulink" href={SITE.linkedin} target="_blank" rel="noopener" {...track('social-click', { network: 'linkedin', location: 'contact' })}>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="rise" style="--i:2">
+      <form
+        class="card grid gap-5"
+        novalidate
+        data-contact-form
+        data-endpoint={SITE.formEndpoint}
+        data-sending={t('contact.submitSending')}
+        data-err-name={t('contact.errorNameRequired')}
+        data-err-email={t('contact.errorEmailRequired')}
+        data-err-email-invalid={t('contact.errorEmailInvalid')}
+        data-err-message={t('contact.errorMessageRequired')}
+      >
+        <div class="trap" aria-hidden="true">
+          <label for="website">Website (leave this blank)</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div class="field">
+            <label for="name">{t('contact.labelName')} <em aria-hidden="true">*</em></label>
+            <input class="input" id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-error" maxlength="200" placeholder={t('contact.placeholderName')} />
+            <p class="field-error" id="name-error" data-error="name" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">{t('contact.labelEmail')} <em aria-hidden="true">*</em></label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" maxlength="200" placeholder={t('contact.placeholderEmail')} />
+            <p class="field-error" id="email-error" data-error="email" hidden></p>
+          </div>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div class="field">
+            <label for="company">{t('contact.labelCompany')}</label>
+            <input class="input" id="company" name="company" type="text" autocomplete="url" maxlength="200" placeholder={t('contact.placeholderCompany')} />
+          </div>
+          <div class="field">
+            <label for="projectType">{t('contact.labelProjectType')}</label>
+            <select class="input" id="projectType" name="projectType">
+              <option value="">{t('contact.selectPlaceholder')}</option>
+              {PROJECT_TYPES.map((type) => <option value={type.value}>{type.label}</option>)}
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">{t('contact.labelMessage')} <em aria-hidden="true">*</em></label>
+          <textarea class="input" id="message" name="message" required aria-required="true" aria-describedby="message-error" maxlength="5000" rows="5" placeholder={t('contact.placeholderMessage')}></textarea>
+          <p class="field-error" id="message-error" data-error="message" hidden></p>
+        </div>
+        <p class="field-error" role="alert" data-contact-failed hidden>
+          {t('contact.errorSubmit')}
+          <a class="underline" href={`mailto:${SITE.email}`}>{t('contact.errorFallback')}</a>
+        </p>
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+          <button class="btn btn-solid" type="submit">
+            <span data-label>{t('contact.submitSend')}</span>
+            <Icon name="arrow" class="arr" />
+          </button>
+          <p class="text-xs text-muted">{t('contact.privacyNote')}</p>
+        </div>
+      </form>
+
+      <div class="card text-center" data-contact-done tabindex="-1" hidden>
+        <span class="mx-auto grid size-16 place-items-center rounded-full bg-soft text-accent">
+          <Icon name="check" class="size-8" />
+        </span>
+        <h2 class="mt-6 !text-[1.6rem]">{t('contact.successTitle')}</h2>
+        <p class="mx-auto max-w-[36ch]">{t('contact.successBody')}</p>
+        <p class="mt-4 text-sm text-muted">
+          {hurry[0]}<a class="ulink font-semibold text-ink" href={whatsapp} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'contact-success' })}>{hurry[1]}</a>{hurry[2]}
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a class="btn btn-line" href={href(lang, '/work/')}>{t('contact.successBrowseWork')}</a>
+          <button class="ulink text-sm font-semibold" type="button" data-contact-again>{t('contact.sendAnother')}</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:hidden" data-rv>
+      <div class="flex items-center gap-4">
+        <div class="flex -space-x-3">
+          <img class="avatar" src="/gabriel-112.webp" width="112" height="119" alt={t('contact.founderPhotoAlt')} loading="lazy" />
+          <img class="avatar" src="/emile-112.webp" width="112" height="112" alt={t('contact.cofounderPhotoAlt')} loading="lazy" />
+        </div>
+        <p class="text-[0.95rem] text-muted">{t('contact.founderNote')}</p>
+      </div>
+      <p class="eyebrow mt-10">{t('contact.stepsTitle')}</p>
+      <ol class="mt-5 grid gap-4">
+        {
+          ['step1', 'step2', 'step3'].map((step, i) => (
+            <li class="flex gap-4">
+              <span class="fact-n mt-1">0{i + 1}</span>
+              <span>{t(`contact.${step}`)}</span>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="mt-8 text-sm text-muted">{t('contact.locationNote')}</p>
+      <div class="mt-6 flex gap-5 text-sm font-semibold">
+        <a class="ulink" href={SITE.github} target="_blank" rel="noopener" {...track('social-click', { network: 'github', location: 'contact' })}>GitHub</a>
+        <a class="ulink" href={SITE.linkedin} target="_blank" rel="noopener" {...track('social-click', { network: 'linkedin', location: 'contact' })}>LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import '../../../scripts/contact.ts'
+</script>

@@ -1,0 +1,375 @@
+/* The home page: client work shown large, the home system, open source, and a closing line. */
+@layer components {
+  /* ---------- Client work, shown large ---------- */
+  .feat-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  .feat {
+    --f-bg: var(--tint-a);
+    position: relative;
+    isolation: isolate;
+    grid-column: span 12;
+    display: flex;
+    flex-direction: column;
+    min-height: 27rem;
+    border-radius: 2rem;
+    overflow: clip;
+    background: var(--f-bg);
+    color: var(--ink);
+    transition:
+      translate 0.7s var(--ease-flow),
+      box-shadow 0.7s var(--ease-flow);
+  }
+  .feat:nth-child(even) {
+    --f-bg: var(--tint-b);
+  }
+  /* The corner the light sits in, mirrored for right to left. */
+  [dir="rtl"] .feat {
+    --gx: 15%;
+  }
+  /* A soft light that follows the card's own accent corner. */
+  .feat::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(60% 50% at var(--gx, 85%) 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.7s var(--ease-flow);
+  }
+  @media (min-width: 48rem) {
+    .feat {
+      grid-column: span 6;
+    }
+    .feat-lg {
+      grid-column: span 12;
+    }
+  }
+  @media (min-width: 64rem) {
+    .feat {
+      grid-column: span 4;
+      min-height: 31rem;
+    }
+    .feat-lg {
+      grid-column: span 7;
+      min-height: 34rem;
+    }
+    .feat-md {
+      grid-column: span 5;
+      min-height: 34rem;
+    }
+  }
+  @media (hover: hover) {
+    .feat:hover {
+      translate: 0 -0.35rem;
+      box-shadow: 0 40px 80px -50px rgb(var(--shadow) / 0.55);
+    }
+    .feat:hover::before {
+      opacity: 1;
+    }
+    .feat:hover .feat-go {
+      rotate: 0deg;
+      background: var(--ink);
+      color: var(--bg);
+    }
+    .feat:hover .feat-media > :first-child {
+      translate: 0 -0.6rem;
+    }
+    .feat:hover .feat-media > :nth-child(2) {
+      translate: 0 -1.2rem;
+    }
+  }
+  .feat-body {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.6rem 1.6rem 0.5rem;
+  }
+  /* A long status word, as some languages have, drops under the name on a narrow card. */
+  .feat-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+  }
+  .feat-who {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.9rem;
+  }
+  .feat h3 {
+    font-size: clamp(1.45rem, 2.3vw, 2rem);
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  .feat-lg h3 {
+    font-size: clamp(1.6rem, 3vw, 2.6rem);
+  }
+  .feat p.feat-sub {
+    max-width: 46ch;
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+  .feat-go {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 2.9rem;
+    height: 2.9rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 9%, transparent);
+    rotate: -45deg;
+    transition:
+      rotate 0.6s var(--ease-flow),
+      background-color 0.3s,
+      color 0.3s;
+  }
+  /* Right to left the arrow inside is mirrored, so it leans the other way to point up. */
+  [dir="rtl"] .feat-go {
+    rotate: 45deg;
+  }
+  .feat-media {
+    position: relative;
+    flex: 1;
+    min-height: 15rem;
+  }
+  .feat-media > * {
+    position: absolute;
+    transition:
+      translate 0.9s var(--ease-flow),
+      scale 0.9s var(--ease-flow);
+  }
+  .feat-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .feat-media .phone img {
+    border-radius: 1.3rem;
+  }
+  /* A website with its phone view in front. */
+  .m-web > .browser {
+    inset-inline-start: 1.6rem;
+    top: 1.25rem;
+    width: 118%;
+  }
+  .m-web > .phone {
+    inset-inline-end: 1.5rem;
+    top: 22%;
+    width: clamp(6.5rem, 24%, 11rem);
+  }
+  /* Screenshots keep their own reading direction on a right-to-left page, so the start of
+     the pictured page stays in view. */
+  [dir="rtl"] .m-web > .browser {
+    inset-inline: auto;
+    left: 1.6rem;
+  }
+  [dir="rtl"] .m-web > .phone {
+    inset-inline: auto;
+    right: 1.5rem;
+  }
+  /* Two screens of an app, side by side. */
+  .m-phones > .phone {
+    top: 1.5rem;
+    inset-inline-start: 12%;
+    width: 36%;
+  }
+  .m-phones > .phone + .phone {
+    top: 3.75rem;
+    inset-inline-start: 53%;
+  }
+  /* A website on its own. */
+  .m-site > .browser {
+    inset-inline-start: 1.6rem;
+    top: 1.25rem;
+    width: 135%;
+  }
+
+  /* ---------- The home system, on a dark stage ---------- */
+  .hband {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    gap: 2.5rem;
+    padding: clamp(1.75rem, 4.5vw, 4rem);
+    border-radius: 2.25rem;
+    overflow: clip;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .hband::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(55% 60% at var(--gx, 100%) 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 70%),
+      radial-gradient(40% 50% at calc(100% - var(--gx, 100%)) 100%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+  }
+  [dir="rtl"] .hband {
+    --gx: 0%;
+  }
+  @media (min-width: 64rem) {
+    .hband {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      align-items: center;
+    }
+  }
+  .hband h2 {
+    font-size: clamp(2rem, 4.2vw, 3.4rem);
+    max-width: 16ch;
+  }
+  .hband .ticks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hband-media {
+    position: relative;
+    padding-block-end: 2rem;
+  }
+  .hband-wall {
+    border-radius: 1.1rem;
+    overflow: clip;
+    box-shadow:
+      0 0 0 1px rgb(255 255 255 / 0.08),
+      0 50px 90px -50px rgb(0 0 0 / 0.9);
+  }
+  .hband-wall img,
+  .hband-phone img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hband-phone {
+    position: absolute;
+    inset-inline-end: 4%;
+    bottom: 0;
+    width: clamp(6rem, 22%, 10.5rem);
+  }
+  .hband-phone img {
+    border-radius: 1.3rem;
+  }
+
+  /* ---------- Open source ---------- */
+  .oss {
+    display: grid;
+    gap: 2.5rem;
+  }
+  @media (min-width: 64rem) {
+    .oss {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+      align-items: start;
+    }
+    .oss-text {
+      position: sticky;
+      top: 7rem;
+    }
+  }
+  .oss-apps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
+  }
+  @media (min-width: 40rem) {
+    .oss-apps {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .oss-apps .wcard {
+    width: auto;
+  }
+  /* Two cards a row on a phone: a long state label drops under the name instead of pushing
+     the page wider. */
+  .oss-apps .wcard-head {
+    flex-wrap: wrap;
+  }
+
+  /* ---------- The other two products, as quiet rows ---------- */
+  .also {
+    border-top: 1px solid var(--line);
+  }
+  .also-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.3rem 1.5rem;
+    padding-block: 1.4rem;
+    border-bottom: 1px solid var(--line);
+    transition: padding-inline 0.6s var(--ease-flow);
+  }
+  .also-row h3 {
+    font-size: 1.35rem;
+    letter-spacing: -0.025em;
+  }
+  .also-row p {
+    grid-column: 1;
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+  .also-row .feat-go {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  @media (min-width: 48rem) {
+    .also-row {
+      grid-template-columns: 15rem minmax(0, 1fr) auto;
+    }
+    .also-row p {
+      grid-column: 2;
+    }
+    .also-row .feat-go {
+      grid-column: 3;
+      grid-row: 1;
+    }
+  }
+  @media (hover: hover) {
+    .also-row:hover {
+      padding-inline: 0.75rem;
+    }
+    .also-row:hover .feat-go {
+      rotate: 0deg;
+      background: var(--ink);
+      color: var(--bg);
+    }
+  }
+
+  /* ---------- The closing line of every page ---------- */
+  .foot-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
+    margin-top: clamp(4rem, 9vw, 7rem);
+    padding-block: 1.5rem 2rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .foot-line p {
+    max-width: 62ch;
+  }
+  .foot-line ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+  }
+  .foot-line a {
+    display: inline-block;
+    padding-block: 0.65rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  @media (max-width: 47.99rem) {
+    .foot-line .foot-legal {
+      display: none;
+    }
+  }
+  .foot-line a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}

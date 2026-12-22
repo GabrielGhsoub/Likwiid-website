@@ -1,0 +1,229 @@
+---
+// A Likwiid Direct page for one market or kind of business (guesthouses, schools, padel
+// clubs...). Each page is written for its own market in src/data/directMarkets, so the
+// sections differ in kind, order and number; this page renders whatever the copy lists.
+import Base from '../../../../layouts/Base.astro'
+import Icon from '../../../../components/Icon.astro'
+import Price from '../../../../components/Price.astro'
+import Reads from '../../../../components/Reads.astro'
+import Faq from '../../../../components/Faq.astro'
+import { DEFAULT_LANG, href, useT, type Lang } from '../../../../i18n'
+import { directDemoHref, ogImageFor, track, whatsappHref } from '../../../../lib/site'
+import { breadcrumbs, faqPage } from '../../../../lib/seo'
+import { DIRECT_MARKET_SLUGS, marketLangs, switcherPaths, type DirectMarket } from '../../../../lib/routes'
+import { cardSrcset, localProject, quoteFor } from '../../../../lib/projects'
+import { BOOKING_GUIDES } from '../../../../guides'
+import { DIRECT_MARKET_CONTENT } from '../../../../data/directMarkets'
+import type { DirectMarketSection } from '../../../../data/directMarkets/types'
+import { directDemoPhoneImage } from '../../../../data/directDemos'
+import { caseStudyOgImage } from '../../../../data/caseStudySeo'
+
+export function getStaticPaths() {
+  return DIRECT_MARKET_SLUGS.flatMap((market) =>
+    marketLangs(market).map((lang) => ({ params: { lang: lang === DEFAULT_LANG ? undefined : lang, market }, props: { lang, market } })),
+  )
+}
+const { lang, market } = Astro.props as { lang: Lang; market: DirectMarket }
+const t = useT(lang)
+const content = DIRECT_MARKET_CONTENT[market][lang]
+if (!content) throw new Error(`Direct market page "${market}" has no ${lang} copy`)
+
+const path = `/direct/${market}/`
+const langs = [...marketLangs(market)]
+const demoHref = directDemoHref(lang, path, content.demo)
+const location = `direct-${market}`
+// The schools page leads with the Escuela proof, so it shares the Escuela card.
+const ogImage = (market === 'schools' && caseStudyOgImage('escuela-nautica-valencia', lang)) || ogImageFor('og-direct', lang)
+
+type Proof = Extract<DirectMarketSection, { kind: 'proof' }>
+// The phone screen shown beside a proof section, per case study.
+const PROOF_PHONE_IMAGES: Record<string, string> = { 'escuela-nautica-valencia': '/images/projects/escuela-nautica/phone-top.webp' }
+// Real client proof first, then the price, then how it works.
+const proofs = content.sections
+  .filter((s): s is Proof => s.kind === 'proof')
+  .map((section) => {
+    const slug = section.to.split('/').filter(Boolean).pop() ?? ''
+    const project = localProject(lang, slug)
+    return { section, slug, project, image: PROOF_PHONE_IMAGES[slug], quote: quoteFor(lang, project?.quote) }
+  })
+const sections = content.sections.filter((s) => s.kind !== 'proof')
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={content.docTitle}
+  description={content.description}
+  ogImage={ogImage}
+  langs={langs}
+  selfHreflang={langs.length === 1}
+  switcher={switcherPaths(path, langs, '/direct/')}
+  jsonLd={[
+    breadcrumbs(lang, [
+      { name: 'Likwiid Direct', path: '/direct/' },
+      { name: content.crumb, path },
+    ]),
+    faqPage(lang, path, content.faq),
+  ]}
+>
+  <div data-direct-market={market}>
+    <header class="wrap mhero">
+      <div>
+        <nav class="crumbs rise" aria-label={content.breadcrumbLabel}>
+          <a href={href(lang, '/direct/')}>{content.directCrumb}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{content.crumb}</span>
+        </nav>
+        <p class="eyebrow rise mt-8" style="--i:1">{content.eyebrow}</p>
+        <h1 class="lines now mt-5">
+          <span class="ln"><span style="--i:1">{content.h1}</span></span>
+        </h1>
+        <p class="lead rise mt-6" style="--i:3">{content.lead}</p>
+        <div class="rise mt-8 flex flex-wrap items-center gap-3" style="--i:4">
+          <a class="btn btn-solid" href={demoHref} data-demo {...track('demo-launch', { product: 'direct', demo: content.demo, location })}>
+            {content.ctaDemo}
+            <Icon name="arrow" class="arr" />
+          </a>
+          <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: `${location}-hero` })}>WhatsApp</a>
+          <a class="ulink ms-2 text-[0.95rem] font-semibold" href={href(lang, '/contact/')} {...track('cta-contact', { location: `${location}-hero` })}>{content.ctaTalk}</a>
+        </div>
+        <p class="rise mt-8 max-w-[62ch] text-sm text-muted" style="--i:5">{content.demoNote}</p>
+      </div>
+      <a class="mhero-media rise" style="--i:2" href={demoHref} data-demo aria-label={content.ctaDemo} {...track('demo-launch', { product: 'direct', demo: content.demo, location: `${location}-picture` })}>
+        <div class="phone drift" style="--drift:1.25rem">
+          <img src={directDemoPhoneImage(content.demo, lang)} width="600" height="1298" alt={t('direct.demoPreviewAlt')} loading="eager" fetchpriority="high" decoding="async" />
+        </div>
+      </a>
+    </header>
+
+    {
+      proofs.map(({ section, slug, project, image, quote }) => (
+        <section class="wrap sec" aria-labelledby={`${section.id}-heading`}>
+          <div class="proof" data-rv="scale">
+            <div class="proof-text">
+              <h2 id={`${section.id}-heading`} class="!mt-0">
+                {section.title}
+              </h2>
+              <p class="mt-5 max-w-[52ch] text-muted">{section.body}</p>
+              {quote && (
+                <figure class="mt-6 border-s-2 border-accent ps-5">
+                  <blockquote class="text-[1.05rem] leading-snug" lang={quote.lang !== lang ? quote.lang : undefined}>
+                    “{quote.text}”
+                  </blockquote>
+                  <figcaption class="mt-2 text-sm text-muted">
+                    <strong class="text-ink">{quote.name}</strong>, {quote.by}
+                  </figcaption>
+                </figure>
+              )}
+              <a class="btn btn-solid mt-8" href={href(lang, `/work/${slug}/`)} {...track('case-study-open', { project: slug, location })}>
+                {section.linkLabel}
+                <Icon name="arrow" class="arr" />
+              </a>
+            </div>
+            {image && (
+              <div class="proof-media">
+                <div class="phone drift" style="--drift:1.5rem">
+                  <img src={image} srcset={cardSrcset(image)} sizes="17rem" width="600" height="1298" alt={project?.previewAlt ?? project?.title ?? ''} loading="lazy" decoding="async" />
+                </div>
+              </div>
+            )}
+          </div>
+        </section>
+      ))
+    }
+
+    <Price lang={lang} />
+
+    <!-- The longer opening: the situation, and what the booking page does about it. -->
+    <section class="wrap sec">
+      <div class="grid gap-x-12 gap-y-5 border-t border-line pt-10 md:grid-cols-2" data-rv>
+        {content.intro.map((paragraph) => <p class="text-[1.05rem] leading-relaxed text-muted">{paragraph}</p>)}
+      </div>
+    </section>
+
+    {
+      sections.map((section) => (
+        <section class="wrap sec" aria-labelledby={`${section.id}-heading`}>
+          {section.kind === 'panel' ? (
+            <div class="note" data-rv="scale">
+              <h2 id={`${section.id}-heading`} class="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] tracking-[-0.03em]">
+                {section.title}
+              </h2>
+              {section.paragraphs.map((paragraph) => (
+                <p class="max-w-[72ch]">{paragraph}</p>
+              ))}
+              {section.note && <p class="max-w-[72ch] !text-[0.88rem] !text-muted">{section.note}</p>}
+            </div>
+          ) : (
+            <>
+              <h2 id={`${section.id}-heading`} class="lines h2 max-w-[20ch]">
+                <span class="ln">
+                  <span>{section.title}</span>
+                </span>
+              </h2>
+              {'intro' in section && section.intro && (
+                <p class="mt-5 max-w-[60ch] text-[1.05rem] text-muted" data-rv>
+                  {section.intro}
+                </p>
+              )}
+              {section.kind === 'steps' && (
+                <ol class="steps mt-12">
+                  {section.items.map((item, i) => (
+                    <li class="step" data-rv style={`--i:${i % 3}`}>
+                      <h3>{item.title}</h3>
+                      <p>{item.desc}</p>
+                    </li>
+                  ))}
+                </ol>
+              )}
+              {section.kind === 'cards' && (
+                <div class="cards mt-10">
+                  {section.items.map((item, i) => (
+                    <article class="card" data-glow data-rv style={`--i:${i % 2}`}>
+                      <h3>{item.title}</h3>
+                      <p>{item.desc}</p>
+                    </article>
+                  ))}
+                </div>
+              )}
+              {section.kind === 'points' && (
+                <ul class="points mt-10" data-rv>
+                  {section.items.map((item) => (
+                    <li>
+                      <Icon name="minus" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </>
+          )}
+        </section>
+      ))
+    }
+
+    <Faq title={content.faqTitle} items={content.faq} name="faq" />
+
+    <Reads lang={lang} slugs={BOOKING_GUIDES} />
+
+    <section class="wrap mt-[clamp(5rem,12vw,10rem)]" aria-labelledby="closing-heading">
+      <div class="cta night" data-glow data-rv="scale">
+        <h2 id="closing-heading" class="lines max-w-[16ch]">
+          <span class="ln"><span>{content.closingTitle}</span></span>
+        </h2>
+        <p class="mt-6 max-w-[52ch] text-[1.05rem] text-muted">{content.closingBody}</p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a class="btn btn-solid" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: `${location}-footer` })}>
+            WhatsApp
+            <Icon name="up" class="size-4" />
+          </a>
+          <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: `${location}-footer` })}>{content.ctaTalk}</a>
+          <a class="ulink ms-2 inline-flex items-center gap-2 text-[0.95rem] font-semibold" href={href(lang, '/direct/')}>
+            {content.backToDirect}
+            <Icon name="arrow" class="arr size-4" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

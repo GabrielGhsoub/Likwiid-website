@@ -6,7 +6,7 @@ export const CARD_IMAGES: Record<string, ReadonlyArray<readonly [string, number]
   '/images/projects/escuela-nautica-panel/login.webp': [['/images/projects/escuela-nautica-panel/login-card.webp', 720], ['/images/projects/escuela-nautica-panel/login.webp', 1440]],
   '/images/projects/escuela-nautica/booking.webp': [['/images/projects/escuela-nautica/booking-card.webp', 720], ['/images/projects/escuela-nautica/booking.webp', 1440]],
   '/images/projects/escuela-nautica/phone-top.webp': [['/images/projects/escuela-nautica/phone-top-card-sm.webp', 240], ['/images/projects/escuela-nautica/phone-top-card.webp', 360], ['/images/projects/escuela-nautica/phone-top.webp', 600]],
-  '/images/projects/gcg/home.webp': [['/images/projects/gcg/home-card.webp', 720], ['/images/projects/gcg/home.webp', 1269]],
+  '/images/projects/gcg/home.webp': [['/images/projects/gcg/home-card.webp', 720], ['/images/projects/gcg/home.webp', 1440]],
   '/images/projects/gite-de-la-gorge/phone-home.webp': [['/images/projects/gite-de-la-gorge/phone-home-card-sm.webp', 240], ['/images/projects/gite-de-la-gorge/phone-home-card.webp', 360], ['/images/projects/gite-de-la-gorge/phone-home.webp', 540]],
   '/images/projects/padel-admin/leagues.webp': [['/images/projects/padel-admin/leagues-card.webp', 720], ['/images/projects/padel-admin/leagues.webp', 1200]],
   '/images/projects/padel/league.webp': [['/images/projects/padel/league-card-sm.webp', 240], ['/images/projects/padel/league-card.webp', 360], ['/images/projects/padel/league.webp', 600]],

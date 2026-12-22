@@ -1,0 +1,198 @@
+---
+import '../styles/global.css'
+import Nav from '../components/Nav.astro'
+import Footer from '../components/Footer.astro'
+import { LANGS, OG_LOCALES, dirOf, href, useT, type Lang } from '../i18n'
+import { SITE, abs } from '../lib/site'
+
+interface Props {
+  lang: Lang
+  /** The page's path without a language prefix, with both slashes: '/', '/likwiid-home/'. */
+  path: string
+  title: string
+  description: string
+  /** File name of the share image in /public. */
+  ogImage?: string
+  ogType?: 'website' | 'article'
+  /** Languages this page exists in. Defaults to all five. */
+  langs?: readonly Lang[]
+  /** Extra schema.org nodes for this page, added to the Organization and WebSite ones. */
+  jsonLd?: object[]
+  noindex?: boolean
+  /** For a page not in every language: the path the language list opens, per language. */
+  switcher?: Record<Lang, string>
+  /** Changes how search engines treat the page, e.g. 'noindex,follow'. */
+  robots?: string
+  /** A page in one language that still names its own language to search engines. */
+  selfHreflang?: boolean
+  /** The not-found page has no address of its own. */
+  noCanonical?: boolean
+}
+
+const {
+  lang,
+  path,
+  title,
+  description,
+  ogImage = 'og-image.png',
+  ogType = 'website',
+  langs = LANGS,
+  jsonLd = [],
+  noindex = false,
+  switcher,
+  robots,
+  selfHreflang = false,
+  noCanonical = false,
+} = Astro.props
+
+const t = useT(lang)
+const canonical = abs(href(lang, path))
+const image = abs(`/${ogImage}`)
+// A page in one language links nothing; one in several links those, plus x-default when English is one.
+const alternates = langs.length > 1 || selfHreflang ? langs : []
+// x-default points at English: any page that names its languages and has an English version.
+const xDefault = alternates.includes('en')
+
+const graph = [
+  {
+    '@type': 'Organization',
+    '@id': `${SITE.url}/#organization`,
+    name: 'Likwiid',
+    alternateName: 'Likwiid Software Studio',
+    description: t('seo.products.description'),
+    url: `${SITE.url}/`,
+    logo: { '@type': 'ImageObject', url: abs('/apple-touch-icon.png'), width: 180, height: 180 },
+    image: abs('/og-image.png'),
+    email: SITE.email,
+    sameAs: [SITE.linkedin, 'https://clutch.co/profile/likwiid'],
+    founder: [
+      {
+        '@type': 'Person',
+        '@id': `${SITE.url}/#gabriel`,
+        name: 'Gabriel Ghoussoub',
+        jobTitle: 'Founder & Lead Engineer',
+        image: abs('/gabriel.webp'),
+        worksFor: { '@id': `${SITE.url}/#organization` },
+        sameAs: ['https://linkedin.com/in/gabriel-ghoussoub', 'https://github.com/GabrielGhsoub'],
+      },
+      {
+        '@type': 'Person',
+        '@id': `${SITE.url}/#emile`,
+        name: 'Emile Bechaalany',
+        jobTitle: 'Cofounder',
+        image: abs('/emile.webp'),
+        worksFor: { '@id': `${SITE.url}/#organization` },
+      },
+    ],
+    address: { '@type': 'PostalAddress', addressLocality: 'Beirut', addressCountry: 'LB' },
+    knowsAbout: [
+      'Booking Websites',
+      'Direct Booking Pages',
+      'Photographer Portfolio Websites',
+      'Local Home Automation',
+      'Mobile App Development',
+    ],
+    areaServed: 'Worldwide',
+  },
+  {
+    '@type': 'WebSite',
+    '@id': `${SITE.url}/#website`,
+    url: `${SITE.url}/`,
+    name: 'Likwiid',
+    alternateName: 'Likwiid Software Studio',
+    publisher: { '@id': `${SITE.url}/#organization` },
+    inLanguage: [...LANGS],
+  },
+  ...jsonLd,
+]
+---
+
+<!doctype html>
+<html lang={lang} dir={dirOf(lang)} data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {(robots || noindex) && <meta name="robots" content={robots ?? 'noindex'} />}
+    {!noCanonical && <link rel="canonical" href={canonical} />}
+    {alternates.map((l) => <link rel="alternate" hreflang={l} href={abs(href(l, path))} />)}
+    {xDefault && <link rel="alternate" hreflang="x-default" href={abs(path)} />}
+    <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1115" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="Likwiid" />
+    <meta property="og:locale" content={OG_LOCALES[lang]} />
+    {alternates.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALES[l]} />)}
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/MonaSans-Variable-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossorigin />
+    {
+      lang === 'ar' && (
+        <>
+          <link rel="preload" href="/fonts/IBMPlexSansArabic-600-arabic.woff2" as="font" type="font/woff2" crossorigin />
+          <link rel="preload" href="/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
+        </>
+      )
+    }
+    <script is:inline>
+      // Before the first paint: the saved theme or the system one, and a flag that scripts run.
+      ;(function () {
+        var d = document.documentElement,
+          t
+        try {
+          t = localStorage.getItem('likwiid-theme')
+        } catch (e) {}
+        if (t !== 'dark' && t !== 'light') {
+          try {
+            t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          } catch (e) {
+            t = 'light'
+          }
+        }
+        d.dataset.theme = t
+        d.classList.add('js')
+        // If the page script never arrives, show everything anyway.
+        setTimeout(function () {
+          if (!d.classList.contains('ready')) d.classList.add('rv-all')
+        }, 2500)
+      })()
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })} />
+    <script
+      is:inline
+      async
+      src="https://analytics.likwiid.com/script.js"
+      data-website-id="85306839-3302-4404-a06d-88a0d6ef5599"
+      data-domains="likwiid.com,www.likwiid.com"
+      data-do-not-track="true"></script>
+  </head>
+  <body>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-bg"
+      >{t('nav.skipToContent')}</a
+    >
+    <div class="progress" data-progress></div>
+    <Nav lang={lang} path={path} switcher={switcher} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <script>
+      import '../scripts/site.ts'
+    </script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+---
+import Guide from '../../components/guide/Guide.astro'
+import Summary from '../../components/guide/Summary.astro'
+import Table from '../../components/guide/Table.astro'
+
+const GDPR_ROLES = 'https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en'
+---
+
+<Guide slug="booking-engine-questions" lang="en" sources={[{ label: 'European Commission: Application of the GDPR, roles of controller and processor (accessed October 2026)', href: GDPR_ROLES }]}>
+  <Summary lang="en">
+    <li>Ask what the fee is charged on, not only the rate: room only, or also extras, taxes, tourist tax and cancelled bookings.</li>
+    <li>Find out whose payment account the money lands in, when it reaches you and who deals with refunds and chargebacks.</li>
+    <li>The guest list should be yours: no marketing by the vendor, and an export you can run yourself at any time.</li>
+    <li>Read the exit terms before the feature list: contract length, notice, auto-renewal, your data and your domain.</li>
+    <li>Calendar sync by iCal refreshes on a schedule. It is useful, but it is not instant.</li>
+  </Summary>
+  <p>Booking engine demos all look good. The differences that matter show up later: on the first invoice, the first refund, the first double booking, or the day you want to leave. These are the questions to ask before you sign, with what a good answer sounds like.</p>
+
+  <h2>Fees: what you pay, and what it is charged on</h2>
+  <p>A low rate can cost more than a higher one if it is charged on more of each booking. Get the fee schedule in writing and ask:</p>
+  <ul>
+    <li>Is there a commission (a percentage), a fixed fee per booking, or both?</li>
+    <li>What is it charged on: the room or activity price only, or also extras such as breakfast and transfers, cleaning fees, VAT and the tourist tax you collect for the town?</li>
+    <li>Is it charged on bookings that are later cancelled, or on a deposit you keep after a late cancellation?</li>
+    <li>Is there a setup fee, a monthly fee, or a plan that moves you to a higher price tier as your volume grows?</li>
+    <li>Are card processing fees included, or charged separately by the payment provider?</li>
+  </ul>
+  <p>Here is why the base matters. Take a booking worth 100 in total: 80 for the room, 15 for extras and 5 of tourist tax. With an illustrative commission of 10 percent:</p>
+  <Table caption="Same rate, different base: fee per 100 of booking value (illustrative 10 percent commission)" head={['Commission charged on', 'Amount it applies to', 'Fee']} rows={[ ['Room only', '80', '8'], ['Room and extras', '95', '9.5'], ['Everything, including tourist tax', '100', '10'], ]} />
+  <p>The tourist tax is not your income. You collect it and pass it on, so a fee on it is a fee on money that was never yours. A good answer sounds like: <strong>"The fee is this percentage of the room price only, never on taxes, and nothing on cancelled bookings."</strong></p>
+
+  <h2>Payments: whose account, and who holds the money</h2>
+  <p>Some booking engines require their own payment processor; others let you connect an account in your name. It matters in three places.</p>
+  <ul>
+    <li><strong>Lock-in.</strong> With the vendor's processor you take their rates, and leaving means setting up payments again.</li>
+    <li><strong>Who holds the money.</strong> Does the guest's payment land in your account, or does the vendor collect it and pay you out later? Ask when payouts happen and what happens to money in transit if the vendor has a problem.</li>
+    <li><strong>Refunds and chargebacks.</strong> Who issues a refund, from whose balance? When a guest disputes a charge with their bank, who answers, with what evidence, and who pays any dispute fee?</li>
+  </ul>
+  <p>A good answer: <strong>"Payments go straight into your own account, payouts follow your provider's schedule, you refund from your own dashboard, and the booking record and accepted terms are there if a guest disputes a charge."</strong></p>
+
+  <h2>Guest data: whose guests are they?</h2>
+  <p>In EU data protection terms, the business the guest books with usually decides why and how their data is used, which makes it the <strong>controller</strong>. A booking engine that stores reservations on your behalf is a <strong>processor</strong>: according to the <a href={GDPR_ROLES} target="_blank" rel="noopener noreferrer">European Commission</a>, it processes personal data only on behalf of the controller, under a contract, and only on the controller's documented instructions. The Commission also gives an example of a subcontractor that used client details for its own marketing and so became a controller itself.</p>
+  <p>So ask:</p>
+  <ul>
+    <li>Is there a data processing agreement, and can I read it before signing?</li>
+    <li>Can you email my guests, show them other properties or use their details for your own purposes?</li>
+  </ul>
+  <p>A good answer is a short, readable agreement and a plain no to marketing to your guests. This is general information, not legal advice.</p>
+
+  <h2>Calendar and channel sync</h2>
+  <p>If you also sell on large platforms, sync decides whether you get double bookings. <strong>iCal</strong> is a calendar feed: one side publishes its busy dates, the other reads them on its own schedule. Feeds can run both ways, but each carries only blocked dates (no prices, no guest details) and updates only when it is next read, so a booking made now may block the date elsewhere only after the next refresh. <strong>A channel manager connection</strong> is a two-way link designed to exchange availability, rates and reservations between systems.</p>
+  <ul>
+    <li>Which method does it use for each platform you sell on?</li>
+    <li>How often are imported calendars refreshed, and can I see when the last sync happened?</li>
+    <li>If a double booking happens anyway, who is alerted, and what is the procedure?</li>
+  </ul>
+  <p>A good answer is honest about timing. Be wary of anyone who calls an iCal feed "real time".</p>
+
+  <h2>Leaving: contract, data and domain</h2>
+  <p>You may never leave, but how easy it is to leave tells you a lot about the deal.</p>
+  <h3>Contract</h3>
+  <p>Ask about the contract length, notice period, automatic renewal, exit fees, and whether prices can change during the term. A good answer: monthly or yearly terms, short notice, no exit fee, and price changes announced in advance.</p>
+  <h3>Data export</h3>
+  <p>Can you export reservations and guests yourself, at any time, without a support ticket? In what format? A spreadsheet file (CSV) is the useful minimum. Check that the export includes future bookings and deposits already paid. Then ask what happens to your data after you leave: how long it is kept, and whether it is deleted on request. The Commission notes that a processor contract must say what happens to the personal data once the contract ends.</p>
+  <h3>Domain and website</h3>
+  <p>Does the booking page live on your own domain or on the vendor's? Who registered your domain, and in whose name? If the vendor built your site, do you keep it when you go? Pages and links on your domain build your search presence; on someone else's they build theirs, and break when you leave. A good answer: the domain is in your name and the booking page sits on your site.</p>
+
+  <h2>What guests see, and who answers you</h2>
+  <ul>
+    <li><strong>Languages.</strong> Is every step in the guest's language, including the terms and the confirmation email?</li>
+    <li><strong>Mobile.</strong> Make a test booking on your own phone, start to finish, before you sign.</li>
+    <li><strong>Accessibility.</strong> Can the booking be completed with a keyboard alone and with a screen reader? Ask whether they test against the WCAG guidelines.</li>
+    <li><strong>Support.</strong> Who answers: a person, a bot, a reseller? In which language, on which days, and how fast in high season?</li>
+  </ul>
+
+  <h2>The checklist</h2>
+  <p>Print this and take it to the sales call.</p>
+  <ul>
+    <li>Commission or fixed fee, and on what: extras, taxes, tourist tax, cancellations?</li>
+    <li>Setup, monthly and volume-based fees; card fees included or not</li>
+    <li>My own payment account or the vendor's; payout timing</li>
+    <li>Who handles refunds and chargebacks</li>
+    <li>Data processing agreement; no marketing to my guests</li>
+    <li>Self-service export, its format, and my data after I leave</li>
+    <li>Contract length, notice, auto-renewal, exit costs</li>
+    <li>Sync method, refresh interval, double-booking procedure</li>
+    <li>Booking page on my domain; domain and site in my name</li>
+    <li>Languages, mobile test, accessibility, support</li>
+  </ul>
+
+  <h2>How Likwiid Direct answers these</h2>
+  <p>Here are our own answers for <a href="/direct/">Likwiid Direct</a>. It is commission-free. It embeds in your existing website, on your own domain, or we build the site around it. Card deposits go into your own payment account, and your guest list stays yours. You can search and export your reservations from the owner panel. You choose request mode, where nothing is charged and you confirm by hand, or instant booking with a card deposit.</p>
+  <p>Calendar sync uses iCal, so it is not instant: feeds refresh on a schedule and the calendar shows when it last synced. Direct is not a channel manager, and it is new: our public demos use fictional places. If you are still weighing direct bookings against platform fees, our guide on <a href="/guides/booking-com-commission-costs/">what platform commission really costs</a> runs the numbers. And if you want to put these questions to us, <a href="/contact/">get in touch</a>.</p>
+</Guide>

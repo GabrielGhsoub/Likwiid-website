@@ -1,73 +1,46 @@
-# React + TypeScript + Vite
+# likwiid.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The Likwiid website: a static site built with [Astro](https://astro.build) and Tailwind CSS, in nine languages (English at the root, then `/pt`, `/es`, `/it`, `/fr`, `/de`, `/nl`, `/el` and `/ar`, which reads right to left). The guides and the pages for one trade exist in the first five only. Every page is plain HTML with a small amount of script, served by GitHub Pages.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Node 24 (see `.nvmrc`).
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm ci
+npm run dev        # http://localhost:4321
+npm run build      # checks types, then writes the site to dist/
+npm run check:dist # checks the built site before it goes live
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Where things are
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Path | What it holds |
+| --- | --- |
+| `src/pages/[...lang]/` | One folder per page. Each is built once per language. |
+| `src/layouts/Base.astro` | The shell of every page: head tags, navigation, footer. |
+| `src/components/` | Shared pieces of pages. |
+| `src/styles/` | `global.css` (colours, type, motion) and `kit.css` (page pieces). |
+| `src/scripts/` | The little script the pages need: theme, motion, forms, calculators. |
+| `src/i18n/locales/` | The full copy in each language. |
+| `src/i18n/site/` | The short copy written for the current design. |
+| `src/data/` | Projects, services and the Likwiid Direct market pages. |
+| `src/guides/` | Guide articles: `<slug>/meta.ts` and one `<lang>.astro` per language. |
+| `src/lib/routes.ts` | Every address that is not a plain page in every language, and the old addresses that send readers on. |
+| `public/` | Files served as they are: pictures, fonts, the email signature. |
+| `scripts/` | The pre-publish checker, IndexNow, demo pictures and brand assets. |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Adding things
+
+- **A page in every language:** add `src/pages/[...lang]/<name>/index.astro` and list its path in `PAGES` in `src/lib/routes.ts` so it reaches the sitemap.
+- **A guide:** add `src/guides/<slug>/meta.ts` and a `<lang>.astro` file for each language it is written in.
+- **A case study:** add the project to `src/data/projects.ts`, its slug to `CASE_STUDIES` in `src/lib/routes.ts` and its search copy to `src/data/caseStudySeo.ts`.
+- **A removed or renamed page:** add its old address to `MOVED` in `src/lib/routes.ts`.
+
+When pages change, move `LAST_UPDATED` in `src/lib/site.ts` forward: the sitemap reads it.
+
+## Publishing
+
+A push to `main` builds the site, runs `scripts/check-dist.mjs` and deploys to GitHub Pages (`.github/workflows/deploy.yml`). The same workflow runs every Saturday to retake the pictures of the Likwiid Direct demos.
+
+`public/beit-toureef-walkthrough/` is a private page kept as built files. Its source is in the history of this repository, in `src/pages/BeitToureefPoc.tsx` before the site was rebuilt.

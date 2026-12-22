@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolios",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Software studio in Beirut",
+    "title": [
+      "Built for clients.",
+      "Used every day."
+    ],
+    "sub": "Booking systems, apps and websites for real businesses, a home energy system, and free open-source apps. You talk to the person who builds yours.",
+    "cta": "See the work"
+  },
+  "products": {
+    "tagFrame": "Photo portfolios",
+    "tagPie": "Home automation",
+    "priceDirect": "From EUR 300, once",
+    "priceFrame": "From around EUR 400, once",
+    "pricePie": "Price by quote",
+    "demo": "Live demo"
+  },
+  "work": {
+    "sub": "Real clients, and apps on the stores.",
+    "all": "See all work"
+  },
+  "team": {
+    "eyebrow": "The studio"
+  },
+  "cta": {
+    "title": "Tell us what you need."
+  },
+  "pie": {
+    "sub": "A small computer in your home runs the lights, curtains, air conditioning and TVs. With or without internet.",
+    "notes": "Good to know"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Client software, home energy, open source",
+    "homeDescription": "A two-person software studio in Beirut. Booking systems, apps and websites for clients, the Likwiid Home energy system, and free open-source apps."
+  },
+  "clients": {
+    "eyebrow": "Client work",
+    "title": "Live, and in use",
+    "sub": "Booking systems, apps and websites we built for real clients.",
+    "all": "See all work"
+  },
+  "home": {
+    "eyebrow": "Home automation and energy",
+    "title": "Run your home. See your power. Use less of it",
+    "body": "Likwiid Home is a home automation and energy system that we design and install for your house. It runs the rooms, measures power per circuit and follows grid, generator, solar and battery. Room controls and the wall screen keep working with no internet.",
+    "points": [
+      "Room controls work with no internet",
+      "Power per circuit, solar and batteries",
+      "Wall screen and phone app"
+    ],
+    "cta": "See Likwiid Home",
+    "quote": "Ask for a quote"
+  },
+  "oss": {
+    "eyebrow": "Open source",
+    "title": "Apps we give away",
+    "body": "BaseMile, PlateClimb and WOOP are free, with no account and no tracking. The code is public under the GPL.",
+    "cta": "See the open-source apps"
+  },
+  "also": {
+    "eyebrow": "Also from the studio"
+  }
+}

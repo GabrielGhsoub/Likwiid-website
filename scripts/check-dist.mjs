@@ -1,7 +1,8 @@
-// Post-build guard: inspects dist/ and src/locales and fails when a change breaks
+// Post-build guard: inspects dist/ and the copy files and fails when a change breaks
 // something the cold-email pipeline or the brand depends on (landing pages linked
 // from outreach, email signature assets, copy style, hidden client names, prices,
-// retired fonts, the contact form endpoint, search snippets and internal link form).
+// retired fonts, the contact form endpoint, search snippets, internal link form, the
+// sitemap, and the old addresses that must keep sending readers on).
 //
 // Usage: npm run build && npm run check:dist
 // Set DIST_DIR to inspect another build output (handy for testing the checks).
@@ -13,7 +14,12 @@ import { join, relative, resolve, extname } from 'node:path'
 const ROOT = resolve(import.meta.dirname, '..')
 const DIST = process.env.DIST_DIR ? resolve(process.env.DIST_DIR) : join(ROOT, 'dist')
 const SRC = join(ROOT, 'src')
-const LOCALES = join(SRC, 'locales')
+// The copy: the full texts and the short ones written for the current design.
+const LOCALES = join(SRC, 'i18n')
+
+// The languages the main pages exist in: the first five carry every page, the newer four the main ones.
+const NEW_LANGS = ['de', 'nl', 'el', 'ar']
+const ALL_LANGS = ['en', 'pt', 'es', 'it', 'fr', ...NEW_LANGS]
 
 // 1. Pages linked from outreach and the brand, with the <html lang> they must carry.
 //    Paths are relative to dist/; '' is the home page.
@@ -73,8 +79,17 @@ const REQUIRED_PAGES = {
       ['software', 'privacy'].map((page) => [lang === 'en' ? page : `${lang}/${page}`, lang])
     )
   ),
-  // Pie Home, the home automation product, in every language.
-  ...Object.fromEntries(['en', 'pt', 'es', 'it', 'fr'].map((lang) => [lang === 'en' ? 'pie-home' : `${lang}/pie-home`, lang])),
+  // Likwiid Home, the home automation product, in every language.
+  ...Object.fromEntries(ALL_LANGS.map((lang) => [lang === 'en' ? 'likwiid-home' : `${lang}/likwiid-home`, lang])),
+  // The languages added later carry the main pages; guides and trade pages stay in the first five.
+  ...Object.fromEntries(
+    NEW_LANGS.flatMap((lang) =>
+      ['', 'contact', 'services', 'work', 'direct', 'frame', 'products', 'open-source', 'software', 'privacy', 'work/padel-booking'].map((page) => [
+        page ? `${lang}/${page}` : lang,
+        lang,
+      ])
+    )
+  ),
   // Free calculators, in every language.
   ...Object.fromEntries(
     ['en', 'pt', 'es', 'it', 'fr'].flatMap((lang) =>
@@ -116,8 +131,8 @@ const BANNED_DASHES = [
   { char: '\u2013', name: 'en dash' },
 ]
 
-// 4. Client names that must not ship until their feature flag is on.
-const HIDDEN_CLIENT_NAMES = [{ text: 'Diving Monastir', flag: 'SHOW_HOSPITALITY_CASE_STUDY' }]
+// 4. Client names that must not ship.
+const HIDDEN_CLIENT_NAMES = ['Diving Monastir']
 
 // 5. Price patterns banned from copy. EUR amounts are intentional and allowed.
 const PRICE_PATTERNS = [
@@ -125,7 +140,7 @@ const PRICE_PATTERNS = [
   { regex: /\bUSD\b/, name: '"USD"' },
 ]
 
-// 6. Retired font references (licence issue). Checked in dist/ and the root index.html.
+// 6. Retired font references (licence issue). Checked in dist/.
 const BANNED_FONT_REFS = [/satoshi/i, /fontshare/i]
 
 // 7. Strings the source must still contain for the contact form to reach its handler.
@@ -138,7 +153,29 @@ const MAX_DESCRIPTION_LENGTH = 160
 
 // Files in dist/ read as text for the string checks (images and fonts are skipped).
 const TEXT_EXTENSIONS = new Set(['.html', '.js', '.mjs', '.css', '.txt', '.xml', '.json', '.svg', '.webmanifest'])
-const SOURCE_EXTENSIONS = new Set(['.ts', '.tsx', '.js', '.jsx', '.mjs'])
+const SOURCE_EXTENSIONS = new Set(['.ts', '.js', '.mjs', '.astro'])
+// 11. Old addresses that send readers on to a replacement page, with where they must point.
+const SITE_URL = 'https://likwiid.com'
+const REQUIRED_REDIRECTS = {
+  about: '/#founder',
+  'booking-websites': '/direct/',
+  'work/ai-fitness-coach': '/work/',
+  'work/bully-ai': '/work/',
+  'work/salsaflow': '/work/',
+  'work/healthcare-pdf-api': '/work/',
+  'work/linkedin-templates-extension': '/work/',
+  'work/padel-admin-portal': '/work/padel-booking/',
+  'work/personal-fitness-tracker': '/work/basemile/',
+  tools: '/guides/',
+  'pt/tools': '/pt/guides/',
+  'es/tools': '/es/guides/',
+  'it/tools': '/it/guides/',
+  'fr/tools': '/fr/guides/',
+}
+// 12. Private pages: they must exist, and must tell search engines to stay away.
+const PRIVATE_PAGES = ['beit-toureef-walkthrough', 'beit-toureef-poc']
+// 13. The fewest addresses the sitemap may list. It only grows: a drop means pages went missing.
+const MIN_SITEMAP_URLS = 169
 
 const violations = []
 const fail = (check, message) => violations.push(`[${check}] ${message}`)
@@ -194,15 +231,6 @@ function snippet(text, index, length = 1) {
   return JSON.stringify(text.slice(start, end).replace(/\s+/g, ' ').trim())
 }
 
-function readFlag(name) {
-  const pattern = new RegExp(`\\b${name}\\s*(?::[^=]+)?=\\s*(true|false)\\b`)
-  for (const file of walk(SRC).filter((f) => SOURCE_EXTENSIONS.has(extname(f)))) {
-    const match = readFileSync(file, 'utf8').match(pattern)
-    if (match) return match[1] === 'true'
-  }
-  return false
-}
-
 // Shared copy checks for dist page text and locale values (3 and 5).
 function checkCopy(text, where) {
   for (const { char, name } of BANNED_DASHES) {
@@ -255,19 +283,16 @@ for (const file of localeFiles) {
 for (const { file, text } of distHtml) checkCopy(visibleText(text), rel(file))
 
 // 4. Hidden client names, anywhere in dist (pages and bundles).
-for (const { text: name, flag } of HIDDEN_CLIENT_NAMES) {
-  if (readFlag(flag)) continue
+for (const name of HIDDEN_CLIENT_NAMES) {
   const needle = name.toLowerCase()
   for (const { file, text } of distText) {
     const index = text.toLowerCase().indexOf(needle)
-    if (index !== -1) fail('4 hidden client', `"${name}" in ${rel(file)} line ${lineOf(text, index)} while ${flag} is off`)
+    if (index !== -1) fail('4 hidden client', `"${name}" in ${rel(file)} line ${lineOf(text, index)}`)
   }
 }
 
-// 6. Retired fonts, in dist and the source index.html.
-const rootIndex = join(ROOT, 'index.html')
-const fontTargets = existsSync(rootIndex) ? [...distText, { file: rootIndex, text: readFileSync(rootIndex, 'utf8') }] : distText
-for (const { file, text } of fontTargets) {
+// 6. Retired fonts, in dist.
+for (const { file, text } of distText) {
   for (const regex of BANNED_FONT_REFS) {
     const match = regex.exec(text)
     if (match) fail('6 fonts', `"${match[0]}" in ${rel(file)} line ${lineOf(text, match.index)}`)
@@ -287,7 +312,7 @@ for (const required of REQUIRED_SOURCE_STRINGS) {
 for (const { file, text } of distHtml) {
   const head = text.split('</head>')[0]
   // Site pages only: verification files and the email signature are not search results.
-  if (!text.includes('<div id="root"') || /<meta name="robots"/.test(head)) continue
+  if (!/<link rel="canonical"/.test(head) || /<meta name="robots"/.test(head)) continue
   const title = decodeEntities(head.match(/<title>([^<]*)<\/title>/)?.[1] ?? '')
   const description = decodeEntities(head.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '')
   if (!title) fail('8 snippets', `no <title> in ${rel(file)}`)
@@ -313,12 +338,55 @@ for (const { file, text } of distHtml) {
 const FRENCH_PLAIN_SPACE = /[^\s\u00a0] (?:[?!;:](?=[\s\u00a0]|$)|[€%])/m
 for (const { file, text } of distHtml) {
   if (!/<html lang="fr"/.test(text)) continue
-  // React writes an empty comment between two pieces of text: it is not a space.
-  const visible = visibleText(text.replaceAll('<!-- -->', ''))
+  const visible = visibleText(text)
   const match = visible.match(FRENCH_PLAIN_SPACE)
   if (match) fail('10 french spacing', `plain space before "${match[0].slice(-1)}" in ${rel(file)}: ${snippet(visible, match.index, match[0].length)}`)
 }
 
+// 11. Old addresses still send readers on.
+for (const [path, target] of Object.entries(REQUIRED_REDIRECTS)) {
+  const file = join(DIST, path, 'index.html')
+  if (!existsSync(file)) {
+    fail('11 redirects', `missing ${rel(file)}`)
+    continue
+  }
+  const html = readFileSync(file, 'utf8')
+  if (!html.includes(`<meta http-equiv="refresh" content="0; url=${SITE_URL}${target}" />`)) fail('11 redirects', `${rel(file)} does not send readers to ${target}`)
+  if (!/<meta name="robots" content="noindex, follow" \/>/.test(html)) fail('11 redirects', `${rel(file)} is not marked noindex, follow`)
+  if (!/<link rel="canonical" href="https:\/\/likwiid\.com\//.test(html)) fail('11 redirects', `${rel(file)} has no canonical link`)
+}
+// 12. Private pages exist and stay out of search.
+for (const path of PRIVATE_PAGES) {
+  const file = join(DIST, path, 'index.html')
+  if (!existsSync(file)) fail('12 private pages', `missing ${rel(file)}`)
+  else if (!/<meta name="robots" content="noindex,nofollow" \/>/.test(readFileSync(file, 'utf8'))) fail('12 private pages', `${rel(file)} is not marked noindex,nofollow`)
+}
+// 13. The sitemap and the built pages agree: every listed address is a page search engines
+//     may index, pointing at itself, and every such page is listed.
+const sitemapFile = join(DIST, 'sitemap.xml')
+const listed = existsSync(sitemapFile) ? [...readFileSync(sitemapFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : []
+if (listed.length < MIN_SITEMAP_URLS) fail('13 sitemap', `sitemap lists ${listed.length} addresses, expected at least ${MIN_SITEMAP_URLS}`)
+if (new Set(listed).size !== listed.length) fail('13 sitemap', 'sitemap lists an address twice')
+const indexable = new Set()
+for (const { file, text } of distHtml) {
+  if (!file.endsWith('index.html')) continue
+  const head = text.split('</head>')[0]
+  const canonical = head.match(/<link rel="canonical" href="([^"]*)"/)?.[1]
+  if (!canonical || /<meta name="robots"/.test(head)) continue
+  const url = `${SITE_URL}/${relative(DIST, file).slice(0, -'index.html'.length)}`
+  if (canonical !== url) fail('13 sitemap', `${rel(file)} has canonical ${canonical}, expected ${url}`)
+  indexable.add(url)
+}
+for (const url of listed) if (!indexable.has(url)) fail('13 sitemap', `${url} is in the sitemap but is not a page search engines may index`)
+for (const url of indexable) if (!listed.includes(url)) fail('13 sitemap', `${url} is a page but is missing from the sitemap`)
+// 14. The not-found page: served for every unknown address, kept out of search.
+const notFound = join(DIST, '404.html')
+if (!existsSync(notFound)) fail('14 not found', 'missing dist/404.html')
+else {
+  const head = readFileSync(notFound, 'utf8').split('</head>')[0]
+  if (!/<meta name="robots" content="noindex/.test(head)) fail('14 not found', '404.html is not marked noindex')
+  if (/<link rel="canonical"/.test(head)) fail('14 not found', '404.html must not have a canonical link')
+}
 if (violations.length > 0) {
   console.error(`check-dist: ${violations.length} violation(s) in ${rel(DIST)}\n`)
   for (const line of violations) console.error(`  ${line}`)
@@ -327,5 +395,5 @@ if (violations.length > 0) {
 }
 
 console.log(
-  `check-dist: OK (${Object.keys(REQUIRED_PAGES).length} pages, ${distHtml.length} HTML files, ${distText.length} text files, ${localeFiles.length} locales)`,
+  `check-dist: OK (${Object.keys(REQUIRED_PAGES).length} required pages, ${listed.length} in the sitemap, ${distHtml.length} HTML files, ${distText.length} text files, ${localeFiles.length} copy files)`,
 )

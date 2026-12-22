@@ -1,0 +1,116 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Price from '../../../components/Price.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { track, whatsappHref } from '../../../lib/site'
+import { breadcrumbs } from '../../../lib/seo'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/services/'
+---
+
+<Base lang={lang} path={path} title={t('services.documentTitle')} description={t('seo.services.description')} jsonLd={[breadcrumbs(lang, [{ name: t('nav.services'), path }])]}>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('nav.services')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('services.title')}</span></span>
+    </h1>
+    <p class="lead rise mt-6" style="--i:3">{t('services.founderLine')}</p>
+    <div class="rise mt-8 flex flex-wrap gap-3" style="--i:4">
+      <a class="btn btn-solid" href={href(lang, '/contact/')} {...track('cta-contact', { location: 'services' })}>
+        {t('contactBlock.cta')}
+        <Icon name="arrow" class="arr" />
+      </a>
+      <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'services' })}>WhatsApp</a>
+    </div>
+  </header>
+
+  <section class="wrap sec" aria-label={t('services.subtitle')}>
+    <div class="cards">
+      {
+        ['kind1', 'kind2'].map((kind, i) => (
+          <article id={`service-${kind}`} class="card scroll-mt-24" data-glow data-rv style={`--i:${i}`}>
+            <span class="fact-n">0{i + 1}</span>
+            <h2>{t(`services.${kind}Title`)}</h2>
+            <p>{t(`services.${kind}Body`)}</p>
+            <ul class="ticks">
+              {[1, 2, 3].map((n) => (
+                <li>
+                  <Icon name="check" />
+                  <span>{t(`services.${kind}Item${n}`)}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+    <p class="mt-6 font-medium" data-rv>{t('services.kindTime')}</p>
+    <ul class="rows mt-6 max-w-3xl" data-rv>
+      <li>
+        <a href={href(lang, '/direct/')}>
+          <span>{t('services.bookingLink')}</span>
+          <Icon name="arrow" class="arr size-5 shrink-0" />
+        </a>
+      </li>
+      <li>
+        <a href={href(lang, '/work/escuela-nautica-valencia/')} {...track('case-study-open', { project: 'escuela-nautica-valencia', location: 'services' })}>
+          <span>{t('services.exampleLink')}</span>
+          <Icon name="arrow" class="arr size-5 shrink-0" />
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <Price lang={lang} />
+
+  <section id="how-we-work" class="wrap sec scroll-mt-24" aria-labelledby="how-title">
+    <h2 id="how-title" class="lines h2">
+      <span class="ln"><span>{t('services.howTitle')}</span></span>
+    </h2>
+    <div class="steps mt-12">
+      {
+        ['step1', 'step2', 'step3'].map((s, i) => (
+          <div class="step" data-rv style={`--i:${i}`}>
+            <p class="!mt-0 !text-ink text-[1.05rem]">{t(`services.${s}`)}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="after-launch" class="wrap sec grid scroll-mt-24 gap-8 lg:grid-cols-[1fr_1.6fr]" aria-labelledby="after-title">
+    <h2 id="after-title" class="lines text-[clamp(2rem,4.4vw,3.5rem)]">
+      <span class="ln"><span>{t('services.afterTitle')}</span></span>
+    </h2>
+    <ul class="grid gap-5" data-rv>
+      {
+        ['afterBody1', 'afterBody2', 'afterBody3', 'afterBody4'].map((key) => (
+          <li class="flex gap-3 text-[1.05rem] text-muted">
+            <Icon name="check" class="mt-1 size-5 shrink-0 text-accent" />
+            <span>{t(`services.${key}`)}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <div id="other-software" class="wrap sec scroll-mt-24">
+    <div class="note flex flex-wrap items-center justify-between gap-6" data-rv>
+      <div class="max-w-[60ch]">
+        <h2 class="font-display text-xl font-semibold tracking-tight">{t('services.softwareTitle')}</h2>
+        <p>{t('services.softwareBody')}</p>
+      </div>
+      <a class="btn btn-line" href={href(lang, '/software/')}>
+        {t('services.softwareLink')}
+        <Icon name="arrow" class="arr" />
+      </a>
+    </div>
+  </div>
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="services-footer" />
+</Base>

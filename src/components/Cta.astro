@@ -1,0 +1,40 @@
+---
+// The dark closing block of a page: one sentence, one line, two ways to write.
+import Icon from './Icon.astro'
+import Mark from './Mark.astro'
+import { href, useT, type Lang } from '../i18n'
+import { track, whatsappHref } from '../lib/site'
+
+interface Props {
+  lang: Lang
+  /** The page's path without a language prefix, for the WhatsApp first line and analytics. */
+  path: string
+  title: string
+  body: string
+  cta: string
+  location: string
+}
+const { lang, path, title, body, cta, location } = Astro.props
+const t = useT(lang)
+---
+
+<section class="wrap mt-[clamp(5rem,12vw,10rem)]">
+  <div class="cta night" data-glow data-rv="scale">
+    <div class="grid items-end gap-10 lg:grid-cols-[1fr_auto]">
+      <div>
+        <h2 class="lines max-w-[12ch]">
+          <span class="ln"><span>{title}</span></span>
+        </h2>
+        <p class="mt-6 max-w-[40ch] text-[1.05rem] text-muted">{body}</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="btn btn-solid" data-magnet href={href(lang, '/contact/')} {...track('cta-start-project', { location })}>
+            {cta}
+            <Icon name="arrow" class="arr" />
+          </a>
+          <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location })}>WhatsApp</a>
+        </div>
+      </div>
+      <Mark class="hidden h-44 w-auto lg:block" />
+    </div>
+  </div>
+</section>

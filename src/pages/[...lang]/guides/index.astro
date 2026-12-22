@@ -1,0 +1,67 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { breadcrumbs } from '../../../lib/seo'
+import { guideIndexLangs, guidesIn } from '../../../guides'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/guides/'
+const guides = guidesIn(lang)
+// With no guide in this language yet the page only lists the calculators: keep it out of search.
+const listed = guides.length > 0
+// The free calculators have no index of their own: they are listed here.
+const tools = [
+  { path: '/tools/ota-commission-calculator/', name: t('tools.ota.name'), line: t('tools.ota.heroTitle') },
+  { path: '/tools/portfolio-cost-calculator/', name: t('tools.portfolio.name'), line: t('tools.portfolio.heroTitle') },
+]
+---
+
+<Base lang={lang} path={path} langs={listed ? guideIndexLangs() : [lang]} robots={listed ? undefined : 'noindex,follow'} title={t('guides.docTitle')} description={t('seo.guides.description')} jsonLd={[breadcrumbs(lang, [{ name: t('guides.crumb'), path }])]}>
+  <header class="wrap phead phead-long">
+    <p class="eyebrow rise">{t('guides.crumb')}</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('guides.title')}</span></span>
+    </h1>
+    <p class="lead rise mt-6 !max-w-[62ch]" style="--i:3">{t('guides.intro')}</p>
+  </header>
+
+  <section class="wrap sec" aria-label={t('guides.crumb')}>
+    <ul class="rows" data-rv>
+      {
+        guides.map((guide) => (
+          <li>
+            <a href={href(lang, `/guides/${guide.slug}/`)} aria-label={`${guide.title}: ${t('guides.readGuide')}`}>
+              <span>
+                <h2 class="text-[clamp(1.25rem,2.2vw,1.75rem)] tracking-[-0.03em]">{guide.title}</h2>
+                <small class="max-w-[70ch]">{guide.description}</small>
+              </span>
+              <Icon name="arrow" class="arr size-6 shrink-0" />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="wrap sec">
+    <div class="cards">
+      {
+        tools.map((tool, i) => (
+          <a class="card block" href={href(lang, tool.path)} data-glow data-rv style={`--i:${i}`}>
+            <p class="eyebrow">{tool.name}</p>
+            <h2 class="mt-4">{tool.line}</h2>
+            <span class="mt-6 inline-flex size-11 items-center justify-center rounded-full bg-soft text-accent">
+              <Icon name="arrow" class="size-5" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <Cta lang={lang} path={path} title={t('guides.ctaTitle')} body={t('guides.ctaBody')} cta={t('guides.ctaButton')} location="guides-footer" />
+</Base>

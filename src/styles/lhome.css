@@ -1,0 +1,476 @@
+/* The Likwiid Home page: power sources, where the power goes, questions to the home. */
+@layer components {
+  /* ---------- Text beside a picture or a drawing ---------- */
+  .duo {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+  }
+  @media (min-width: 64rem) {
+    .duo {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: clamp(2.5rem, 6vw, 6rem);
+    }
+    .duo-flip > :first-child {
+      order: 2;
+    }
+  }
+  .duo h2 {
+    font-size: clamp(2rem, 4.2vw, 3.4rem);
+    max-width: 17ch;
+  }
+  .duo .ticks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* ---------- Power sources: four lines running into the home ---------- */
+  .flow {
+    --row: clamp(3.4rem, 9vw, 4.4rem);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(3rem, 14vw, 9rem) minmax(0, 0.9fr);
+    align-items: stretch;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    border-radius: 2rem;
+    background: var(--soft);
+  }
+  .flow-list {
+    display: grid;
+    grid-template-rows: repeat(4, var(--row));
+    gap: 0.6rem;
+  }
+  .flow-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-width: 0;
+    padding-inline: clamp(0.7rem, 2vw, 1.1rem);
+    border-radius: 1.1rem;
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(0.92rem, 2.4vw, 1.08rem);
+    letter-spacing: -0.02em;
+    animation: flow-chip 12s var(--ease-flow) infinite;
+    animation-delay: calc(var(--n) * 3s);
+  }
+  .flow-chip svg {
+    flex: none;
+    width: 1.35rem;
+    height: 1.35rem;
+    color: var(--accent);
+  }
+  .flow-chip span {
+    min-width: 0;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 30rem) {
+    .flow-chip {
+      gap: 0.45rem;
+      font-size: 0.82rem;
+    }
+    .flow-chip svg {
+      width: 1.05rem;
+      height: 1.05rem;
+    }
+  }
+  .flow-lines {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  [dir="rtl"] .flow-lines {
+    scale: -1 1;
+  }
+  .flow-lines path {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .flow-lines .flow-live {
+    stroke: var(--accent);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-dasharray: 5 9;
+    opacity: 0;
+    animation:
+      flow-run 0.9s linear infinite,
+      flow-turn 12s linear infinite;
+    animation-delay:
+      0s,
+      calc(var(--n) * 3s);
+  }
+  .flow-home {
+    align-self: center;
+    display: grid;
+    justify-items: center;
+    gap: 0.6rem;
+    padding: clamp(1rem, 3vw, 1.75rem) 0.75rem;
+    border-radius: 1.5rem;
+    background: var(--night);
+    color: var(--night-ink);
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .flow-home svg {
+    width: clamp(2rem, 6vw, 2.75rem);
+    height: auto;
+    color: var(--accent);
+  }
+  @keyframes flow-run {
+    to {
+      stroke-dashoffset: -14;
+    }
+  }
+  /* Each source takes its turn for a quarter of the loop. */
+  @keyframes flow-turn {
+    0%,
+    24% {
+      opacity: 1;
+    }
+    25%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes flow-chip {
+    0%,
+    24% {
+      box-shadow: inset 0 0 0 2px var(--accent);
+    }
+    25%,
+    100% {
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .flow-chip,
+    .flow-lines .flow-live {
+      animation: none;
+    }
+    /* Standing still, the drawing shows solar feeding the home. */
+    .flow-lines .flow-live[style*="--n:2"] {
+      opacity: 1;
+    }
+    .flow-chip[style*="--n:2"] {
+      box-shadow: inset 0 0 0 2px var(--accent);
+    }
+  }
+
+  /* ---------- Where the power goes ---------- */
+  .saving {
+    margin-top: 1.75rem;
+    padding-inline-start: 1.1rem;
+    border-inline-start: 2px solid var(--accent);
+    max-width: 52ch;
+    font-size: 0.98rem;
+    color: color-mix(in srgb, var(--ink) 80%, transparent);
+  }
+
+  /* ---------- Questions to the home ---------- */
+  .ask {
+    display: grid;
+    gap: 0.75rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border-radius: 2rem;
+    background: var(--bg);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .ask-q,
+  .ask-a {
+    max-width: 85%;
+    padding: 0.8rem 1.1rem;
+    border-radius: 1.2rem;
+    font-size: 0.98rem;
+  }
+  .ask-q {
+    justify-self: end;
+    border-end-end-radius: 0.3rem;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 500;
+  }
+  .ask-a {
+    justify-self: start;
+    border-end-start-radius: 0.3rem;
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+  }
+  .ask-more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  .ask-more span {
+    padding: 0.45rem 0.85rem;
+    border-radius: 99px;
+    box-shadow: inset 0 0 0 1px var(--line);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .ask-tag {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Four things, two a row from a tablet up. */
+  .adds {
+    display: grid;
+    gap: 1.75rem 2.5rem;
+  }
+  @media (min-width: 40rem) {
+    .adds {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .adds h3 {
+    font-size: 1.15rem;
+    letter-spacing: -0.02em;
+  }
+  .adds p {
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  @media (min-width: 48rem) {
+    .steps.steps-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 72rem) {
+    .steps.steps-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3vw, 3rem);
+    }
+  }
+
+  /* Two phones side by side, the second a step lower. */
+  .pair {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: clamp(1rem, 3vw, 2rem);
+  }
+  .pair .phone {
+    width: clamp(8.5rem, 38vw, 15rem);
+  }
+  .pair .phone + .phone {
+    margin-top: clamp(2rem, 6vw, 4rem);
+  }
+
+  /* What the home warns about: three plain labels, each with a live dot. */
+  .warns {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+  .warns li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.8rem 1rem;
+    border-radius: 1rem;
+    background: var(--soft);
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+  .warns li {
+    position: relative;
+  }
+  .warns li::before,
+  .warns li::after {
+    content: "";
+    flex: none;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  /* A ring that grows and fades behind each dot, one after another down the list. */
+  .warns li::after {
+    position: absolute;
+    inset-inline-start: 1rem;
+    top: 50%;
+    margin-top: -0.275rem;
+    opacity: 0;
+    animation: warn-dot 4.8s var(--ease-flow) infinite;
+    animation-delay: calc(var(--i, 0) * 0.8s);
+  }
+  @keyframes warn-dot {
+    0% {
+      scale: 1;
+      opacity: 0.55;
+    }
+    35%,
+    100% {
+      scale: 3.2;
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .warns li::after {
+      animation: none;
+    }
+  }
+
+  /* A wall screen shown wide, with a line under it. */
+  .wide-shot {
+    margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .wide-shot .wall {
+    box-shadow: 0 60px 100px -60px rgb(var(--shadow) / 0.55);
+  }
+  .wide-shot figcaption,
+  .cap {
+    margin-top: 0.9rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  /* A few true numbers in a row, larger than the case study ones. */
+  .nums.nums-lh {
+    margin-top: clamp(3rem, 7vw, 5rem);
+  }
+  .nums.nums-lh dt {
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    letter-spacing: -0.04em;
+  }
+  .nums.nums-lh dt small {
+    display: inline;
+    margin-top: 0;
+    margin-inline-start: 0.2em;
+    font-size: 0.42em;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--muted);
+  }
+  .nums.nums-lh dd {
+    margin-top: 0.6rem;
+    max-width: 22ch;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  /* Two or three digits: the display figures read better than the tabular ones. */
+  .nums dt [data-count] {
+    font-variant-numeric: normal;
+  }
+
+  /* A line the wall screen itself says. */
+  .tip {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2rem;
+    height: 100%;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    background: var(--night);
+    color: var(--night-ink);
+  }
+  .tile .tip blockquote {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+  }
+  .tile .tip p {
+    margin-top: 0;
+    font-size: 0.85rem;
+    color: var(--night-muted);
+  }
+  .tile .tip h3 {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  /* The wall screen by day and in the evening: one picture fades into the other. */
+  .cycle {
+    position: relative;
+  }
+  .cycle img + img {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    animation: cycle 9s var(--ease-flow) infinite;
+  }
+  @keyframes cycle {
+    0%,
+    38% {
+      opacity: 0;
+    }
+    50%,
+    88% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cycle img + img {
+      animation: none;
+    }
+  }
+
+  /* What goes in the house, and what can be added: short entries in a grid. */
+  @media (min-width: 64rem) {
+    .adds.adds-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  /* A screen recording of the wall screen, framed like the pictures. */
+  .wall video,
+  .phone video {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .phone video {
+    border-radius: 1.3rem;
+  }
+  /* The button that stops or starts a recording: two bars, or a triangle. */
+  .has-video {
+    position: relative;
+  }
+  .video-toggle {
+    position: absolute;
+    inset-inline-end: 0.6rem;
+    bottom: 0.6rem;
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 999px;
+    background: rgb(10 12 18 / 0.62);
+    color: #fff;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    cursor: pointer;
+  }
+  .video-toggle::before {
+    content: "";
+    width: 0.7rem;
+    height: 0.8rem;
+    border-inline: 0.24rem solid currentColor;
+  }
+  .video-toggle[data-state="paused"]::before {
+    width: 0;
+    height: 0;
+    margin-left: 0.15rem;
+    border-block: 0.45rem solid transparent;
+    border-inline: 0;
+    border-left: 0.75rem solid currentColor;
+  }
+}

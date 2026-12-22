@@ -1,0 +1,37 @@
+---
+// Served by the host for any address that does not exist. English, kept out of search
+// results, and without an address of its own.
+import Base from '../layouts/Base.astro'
+import Icon from '../components/Icon.astro'
+import Mark from '../components/Mark.astro'
+import { LANGS, useT, type Lang } from '../i18n'
+
+const t = useT('en')
+---
+
+<Base
+  lang="en"
+  path="/404/"
+  title={t('notFound.documentTitle')}
+  description={t('notFound.description')}
+  robots="noindex"
+  noCanonical
+  langs={['en']}
+  switcher={Object.fromEntries(LANGS.map((l) => [l, '/'])) as Record<Lang, string>}
+>
+  <section class="wrap phead grid min-h-[70vh] place-content-center justify-items-start gap-6">
+    <Mark class="h-24 w-auto" />
+    <p class="eyebrow">404</p>
+    <h1 class="lines now">
+      <span class="ln"><span>Not here<span class="stop">.</span></span></span>
+    </h1>
+    <p class="lead">{t('notFound.description')}</p>
+    <div class="mt-2 flex flex-wrap gap-3">
+      <a class="btn btn-solid" href="/">
+        {t('notFound.backHome')}
+        <Icon name="arrow" class="arr" />
+      </a>
+      <a class="btn btn-line" href="/work/">{t('nav.work')}</a>
+    </div>
+  </section>
+</Base>

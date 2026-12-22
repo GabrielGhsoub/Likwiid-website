@@ -1,0 +1,18 @@
+---
+// Which currency symbol the results show. Purely cosmetic: no rates, no conversion.
+import Choice from './Choice.astro'
+import { useT, type Lang } from '../../i18n'
+
+interface Props {
+  lang: Lang
+}
+const t = useT(Astro.props.lang)
+const options = [
+  { value: 'none', label: t('tools.common.currencyNone') },
+  { value: 'EUR', label: t('tools.common.currencyEur') },
+  { value: 'GBP', label: t('tools.common.currencyGbp') },
+  { value: 'USD', label: t('tools.common.currencyUsd') },
+]
+---
+
+<Choice name="currency" legend={t('tools.common.currencyLegend')} options={options} value="none" />

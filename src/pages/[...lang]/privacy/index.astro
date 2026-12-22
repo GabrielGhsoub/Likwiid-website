@@ -1,0 +1,62 @@
+---
+import Base from '../../../layouts/Base.astro'
+import { formatLocale, langPaths, useT, type Lang } from '../../../i18n'
+import { SITE } from '../../../lib/site'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+
+const LAST_UPDATED = '2026-12-01'
+const updated = new Intl.DateTimeFormat(formatLocale(lang), { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(LAST_UPDATED))
+const plain = ['collect', 'use', 'sharing', 'cookies', 'analytics']
+const APPS = [
+  ['BaseMile', 'https://github.com/likwiid/basemile'],
+  ['PlateClimb', 'https://github.com/likwiid/plateclimb'],
+  ['WOOP', 'https://github.com/likwiid/woop'],
+]
+---
+
+<!-- In every language, and kept out of search results as before. -->
+<Base lang={lang} path="/privacy/" title={t('privacy.documentTitle')} description={t('privacy.title')} robots="noindex,follow" noCanonical>
+  <header class="wrap phead phead-long">
+    <h1 class="lines now">
+      <span class="ln"><span>{t('privacy.title')}</span></span>
+    </h1>
+    <p class="rise mt-4 text-sm text-muted" style="--i:2">
+      <time datetime={LAST_UPDATED}>{t('privacy.lastUpdated', { date: updated })}</time>
+    </p>
+  </header>
+
+  <div class="wrap prose mt-12 !ml-[max(var(--gut),calc((100vw-84rem)/2))]">
+    <h2>{t('privacy.emailTitle')}</h2>
+    <p>{t('privacy.emailBody1')}</p>
+    <p>{t('privacy.emailBody2')}</p>
+    <p>{t('privacy.emailBody3')}</p>
+    {
+      plain.map((key) => (
+        <>
+          <h2>{t(`privacy.${key}Title`)}</h2>
+          <p>{t(`privacy.${key}Body`)}</p>
+        </>
+      ))
+    }
+    <h2>{t('privacy.appsTitle')}</h2>
+    <p>{t('privacy.appsBody')}</p>
+    <p>{t('privacy.appsBasemile')}</p>
+    <p>{t('privacy.appsPlateclimb')}</p>
+    <p>{t('privacy.appsWoop')}</p>
+    <p>
+      {t('privacy.appsSource')}{' '}
+      {APPS.map(([name, url], i) => <>{i > 0 && ', '}<a href={url}>{name}</a></>)}.
+    </p>
+    <h2>{t('privacy.retentionTitle')}</h2>
+    <p>{t('privacy.retentionBody')}</p>
+    <h2>{t('privacy.rightsTitle')}</h2>
+    <p>{t('privacy.rightsBody')} <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    <h2>{t('privacy.updatesTitle')}</h2>
+    <p>{t('privacy.updatesBody')}</p>
+    <h2>{t('privacy.contactTitle')}</h2>
+    <p>{t('privacy.contactBody')} <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div>
+</Base>

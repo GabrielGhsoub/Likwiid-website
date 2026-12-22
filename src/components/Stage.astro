@@ -1,0 +1,36 @@
+---
+// The first screen of a product page: label, product name, one sentence, buttons, and the
+// product itself rising from the floor of a coloured stage.
+interface Props {
+  /** 'night' is dark in both themes; 'direct' and 'frame' are the product tints. */
+  tone?: 'night' | 'direct' | 'frame'
+  eyebrow: string
+  name: string
+  /** Shared with the product card on the home page, so the name travels between pages. */
+  transition?: string
+  title: string
+  sub?: string
+}
+const { tone = 'direct', eyebrow, name, transition, title, sub } = Astro.props
+const last = title.slice(-1)
+const stop = /[.?!؟]/.test(last)
+---
+
+<section class:list={['stage', tone === 'night' && 'night', tone === 'frame' && 'stage-frame']} data-glow>
+  <p class="eyebrow rise">{eyebrow}</p>
+  <p class="rise mt-6 font-display text-xl font-semibold tracking-tight" style={`--i:1;${transition ? `view-transition-name:${transition}` : ''}`}>
+    {name}
+  </p>
+  <h1 class="lines now mt-3">
+    <span class="ln"
+      ><span style="--i:1">{stop ? title.slice(0, -1) : title}{stop && <span class="stop">{last}</span>}</span></span
+    >
+  </h1>
+  {sub && <p class="rise muted mt-6 max-w-[46ch] text-[1.1rem]" style="--i:3">{sub}</p>}
+  <div class="rise mt-8 flex flex-wrap items-center gap-3" style="--i:4">
+    <slot name="actions" />
+  </div>
+  <div class="stage-shots rise" style="--i:5">
+    <slot name="shots" />
+  </div>
+</section>

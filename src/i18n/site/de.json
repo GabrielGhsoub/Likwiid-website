@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolios",
+    "menu": "Menü"
+  },
+  "hero": {
+    "eyebrow": "Softwarestudio in Beirut",
+    "title": [
+      "Für Kunden gebaut.",
+      "Jeden Tag genutzt."
+    ],
+    "sub": "Buchungssysteme, Apps und Websites für echte Betriebe, ein Energiesystem für Ihr Zuhause und kostenlose Open-Source-Apps. Sie sprechen mit der Person, die Ihres baut.",
+    "cta": "Projekte ansehen"
+  },
+  "products": {
+    "tagFrame": "Foto-Portfolios",
+    "tagPie": "Hausautomation",
+    "priceDirect": "Ab 300 €, einmalig",
+    "priceFrame": "Ab rund 400 €, einmalig",
+    "pricePie": "Preis nach Angebot",
+    "demo": "Live-Demo"
+  },
+  "work": {
+    "sub": "Echte Kunden, und Apps in den Stores.",
+    "all": "Alle Projekte ansehen"
+  },
+  "team": {
+    "eyebrow": "Das Studio"
+  },
+  "cta": {
+    "title": "Sagen Sie uns, was Sie brauchen."
+  },
+  "pie": {
+    "sub": "Ein kleiner Computer in Ihrem Zuhause steuert Licht, Vorhänge, Klimaanlage und Fernseher. Mit oder ohne Internet.",
+    "notes": "Gut zu wissen"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Kundensoftware, Energie zu Hause, Open Source",
+    "homeDescription": "Ein Softwarestudio mit zwei Personen in Beirut. Buchungssysteme, Apps und Websites für Kunden, das Energiesystem Likwiid Home und kostenlose Open-Source-Apps."
+  },
+  "clients": {
+    "eyebrow": "Kundenprojekte",
+    "title": "Live und im Einsatz",
+    "sub": "Buchungssysteme, Apps und Websites, die wir für echte Kunden gebaut haben.",
+    "all": "Alle Projekte ansehen"
+  },
+  "home": {
+    "eyebrow": "Hausautomation und Energie",
+    "title": "Ihr Zuhause steuern. Ihren Strom sehen. Weniger davon verbrauchen",
+    "body": "Likwiid Home ist ein System für Hausautomation und Energie, das wir für Ihr Haus planen und einbauen. Es steuert die Räume, misst den Strom je Stromkreis und verfolgt Netz, Generator, Solar und Batterie. Die Raumsteuerung und der Wandbildschirm funktionieren auch ohne Internet weiter.",
+    "points": [
+      "Raumsteuerung funktioniert ohne Internet",
+      "Strom je Stromkreis, Solar und Batterien",
+      "Wandbildschirm und Smartphone-App"
+    ],
+    "cta": "Likwiid Home ansehen",
+    "quote": "Angebot anfragen"
+  },
+  "oss": {
+    "eyebrow": "Open Source",
+    "title": "Apps, die wir verschenken",
+    "body": "BaseMile, PlateClimb und WOOP sind kostenlos, ohne Konto und ohne Tracking. Der Code ist öffentlich unter der GPL.",
+    "cta": "Open-Source-Apps ansehen"
+  },
+  "also": {
+    "eyebrow": "Außerdem aus dem Studio"
+  }
+}

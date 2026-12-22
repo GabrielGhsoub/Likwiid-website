@@ -1,0 +1,16 @@
+---
+// The logo's two letters i as live strokes: scripts/site.ts bends them like water and bobs the
+// dots up and down; scripts/motion.ts adds the dots' sideways float and their lean toward the
+// pointer (it finds them by data-mark-dot). Without the scripts they sit exactly as in the logo.
+interface Props {
+  class?: string
+}
+const { class: cls } = Astro.props
+---
+
+<svg viewBox="4 0 56 64" class:list={['mark', cls]} aria-hidden="true" data-mark>
+  <path d="M24.26 25.63C24.26 36 14.9 46 14.9 56.18"></path>
+  <path d="M47.14 25.63C47.14 36 37.78 46 37.78 56.18"></path>
+  <circle cx="24.27" cy="9.25" r="6.63" data-mark-dot></circle>
+  <circle cx="47.14" cy="9.25" r="6.63" data-mark-dot></circle>
+</svg>

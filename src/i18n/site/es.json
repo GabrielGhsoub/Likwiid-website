@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "frame": "Portfolios",
+    "menu": "Menú"
+  },
+  "hero": {
+    "eyebrow": "Estudio de software en Beirut",
+    "title": [
+      "Hecho para clientes.",
+      "En uso cada día."
+    ],
+    "sub": "Sistemas de reservas, apps y webs para negocios reales, un sistema de energía para el hogar y apps gratuitas de código abierto. Usted habla con quien construye lo suyo.",
+    "cta": "Ver los proyectos"
+  },
+  "products": {
+    "tagFrame": "Portfolios de fotografía",
+    "tagPie": "Domótica",
+    "priceDirect": "Desde 300 €, una sola vez",
+    "priceFrame": "Desde unos 400 €, una sola vez",
+    "pricePie": "Precio según presupuesto",
+    "demo": "Demo en vivo"
+  },
+  "work": {
+    "sub": "Clientes reales y aplicaciones en las tiendas.",
+    "all": "Ver todos los proyectos"
+  },
+  "team": {
+    "eyebrow": "El estudio"
+  },
+  "cta": {
+    "title": "Cuéntenos qué necesita."
+  },
+  "pie": {
+    "sub": "Un pequeño ordenador en su casa controla las luces, las cortinas, el aire acondicionado y los televisores. Con o sin internet.",
+    "notes": "Conviene saber"
+  },
+  "seo": {
+    "homeTitle": "Likwiid | Software a medida, energía del hogar, código abierto",
+    "homeDescription": "Estudio de software de dos personas en Beirut. Reservas, apps y webs para clientes, el sistema de energía Likwiid Home y apps gratuitas de código abierto."
+  },
+  "clients": {
+    "eyebrow": "Trabajo para clientes",
+    "title": "Publicados y en uso",
+    "sub": "Sistemas de reservas, apps y webs que construimos para clientes reales.",
+    "all": "Ver todos los proyectos"
+  },
+  "home": {
+    "eyebrow": "Domótica y energía",
+    "title": "Controle su casa. Vea su energía. Consuma menos",
+    "body": "Likwiid Home es un sistema de domótica y energía que diseñamos e instalamos para su casa. Controla las habitaciones, mide el consumo por circuito y sigue la red, el generador, la energía solar y la batería. Los controles de las habitaciones y la pantalla de pared siguen funcionando sin internet.",
+    "points": [
+      "Los controles de las habitaciones funcionan sin internet",
+      "Consumo por circuito, solar y baterías",
+      "Pantalla de pared y app en el móvil"
+    ],
+    "cta": "Ver Likwiid Home",
+    "quote": "Pedir presupuesto"
+  },
+  "oss": {
+    "eyebrow": "Código abierto",
+    "title": "Apps que regalamos",
+    "body": "BaseMile, PlateClimb y WOOP son gratuitas, sin cuenta y sin rastreo. El código es público, bajo licencia GPL.",
+    "cta": "Ver las apps de código abierto"
+  },
+  "also": {
+    "eyebrow": "También del estudio"
+  }
+}

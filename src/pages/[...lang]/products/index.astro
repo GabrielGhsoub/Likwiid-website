@@ -1,0 +1,127 @@
+---
+import Base from '../../../layouts/Base.astro'
+import Icon from '../../../components/Icon.astro'
+import Cta from '../../../components/Cta.astro'
+import { href, langPaths, useT, type Lang } from '../../../i18n'
+import { directDemoHref, frameDemoHref, track } from '../../../lib/site'
+import { breadcrumbs } from '../../../lib/seo'
+import { directDemoPhoneImage } from '../../../data/directDemos'
+
+export const getStaticPaths = langPaths
+const { lang } = Astro.props as { lang: Lang }
+const t = useT(lang)
+const path = '/products/'
+
+const products = [
+  { key: 'pieHome', name: 'Likwiid Home', to: '/likwiid-home/', tone: 'night' },
+  { key: 'direct', name: 'Likwiid Direct', to: '/direct/', tone: 'direct', demo: directDemoHref(lang, path) },
+  { key: 'frame', name: 'Likwiid Frame', to: '/frame/', tone: 'frame', demo: frameDemoHref(lang, path) },
+] as const
+---
+
+<Base lang={lang} path={path} title={t('products.docTitle')} description={t('seo.products.description')} jsonLd={[breadcrumbs(lang, [{ name: t('nav.products'), path }])]}>
+  <header class="wrap phead">
+    <p class="eyebrow rise">Likwiid</p>
+    <h1 class="lines now mt-6">
+      <span class="ln"><span style="--i:1">{t('products.title')}<span class="stop">.</span></span></span>
+    </h1>
+    <p class="lead rise mt-6" style="--i:3">{t('products.intro')}</p>
+  </header>
+
+  <div class="wrap mt-[clamp(3rem,7vw,6rem)] grid gap-6">
+    {
+      products.map((p, i) => (
+        <section class:list={['proof', p.tone === 'night' && 'night', p.tone === 'frame' && 'proof-frame', i % 2 === 1 && 'proof-flip']} data-rv="scale" aria-labelledby={`p-${p.key}`}>
+          <div class="proof-text">
+            <h2 id={`p-${p.key}`} class="!mt-0">
+              <a href={href(lang, p.to)}>{p.name}</a>
+            </h2>
+            <p class="mt-4 max-w-[44ch] text-[1.1rem]">{t(`products.${p.key}Desc`)}</p>
+            <ul class="ticks">
+              {[1, 2, 3].map((n) => (
+                <li>
+                  <Icon name="check" />
+                  <span>{t(`products.${p.key}Point${n}`)}</span>
+                </li>
+              ))}
+            </ul>
+            <p class="proof-price max-w-[44ch]">{t(`products.${p.key}Price`)}</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a class="btn btn-solid" href={href(lang, p.to)}>
+                {t(`products.${p.key}PageLink`)}
+                <Icon name="arrow" class="arr" />
+              </a>
+              {'demo' in p ? (
+                <a class="btn btn-line" href={p.demo} data-demo {...track('demo-launch', { product: p.key, demo: 'default', location: 'products' })}>
+                  {t(`products.${p.key}DemoLink`)}
+                </a>
+              ) : (
+                <a class="btn btn-line" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'products-pie-home' })}>
+                  {t('products.pieHomeQuoteLink')}
+                </a>
+              )}
+            </div>
+          </div>
+          <a class="proof-media" href={href(lang, p.to)} tabindex="-1" aria-hidden="true">
+            {p.key === 'pieHome' && (
+              <>
+                <div class="wall">
+                  <img
+                    src="/images/projects/pie-home/wall-home.webp"
+                    srcset="/images/projects/pie-home/wall-home-800.webp 800w, /images/projects/pie-home/wall-home.webp 1600w"
+                    sizes="(min-width: 56rem) 52vw, 110vw"
+                    width="1600"
+                    height="938"
+                    alt=""
+                    fetchpriority="high"
+                  />
+                </div>
+                <div class="phone drift" style="--drift:1.5rem">
+                  <img src="/images/projects/pie-home/phone-home-400.webp" width="400" height="889" alt="" />
+                </div>
+              </>
+            )}
+            {p.key === 'direct' && (
+              <>
+                <div class="browser">
+                  <div class="browser-bar"><i /><i /><i /></div>
+                  <img
+                    src="/direct-demo-preview.webp"
+                    srcset="/direct-demo-preview-640.webp 640w, /direct-demo-preview.webp 1280w"
+                    sizes="(min-width: 56rem) 52vw, 110vw"
+                    width="1280"
+                    height="900"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="phone drift" style="--drift:1.5rem">
+                  <img src={directDemoPhoneImage('quinta-likwiid', lang)} width="600" height="1298" alt="" loading="lazy" decoding="async" />
+                </div>
+              </>
+            )}
+            {p.key === 'frame' && (
+              <div class="browser">
+                <div class="browser-bar"><i /><i /><i /></div>
+                <img
+                  src="/frame-demo-ana-preview.webp"
+                  srcset="/frame-demo-ana-preview-640.webp 640w, /frame-demo-ana-preview.webp 1280w"
+                  sizes="(min-width: 56rem) 52vw, 110vw"
+                  width="1280"
+                  height="800"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            )}
+          </a>
+        </section>
+      ))
+    }
+    <p class="text-sm text-muted" data-rv>{t('products.demoNote')}</p>
+  </div>
+
+  <Cta lang={lang} path={path} title={t('site.cta.title')} body={t('contactBlock.body')} cta={t('contactBlock.cta')} location="products-footer" />
+</Base>

@@ -1,0 +1,469 @@
+---
+import Base from '../../../../layouts/Base.astro'
+import Icon from '../../../../components/Icon.astro'
+import Shots from '../../../../components/Shots.astro'
+import { DEFAULT_LANG, LANGS, href, useT, type Lang } from '../../../../i18n'
+import { track, whatsappHref } from '../../../../lib/site'
+import { breadcrumbs, creativeWork, videoObject } from '../../../../lib/seo'
+import { cardSrcset, localProject, quoteFor } from '../../../../lib/projects'
+import { CASE_STUDIES } from '../../../../lib/routes'
+import { projects } from '../../../../data/projects'
+import { CASE_STUDY_SEO, SOURCE_CODE, VIDEO_UPLOAD_DATES, caseStudyOgImage } from '../../../../data/caseStudySeo'
+import { tx } from '../../../../i18n'
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => CASE_STUDIES.map((slug) => ({ params: { lang: lang === DEFAULT_LANG ? undefined : lang, slug }, props: { lang, slug } })))
+}
+const { lang, slug } = Astro.props as { lang: Lang; slug: string }
+const t = useT(lang)
+const path = `/work/${slug}/`
+const p = localProject(lang, slug)
+
+// Search copy: English has its own, the other languages read it from their locale file.
+const seo = CASE_STUDY_SEO[slug]
+const heading = lang === 'en' ? seo.heading : p.title
+const description = lang === 'en' ? seo.description : tx(lang, `projectsData.${slug}.seoDescription`, seo.description)
+
+const own = p.client === 'Likwiid'
+const lead = p.oneLiner ?? p.subtitle
+const metrics = (p.metrics ?? []).slice(0, 4)
+const images = p.images.slice(0, 5)
+const features = p.keyFeatures ?? []
+const architecture = p.architecture ?? []
+const highlights = p.highlights ?? []
+const hasTech = p.techStack.length > 0 || architecture.length > 0 || highlights.length > 0
+const steps = [
+  { label: t('caseStudy.stepChallenge'), body: p.challenge },
+  { label: t('caseStudy.stepApproach'), body: p.approach },
+  { label: t('caseStudy.stepOutcome'), body: p.results },
+].filter((s) => s.body?.trim())
+const facts = [
+  own ? { label: t('caseStudy.factType'), value: t('portfolio.studioProductLabel') } : { label: t('caseStudy.factClient'), value: p.client },
+  { label: t('caseStudy.factRole'), value: p.role },
+  { label: t('caseStudy.factYear'), value: p.year },
+  { label: t('caseStudy.factPlatform'), value: p.platformLabel ?? (p.platform === 'mobile' ? t('caseStudy.platformMobile') : t('caseStudy.platformWeb')) },
+].filter((f): f is { label: string; value: string } => Boolean(f.value))
+const statusLabel = {
+  live: t('portfolio.statusLive'),
+  shipped: t('portfolio.statusShipped'),
+  pilot: t('portfolio.statusPilot'),
+  inDevelopment: t('portfolio.statusInDevelopment'),
+}[p.status]
+
+// A page written for an owner opens on the client's page on a phone, with the client's own
+// short words beside it, and ends on the booking product instead of the next project.
+const ownerHero = p.forOwners ? p.heroImage : undefined
+const heroQuote = ownerHero ? quoteFor(lang, p.secondQuote ?? p.quote) : undefined
+const quote = own ? undefined : quoteFor(lang, p.quote)
+const secondQuote = own || heroQuote ? undefined : quoteFor(lang, p.secondQuote)
+
+// Links out: the product page, the live site or the source, and the app stores.
+const links = [
+  p.productPage && { label: t('productsStrip.seeProduct', { name: p.productPage.name }), to: href(lang, `${p.productPage.path}/`), internal: true, event: track('product-open', { product: slug, location: 'case-study' }) },
+  p.liveUrl && { label: p.liveLabel ?? t('caseStudy.appStore'), to: p.liveUrl, event: track('store-link', { store: p.liveLabel ? 'web' : 'ios', project: slug, location: 'case-study' }) },
+  p.iosUrl && { label: t('caseStudy.appStore'), to: p.iosUrl, event: track('store-link', { store: 'ios', project: slug, location: 'case-study' }) },
+  p.androidUrl && { label: p.androidLabel ?? t('caseStudy.playStore'), to: p.androidUrl, event: track('store-link', { store: 'android', project: slug, location: 'case-study' }) },
+].filter(Boolean) as { label: string; to: string; internal?: boolean; event: Record<string, string> }[]
+
+const index = projects.findIndex((x) => x.slug === slug)
+const next = localProject(lang, projects[(index + 1) % projects.length].slug)
+
+const video = p.video
+const videoNotes = video
+  ? [
+      t('caseStudy.recordingLabel', { seconds: video.seconds }),
+      video.simulated && t('caseStudy.recordingSimulated'),
+      video.demoData && t('caseStudy.recordingDemoData'),
+      video.simulator && t('caseStudy.recordingSimulator'),
+      video.replay && t('caseStudy.recordingReplay'),
+      video.shortened && t('caseStudy.recordingShortened'),
+      video.hardCuts && t('caseStudy.recordingHardCuts'),
+    ].filter(Boolean)
+  : []
+
+const jsonLd: object[] = [
+  breadcrumbs(lang, [
+    { name: t('nav.work'), path: '/work/' },
+    { name: heading, path },
+  ]),
+  creativeWork(lang, path, heading, description, SOURCE_CODE[slug]),
+]
+if (video && VIDEO_UPLOAD_DATES[slug]) {
+  jsonLd.push(videoObject(lang, path, { ...video, name: t('caseStudy.recordingAria', { title: heading }), description, uploadDate: VIDEO_UPLOAD_DATES[slug] }))
+}
+---
+
+<Base lang={lang} path={path} title={t('caseStudy.docTitle', { title: heading })} description={description} ogImage={caseStudyOgImage(slug, lang)} jsonLd={jsonLd}>
+  <header class="wrap phead phead-long">
+    <a class="crumbs rise" href={href(lang, '/work/')}>
+      <Icon name="left" class="size-4" />
+      {t('caseStudy.backToWork')}
+    </a>
+    <p class="eyebrow rise mt-8 flex flex-wrap items-center gap-3" style="--i:1">
+      {own ? t('portfolio.studioProductLabel') : p.client}
+      <span class:list={['status', p.status === 'live' && 'status-live']}>{statusLabel}</span>
+    </p>
+    <h1 class="lines now mt-5">
+      <span class="ln"><span style="--i:1">{p.headline ?? p.title}</span></span>
+    </h1>
+    <p class="lead rise mt-6" style="--i:3">{lead}</p>
+    {
+      links.length > 0 && (
+        <ul class="pills rise mt-8" style="--i:4">
+          {links.map((link) => (
+            <li>
+              <a class="pill" href={link.to} target={link.internal ? undefined : '_blank'} rel={link.internal ? undefined : 'noopener'} {...link.event}>
+                {link.label}
+                <Icon name={link.internal ? 'arrow' : 'up'} class="size-4" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </header>
+
+  {
+    ownerHero && (
+      <section class="wrap mt-[clamp(3rem,7vw,5rem)]">
+        <div class="proof" data-rv="scale">
+          <div class="proof-text">
+            {heroQuote ? (
+              <figure>
+                <blockquote class="font-display text-[clamp(1.4rem,2.6vw,2.1rem)] leading-[1.2] font-semibold tracking-tight" lang={heroQuote.lang !== lang ? heroQuote.lang : undefined}>
+                  “{heroQuote.text}”
+                </blockquote>
+                <figcaption class="mt-5 text-muted">
+                  <strong class="text-ink">{heroQuote.name}</strong>, {heroQuote.by}
+                  {heroQuote.translated && <span class="block text-sm">{t('caseStudy.quoteTranslatedEs')}</span>}
+                </figcaption>
+              </figure>
+            ) : (
+              p.businessResult && <p class="font-display text-[clamp(1.4rem,2.6vw,2.1rem)] leading-[1.2] font-semibold tracking-tight">{p.businessResult}</p>
+            )}
+            {metrics.length > 0 && (
+              <dl class="nums mt-10" style="--cols:2">
+                {metrics.map((m) => (
+                  <div>
+                    <dt>{m.value}</dt>
+                    <dd>
+                      {m.label}
+                      {m.basis && <small>{m.basis}</small>}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+            <div class="mt-10 flex flex-wrap gap-3">
+              <a class="btn btn-solid" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'case-study', project: slug })}>
+                {t('caseStudy.startProject')}
+                <Icon name="arrow" class="arr" />
+              </a>
+              <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'case-study', project: slug })}>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+          <div class="proof-media">
+            <div class="phone drift" style="--drift:1.5rem">
+              <img src={ownerHero} srcset={cardSrcset(ownerHero)} sizes="17rem" width="600" height="1298" alt={p.previewAlt ?? p.title} fetchpriority="high" />
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    !ownerHero && (facts.length > 0 || metrics.length > 0) && (
+      <section class="wrap mt-[clamp(3rem,7vw,5rem)]">
+        {facts.length > 0 && (
+          <dl class="meta rise" style="--i:5">
+            {facts.map((f) => (
+              <div>
+                <dt>{f.label}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {metrics.length > 0 && (
+          <dl class="nums mt-10" style={`--cols:${Math.max(metrics.length, 2)}`} data-rv>
+            {metrics.map((m) => (
+              <div>
+                <dt>{m.value}</dt>
+                <dd>
+                  {m.label}
+                  {m.basis && <small>{m.basis}</small>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+      </section>
+    )
+  }
+
+  {
+    p.openSource && (
+      <div class="wrap mt-10">
+        <div class="note flex flex-wrap items-center justify-between gap-6" data-rv aria-label={t('caseStudy.openSourceLabel')}>
+          <div>
+            <p class="eyebrow">{t('caseStudy.openSourceLabel')}</p>
+            <p class="max-w-[60ch]">{t('caseStudy.openSourceBody', { name: p.openSource.name })}</p>
+          </div>
+          <a class="btn btn-line" href={`${href(lang, '/open-source/')}#${p.openSource.anchor}`} {...track('open-source-page', { project: slug, location: 'case-study' })}>
+            {t('caseStudy.openSourceLink', { name: p.openSource.name })}
+            <Icon name="arrow" class="arr" />
+          </a>
+        </div>
+      </div>
+    )
+  }
+
+  {
+    (video || images.length > 0) && (
+      <section class="mt-[clamp(3rem,7vw,6rem)]" aria-label={p.title}>
+        {video && (
+          <figure class="wrap mb-10 grid justify-items-center" data-rv>
+            <div class="phone w-[min(100%,19rem)]">
+              <video
+                class="block w-full rounded-[1.3rem]"
+                style={`aspect-ratio:${video.width}/${video.height}`}
+                src={video.src}
+                poster={video.poster}
+                width={video.width}
+                height={video.height}
+                controls
+                muted
+                playsinline
+                preload="none"
+                aria-label={t('caseStudy.recordingAria', { title: p.title })}
+                {...track('video-play', { project: slug })}
+              />
+            </div>
+            <figcaption class="mt-4 text-center text-sm text-muted">
+              {videoNotes.map((line) => (
+                <span class="block">{line}</span>
+              ))}
+            </figcaption>
+          </figure>
+        )}
+        {images.length > 0 && <Shots id="shots" images={images} title={p.title} platform={p.platform} />}
+      </section>
+    )
+  }
+
+  {
+    p.description && (
+      <section class="wrap sec grid gap-8 lg:grid-cols-[1fr_1.6fr]" aria-labelledby="overview-title">
+        <h2 id="overview-title" class="lines text-[clamp(2rem,4.4vw,3.5rem)]">
+          <span class="ln">
+            <span>{t('caseStudy.overview')}</span>
+          </span>
+        </h2>
+        <div data-rv>
+          <p class="text-[clamp(1.1rem,1.5vw,1.3rem)] leading-normal">{p.description}</p>
+          {ownerHero && facts.length > 0 && (
+            <dl class="meta mt-10">
+              {facts.map((f) => (
+                <div>
+                  <dt>{f.label}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    steps.length > 0 && (
+      <section class="wrap sec">
+        <div class="steps">
+          {steps.map((s, i) => (
+            <div class="step" data-rv style={`--i:${i}`}>
+              <h3>{s.label}</h3>
+              <p>{s.body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    features.length > 0 && (
+      <section class="wrap sec" aria-labelledby="features-title">
+        <h2 id="features-title" class="lines h2">
+          <span class="ln">
+            <span>{t('caseStudy.keyFeatures')}</span>
+          </span>
+        </h2>
+        <ul class="points mt-10" data-rv>
+          {features.map((f) => (
+            <li>
+              <Icon name="check" />
+              <span>
+                <strong>{f.title}</strong>
+                {f.description && <span>{f.description}</span>}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    p.companion && p.companion.images.length > 0 && (
+      <section class="mt-[clamp(5rem,12vw,10rem)]" aria-labelledby="companion-title">
+        <div class="wrap">
+          <h2 id="companion-title" class="lines h2">
+            <span class="ln">
+              <span>{p.companion.title}</span>
+            </span>
+          </h2>
+          <p class="lead mt-6" data-rv>
+            {p.companion.summary}
+          </p>
+        </div>
+        <div class="mt-8">
+          <Shots id="companion-shots" images={p.companion.images} title={`${p.title}: ${p.companion.title}`} platform={p.companion.platform} />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    !own && p.businessResult && (
+      <section class="wrap sec">
+        <div class="note" data-rv>
+          <p class="eyebrow">{t('caseStudy.businessImpact')}</p>
+          <p class="max-w-[60ch] !text-ink font-display text-[clamp(1.25rem,2vw,1.6rem)] leading-snug font-semibold tracking-tight">{p.businessResult}</p>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    quote && (
+      <section class="wrap sec grid gap-6">
+        <figure class:list={['quote', quote.text.length > 180 && 'quote-long']} data-rv="scale">
+          <blockquote lang={quote.lang !== lang ? quote.lang : undefined}>“{quote.text}”</blockquote>
+          <figcaption>
+            <strong>{quote.name}</strong>, {quote.by}
+            {quote.translated && <span class="block text-sm">{t('caseStudy.quoteTranslatedEs')}</span>}
+          </figcaption>
+        </figure>
+        {secondQuote && (
+          <figure class="quote" data-rv="scale">
+            <blockquote lang={secondQuote.lang !== lang ? secondQuote.lang : undefined}>“{secondQuote.text}”</blockquote>
+            <figcaption>
+              <strong>{secondQuote.name}</strong>, {secondQuote.by}
+              {secondQuote.translated && <span class="block text-sm">{t('caseStudy.quoteTranslatedEs')}</span>}
+            </figcaption>
+          </figure>
+        )}
+      </section>
+    )
+  }
+
+  {
+    hasTech && (
+      <section class="wrap sec">
+        <div class="faq" data-rv>
+          <details>
+            <summary>
+              <span>
+                {t('caseStudy.technicalDetails')}
+                <small class="mt-1 block font-sans text-sm font-normal tracking-normal text-muted">{t('caseStudy.technicalDetailsSub')}</small>
+              </span>
+              <i aria-hidden="true" />
+            </summary>
+            <div class="faq-a !max-w-none grid gap-8">
+              {p.techStack.length > 0 && (
+                <div>
+                  <h3 class="eyebrow">{t('caseStudy.techStack')}</h3>
+                  <ul class="chips mt-3">
+                    {p.techStack.map((tech) => (
+                      <li class="chip">{tech}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {architecture.length > 0 && (
+                <div>
+                  <h3 class="eyebrow">{t('caseStudy.underTheHood')}</h3>
+                  <dl class="mt-3 grid gap-4 md:grid-cols-2">
+                    {architecture.map((note) => (
+                      <div>
+                        <dt class="font-semibold text-ink">{note.area}</dt>
+                        {note.detail && <dd class="mt-1 text-[0.95rem]">{note.detail}</dd>}
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              )}
+              {highlights.length > 0 && (
+                <div>
+                  <h3 class="eyebrow">{t('caseStudy.notableEngineering')}</h3>
+                  <ul class="mt-3 grid max-w-[80ch] gap-2 text-[0.95rem]">
+                    {highlights.map((item) => (
+                      <li class="flex gap-2">
+                        <Icon name="check" class="mt-1 size-4 shrink-0 text-accent" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </details>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="wrap mt-[clamp(5rem,12vw,10rem)]">
+    <div class="cta night" data-glow data-rv="scale">
+      <h2 class="lines max-w-[14ch]">
+        <span class="ln"><span>{t('caseStudy.similarProject')}</span></span>
+      </h2>
+      <p class="mt-6 max-w-[40ch] text-[1.05rem] text-muted">{t('caseStudy.similarProjectBody')}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-solid" href={href(lang, '/contact/')} {...track('cta-start-project', { location: 'case-study', project: slug })}>
+          {t('caseStudy.startProject')}
+          <Icon name="arrow" class="arr" />
+        </a>
+        <a class="btn btn-line" href={whatsappHref(t, href(lang, path))} target="_blank" rel="noopener" {...track('cta-whatsapp', { location: 'case-study', project: slug })}>WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap mt-[clamp(3rem,7vw,5rem)]">
+    {
+      p.forOwners ? (
+        <a class="next" href={href(lang, '/direct/')}>
+          <span>
+            <span class="eyebrow">{t('caseStudy.nextDirectLabel')}</span>
+            <strong>{t('caseStudy.nextDirect')}</strong>
+          </span>
+          <Icon name="arrow" class="arr size-7 shrink-0" />
+        </a>
+      ) : (
+        next.slug !== slug && (
+          <a class="next" href={href(lang, `/work/${next.slug}/`)}>
+            <span>
+              <span class="eyebrow">{t('caseStudy.nextProject')}</span>
+              <strong>{next.title}</strong>
+            </span>
+            <Icon name="arrow" class="arr size-7 shrink-0" />
+          </a>
+        )
+      )
+    }
+  </div>
+</Base>
