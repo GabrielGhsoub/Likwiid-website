@@ -1,0 +1,245 @@
+/* Likwiid Home: the screen switcher. One wall screen frame, a row of pictures inside it that
+   scrolls sideways and stops on each one, named buttons above and one caption below.
+   scripts/lhome.ts keeps the buttons, the caption and the count in step with the picture shown.
+   With no script the buttons and arrows are hidden and the row still scrolls. */
+@layer components {
+  .lh-sw {
+    max-width: 64rem;
+    margin: clamp(2rem, 4vw, 3rem) auto 0;
+  }
+  /* The buttons: a pill-shaped strip, as on the wall screen itself. */
+  .lh-tabs {
+    display: flex;
+    gap: 0.25rem;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 1.25rem;
+    padding: 0.3rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 6%, transparent);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .lh-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .lh-tab {
+    flex: none;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.05rem;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    color: var(--muted);
+    cursor: pointer;
+    transition:
+      background-color 0.25s,
+      color 0.25s;
+  }
+  .lh-tab:hover {
+    color: var(--ink);
+  }
+  .lh-tab[aria-current="true"] {
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  /* The row of pictures inside the frame. It stays left to right in every language. */
+  .lh-track {
+    position: relative;
+    display: flex;
+    height: 100%;
+    overflow: auto hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .lh-track::-webkit-scrollbar {
+    display: none;
+  }
+  .lh-slide {
+    flex: 0 0 100%;
+    height: 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .lh-slide > button {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: zoom-in;
+  }
+
+  /* Under the frame: the caption of the picture shown, then the arrows and the count. */
+  .lh-sw-foot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem 2rem;
+    align-items: start;
+    margin-top: 1.1rem;
+  }
+  /* One caption shows at a time. Room for a title and two lines is kept, so most changes of
+     picture leave the page below where it was; a longer caption takes the lines it needs. */
+  .lh-caps {
+    min-height: 4.5rem;
+  }
+  .lh-cap {
+    display: none;
+    max-width: 62ch;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .lh-cap.is-on {
+    display: block;
+  }
+  .lh-cap strong {
+    display: block;
+    margin-bottom: 0.15rem;
+    font-family: var(--font-display);
+    font-size: 1.08rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  /* The pictures run left to right in every language, so their buttons and arrows do too. */
+  .lh-sw-nav,
+  .lh-tabs {
+    direction: ltr;
+  }
+  .lh-sw-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .lh-count {
+    min-width: 3.2rem;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+    direction: ltr;
+  }
+  /* A round button: an arrow, or the sign for a larger picture. */
+  .lh-round {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent);
+    color: var(--ink);
+    cursor: pointer;
+    transition:
+      background-color 0.25s,
+      opacity 0.25s;
+  }
+  .lh-round:not([aria-disabled="true"]):hover {
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+  }
+  .lh-round[aria-disabled="true"] {
+    opacity: 0.32;
+    cursor: default;
+  }
+  .lh-round svg {
+    width: 1.15rem;
+    height: 1.15rem;
+  }
+  /* On a phone the arrows come first, under the thumb, and the caption takes the full width.
+     The strip of buttons runs to the edges of the page and scrolls. */
+  @media (max-width: 47.99rem) {
+    .lh-sw-foot {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .lh-caps {
+      min-height: 4.9rem;
+    }
+    .lh-sw-nav {
+      order: -1;
+      justify-content: center;
+    }
+    .lh-tabs {
+      width: auto;
+      max-width: none;
+      margin-inline: calc(var(--gut) * -1);
+      padding-inline: var(--gut);
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+    }
+    .lh-tab:not([aria-current="true"]) {
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+  }
+  /* No script: nothing to press, and every caption is listed. */
+  html:not(.js) :is(.lh-tabs, .lh-sw-nav) {
+    display: none;
+  }
+  html:not(.js) .lh-cap {
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+}
+
+@layer components {
+  /* ---------- A part of a screen, cut out and shown larger ---------- */
+  /* No device frame: a thin edge marks it as a detail of a screen, not a screen. */
+  /* The row is kept narrow: each close-up is drawn at about half the size it was cut at, so it
+     stays sharp on a dense screen. */
+  .lh-details {
+    display: grid;
+    gap: 2.5rem 1.5rem;
+    max-width: 58rem;
+    margin-top: clamp(2.5rem, 6vw, 4.5rem);
+    margin-inline: auto;
+  }
+  @media (min-width: 48rem) {
+    .lh-details {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .lh-detail-pic {
+    position: relative;
+    overflow: clip;
+    border-radius: clamp(0.9rem, 2vw, 1.4rem);
+    background: #0b0d0e;
+  }
+  .lh-detail-pic::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+    pointer-events: none;
+  }
+  .lh-detail-pic img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .lh-detail figcaption {
+    margin-top: 1.1rem;
+  }
+  .lh-detail h3 {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    letter-spacing: -0.03em;
+  }
+  .lh-detail :is(p, blockquote) {
+    margin-top: 0.5rem;
+    max-width: 52ch;
+    font-size: 0.98rem;
+    color: var(--muted);
+  }
+  .lh-detail blockquote {
+    padding-inline-start: 0.9rem;
+    border-inline-start: 2px solid var(--accent);
+    color: color-mix(in srgb, var(--ink) 82%, transparent);
+  }
+  .lh-detail .lh-small {
+    font-size: 0.85rem;
+  }
+}
