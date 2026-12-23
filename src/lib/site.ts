@@ -56,9 +56,13 @@ export function directDemoHref(lang: Lang, backPath: string, slug = 'quinta-likw
   return withReturn(`${DEMOS.direct}/p/${slug}?lang=${demoLang}`, href(lang, backPath))
 }
 
-/** A Likwiid Frame demo portfolio. */
+// Ana's portfolio is Portuguese first and also in English and Spanish; Studio's has English and French.
+const FRAME_DEMO_LANGS: Record<string, readonly string[]> = { 'ana-likwiid': ['en', 'pt', 'es'], 'studio-likwiid': ['en', 'fr'] }
+
+/** A Likwiid Frame demo portfolio, in the visitor's language when it has it. */
 export function frameDemoHref(lang: Lang, backPath: string, slug = 'ana-likwiid', kind: 'p' | 'admin' = 'p'): string {
-  return withReturn(`${DEMOS.frame}/${kind}/${slug}`, href(lang, backPath))
+  const demoLang = FRAME_DEMO_LANGS[slug]?.includes(lang) ? lang : 'en'
+  return withReturn(`${DEMOS.frame}/${kind}/${slug}?lang=${demoLang}`, href(lang, backPath))
 }
 
 /** Share pictures with translated words exist in these languages; every other one uses the English picture. */
