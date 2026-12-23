@@ -181,6 +181,21 @@
       scale 0.3s var(--ease-flow),
       translate 0.5s var(--ease-flow);
   }
+  /* The narrowest phones: columns may not grow past the screen, and a long label takes two lines. */
+  @media (max-width: 22rem) {
+    main .grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .btn {
+      max-width: 100%;
+      height: auto;
+      min-height: 3.25rem;
+      padding: 0.6rem 1.15rem;
+      line-height: 1.2;
+      text-align: center;
+      white-space: normal;
+    }
+  }
   /* A press answers at once: in without a transition, out on a soft one. */
   .btn:active,
   .icon-btn:active {
@@ -886,6 +901,15 @@
     line-height: 0.96;
     letter-spacing: -0.045em;
   }
+  @media (max-width: 22rem) {
+    .cta {
+      padding-inline: 1.4rem;
+    }
+    .cta h2 {
+      font-size: 1.95rem;
+      line-height: 1.02;
+    }
+  }
   /* ---------- Product pages ---------- */
   .sec {
     margin-top: clamp(5rem, 12vw, 10rem);
@@ -956,10 +980,10 @@
     bottom: 12%;
     width: clamp(6.5rem, 19vw, 15rem);
   }
-  /* On a narrow phone the phone picture stands taller than the wall screen behind it:
+  /* On a narrow phone the phone picture stands taller than the screen behind it:
      leave it room so it does not reach the buttons above. */
   @media (max-width: 30rem) {
-    .stage-shots:has(> .wall + .phone) {
+    .stage-shots:has(> :is(.wall, .browser) + .phone) {
       margin-top: 6.5rem;
     }
   }

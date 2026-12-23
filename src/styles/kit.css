@@ -98,12 +98,29 @@
   }
   .dcard-media {
     margin-top: 1.5rem;
-    padding-inline-start: 1.6rem;
-    aspect-ratio: 16 / 9;
+    padding: 0 1.6rem 1.6rem;
   }
-  .dcard-media .browser {
-    width: 112%;
+  .dcard-media > * {
     transition: translate 0.9s var(--ease-flow);
+  }
+  /* On a phone: the demo on a phone, standing on the floor of the card. */
+  @media (max-width: 47.99rem) {
+    .dcard-media {
+      height: 24rem;
+      padding-bottom: 0;
+    }
+    .dcard-media .browser {
+      display: none;
+    }
+    .dcard-media .phone {
+      width: min(100%, 15.5rem);
+      margin-inline: auto;
+    }
+  }
+  @media (min-width: 48rem) {
+    .dcard-media .phone {
+      display: none;
+    }
   }
   @media (hover: hover) {
     .dcard:hover {
@@ -111,10 +128,7 @@
       box-shadow: 0 40px 70px -40px rgb(var(--shadow) / 0.45);
     }
     .dcard:hover .browser {
-      translate: -0.6rem -0.6rem;
-    }
-    [dir="rtl"] .dcard:hover .browser {
-      translate: 0.6rem -0.6rem;
+      translate: 0 -0.4rem;
     }
     .dcard:hover .pcard-go {
       background: var(--accent);
@@ -551,7 +565,7 @@
     gap: 1rem;
   }
   .mock dd {
-    white-space: nowrap;
+    text-align: end;
   }
   .mock dt {
     color: var(--muted);
@@ -571,7 +585,7 @@
   }
   .cal {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 0.2rem;
     text-align: center;
     font-size: 0.78rem;
@@ -815,8 +829,13 @@
     padding-block: 2rem;
     border-block: 1px solid var(--line);
   }
+  .next > span {
+    min-width: 0;
+  }
   .next strong {
     display: block;
+    overflow-wrap: break-word;
+    hyphens: auto;
     margin-top: 0.4rem;
     font-family: var(--font-display);
     font-size: clamp(1.6rem, 3.4vw, 2.75rem);
