@@ -1,3 +1,4 @@
+import { prefetch } from 'astro:prefetch'
 import { captureAttribution } from './attribution'
 import { initMotion, markEnergy } from './motion'
 // Everything the site does in the browser. No framework: a few small behaviours, each
@@ -332,6 +333,47 @@ function initDemoLinks() {
   })
 }
 
+// ---------- Clicks are counted without holding them up ----------
+// The count leaves on its own (it outlives the page), so a link opens the moment it is pressed.
+function initTracking() {
+  document.addEventListener('click', (e) => {
+    const el = (e.target as Element | null)?.closest?.<HTMLElement>('[data-track]')
+    if (!el || e.defaultPrevented) return
+    try {
+      window.umami?.track(el.dataset.track ?? '', JSON.parse(el.dataset.trackWith ?? '{}'))
+    } catch {}
+  })
+}
+
+// ---------- The next page is fetched before it is asked for ----------
+// A mouse gives notice by hovering, which Astro already uses. A finger gives none, so on a touch
+// screen the main buttons and cards fetch their page as they come into view, and any other link
+// as the finger lands. Astro skips it all on a slow connection or when data saving is on.
+function initEarlyFetch() {
+  const ours = (a: HTMLAnchorElement) => a.origin === location.origin && a.pathname !== location.pathname
+  document.addEventListener(
+    'touchstart',
+    (e) => {
+      const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href]')
+      if (a && ours(a)) prefetch(a.href, { ignoreSlowConnection: true })
+    },
+    { passive: true },
+  )
+  if (fine || !('IntersectionObserver' in window)) return
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue
+      io.unobserve(e.target)
+      prefetch((e.target as HTMLAnchorElement).href)
+    }
+  })
+  const start = () => {
+    for (const a of all<HTMLAnchorElement>('main a:is(.btn, .feat, .wcard, .card)[href]')) if (ours(a)) io.observe(a)
+  }
+  if (document.readyState === 'complete') start()
+  else addEventListener('load', start, { once: true })
+}
+
 // Screen recordings play while they are on screen and rest when they are not. A reader who
 // asked for less motion gets the still picture and the player's own controls instead.
 function initVideos() {
@@ -394,6 +436,8 @@ initMarks()
 initGlow()
 initRails()
 initDemoLinks()
+initTracking()
+initEarlyFetch()
 initMotion()
 initVideos()
 captureAttribution()

@@ -33,11 +33,12 @@ export function whatsappHref(t: T, path: string): string {
   return `${SITE.whatsapp}?text=${encodeURIComponent(t('whatsapp.prefill', { page }))}`
 }
 
-/** Attributes that make Umami count a click, e.g. {...track('cta-whatsapp', { location: 'footer' })}. */
+/**
+ * Attributes that make the page script count a click, e.g. {...track('cta-whatsapp', { location: 'footer' })}.
+ * Not Umami's own data-umami-event: on a link, that one holds the click back until its server answers.
+ */
 export function track(event: string, data?: Record<string, string>): Record<string, string> {
-  const attrs: Record<string, string> = { 'data-umami-event': event }
-  for (const [key, value] of Object.entries(data ?? {})) attrs[`data-umami-event-${key}`] = value
-  return attrs
+  return data ? { 'data-track': event, 'data-track-with': JSON.stringify(data) } : { 'data-track': event }
 }
 
 // Languages the Direct demo ships with. French and Italian readers get the English demo.
