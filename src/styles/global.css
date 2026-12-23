@@ -175,10 +175,21 @@
     font-size: 0.975rem;
     white-space: nowrap;
     transition:
-      background-color 0.3s,
-      color 0.3s,
-      border-color 0.3s,
+      background-color 0.15s,
+      color 0.15s,
+      border-color 0.15s,
+      scale 0.3s var(--ease-flow),
       translate 0.5s var(--ease-flow);
+  }
+  /* A press answers at once: in without a transition, out on a soft one. */
+  .btn:active,
+  .icon-btn:active {
+    scale: 0.96;
+    transition-duration: 0s;
+  }
+  :is(a.feat, a.wcard, a.dcard, a.card):active {
+    scale: 0.985;
+    transition-duration: 0s;
   }
   .btn-sm {
     height: 2.6rem;
