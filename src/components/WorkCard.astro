@@ -2,6 +2,7 @@
 // One project: its picture in a phone or a browser, its name, whose it is, and its state.
 import { href, type Lang } from '../i18n'
 import { track } from '../lib/site'
+import { imageSize } from '../lib/images'
 import { cardSrcset, type WorkCardData } from '../lib/projects'
 
 interface Props {
@@ -11,6 +12,8 @@ interface Props {
   i?: number
 }
 const { lang, card, location, i = 0 } = Astro.props
+// The picture's own pixel size, so the browser knows its shape before it has loaded.
+const size = await imageSize(card.src)
 ---
 
 <a class="wcard" href={href(lang, `/work/${card.slug}/`)} data-rv style={`--i:${Math.min(i, 5)}`} draggable="false" {...track('case-study-open', { project: card.slug, location })}>
@@ -18,7 +21,7 @@ const { lang, card, location, i = 0 } = Astro.props
     {
       card.phone ? (
         <div class="phone">
-          <img src={card.src} srcset={cardSrcset(card.src)} sizes="200px" alt="" loading="lazy" decoding="async" draggable="false" />
+          <img src={card.src} srcset={cardSrcset(card.src)} sizes="200px" width={size?.width} height={size?.height} alt="" loading="lazy" decoding="async" draggable="false" />
         </div>
       ) : (
         <div class="browser">
@@ -27,7 +30,7 @@ const { lang, card, location, i = 0 } = Astro.props
             <i />
             <i />
           </div>
-          <img src={card.src} srcset={cardSrcset(card.src)} sizes="460px" alt="" loading="lazy" decoding="async" draggable="false" />
+          <img src={card.src} srcset={cardSrcset(card.src)} sizes="460px" width={size?.width} height={size?.height} alt="" loading="lazy" decoding="async" draggable="false" />
         </div>
       )
     }
