@@ -1,5 +1,5 @@
 import { captureAttribution } from './attribution'
-import { initMotion } from './motion'
+import { initMotion, markEnergy } from './motion'
 // Everything the site does in the browser. No framework: a few small behaviours, each
 // started only if its element is on the page. All motion respects "reduce motion".
 
@@ -30,7 +30,8 @@ function initTheme() {
     }
     window.umami?.track('theme-toggle', { to: next })
     if (reduced || !document.startViewTransition) return apply()
-    // The new colours spread out in a circle from the button.
+    // The new colours spread out in a circle from the button. Quick, because the page cannot
+    // be clicked until it is over.
     const r = button.getBoundingClientRect()
     const x = r.left + r.width / 2
     const y = r.top + r.height / 2
@@ -41,7 +42,7 @@ function initTheme() {
       .then(() =>
         root.animate(
           { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'] },
-          { duration: 650, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' },
+          { duration: 250, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' },
         ),
       )
       .catch(() => {})
@@ -214,27 +215,31 @@ function initMarks() {
       frame = 0
       if (!visible) return
       const time = ms / 1000
+      // 1 while the visitor is moving, easing to 0 once the pointer has been still for a while.
+      // At 0 the stems and dots sit exactly as in the logo, and no further frame is asked for.
+      const live = energy.step(ms)
       pull += (target - pull) * 0.06
       lift += (targetLift - lift) * 0.06
       stems.forEach((stem, i) => {
         const x = xs[i]
         const phase = time * 1.15 + i * 0.9
         // The foot sways; the stem keeps its S shape between a fixed top and the moving foot.
-        const foot = x - 9.36 + Math.sin(phase) * 2.6 + pull * 5
-        const c1 = x + Math.sin(phase + 1.1) * 1.4 + pull * 1.5
-        const c2 = foot + Math.sin(phase + 2.2) * 1.8
+        const foot = x - 9.36 + (Math.sin(phase) * 2.6 + pull * 5) * live
+        const c1 = x + (Math.sin(phase + 1.1) * 1.4 + pull * 1.5) * live
+        const c2 = foot + Math.sin(phase + 2.2) * 1.8 * live
         stem.setAttribute('d', 'M' + x + ' ' + TOP + 'C' + c1.toFixed(2) + ' 36 ' + c2.toFixed(2) + ' 46 ' + foot.toFixed(2) + ' ' + BOTTOM)
-        const bob = Math.sin(time * 1.6 + i * 1.3) * 1.5 - lift * 3
+        const bob = (Math.sin(time * 1.6 + i * 1.3) * 1.5 - lift * 3) * live
         dots[i].setAttribute('cy', (9.25 + bob).toFixed(2))
       })
-      frame = requestAnimationFrame(draw)
+      if (live) frame = requestAnimationFrame(draw)
     }
     const start = () => {
       if (!frame && visible) frame = requestAnimationFrame(draw)
     }
+    const energy = markEnergy(start)
     new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting
-      start()
+      if (visible) energy.stir()
     }).observe(svg)
     if (fine) {
       addEventListener(

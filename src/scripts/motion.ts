@@ -8,6 +8,41 @@ type Styled = HTMLElement | SVGElement
 
 let started = false
 
+// ---------- The big mark rests when the visitor does ----------
+// How awake the mark is, from 0 (still, exactly as in the logo) to 1. A movement of the pointer,
+// a touch, or the mark coming into view stirs it; four seconds later it eases back to 0, and the
+// loop that reads it can stop asking for frames. `wake` is called on every stir, to start that
+// loop again. Both of the mark's loops (the stems in site.ts, the dots here) read one of these.
+const REST_AFTER = 4000
+export function markEnergy(wake: () => void) {
+  let level = 0
+  let stirred = -REST_AFTER
+  let before = 0
+  const stir = () => {
+    stirred = performance.now()
+    wake()
+  }
+  addEventListener('pointermove', stir, { passive: true })
+  addEventListener('pointerdown', stir, { passive: true })
+  return {
+    stir,
+    /** Once a frame, with the frame's time. Returns the level; at 0 the loop may stop. */
+    step(ms: number) {
+      // A long gap (a hidden tab, a busy machine) counts as a quarter second at most.
+      const dt = before ? Math.min(Math.max(ms - before, 1), 250) : 16
+      before = ms
+      if (ms - stirred < REST_AFTER) {
+        level = 1 - (1 - level) * Math.exp(-dt / 220)
+      } else {
+        level *= Math.exp(-dt / 170)
+        // Too small to see: call it rest, and start the clock afresh at the next stir.
+        if (level < 0.004) level = before = 0
+      }
+      return level
+    },
+  }
+}
+
 export function initMotion() {
   if (started || matchMedia('(prefers-reduced-motion: reduce)').matches) return
   started = true
@@ -111,20 +146,27 @@ export function initMotion() {
     let speed = 0
     let goal = 0
     const tick = (ms: number) => {
+      if (!on) return false
       const time = ms / 1000
+      // Fades the float, the lean and the stretch out together once the pointer has been still
+      // (see markEnergy). At rest the inline style goes, and the loop sleeps.
+      const live = energy.step(ms)
       speed = (speed + (goal - lean) * 0.02) * 0.88
       lean += speed
       dots.forEach((dot, i) => {
-        const across = Math.sin(time * 0.8 + i * 2.1) * 0.9 + lean * 2.6
+        const across = (Math.sin(time * 0.8 + i * 2.1) * 0.9 + lean * 2.6) * live
         // Same rhythm as the bob in site.ts: tallest while the dot is moving fastest.
-        const tall = 1 + Math.cos(time * 1.6 + i * 1.3) * 0.035
-        dot.style.transform = 'translate(' + across.toFixed(2) + 'px,0) scale(' + (2 - tall).toFixed(3) + ',' + tall.toFixed(3) + ')'
+        const tall = 1 + Math.cos(time * 1.6 + i * 1.3) * 0.035 * live
+        dot.style.transform = live ? 'translate(' + across.toFixed(2) + 'px,0) scale(' + (2 - tall).toFixed(3) + ',' + tall.toFixed(3) + ')' : ''
       })
-      return on
+      return live > 0
     }
+    const energy = markEnergy(() => {
+      if (on) run(tick)
+    })
     watch(svg, (visible) => {
       on = visible
-      if (on) run(tick)
+      if (on) energy.stir()
     })
     if (fine) {
       addEventListener(
