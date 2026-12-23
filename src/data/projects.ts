@@ -436,9 +436,9 @@ const projectCatalog: Project[] = [
 const leadProjectIds = [
   'escuela-nautica-valencia',
   'gite-de-la-gorge',
-  'padel-booking',
   'parallel',
   'gcg-website',
+  'padel-booking',
   'rag-regulation',
   'basemile',
   'plateclimb',
