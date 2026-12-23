@@ -1,0 +1,128 @@
+/* Likwiid Home: the first screen and the layout of the page's sections. Everything here sits
+   under .lh, the class the page wraps itself in, so no other page is touched. */
+@layer components {
+  /* Long words stay whole unless the text itself marks where to break them. */
+  .lh :is(h1, h2, h3) {
+    hyphens: manual;
+  }
+
+  /* ---------- The first screen: the words beside the wall screen and the phone ---------- */
+  .lh .lh-hero {
+    padding: clamp(1.75rem, 4.2vw, 3.5rem) clamp(1.25rem, 4.2vw, 3.5rem);
+  }
+  .lh-hero-grid {
+    display: grid;
+    gap: clamp(2rem, 5vw, 3.5rem);
+    align-items: center;
+  }
+  @media (min-width: 72rem) {
+    .lh-hero-grid {
+      grid-template-columns: minmax(0, 0.66fr) minmax(0, 1fr);
+    }
+  }
+  /* Each sentence of the headline keeps to one line: the page gives the width of the longest
+     one in ems (--fit) and the type shrinks until it fits the column. */
+  .lh-hero-text {
+    container-type: inline-size;
+  }
+  .lh .lh-hero h1 {
+    max-width: none;
+    font-size: min(clamp(2rem, 4.3vw, 3.7rem), 100cqi / var(--fit, 9));
+    line-height: 1.02;
+  }
+  /* The wall screen with the phone at its left edge, in every language: the pictures read
+     left to right, and that edge of the screen holds only the menu rail. The phone covers the
+     bezel and a sliver of the rail, never a figure. */
+  .lh-hero-shots {
+    position: relative;
+    direction: ltr;
+    width: min(100%, 56rem);
+    margin-inline: auto;
+    padding: 0 0 5.5% 17.5%;
+  }
+  .lh-hero-shots .lh-phone {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    width: 19.5%;
+  }
+  /* On a phone the wall screen stands alone, as wide as the card allows. */
+  @media (max-width: 39.99rem) {
+    .lh .lh-hero {
+      margin-inline: calc(0.75rem - var(--gut));
+      padding-inline: 0.5rem;
+      padding-bottom: 0.5rem;
+    }
+    .lh-hero-text {
+      padding-inline: 0.75rem;
+    }
+    .lh-hero-shots {
+      padding: 0;
+    }
+    .lh-hero-shots .lh-phone {
+      display: none;
+    }
+  }
+  /* The note under the first screen. */
+  .lh-demo {
+    margin-top: 1rem;
+    max-width: 78ch;
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+}
+
+@layer components {
+  /* ---------- The bill: the phone's list of who uses what, and one circuit up close ---------- */
+  .lh-bill {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+    gap: clamp(1rem, 3vw, 2rem);
+    align-items: center;
+    max-width: 36rem;
+    margin-inline: auto;
+  }
+  @media (max-width: 39.99rem) {
+    .lh-bill {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+    /* One picture here on a phone: the circuit, which reads at this size. */
+    .lh-bill > * {
+      width: min(100%, 15rem);
+      margin-inline: auto;
+    }
+    .lh-bill > .lh-bill-phone {
+      display: none;
+    }
+  }
+  /* The note about prices: the plan on one side, what to expect from it on the other. */
+  .lh .lh-note2 {
+    display: grid;
+    gap: 1.5rem clamp(2rem, 5vw, 4rem);
+    align-items: center;
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+  }
+  @media (min-width: 56rem) {
+    .lh .lh-note2 {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+  }
+  .lh .lh-note2 .saving {
+    margin-top: 0;
+  }
+  /* A note with its title on one side and its text on the other. */
+  .lh .lh-note-row {
+    align-items: start;
+  }
+  @media (min-width: 56rem) {
+    .lh .lh-note-row {
+      grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
+    }
+    .lh .lh-note-row p {
+      margin-top: 0;
+      max-width: 78ch;
+    }
+  }
+}

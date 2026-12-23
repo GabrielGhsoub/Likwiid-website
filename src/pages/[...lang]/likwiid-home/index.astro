@@ -3,6 +3,8 @@ import Base from '../../../layouts/Base.astro'
 import Icon from '../../../components/Icon.astro'
 import Cta from '../../../components/Cta.astro'
 import Faq from '../../../components/Faq.astro'
+import Panel from '../../../components/Panel.astro'
+import PanelPhone from '../../../components/PanelPhone.astro'
 import { href, langPaths, tx, useT, type Lang } from '../../../i18n'
 import { ogImageFor, track } from '../../../lib/site'
 import { breadcrumbs, faqPage, service } from '../../../lib/seo'
@@ -21,6 +23,28 @@ const faq = ['internet', 'switch', 'bill', 'solar', 'brand', 'existing', 'iphone
 }))
 type Entry = { title: string; desc: string }
 const title = t('lhome.heroTitle')
+// The headline is a few short sentences: each one gets a line of its own.
+const titleLines = title.split(/(?<=\.)\s+/)
+// The headline is sized so its longest sentence fits on one line. A rough width for each
+// character of the display face, in ems, is enough to tell the styles how long that is.
+const emWidth = (text: string) =>
+  [...text].reduce(
+    (sum, c) =>
+      sum +
+      (/[\s.,'’:;!·،-]/.test(c)
+        ? 0.1
+        : /[iljtfrI]/.test(c)
+          ? 0.27
+          : /[mwMW]/.test(c)
+            ? 0.92
+            : /[\u0600-\u06ff]/.test(c)
+              ? 0.46
+              : c !== c.toLowerCase()
+                ? 0.68
+                : 0.58),
+    0,
+  )
+const titleFit = (Math.max(...titleLines.map(emWidth)) * 1.05).toFixed(2)
 const facts = [1, 2, 3].map((n) => ({ title: t(`lhome.local${n}Title`), desc: t(`lhome.local${n}Desc`) }))
 const steps = [1, 2, 3, 4].map((n) => ({ title: t(`lhome.how${n}Title`), desc: t(`lhome.how${n}Desc`) }))
 const list = (key: string) => tx<string[]>(lang, `lhome.${key}`, [])
@@ -38,7 +62,28 @@ const sources = [
   { key: 'srcGenerator', y: 62.5, icon: 'M13 3 5 13h6l-1 8 8-10h-6l1-8Z' },
   { key: 'srcGrid', y: 87.5, icon: 'M12 3 7 21M12 3l5 18M8.5 9h7M7.7 14h8.6M5 7h14' },
 ]
-const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem) 50vw, 110vw', big: '(min-width: 48rem) 60vw, 110vw' }
+// The pictures of the screen switcher, in the order of its buttons: the button's word, the
+// picture, and the line shown under the frame (a title where the page has one, then the text).
+const screens = [
+  { shot: 'overview', tab: t('lhome.tabEnergy'), title: '', text: t('lhome.overviewCaption'), alt: t('lhome.overviewAlt') },
+  { shot: 'solar', tab: t('lhome.srcSolar'), title: t('lhome.solarEyebrow'), text: t('lhome.solarBody'), alt: t('lhome.solarAlt') },
+  { shot: 'ahead', tab: t('lhome.aheadTitle'), title: t('lhome.aheadTitle'), text: t('lhome.aheadDesc'), alt: t('lhome.aheadAlt') },
+  { shot: 'circuits', tab: t('lhome.tabCircuits'), title: t('lhome.circuitsTitle'), text: t('lhome.circuitsDesc'), alt: t('lhome.circuitsAlt') },
+  { shot: 'internet', tab: t('lhome.internetTitle'), title: t('lhome.internetTitle'), text: t('lhome.internetDesc'), alt: t('lhome.internetAlt') },
+  { shot: 'weather', tab: t('lhome.weatherTitle'), title: t('lhome.weatherTitle'), text: t('lhome.weatherDesc'), alt: t('lhome.weatherAlt') },
+  { shot: 'evening', tab: t('lhome.tabEvening'), title: t('lhome.eveningTitle'), text: t('lhome.eveningDesc'), alt: t('lhome.eveningAlt') },
+].map((s) => ({ ...s, ...wallShot(s.shot) }))
+const DIR = '/images/projects/pie-home'
+// Small line drawings for this page's own buttons. They follow the pictures, which read left
+// to right in every language, so they are not mirrored like the site's arrows.
+const line = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': '1.9', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' } as const
+const GROW = 'M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7'
+const sizes = {
+  wide: '(min-width: 64rem) 62rem, 92vw',
+  tile: '(min-width: 48rem) 50vw, 110vw',
+  big: '(min-width: 48rem) 60vw, 110vw',
+  hero: '(min-width: 72rem) 40vw, (min-width: 40rem) 70vw, 92vw',
+}
 ---
 
 <Base
@@ -53,31 +98,47 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
     faqPage(lang, path, faq),
   ]}
 >
+  <div class="lh">
   <div class="wrap">
-    <section class="stage" data-glow>
-      <p class="eyebrow rise">{t('lhome.eyebrow')}</p>
-      <p class="rise mt-6 font-display text-xl font-semibold tracking-tight" style="--i:1;view-transition-name:title-pie">Likwiid Home</p>
-      <h1 class="lines now mt-3">
-        <span class="ln"><span style="--i:1">{title.slice(0, -1)}<span class="stop">{title.slice(-1)}</span></span></span>
-      </h1>
-      <p class="rise muted mt-6 max-w-[52ch] text-[1.1rem]" style="--i:3">{t('lhome.heroSub')}</p>
-      <div class="rise mt-8 flex flex-wrap gap-3" style="--i:4">
-        <a class="btn btn-solid" href={href(lang, '/contact/')} data-magnet {...track('cta-start-project', { location: 'likwiid-home-hero' })}>
-          {t('lhome.ctaPlan')}
-          <Icon name="arrow" class="arr" />
-        </a>
-        <a class="btn btn-line" href="#sources">{t('lhome.ctaSee')}</a>
-      </div>
-      <div class="stage-shots rise" style="--i:5">
-        <div class="wall">
-          <img src={wall.src} srcset={wall.srcSet} sizes={sizes.wide} width={wall.width} height={wall.height} alt={t('lhome.wallHeroAlt')} fetchpriority="high" />
+    <section class="stage lh-hero" data-glow>
+      <div class="lh-hero-grid">
+        <div class="lh-hero-text">
+          <p class="eyebrow rise">{t('lhome.eyebrow')}</p>
+          <p class="rise mt-5 font-display text-xl font-semibold tracking-tight" style="--i:1;view-transition-name:title-pie">Likwiid Home</p>
+          <h1 class="lines now mt-3" style={`--fit:${titleFit}`}>
+            {
+              titleLines.map((line, n) => (
+                <span class="ln">
+                  <span style={`--i:${n + 1}`}>
+                    {n === titleLines.length - 1 ? [line.slice(0, -1), <span class="stop">{line.slice(-1)}</span>] : `${line} `}
+                  </span>
+                </span>
+              ))
+            }
+          </h1>
+          <p class="rise muted mt-5 max-w-[52ch] text-[1.05rem]" style="--i:3">{t('lhome.heroSub')}</p>
+          <div class="rise mt-7 flex flex-wrap gap-3" style="--i:4">
+            <a class="btn btn-solid" href={href(lang, '/contact/')} data-magnet {...track('cta-start-project', { location: 'likwiid-home-hero' })}>
+              {t('lhome.ctaPlan')}
+              <Icon name="arrow" class="arr" />
+            </a>
+            <a class="btn btn-line" href="#sources">{t('lhome.ctaSee')}</a>
+          </div>
         </div>
-        <div class="phone drift" style="--drift:2rem">
-          <img src={phone.src} srcset={phone.srcSet} sizes="(min-width: 64rem) 15rem, 19vw" width={phone.width} height={phone.height} alt={t('lhome.phoneHeroAlt')} />
+        <div class="lh-hero-shots">
+          <Panel>
+            <img src={wall.src} srcset={wall.srcSet} sizes={sizes.hero} width={wall.width} height={wall.height} alt={t('lhome.wallHeroAlt')} fetchpriority="high" />
+          </Panel>
+          <PanelPhone>
+            <img src={phone.src} srcset={phone.srcSet} sizes="(min-width: 72rem) 9vw, 14vw" width={phone.width} height={phone.height} alt={t('lhome.phoneHeroAlt')} loading="lazy" decoding="async" />
+          </PanelPhone>
         </div>
       </div>
     </section>
-    <p class="mt-4 text-sm text-muted" data-rv>{t('lhome.demoNote')}</p>
+    <p class="lh-demo">
+      {t('lhome.demoNote')}
+      {lang !== 'en' && ` ${t('lhome.demoLang')}`}
+    </p>
 
     <dl class="nums nums-lh" data-stagger>
       {
@@ -138,57 +199,80 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         </div>
       </div>
     </div>
-    <figure class="wide-shot" data-rv="wipe">
-      <div class="wall">
-        <img src={wallShot('overview').src} srcset={wallShot('overview').srcSet} sizes={sizes.wide} width="1600" height="938" alt={t('lhome.overviewAlt')} loading="lazy" decoding="async" />
-      </div>
-      <figcaption>{t('lhome.overviewCaption')}</figcaption>
-    </figure>
   </section>
 
-  <section class="wrap sec" aria-labelledby="solar-title">
-    <p class="eyebrow" data-rv>{t('lhome.solarEyebrow')}</p>
-    <h2 id="solar-title" class="lines h2 mt-5 max-w-[20ch]">
-      <span class="ln"><span>{t('lhome.solarTitle')}</span></span>
-    </h2>
-    <p class="mt-5 max-w-[56ch] text-muted" data-rv>{t('lhome.solarBody')}</p>
-    <div class="bento mt-10">
-      <article class="tile tile-wide" data-glow data-rv>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('solar').src} srcset={wallShot('solar').srcSet} sizes={sizes.big} width="1600" height="938" alt={t('lhome.solarAlt')} loading="lazy" decoding="async" />
-          </div>
+  <section id="wall-screen" class="wrap sec scroll-mt-24" aria-labelledby="screens-title">
+    <div>
+      <p class="eyebrow" data-rv>{t('lhome.tourEyebrow')}</p>
+      <h2 id="screens-title" class="lines h2 mt-5">
+        <span class="ln"><span>{t('lhome.switchTitle')}</span></span>
+      </h2>
+      <p class="mt-5 max-w-[56ch] text-muted" data-rv>{t('lhome.tourBody')}</p>
+    </div>
+    <div class="lh-sw" data-sw>
+      <div class="lh-tabs" role="group" aria-label={t('lhome.tourEyebrow')} data-sw-tabs>
+        {
+          screens.map((s, n) => (
+            <button type="button" class="lh-tab" data-sw-tab aria-current={n === 0 ? 'true' : undefined}>
+              {s.tab}
+            </button>
+          ))
+        }
+      </div>
+      <Panel class="lh-bleed">
+        <div class="lh-track" data-sw-track>
+          {
+            screens.map((s) => (
+              <div class="lh-slide" data-sw-slide>
+                <button type="button" data-zoom={s.src}>
+                  <img src={s.src} srcset={s.srcSet} sizes={sizes.wide} width="1600" height="938" alt={s.alt} loading="lazy" decoding="async" />
+                  <span class="sr-only">{t('carousel.enlarge')}</span>
+                </button>
+              </div>
+            ))
+          }
         </div>
-      </article>
-      <article class="tile tile-slim" data-rv style="--i:1">
-        <div class="tip night">
-          <h3>{t('lhome.tipTitle')}</h3>
-          <blockquote>{t('lhome.tipQuote')}</blockquote>
-          <p>{t('lhome.tipNote')}</p>
+      </Panel>
+      <p class="sr-only" aria-live="polite" data-sw-live data-say={t('lhome.switchSay')}></p>
+      <div class="lh-sw-foot">
+        <div class="lh-caps">
+          {
+            screens.map((s, n) => (
+              <p class:list={['lh-cap', n === 0 && 'is-on']} data-sw-cap>
+                {s.title && <strong>{s.title}</strong>}
+                {s.text}
+              </p>
+            ))
+          }
         </div>
-      </article>
-      <article class="tile" data-glow data-rv>
-        <div class="tile-text">
-          <h3>{t('lhome.aheadTitle')}</h3>
-          <p>{t('lhome.aheadDesc')}</p>
+        <div class="lh-sw-nav">
+          <button type="button" class="lh-round" data-sw-prev aria-label={t('carousel.previous')} aria-disabled="true"><svg {...line}><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+          <span class="lh-count" data-sw-count aria-hidden="true">1 / {screens.length}</span>
+          <button type="button" class="lh-round" data-sw-next aria-label={t('carousel.next')}><svg {...line}><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+          <button type="button" class="lh-round" data-zoom-current aria-label={t('carousel.enlarge')}><svg {...line}><path d={GROW}></path></svg></button>
         </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('ahead').src} srcset={wallShot('ahead').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.aheadAlt')} loading="lazy" decoding="async" />
-          </div>
+      </div>
+    </div>
+    <div class="lh-details">
+      <figure class="lh-detail">
+        <div class="lh-detail-pic">
+          <img src={`${DIR}/detail-solar-flow.webp`} width="920" height="646" alt={t('lhome.todayCropAlt')} loading="lazy" decoding="async" />
         </div>
-      </article>
-      <article class="tile" data-glow data-rv style="--i:1">
-        <div class="tile-text">
+        <figcaption>
           <h3>{t('lhome.todayTitle')}</h3>
           <p>{t('lhome.todayDesc')}</p>
+        </figcaption>
+      </figure>
+      <figure class="lh-detail">
+        <div class="lh-detail-pic">
+          <img src={`${DIR}/detail-batteries.webp`} width="876" height="615" alt={t('lhome.tipCropAlt')} loading="lazy" decoding="async" />
         </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('today').src} srcset={wallShot('today').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.todayAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
+        <figcaption>
+          <h3>{t('lhome.tipTitle')}</h3>
+          <blockquote>{t('lhome.tipQuote')}</blockquote>
+          <p class="lh-small">{t('lhome.tipNote')}</p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -211,139 +295,85 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
           }
         </ul>
       </div>
-      <div class="pair" data-rv>
-        <div class="phone float-a">
+      <div class="lh-bill">
+        <PanelPhone class="lh-bill-phone">
           <img src={phoneShot('homes').src} srcset={phoneShot('homes').srcSet} sizes="15rem" width="720" height="1600" alt={t('lhome.homesAlt')} loading="lazy" decoding="async" />
-        </div>
+        </PanelPhone>
+        <figure class="lh-detail">
+          <div class="lh-detail-pic">
+            <img src={`${DIR}/detail-circuit.webp`} width="621" height="884" alt={t('lhome.circuitCropAlt')} loading="lazy" decoding="async" />
+          </div>
+          <figcaption>
+            <h3>{t('lhome.circuitTitle')}</h3>
+            <p>{t('lhome.circuitDesc')}</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
-    <div class="bento swipe-sm mt-14">
-      <article class="tile" data-glow data-rv>
-        <div class="tile-text">
-          <h3>{t('lhome.circuitsTitle')}</h3>
-          <p>{t('lhome.circuitsDesc')}</p>
-        </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('circuits').src} srcset={wallShot('circuits').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.circuitsAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-      <article class="tile" data-glow data-rv style="--i:1">
-        <div class="tile-text">
-          <h3>{t('lhome.circuitTitle')}</h3>
-          <p>{t('lhome.circuitDesc')}</p>
-        </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('circuit').src} srcset={wallShot('circuit').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.circuitAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-    </div>
-    <div class="note mt-5" data-rv>
-      <h3>{t('lhome.moneyTitle')}</h3>
-      <p class="max-w-[68ch]">{t('lhome.moneyBody')}</p>
+    <div class="note lh-note2" data-rv>
+      <div>
+        <h3>{t('lhome.moneyTitle')}</h3>
+        <p>{t('lhome.moneyBody')}</p>
+      </div>
       <p class="saving">{t('lhome.costSaving')}</p>
     </div>
   </section>
 
-  <section id="screens" class="wrap sec scroll-mt-24" aria-labelledby="rooms-title">
-    <p class="eyebrow" data-rv>{t('lhome.roomsEyebrow')}</p>
-    <h2 id="rooms-title" class="lines h2 mt-5">
-      <span class="ln"><span>{t('lhome.roomsTitle')}</span></span>
-    </h2>
-    <div class="bento mt-10">
-      <article class="tile tile-wide" data-glow data-rv>
-        <div class="tile-text">
-          <p>{t('lhome.roomsBody')}</p>
-        </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
+  <section id="rooms" class="wrap sec scroll-mt-24" aria-labelledby="rooms-title">
+    <div class="lh-split">
+      <div>
+        <p class="eyebrow" data-rv>{t('lhome.roomsEyebrow')}</p>
+        <h2 id="rooms-title" class="lines h2 mt-5">
+          <span class="ln"><span>{t('lhome.roomsTitle')}</span></span>
+        </h2>
+      </div>
+      <p class="text-muted" data-rv>{t('lhome.roomsBody')}</p>
+    </div>
+    <div class="lh-rooms">
+      <figure class="lh-shot">
+        <button type="button" class="lh-zoom" data-zoom={wallShot('rooms').src}>
+          <Panel tag="span" class="lh-bleed">
             <img src={wallShot('rooms').src} srcset={wallShot('rooms').srcSet} sizes={sizes.big} width="1600" height="938" alt={t('lhome.roomsAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-      <article class="tile tile-slim" data-glow data-rv style="--i:1">
-        <div class="tile-text">
+          </Panel>
+          <span class="lh-round lh-zoom-sign"><svg {...line}><path d={GROW}></path></svg><span class="sr-only">{t('carousel.enlarge')}</span></span>
+        </button>
+      </figure>
+      <div class="lh-pocket">
+        <PanelPhone>
+          <img src={phoneShot('room').src} srcset={phoneShot('room').srcSet} sizes="15rem" width="720" height="1600" alt={t('lhome.roomPhoneAlt')} loading="lazy" decoding="async" />
+        </PanelPhone>
+        <div>
           <h3>{t('lhome.roomPhoneTitle')}</h3>
           <p>{t('lhome.roomPhoneDesc')}</p>
         </div>
-        <div class="tile-phones">
-          <div class="phone">
-            <img src={phoneShot('room').src} srcset={phoneShot('room').srcSet} sizes="13rem" width="720" height="1600" alt={t('lhome.roomPhoneAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-      <article class="tile" data-glow data-rv>
-        <div class="tile-text">
-          <h3>{t('lhome.eveningTitle')}</h3>
-          <p>{t('lhome.eveningDesc')}</p>
-        </div>
-        <div class="tile-media">
-          <div class="wall tile-shot cycle">
-            <img src={wallShot('home').src} srcset={wallShot('home').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.eveningAlt')} loading="lazy" decoding="async" />
-            <img src={wallShot('evening').src} srcset={wallShot('evening').srcSet} sizes={sizes.tile} width="1600" height="938" alt="" loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-      <article class="tile tile-plain" data-glow data-rv style="--i:1">
-        <div class="tile-text">
-          <h3>{t('lhome.alertsTitle')}</h3>
-          <p>{t('lhome.alertsBody')}</p>
-          <ul class="warns">{list('alertsList').map((item, i) => <li style={`--i:${i}`}>{item}</li>)}</ul>
-        </div>
-      </article>
-    </div>
-    <figure class="wide-shot" data-rv="wipe">
-      <div class="wall">
-        <img src={wallShot('leak').src} srcset={wallShot('leak').srcSet} sizes={sizes.wide} width="1600" height="938" alt={t('lhome.leakAlt')} loading="lazy" decoding="async" />
       </div>
-    </figure>
+    </div>
 
-    <h2 class="h2 mt-20" data-rv>{t('lhome.screensTitle')}</h2>
-    <div class="bento swipe-sm mt-10">
-      <article class="tile" data-glow data-rv>
-        <div class="tile-text">
-          <h3>{t('lhome.internetTitle')}</h3>
-          <p>{t('lhome.internetDesc')}</p>
+    <div class="lh-alerts">
+      <div>
+        <p class="eyebrow" data-rv>{t('lhome.alertsEyebrow')}</p>
+        <h3 class="lh-h3 mt-5" data-rv>{t('lhome.alertsTitle')}</h3>
+        <p class="mt-4 max-w-[50ch] text-muted" data-rv>{t('lhome.alertsBody')}</p>
+        <ul class="lh-chips">{list('alertsList').map((item) => <li>{item}</li>)}</ul>
+      </div>
+      <div>
+        <figure class="lh-shot">
+          <button type="button" class="lh-zoom" data-zoom={wallShot('leak').src}>
+            <Panel tag="span" class="lh-bleed">
+              <img src={wallShot('leak').src} srcset={wallShot('leak').srcSet} sizes={sizes.big} width="1600" height="938" alt={t('lhome.leakAlt')} loading="lazy" decoding="async" />
+            </Panel>
+            <span class="lh-round lh-zoom-sign"><svg {...line}><path d={GROW}></path></svg><span class="sr-only">{t('carousel.enlarge')}</span></span>
+          </button>
+          <figcaption>{t('lhome.leakCaption')}</figcaption>
+        </figure>
+        <div class="lh-detail-pic lh-only-sm lh-leak-crop">
+          <img src={`${DIR}/detail-leak.webp`} width="545" height="488" alt={t('lhome.leakCropAlt')} loading="lazy" decoding="async" />
         </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('internet').src} srcset={wallShot('internet').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.internetAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
-      <article class="tile" data-glow data-rv style="--i:1">
-        <div class="tile-text">
-          <h3>{t('lhome.weatherTitle')}</h3>
-          <p>{t('lhome.weatherDesc')}</p>
-        </div>
-        <div class="tile-media">
-          <div class="wall tile-shot">
-            <img src={wallShot('weather').src} srcset={wallShot('weather').srcSet} sizes={sizes.tile} width="1600" height="938" alt={t('lhome.weatherAlt')} loading="lazy" decoding="async" />
-          </div>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
 
-  <section class="wrap sec" aria-labelledby="tour-title">
-    <p class="eyebrow" data-rv>{t('lhome.tourEyebrow')}</p>
-    <h2 id="tour-title" class="lines h2 mt-5">
-      <span class="ln"><span>{t('lhome.tourTitle')}</span></span>
-    </h2>
-    <p class="mt-5 max-w-[56ch] text-muted" data-rv>{t('lhome.tourBody')}</p>
-    <figure class="wide-shot" data-rv="wipe">
-      <div class="wall">
-        <video data-autoplay data-label-pause={t('lhome.videoPause')} data-label-play={t('lhome.videoPlay')} muted loop playsinline preload="none" width="1280" height="750" poster={`${VIDEO}/wall-tour-poster.jpg`} aria-label={t('lhome.tourAlt')}>
-          <source src={`${VIDEO}/wall-tour.mp4`} type="video/mp4" />
-        </video>
-      </div>
-    </figure>
-  </section>
-
-  <section class="wrap sec" aria-labelledby="phones-title">
+  <section id="phone" class="wrap sec scroll-mt-24" aria-labelledby="phones-title">
     <div class="duo">
       <div>
         <p class="eyebrow" data-rv>{t('lhome.phonesEyebrow')}</p>
@@ -353,43 +383,32 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         <p class="mt-5 max-w-[50ch] text-muted" data-rv>{t('lhome.phonesBody')}</p>
         <p class="saving" data-rv>{t('lhome.phonesNote')}</p>
       </div>
-      <div class="pair" data-rv>
-        <div class="phone float-a">
-          <video data-autoplay data-label-pause={t('lhome.videoPause')} data-label-play={t('lhome.videoPlay')} muted loop playsinline preload="none" width="540" height="1200" poster={`${VIDEO}/phone-tour-poster.jpg`} aria-label={t('lhome.phoneTourAlt')}>
-            <source src={`${VIDEO}/phone-tour.mp4`} type="video/mp4" />
-          </video>
+      <div class="lh-phones">
+        <div class="lh-tour" data-tour>
+          <PanelPhone>
+            <img src={`${VIDEO}/phone-tour-poster.jpg`} width="540" height="1200" alt="" loading="lazy" decoding="async" />
+            <video muted loop playsinline preload="none" width="540" height="1200" aria-label={t('lhome.phoneTourAlt')}>
+              <source src={`${VIDEO}/phone-tour.mp4`} type="video/mp4" />
+            </video>
+          </PanelPhone>
+          <button type="button" class="lh-play" data-tour-btn data-state="paused" data-label-pause={t('lhome.videoPause')} data-label-play={t('lhome.videoPlay')}>
+            <i aria-hidden="true"></i>
+            <span data-tour-label>{t('lhome.videoPlay')}</span>
+          </button>
         </div>
-        <div class="phone float-b">
+        <PanelPhone class="lh-phones-2">
           <img src={phoneShot('sun').src} srcset={phoneShot('sun').srcSet} sizes="15rem" width="720" height="1600" alt={t('lhome.phoneSunAlt')} loading="lazy" decoding="async" />
-        </div>
+        </PanelPhone>
       </div>
     </div>
   </section>
 
-  <section class="wrap sec" aria-labelledby="more-title">
-    <p class="eyebrow" data-rv>{t('lhome.moreEyebrow')}</p>
-    <h2 id="more-title" class="lines h2 mt-5 max-w-[18ch]">
-      <span class="ln"><span>{t('lhome.moreTitle')}</span></span>
-    </h2>
-    <div class="facts swipe-sm mt-12">
-      {
-        entries('more').map((f, i) => (
-          <div class="fact" data-rv style={`--i:${i}`}>
-            <span class="fact-n">0{i + 1}</span>
-            <h3>{f.title}</h3>
-            <p>{f.desc}</p>
-          </div>
-        ))
-      }
-    </div>
-  </section>
-
-  <section class="wrap sec" aria-labelledby="local-title">
+  <section id="local" class="wrap sec scroll-mt-24" aria-labelledby="local-title">
     <p class="eyebrow" data-rv>{t('lhome.localEyebrow')}</p>
     <h2 id="local-title" class="lines h2 mt-5 max-w-[18ch]">
       <span class="ln"><span>{t('lhome.localTitle')}</span></span>
     </h2>
-    <div class="facts swipe-sm mt-12">
+    <div class="facts swipe-sm mt-10" data-dots>
       {
         facts.map((f, i) => (
           <div class="fact" data-rv style={`--i:${i}`}>
@@ -400,9 +419,24 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         ))
       }
     </div>
-    <div class="note mt-12 max-w-[44rem]" data-rv>
+    <div class="lh-detail-pic lh-only-sm">
+      <img src={`${DIR}/detail-days.webp`} width="951" height="438" alt={t('lhome.historyCropAlt')} loading="lazy" decoding="async" />
+    </div>
+    <div class="note lh-note2 lh-note-row" data-rv>
       <h3>{t('lhome.needsTitle')}</h3>
       <p>{t('lhome.needsBody')}</p>
+    </div>
+    <h2 id="more-title" class="lh-h2b" data-rv>{t('lhome.moreTitle')}</h2>
+    <div class="facts swipe-sm mt-8" data-dots>
+      {
+        entries('more').map((f, i) => (
+          <div class="fact" data-rv style={`--i:${i}`}>
+            <span class="fact-n">0{i + 1}</span>
+            <h3>{f.title}</h3>
+            <p>{f.desc}</p>
+          </div>
+        ))
+      }
     </div>
   </section>
 
@@ -422,7 +456,7 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         <div class="ask-more">{list('aiMore').map((q) => <span>{q}</span>)}</div>
       </div>
     </div>
-    <div class="adds adds-3 swipe-sm mt-14" data-stagger>
+    <div class="adds adds-3 swipe-sm mt-12" data-stagger data-dots>
       {
         entries('aiAdds').map((add, i) => (
           <div class="fact" data-rv style={`--i:${i % 3}`}>
@@ -432,14 +466,14 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         ))
       }
     </div>
-    <p class="mt-10 max-w-[64ch] text-sm text-muted" data-rv>{t('lhome.aiNote')}</p>
+    <p class="mt-8 max-w-[64ch] text-sm text-muted" data-rv>{t('lhome.aiNote')}</p>
   </section>
 
   <section class="wrap sec" aria-labelledby="how-title">
     <h2 id="how-title" class="lines h2">
       <span class="ln"><span>{t('lhome.howTitle')}</span></span>
     </h2>
-    <div class="steps steps-4 swipe-sm mt-12">
+    <div class="steps steps-4 swipe-sm mt-10" data-dots>
       {
         steps.map((s, i) => (
           <div class="step" data-rv style={`--i:${i}`}>
@@ -449,8 +483,11 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
         ))
       }
     </div>
-    <h2 class="h2 mt-20" data-rv>{t('lhome.kitTitle')}</h2>
-    <div class="adds adds-3 swipe-sm mt-10" data-stagger>
+    <h2 class="lh-h2b" data-rv>{t('lhome.kitTitle')}</h2>
+    <Panel class="lh-only-sm lh-kit-pic">
+      <img src={wallShot('evening').src} srcset={wallShot('evening').srcSet} sizes="15rem" width="1600" height="938" alt={t('lhome.eveningAlt')} loading="lazy" decoding="async" />
+    </Panel>
+    <div class="adds adds-3 mt-8" data-stagger>
       {
         entries('kit').map((item, i) => (
           <div class="fact" data-rv style={`--i:${i % 3}`}>
@@ -463,21 +500,35 @@ const sizes = { wide: '(min-width: 64rem) 62rem, 92vw', tile: '(min-width: 48rem
   </section>
 
   <section class="wrap sec" aria-labelledby="pilot-title">
-    <div class="note" data-rv>
+    <div class="note lh-note2 lh-note-row" data-rv>
       <h3 id="pilot-title">{t('lhome.pilotTitle')}</h3>
-      <p class="max-w-[72ch]">{t('lhome.pilotBody')}</p>
+      <div>
+      <p>{t('lhome.pilotBody')}</p>
       <a
-        class="ulink mt-4 inline-flex items-center gap-2 text-sm font-semibold"
+        class="ulink mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
         href={href(lang, '/work/sems-energy-management/')}
         {...track('case-study-open', { project: 'likwiid-home', location: 'likwiid-home' })}
       >
         {t('lhome.pilotLink')}
         <Icon name="arrow" class="arr" />
       </a>
+      </div>
     </div>
   </section>
 
   <Faq title={t('lhome.faqTitle')} items={faq} name="home-faq" />
 
   <Cta lang={lang} path={path} title={t('lhome.ctaTitle')} body={t('lhome.ctaBody')} cta={t('contactBlock.cta')} location="likwiid-home-footer" />
+  </div>
+
+  <dialog class="lh-dialog" data-zoom-dialog aria-label={t('lhome.zoomName')}>
+    <div class="lh-dialog-bar">
+      <button type="button" class="lh-dialog-x" data-zoom-close aria-label={t('carousel.close')}><Icon name="close" /></button>
+    </div>
+    <div class="lh-dialog-scroll" data-zoom-box dir="ltr" tabindex="0"></div>
+  </dialog>
 </Base>
+
+<script>
+  import '../../../scripts/lhome.ts'
+</script>

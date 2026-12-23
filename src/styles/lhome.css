@@ -1,4 +1,10 @@
-/* The Likwiid Home page: power sources, where the power goes, questions to the home. */
+/* The Likwiid Home page: power sources, where the power goes, questions to the home.
+   Its device frames, screen switcher and layout live in the four files below. */
+@import "./lhome-frames.css";
+@import "./lhome-screens.css";
+@import "./lhome-page.css";
+@import "./lhome-sections.css";
+
 @layer components {
   /* ---------- Text beside a picture or a drawing ---------- */
   .duo {
@@ -27,7 +33,9 @@
   .flow {
     --row: clamp(3.4rem, 9vw, 4.4rem);
     display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(3rem, 14vw, 9rem) minmax(0, 0.9fr);
+    /* The names of the sources never break: their column takes the width its longest word
+       needs, and the lines between take what is left. */
+    grid-template-columns: auto minmax(1.5rem, 1fr) minmax(0, 0.8fr);
     align-items: stretch;
     padding: clamp(1.25rem, 3vw, 2.25rem);
     border-radius: 2rem;
@@ -51,6 +59,7 @@
     font-weight: 600;
     font-size: clamp(0.92rem, 2.4vw, 1.08rem);
     letter-spacing: -0.02em;
+    white-space: nowrap;
     animation: flow-chip 12s var(--ease-flow) infinite;
     animation-delay: calc(var(--n) * 3s);
   }
@@ -61,9 +70,7 @@
     color: var(--accent);
   }
   .flow-chip span {
-    min-width: 0;
     line-height: 1.15;
-    overflow-wrap: anywhere;
   }
   @media (max-width: 30rem) {
     .flow-chip {
@@ -121,6 +128,10 @@
     height: auto;
     color: var(--accent);
   }
+  /* Out of view the drawing rests (scripts/lhome-extras.ts sets is-off). */
+  .flow.is-off :is(.flow-chip, .flow-live) {
+    animation-play-state: paused;
+  }
   @keyframes flow-run {
     to {
       stroke-dashoffset: -14;
@@ -153,10 +164,10 @@
       animation: none;
     }
     /* Standing still, the drawing shows solar feeding the home. */
-    .flow-lines .flow-live[style*="--n:2"] {
+    .flow-lines .flow-live[style*="--n:0"] {
       opacity: 1;
     }
-    .flow-chip[style*="--n:2"] {
+    .flow-chip[style*="--n:0"] {
       box-shadow: inset 0 0 0 2px var(--accent);
     }
   }
@@ -220,7 +231,7 @@
     color: var(--muted);
   }
 
-  /* Four things, two a row from a tablet up. */
+  /* Short entries, two a row from a tablet up. */
   .adds {
     display: grid;
     gap: 1.75rem 2.5rem;
@@ -251,89 +262,6 @@
     }
   }
 
-  /* Two phones side by side, the second a step lower. */
-  .pair {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: clamp(1rem, 3vw, 2rem);
-  }
-  .pair .phone {
-    width: clamp(8.5rem, 38vw, 15rem);
-  }
-  .pair .phone + .phone {
-    margin-top: clamp(2rem, 6vw, 4rem);
-  }
-
-  /* What the home warns about: three plain labels, each with a live dot. */
-  .warns {
-    display: grid;
-    gap: 0.6rem;
-    margin-top: 1.5rem;
-  }
-  .warns li {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    padding: 0.8rem 1rem;
-    border-radius: 1rem;
-    background: var(--soft);
-    font-weight: 500;
-    font-size: 0.95rem;
-  }
-  .warns li {
-    position: relative;
-  }
-  .warns li::before,
-  .warns li::after {
-    content: "";
-    flex: none;
-    width: 0.55rem;
-    height: 0.55rem;
-    border-radius: 50%;
-    background: var(--accent);
-  }
-  /* A ring that grows and fades behind each dot, one after another down the list. */
-  .warns li::after {
-    position: absolute;
-    inset-inline-start: 1rem;
-    top: 50%;
-    margin-top: -0.275rem;
-    opacity: 0;
-    animation: warn-dot 4.8s var(--ease-flow) infinite;
-    animation-delay: calc(var(--i, 0) * 0.8s);
-  }
-  @keyframes warn-dot {
-    0% {
-      scale: 1;
-      opacity: 0.55;
-    }
-    35%,
-    100% {
-      scale: 3.2;
-      opacity: 0;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .warns li::after {
-      animation: none;
-    }
-  }
-
-  /* A wall screen shown wide, with a line under it. */
-  .wide-shot {
-    margin-top: clamp(2.5rem, 6vw, 4.5rem);
-  }
-  .wide-shot .wall {
-    box-shadow: 0 60px 100px -60px rgb(var(--shadow) / 0.55);
-  }
-  .wide-shot figcaption,
-  .cap {
-    margin-top: 0.9rem;
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-
   /* A few true numbers in a row, larger than the case study ones. */
   .nums.nums-lh {
     margin-top: clamp(3rem, 7vw, 5rem);
@@ -362,67 +290,6 @@
     font-variant-numeric: normal;
   }
 
-  /* A line the wall screen itself says. */
-  .tip {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 2rem;
-    height: 100%;
-    padding: clamp(1.5rem, 3vw, 2.25rem);
-    background: var(--night);
-    color: var(--night-ink);
-  }
-  .tile .tip blockquote {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: clamp(1.35rem, 2.2vw, 1.7rem);
-    line-height: 1.2;
-    letter-spacing: -0.03em;
-  }
-  .tile .tip p {
-    margin-top: 0;
-    font-size: 0.85rem;
-    color: var(--night-muted);
-  }
-  .tile .tip h3 {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-
-  /* The wall screen by day and in the evening: one picture fades into the other. */
-  .cycle {
-    position: relative;
-  }
-  .cycle img + img {
-    position: absolute;
-    inset: 0;
-    opacity: 0;
-    animation: cycle 9s var(--ease-flow) infinite;
-  }
-  @keyframes cycle {
-    0%,
-    38% {
-      opacity: 0;
-    }
-    50%,
-    88% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .cycle img + img {
-      animation: none;
-    }
-  }
-
   /* What goes in the house, and what can be added: short entries in a grid. */
   @media (min-width: 64rem) {
     .adds.adds-3 {
@@ -430,7 +297,7 @@
     }
   }
 
-  /* A screen recording of the wall screen, framed like the pictures. */
+  /* A screen recording inside a device frame (the case study pages use this too). */
   .wall video,
   .phone video {
     display: block;
