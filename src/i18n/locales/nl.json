@@ -438,7 +438,7 @@
     "ctaPlan": "Plan mijn huis",
     "ctaSee": "Bekijk hoe het werkt",
     "wallHeroAlt": "Wandscherm van Likwiid Home in een demowoning: tijd, weer, een tekening van het huis met zonnepanelen, het huidige stroomverbruik en kamerkaarten",
-    "phoneHeroAlt": "Startscherm van de telefoon-app van Likwiid Home voor dezelfde demowoning op een zonnige ochtend",
+    "phoneHeroAlt": "Startscherm van de telefoon-app van Likwiid Home voor dezelfde demowoning rond het middaguur",
     "demoNote": "Deze beelden tonen de echte software met een demowoning. De cijfers en namen zijn verzonnen, en sommige getoonde apparaten zijn voorbeelden.",
     "nums": [
       {
@@ -547,7 +547,7 @@
     "phonesBody": "Elke telefoon wordt gekoppeld door een QR-code te scannen, zonder wachtwoorden, en elke telefoon kan later worden verwijderd. Thuis praat de telefoon rechtstreeks met de hub. Buitenshuis loopt het via een versleutelde verbinding, en niets in huis wordt opengezet naar het internet.",
     "phonesNote": "De app draait nu op Android en wij installeren die op uw telefoons. De app staat niet in een appwinkel. Gebruikt uw huishouden iPhones, dan bouwen wij de iPhone-app als onderdeel van uw project.",
     "phoneTourAlt": "Schermopname van de telefoon-app van Likwiid Home in een demowoning",
-    "phoneSunAlt": "Telefoon-app van Likwiid Home 's nachts in een demowoning: batterijen, woningen en generator, met de stroom die ertussen loopt",
+    "phoneSunAlt": "Telefoon-app van Likwiid Home overdag in een demowoning die op zonnestroom draait: batterijen, woningen en de lijn van net of generator, met de stroom die ertussen loopt",
     "moreEyebrow": "Meer dan schakelaars",
     "moreTitle": "De hub doet meer dan schakelen.",
     "more": [

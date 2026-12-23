@@ -28,7 +28,7 @@ const entries = (key: string) => tx<Entry[]>(lang, `lhome.${key}`, [])
 const nums = tx<{ value: string; unit: string; label: string }[]>(lang, 'lhome.nums', [])
 const ogImage = ogImageFor('og-likwiid-home', lang)
 const wall = wallShot('home')
-const phone = phoneShot('home')
+const phone = phoneShot('day')
 const VIDEO = '/videos/likwiid-home'
 
 // The four sources in the drawing, each with a small line icon. `y` is where its line starts.

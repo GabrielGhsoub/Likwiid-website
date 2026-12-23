@@ -442,7 +442,7 @@
     "ctaPlan": "Planear a minha casa",
     "ctaSee": "Ver como funciona",
     "wallHeroAlt": "Ecrã de parede do Likwiid Home numa casa de demonstração: hora, meteorologia, um desenho da casa com painéis solares, energia em uso e cartões das divisões",
-    "phoneHeroAlt": "Ecrã inicial da app Likwiid Home no telemóvel, para a mesma casa de demonstração numa manhã de sol",
+    "phoneHeroAlt": "Ecrã inicial da app Likwiid Home no telemóvel, para a mesma casa de demonstração por volta do meio-dia",
     "demoNote": "Estas imagens mostram o software real a funcionar com uma casa de demonstração. Os números e os nomes são inventados, e alguns dos dispositivos mostrados são exemplos.",
     "nums": [
       {
@@ -551,7 +551,7 @@
     "phonesBody": "Cada telemóvel entra ao ler um código QR, sem palavras-passe, e qualquer telemóvel pode ser removido mais tarde. Em casa, fala diretamente com o hub. Fora de casa, passa por uma ligação encriptada, e nada na casa fica aberto à internet.",
     "phonesNote": "A app funciona hoje em Android e instalamo-la nos seus telemóveis. Não está em nenhuma loja de aplicações. Se em sua casa se usam iPhones, fazemos a app para iPhone como parte do seu projeto.",
     "phoneTourAlt": "Gravação de ecrã da app Likwiid Home no telemóvel numa casa de demonstração",
-    "phoneSunAlt": "App Likwiid Home no telemóvel, à noite, numa casa de demonstração: baterias, habitações e gerador, com a energia a circular entre eles",
+    "phoneSunAlt": "App Likwiid Home no telemóvel, de dia, numa casa de demonstração a funcionar com energia solar: baterias, habitações e a linha da rede ou do gerador, com a energia a circular entre eles",
     "moreEyebrow": "Mais do que interruptores",
     "moreTitle": "O hub faz mais do que ligar e desligar.",
     "more": [

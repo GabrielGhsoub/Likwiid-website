@@ -438,7 +438,7 @@
     "ctaPlan": "Planifier mon installation",
     "ctaSee": "Voir comment ça fonctionne",
     "wallHeroAlt": "Écran mural Likwiid Home dans une maison de démonstration : heure, météo, dessin de la maison avec panneaux solaires, consommation en cours et cartes des pièces",
-    "phoneHeroAlt": "Écran d'accueil de l'appli mobile Likwiid Home pour la même maison de démonstration, par un matin ensoleillé",
+    "phoneHeroAlt": "Écran d'accueil de l'appli mobile Likwiid Home pour la même maison de démonstration, vers midi",
     "demoNote": "Ces images montrent le vrai logiciel, en fonctionnement dans une maison de démonstration. Les chiffres et les noms sont inventés, et certains des appareils affichés sont des exemples.",
     "nums": [
       {
@@ -547,7 +547,7 @@
     "phonesBody": "Chaque téléphone rejoint la maison en scannant un QR code, sans mot de passe, et tout téléphone peut être retiré plus tard. À la maison, il parle directement au boîtier. Hors de la maison, il passe par une connexion chiffrée, et rien dans la maison n'est ouvert sur internet.",
     "phonesNote": "L'appli fonctionne aujourd'hui sur Android et nous l'installons sur vos téléphones. Elle n'est pas dans une boutique d'applications. Si votre foyer utilise des iPhone, nous créons l'appli iPhone dans le cadre de votre projet.",
     "phoneTourAlt": "Capture vidéo de l'appli mobile Likwiid Home dans une maison de démonstration",
-    "phoneSunAlt": "Appli mobile Likwiid Home la nuit dans une maison de démonstration : batteries, logements et groupe électrogène, avec l'électricité qui circule entre eux",
+    "phoneSunAlt": "Appli mobile Likwiid Home de jour dans une maison de démonstration alimentée par le solaire : batteries, logements et ligne du réseau ou du groupe électrogène, avec l'électricité qui circule entre eux",
     "moreEyebrow": "Plus que des interrupteurs",
     "moreTitle": "Le boîtier ne fait pas qu'allumer et éteindre.",
     "more": [

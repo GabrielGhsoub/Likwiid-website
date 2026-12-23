@@ -438,7 +438,7 @@
     "ctaPlan": "Plan my home",
     "ctaSee": "See how it works",
     "wallHeroAlt": "Likwiid Home wall screen in a demo house: time, weather, a drawing of the house with solar panels, power in use and room cards",
-    "phoneHeroAlt": "Likwiid Home phone app home screen for the same demo house on a sunny morning",
+    "phoneHeroAlt": "Likwiid Home phone app home screen for the same demo house around midday",
     "demoNote": "These pictures show the real software running a demo house. The numbers and names are made up, and some devices shown are examples.",
     "nums": [
       {
@@ -547,7 +547,7 @@
     "phonesBody": "Each phone joins by scanning a QR code, with no passwords, and any phone can be removed later. At home it talks to the hub directly. Away from home it goes through an encrypted connection, and nothing in the house is opened to the internet.",
     "phonesNote": "The app runs on Android today and we install it on your phones. It is not in an app store. If your household uses iPhones, we build the iPhone app as part of your project.",
     "phoneTourAlt": "Screen recording of the Likwiid Home phone app in a demo house",
-    "phoneSunAlt": "Likwiid Home phone app at night in a demo house: batteries, homes and generator, with the power flowing between them",
+    "phoneSunAlt": "Likwiid Home phone app by day in a demo house running on solar: batteries, homes and the grid or generator line, with the power flowing between them",
     "moreEyebrow": "More than switches",
     "moreTitle": "The hub does more than switch things.",
     "more": [

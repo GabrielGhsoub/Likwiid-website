@@ -438,7 +438,7 @@
     "ctaPlan": "Mein Zuhause planen",
     "ctaSee": "So funktioniert es",
     "wallHeroAlt": "Wandbildschirm von Likwiid Home in einem Demo-Haus: Uhrzeit, Wetter, eine Zeichnung des Hauses mit Solarmodulen, aktueller Stromverbrauch und Raumkarten",
-    "phoneHeroAlt": "Startbildschirm der Smartphone-App von Likwiid Home für dasselbe Demo-Haus an einem sonnigen Morgen",
+    "phoneHeroAlt": "Startbildschirm der Smartphone-App von Likwiid Home für dasselbe Demo-Haus um die Mittagszeit",
     "demoNote": "Diese Bilder zeigen die echte Software mit einem Demo-Haus. Die Zahlen und Namen sind erfunden, und einige der gezeigten Geräte sind Beispiele.",
     "nums": [
       {
@@ -547,7 +547,7 @@
     "phonesBody": "Jedes Smartphone wird per QR-Code gekoppelt, ohne Passwörter, und jedes lässt sich später wieder entfernen. Zu Hause spricht es direkt mit der Zentrale. Unterwegs läuft es über eine verschlüsselte Verbindung, und nichts im Haus wird zum Internet hin geöffnet.",
     "phonesNote": "Die App läuft heute auf Android, und wir installieren sie auf Ihren Smartphones. Sie steht in keinem App-Store. Wenn Ihr Haushalt iPhones nutzt, bauen wir die iPhone-App als Teil Ihres Projekts.",
     "phoneTourAlt": "Bildschirmaufnahme der Smartphone-App von Likwiid Home in einem Demo-Haus",
-    "phoneSunAlt": "Smartphone-App von Likwiid Home bei Nacht in einem Demo-Haus: Batterien, Wohnungen und Generator, zwischen denen der Strom fließt",
+    "phoneSunAlt": "Smartphone-App von Likwiid Home bei Tag in einem Demo-Haus, das mit Solarstrom läuft: Batterien, Wohnungen und die Leitung von Netz oder Generator, zwischen denen der Strom fließt",
     "moreEyebrow": "Mehr als Schalter",
     "moreTitle": "Die Zentrale kann mehr als schalten.",
     "more": [
