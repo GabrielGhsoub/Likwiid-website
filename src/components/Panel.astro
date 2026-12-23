@@ -1,0 +1,17 @@
+---
+// The Likwiid Home wall screen, drawn straight on: a slim dark bezel around the screen. What is
+// put inside (a picture, or the row of pictures of the screen switcher) is always shown whole,
+// at the screen's own 1600 x 938 shape. Styles: styles/lhome-frames.css.
+interface Props {
+  class?: string
+  /** Inside a button only inline elements are allowed: 'span' draws the same frame with them. */
+  tag?: 'div' | 'span'
+}
+const { class: cls, tag: Tag = 'div' } = Astro.props
+---
+
+<Tag class:list={['lh-panel', cls]}>
+  <Tag class="lh-panel-body">
+    <Tag class="lh-panel-screen" dir="ltr"><slot /></Tag>
+  </Tag>
+</Tag>

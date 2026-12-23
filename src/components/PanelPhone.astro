@@ -1,0 +1,14 @@
+---
+// The Likwiid Home phone app in a phone drawn to match the wall screen's frame.
+// Holds one 720 x 1600 picture or recording. Styles: styles/lhome-frames.css.
+interface Props {
+  class?: string
+}
+const { class: cls } = Astro.props
+---
+
+<div class:list={['lh-phone', cls]}>
+  <div class="lh-phone-body">
+    <div class="lh-phone-screen" dir="ltr"><slot /></div>
+  </div>
+</div>
