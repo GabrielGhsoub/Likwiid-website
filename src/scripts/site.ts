@@ -331,6 +331,19 @@ function initDemoLinks() {
     const base = a.href.replace(/&theme=(light|dark)/, '')
     a.href = base + '&theme=' + theme
   })
+  // The demos live on their own addresses: connect as soon as a pointer or finger reaches the link.
+  const warmed = new Set<string>()
+  const warm = (e: Event) => {
+    const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[data-demo]')
+    if (!a || warmed.has(a.origin)) return
+    warmed.add(a.origin)
+    const link = document.createElement('link')
+    link.rel = 'preconnect'
+    link.href = a.origin
+    document.head.append(link)
+  }
+  document.addEventListener('pointerover', warm, { passive: true })
+  document.addEventListener('touchstart', warm, { passive: true })
 }
 
 // ---------- Clicks are counted without holding them up ----------
