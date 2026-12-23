@@ -36,16 +36,11 @@ async function calendar(page) {
   if (daysLeft < MIN_DAYS_LEFT) await nextMonth(page)
 }
 
-/** The extras step of a three night stay next month, with two extras ticked. */
-async function stayWithExtras(page) {
+/** The first step with a three night stay next month already chosen. */
+async function stayChosen(page) {
   await nextMonth(page)
   await day(page, 12).click()
   await day(page, 15).click()
-  await page.getByRole('button', { name: 'Continue' }).click()
-  await page.getByRole('listitem').filter({ hasText: 'Vinha Room' }).getByRole('button', { name: 'Select' }).click()
-  // The text, not the checkbox: the demo draws its own box over the real one.
-  await page.getByText('Wine tasting', { exact: true }).click()
-  await page.getByText('Breakfast hamper', { exact: true }).click()
 }
 
 // Languages: the same list as DEMO_PHONE_LANGS in src/data/directDemos.ts.
@@ -73,7 +68,7 @@ const PICTURES = [
   ...['en', 'es'].map((lang) => phone('Escuela Likwiid', lang)),
   ...['en', 'es', 'pt'].map((lang) => phone('Quinta Likwiid', lang, calendar)),
   ...['en', 'es', 'pt'].map((lang) => phone('Atelier Likwiid', lang, calendar)),
-  preview('Quinta Likwiid', 'direct-demo-preview', 1280, 900, stayWithExtras),
+  preview('Quinta Likwiid', 'direct-demo-preview', 1280, 900, stayChosen),
   preview('Atelier Likwiid', 'direct-demo-atelier-preview', 1200, 844, calendar),
 ]
 
@@ -112,7 +107,7 @@ async function capture({ name, lang, steps, screen, files }) {
         const image = sharp(shot).resize(width, height, { fit: 'fill' })
         const encoded = path.endsWith('.jpg')
           ? image.jpeg({ quality: 85, mozjpeg: true })
-          : image.webp({ quality: 82, effort: 6 })
+          : image.webp({ quality: 76, effort: 6 })
         return { path, data: await encoded.toBuffer() }
       }),
     )
