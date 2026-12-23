@@ -9,7 +9,7 @@ import { href, langPaths, useT, type Lang } from '../../../i18n'
 import { directDemoHref } from '../../../lib/site'
 import { breadcrumbs } from '../../../lib/seo'
 import { workCard } from '../../../lib/projects'
-import { DIRECT_DEMO_CARDS } from '../../../data/directDemos'
+import { DIRECT_DEMO_CARDS, directDemoPhoneImage } from '../../../data/directDemos'
 
 export const getStaticPaths = langPaths
 const { lang } = Astro.props as { lang: Lang }
@@ -67,6 +67,7 @@ const own = OWN.map((slug) => workCard(lang, slug))
           <DemoCard
             href={directDemoHref(lang, path, card.slug)}
             image={card.image.replace('.jpg', '.webp')}
+            phone={directDemoPhoneImage(card.slug, lang)}
             srcset={`${card.image.replace('.jpg', '-640.webp')} 640w, ${card.image.replace('.jpg', '.webp')} ${card.imageWidth}w`}
             width={card.imageWidth}
             height={card.imageHeight}

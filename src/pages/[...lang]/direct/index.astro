@@ -97,6 +97,7 @@ const plain = ['feature2', 'feature6', 'feature3']
           <DemoCard
             href={directDemoHref(lang, path, card.slug)}
             image={card.image.replace('.jpg', '.webp')}
+            phone={directDemoPhoneImage(card.slug, lang)}
             srcset={`${card.image.replace('.jpg', '-640.webp')} 640w, ${card.image.replace('.jpg', '.webp')} ${card.imageWidth}w`}
             width={card.imageWidth}
             height={card.imageHeight}

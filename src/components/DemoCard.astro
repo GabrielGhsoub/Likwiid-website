@@ -1,11 +1,15 @@
 ---
-// A live demo: a real screenshot in a browser frame, the whole card opens the demo.
+// A live demo: the whole card opens it. Wide screens show the whole browser window, phones show
+// the demo as it looks on a phone, so the words in the picture stay readable.
 import Icon from './Icon.astro'
 import { track } from '../lib/site'
 
 interface Props {
   href: string
   image: string
+  /** The same demo on a phone, 600 wide. */
+  phone: string
+  phoneHeight?: number
   srcset?: string
   width: number
   height: number
@@ -18,7 +22,7 @@ interface Props {
   location: string
   i?: number
 }
-const { href, image, srcset, width, height, alt, name, description, label, product, demo, location, i = 0 } = Astro.props
+const { href, image, phone, phoneHeight = 1298, srcset, width, height, alt, name, description, label, product, demo, location, i = 0 } = Astro.props
 ---
 
 <a class="dcard" href={href} data-demo data-glow data-rv style={`--i:${i}`} aria-label={`${name}: ${label}`} {...track('demo-launch', { product, demo, location })}>
@@ -33,6 +37,9 @@ const { href, image, srcset, width, height, alt, name, description, label, produ
     <div class="browser">
       <div class="browser-bar"><i></i><i></i><i></i></div>
       <img src={image} srcset={srcset} sizes="(min-width: 48rem) 48vw, 100vw" width={width} height={height} alt={alt} loading="lazy" decoding="async" />
+    </div>
+    <div class="phone">
+      <img src={phone} width="600" height={phoneHeight} alt={alt} loading="lazy" decoding="async" />
     </div>
   </div>
 </a>
